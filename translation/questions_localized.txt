@@ -29,21 +29,21 @@ Status: ok
 
 #1707
 ; WAS: same question; wrong answers were Japanese celebrities (Akira Wakato, Tako Hachiro)
-Q: Dragon Quest III: which of these drifts the seas forever?
+Q: In Dragon Quest III, which of these drifts the seas forever?
 A: Ghost ship | A grave | Gilligan | Captain Ahab
 Src: same fact as the original question
 Status: ok
 
 #1727
 ; WAS: Sansara Naga 2 (Japan-only) is an RPG where you raise what? | Dragons / Horses / Hawks / Karateka
-Q: Breath of Fire: what can the hero Ryu turn into?
+Q: In Breath of Fire, what can the hero Ryu turn into?
 A: Dragons | Horses | Hawks | Karateka
 Src: https://en.wikipedia.org/wiki/Breath_of_Fire_(video_game)
 Status: ok
 
 #1728
 ; WAS: Slapstick (Japan-only): what can you build to fight for you? | Robots / Children / Tanks / Karateka
-Q: Lemmings: which job makes a lemming stop the others?
+Q: In Lemmings, which job makes a lemming stop the others?
 A: Blocker | Builder | Basher | Karateka
 Src: https://en.wikipedia.org/wiki/Lemmings_(video_game)
 Status: ok
