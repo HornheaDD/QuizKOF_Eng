@@ -159,16 +159,21 @@ def main():
     if demo:
         # DEMO ONLY: fill every untranslated question slot with a translated question,
         # same genre+tier if possible, else same genre, else any.
+        # Copies are chosen no bigger than the Japanese they replace where possible, so the pool doesn't overflow.
         gt = genre_tiers(d); slot = {}
         for (g, t), idx in gt.items():
             for i in idx: slot[i] = (g, t)
         done = sorted(tq)
+        size = lambda q: len(q[0]) + sum(len(a) for a in q[1])
+        orig = {i: size(q) for i, q in enumerate(qs)}
         k = 0
         for i in range(len(qs)):
             if i in tq: continue
             g, t = slot.get(i, (None, None))
             pool = [j for j in done if slot.get(j) == (g, t)] or [j for j in done if slot.get(j, (None,))[0] == g] or done
-            qs[i] = qs[pool[k % len(pool)]]; k += 1
+            fit = [j for j in pool if size(qs[j]) <= orig[i]]
+            pick = fit[k % len(fit)] if fit else min(pool, key=lambda j: size(qs[j]))
+            qs[i] = qs[pick]; k += 1
         print('DEMO build: untranslated question slots filled with copies of translated ones')
 
     lay = tb.write_banks(d, qs, ds)
@@ -194,7 +199,7 @@ def main():
     print('text pool: dialogue table 0x%x, question table 0x%x, end 0x%x (%d bytes free)'
           % (lay['dtable'], lay['qtable'], lay['end'], tb.POOL_END - lay['end']))
     print('text pool, real use (untranslated text kept as Japanese): %d bytes free%s'
-          % (real_free, '' if not demo else '  [the demo figure above is lower: filler copies are bigger]'))
+          % (real_free, '' if not demo else '  [the demo figure above counts filler copies instead]'))
     os.makedirs(os.path.dirname(ZIP), exist_ok=True)
     with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
         for f in sorted(os.listdir(OUT)): z.write(os.path.join(OUT, f), f)

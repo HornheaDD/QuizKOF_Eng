@@ -2,6 +2,8 @@
 
 ## Next
 - [ ] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
+- [ ] Review priority (user, 2026-12-04): the localized replacements are reviewed batch by batch; the STRAIGHT_
+      files are reviewed later. Reviewed so far: STRAIGHT_games.txt #1696-#1795.
 - [ ] Localized Games policy (decided 2026-12-04): 106 of 400 Games questions are Dragon Quest. Keep DQ I-IV /
       general DQ ones a Dragon Warrior player could answer; replace DQ V/VI, Torneko and Japanese-only details,
       and thin the tier-2 run #1977-#2022 (46 DQ in a row) to about half. Replacements favour series that are

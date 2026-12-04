@@ -168,3 +168,194 @@ Q: In Mega Man, who built Mega Man?
 A: Dr. Light | Dr. Wily | Dr. Cossack | Dr. Mario
 Src: https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)
 Status: ok
+
+; ---- Games batch 2 (#1796-#1887): Dragon Quest V, Final Fantasy II/V, Romancing SaGa 2 (Japan-only in 1995),
+; ---- Japan-only accessories and Japanese-language questions
+#1801
+; WAS: In Dragon Quest V, what is the exploding rock monster called? | Rockbomb / ...
+Q: In Super Mario Bros., who throws Spinies from a cloud?
+A: Lakitu | Bowser | Blooper | Hammer Bro
+Src: https://en.wikipedia.org/wiki/Lakitu
+Status: ok
+
+#1802
+; WAS: In Dragon Quest V, which item keeps weak monsters away? | Holy Water / ...
+Q: In Contra, which code gives you 30 lives?
+A: Konami Code | Capcom Code | Sega Code | Namco Code
+Src: https://en.wikipedia.org/wiki/Konami_Code
+Status: ok
+
+#1803
+; WAS: In Dragon Quest V, which item lures monsters to you? | Scent Pouch / ...
+Q: In Pac-Man, what lets Pac-Man eat the ghosts?
+A: Power Pellet | Cherry | Key | Bell
+Src: https://en.wikipedia.org/wiki/Pac-Man
+Status: ok
+
+#1804
+; WAS: In Dragon Quest V, which item takes enemy spells for you? | Life Stone / ...
+Q: In Zelda: A Link to the Past, Link keeps fairies in a ____.
+A: Bottle | Hat | Sock | Boot
+Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past
+Status: ok
+
+#1805
+; WAS: In Dragon Quest V, which item turns the world to night? | Dark Lamp / ...
+Q: Castlevania II: "What a horrible night to have a ____."
+A: curse | party | pizza | nap
+Src: https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest
+Status: ok
+
+#1806
+; WAS: In Dragon Quest V, which item stops attacks for a while? | Monster Food / ...
+Q: In Earthworm Jim, what does Jim launch at the start of the game?
+A: A cow | A pig | A cat | A goat
+Src: https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)
+Status: ok
+
+#1807
+; WAS: In Final Fantasy II (Japan-only then), which shield protects you from fire? | Ice Shield / ...
+Q: In Mega Man 2, which weapon do you get from Heat Man?
+A: Atomic Fire | Leaf Shield | Metal Blade | Bubble Lead
+Src: https://en.wikipedia.org/wiki/Mega_Man_2
+Status: ok
+
+#1808
+; WAS: In Final Fantasy II, which helmet did Kiso Yoshinaka wear? | Genji Helmet / ... (Japanese history)
+Q: In Ninja Gaiden, what is the ninja hero's name?
+A: Ryu Hayabusa | Ryu Hoshi | Joe Musashi | Kage
+Src: https://en.wikipedia.org/wiki/Ryu_Hayabusa
+Status: ok
+
+#1820
+; WAS: In Final Fantasy V (Japan-only then), what does a Time Mage control? | Time / Thyme / Tide / Tim
+Q: In Final Fantasy III (US), what is Setzer's battle command?
+A: Slot | Blitz | Tools | Runic
+Src: https://en.wikipedia.org/wiki/Final_Fantasy_VI
+Status: ok
+
+#1833
+; WAS: In Final Fantasy V, which ball do you bounce at enemies? | Superball / ...
+Q: In Sonic Spinball, Sonic himself plays the part of the ____.
+A: Ball | Flipper | Bumper | Plunger
+Src: https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Spinball
+Status: ok
+
+#1834
+; WAS: In Final Fantasy V, which item lets you escape a battle? | Smoke Bomb / ...
+Q: In Street Fighter II, which of these fighters can teleport?
+A: Dhalsim | Blanka | Ryu | Zangief
+Src: https://en.wikipedia.org/wiki/Dhalsim (Yoga Teleport, Champion Edition on)
+Status: ok
+
+#1835
+; WAS: In Final Fantasy V, which item unlocks the "Coin Toss" skill? | Heiji's Jitte / ... (Japanese TV reference)
+Q: In Super Metroid, what lets Samus roll up into a ball?
+A: Morph Ball | Screw Attack | Ice Beam | Varia Suit
+Src: https://en.wikipedia.org/wiki/Super_Metroid
+Status: ok
+
+#1843
+; WAS: In the Mario series, which enemy can't fly? | Fugumanen / Paratroopa / Mad Kame / Komorin (Japanese names)
+Q: In Super Mario Bros., which enemy is a walking mushroom?
+A: Goomba | Koopa | Blooper | Lakitu
+Src: https://en.wikipedia.org/wiki/Goomba
+Status: ok
+
+#1844
+; WAS: In Romancing SaGa 2 (Japan-only then), which sword can summon bugs? | Worm Slayer / ...
+Q: In Zelda: A Link to the Past, which sword sits in a pedestal?
+A: Master Sword | Magic Sword | Wooden Sword | Fighter Sword
+Src: https://en.wikipedia.org/wiki/Master_Sword
+Status: ok
+
+#1845
+; WAS: In Romancing SaGa 2, which armor goes on your head? | Face Mask / ...
+Q: In Mortal Kombat, which ninja yells "Get over here!"?
+A: Scorpion | Sub-Zero | Reptile | Noob Saibot
+Src: https://en.wikipedia.org/wiki/Scorpion_(Mortal_Kombat)
+Status: ok
+
+#1846
+; WAS: In Romancing SaGa 2, which armor goes on your arm? | Knuckle Cover / ...
+Q: In the Mega Man series, what is Mega Man's arm cannon called?
+A: Mega Buster | Mega Booster | Mega Bluster | Mega Duster
+Src: https://en.wikipedia.org/wiki/Mega_Man_(character)
+Status: ok
+
+#1852
+; WAS: Which game do you play with barcodes? | Barcode Boy / ... (Japan-only accessory)
+Q: Which game came packed in with the Game Boy in the US?
+A: Tetris | Mario Land | Kirby | Dr. Mario
+Src: https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game)
+Status: ok
+
+#1854
+; WAS: Which game came packaged with its own gun? | Hyper Shot / ... (Famicom)
+Q: What was the NES light gun called?
+A: Zapper | Super Scope | Menacer | Justifier
+Src: https://en.wikipedia.org/wiki/NES_Zapper
+Status: ok
+
+#1855
+; WAS: Which add-on enlarged the Game Boy screen and added a joystick? | Hyper Boy / ... (Japanese accessory)
+Q: What was Nintendo's toy robot for the NES called?
+A: R.O.B. | R.A.Y. | B.O.B. | M.A.X.
+Src: https://en.wikipedia.org/wiki/R.O.B.
+Status: ok
+
+#1856
+; WAS: Which coin attaches to the Famicom D-pad? | Famicoin / ... (Japan-only accessory)
+Q: Which NES glove let you play by moving your hand?
+A: Power Glove | Magic Glove | Super Glove | Boxing Glove
+Src: https://en.wikipedia.org/wiki/Power_Glove
+Status: ok
+
+#1857
+; WAS: Which game came out for the Famicom Family Trainer mat? | Aerobics / ...
+Q: What was the NES floor mat controller called in the US?
+A: Power Pad | Power Mat | Dance Mat | Floor Pad
+Src: https://en.wikipedia.org/wiki/Power_Pad
+Status: ok
+
+#1864
+; WAS: In Hello! Pac-Man (Japan-only), which old game is at the arcade? | Pac-Man / ...
+Q: In Ms. Pac-Man, what does Ms. Pac-Man wear on her head?
+A: A bow | A hat | A crown | A bra
+Src: https://en.wikipedia.org/wiki/Ms._Pac-Man
+Status: ok
+
+#1868
+; WAS: In Romancing SaGa 2, what's taught at the Magic Institute? | Sorcery / ...
+Q: In Sonic the Hedgehog 2, who is Sonic's fox sidekick?
+A: Tails | Knuckles | Amy | Ray
+Src: https://en.wikipedia.org/wiki/Tails_(Sonic_the_Hedgehog)
+Status: ok
+
+#1870
+; WAS: In Street Fighter II, how do you read the name 春麗? | Chun-Li / ... (reading the kanji)
+Q: In Street Fighter II, which country is Chun-Li from?
+A: China | Japan | Korea | Thailand
+Src: https://en.wikipedia.org/wiki/Chun-Li
+Status: ok
+
+#1871
+; WAS: In Final Fantasy V, which Chocobo is sometimes summoned? | Fat Chocobo / ...
+Q: In Donkey Kong Country, which animal buddy is a rhino?
+A: Rambi | Enguarde | Expresso | Winky
+Src: https://en.wikipedia.org/wiki/Donkey_Kong_Country
+Status: ok
+
+#1883
+; WAS: In King of Fighters '94, Kyo's moves are "____ Shiki". | 100 / Ogino / Shigyo / Kyokushin (Japanese words)
+Q: In King of Fighters '94, which team is Kyo Kusanagi on?
+A: Japan Team | Italy Team | Korea Team | USA Team
+Src: https://en.wikipedia.org/wiki/The_King_of_Fighters_%2794
+Status: ok
+
+#1887
+; WAS: What is Vampire called outside Japan? | Darkstalkers / Chicago / Bubsy / Baby Joe
+Q: What is Darkstalkers called in Japan?
+A: Vampire | Chicago | Bubsy | Baby Joe
+Src: https://en.wikipedia.org/wiki/Darkstalkers
+Status: ok

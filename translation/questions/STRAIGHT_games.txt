@@ -608,3 +608,555 @@ A: Adv. of Link | Link Hopscotch | Lindebon | Link's Ogre
 Q: In Mega Man 5, which of these items is really in the game?
 A: Energy Tank | Soda Can | Ka-boom Can | Tangerine
 
+#1796
+; JP: 「ドラクエ{III}」で、王様に会えないのはいつ？ | ヨル / アサ / ヒル / オトトイ
+; K
+Q: In Dragon Quest III, when can't you see the king?
+A: Night | Morning | Noon | Last Tuesday
+
+#1797
+; JP: 「星のカービィ」のカービィの　　もっている能力はどれ？ | コピー / お茶くみ / ワープロ / 肩叩き
+; K
+Q: In the Kirby series, which ability does Kirby have?
+A: Copying | Making tea | Word processing | Shoulder rubs
+
+#1798
+; JP: 「ドラクエ{I}」の銅の剣より攻撃力のない剣はどれ？ | たけざお / ロトのけん / ほのおのつるぎ / デーモンスピア
+; C - Japanese item names; Roto = Erdrick in Dragon Warrior
+Q: In Dragon Quest, which sword is weaker than the Copper Sword?
+A: Bamboo Pole | Roto's Sword | Flame Sword | Demon Spear
+
+#1799
+; JP: 「ドラクエ{II}」で手に入る、銅の剣より安い武器はどれ？ | こんぼう / こんどう / けんどう / うんどう
+; C - Japanese sound-alike answers (konbou/kondou/kendou/undou), adapted
+Q: In Dragon Quest II, what's cheaper than the Copper Sword?
+A: Club | Clog | Cub | Clue
+
+#1800
+; JP: 「ドラクエ{I}」のマイラの村で、　わいていたのはなに？ | 温泉 / 人 / お金 / ウジ
+; K
+Q: In Dragon Quest, what wells up in the village of Maira?
+A: Hot springs | People | Money | Maggots
+
+#1801
+; JP: 「ドラクエ{V}」で、爆発を起こす石のモンスターの名前は？ | ばくだんいわ / がくだんいわ / びゃくだんいわ / やぶいわ
+; C - sound-alike answers adapted
+Q: In Dragon Quest V, what is the exploding rock monster called?
+A: Rockbomb | Rockbong | Rockbalm | Rockbum
+
+#1802
+; JP: 「ドラクエ{V}」で、弱い敵がよってこなくなるアイテムは？ | せいすい / しんすい / ほうすい / ふんすい
+; C - sound-alike answers adapted
+Q: In Dragon Quest V, which item keeps weak monsters away?
+A: Holy Water | Holey Water | Hole Water | Hot Water
+
+#1803
+; JP: 「ドラクエ{V}」で移動中に使うとモンスターが寄ってくるアイテムは？ | においぶくろ / わらいぶくろ / ごみぶくろ / うきぶくろ
+; C - sound-alike answers adapted
+Q: In Dragon Quest V, which item lures monsters to you?
+A: Scent Pouch | Laugh Pouch | Trash Bag | Float Bag
+
+#1804
+; JP: 「ドラクエ{V}」で、敵の魔法の身　代わりとなってくれるアイテムは？ | いのちのいし / おろちのいし / いんどのいし / いのきのいし
+; C - sound-alike answers adapted (Inoki = the wrestler)
+Q: In Dragon Quest V, which item takes enemy spells for you?
+A: Life Stone | Snake Stone | India Stone | Inoki Stone
+
+#1805
+; JP: 「ドラクエ{V}」のアイテムであたりを夜にしてしまうのはどれ？ | ヤミのランプ / やみごめ / アラジンのランプ / ヤミのトランプ
+; C - sound-alike answers adapted
+Q: In Dragon Quest V, which item turns the world to night?
+A: Dark Lamp | Dark Lamb | Aladdin's Lamp | Dark Lump
+
+#1806
+; JP: 「ドラクエ{V}」のアイテムで使うと暫く攻撃してこないのは何？ | まもののえさ / えもののえさ / ごみ / てんしのごみ
+; C - sound-alike answers adapted
+Q: In Dragon Quest V, which item stops attacks for a while?
+A: Monster Food | Prey Food | Garbage | Angel Garbage
+
+#1807
+; JP: 「ＦＦ{II}」で火による攻撃を防いでくれる盾は、次のうちどれ？ | アイスシールド / バックラー / おうごんのたて / ほのおのたて
+; K
+Q: In Final Fantasy II, which shield protects you from fire?
+A: Ice Shield | Buckler | Golden Shield | Flame Shield
+
+#1808
+; JP: 「ＦＦ{II}」で、木曽義仲がかぶったという兜はどれ？ | げんじのかぶと / へいしのかぶと / ひかるのかぶと / かぶとむし
+; C - Kiso Yoshinaka = 12th-century samurai; kabutomushi = rhinoceros beetle
+Q: In Final Fantasy II, which helmet did Kiso Yoshinaka wear?
+A: Genji Helmet | Heike Helmet | Hikaru Helmet | Kabuto Beetle
+
+#1809
+; JP: 「ドラクエ{I}」で、ドラゴンを倒す為に作られた武器はどれ？ | ドラゴンキラー / ドラゴンボール / オーガキラー / ドラコン
+; K
+Q: In Dragon Quest, which weapon was made to slay dragons?
+A: Dragon Killer | Dragon Ball | Ogre Killer | Dracon
+
+#1810
+; JP: 「ドラクエ{I}」で、威力はあるが　呪いのかかっている剣はどれ？ | はかいのつるぎ / すかいのつるぎ / へんたいのつるぎ / はじゃのつるぎ
+; C - sound-alike answers adapted
+Q: In Dragon Quest, which sword is powerful but cursed?
+A: Sword of Ruin | Sword of Rum | Pervert Sword | Evil Slayer
+
+#1811
+; JP: 「ドラクエ{I}」で敵の攻撃をかわしやすく作られている服はどれ？ | みかわしのふく / みかんのふく / いわしのふく / みかわやのふく
+; C - sound-alike answers adapted
+Q: In Dragon Quest, which clothes help you dodge attacks?
+A: Evasion Cloak | Invasion Cloak | Sardine Cloak | Orange Cloak
+
+#1812
+; JP: 「ドラクエ{I}」で、熱や炎に耐性のある服はどれ？ | ミズノハゴロモ / ミズノスポーツ / テンプラコロモ / ハゴロモフーズ
+; C - Mizuno Sports and Hagoromo Foods are Japanese companies
+Q: In Dragon Quest, which clothes resist heat and flames?
+A: Water Robe | Mizuno Sports | Tempura Batter | Hagoromo Foods
+
+#1813
+; JP: 「ドラクエ{III}」で、強力ではあるが自分もダメージを受ける剣はどれ？ | もろはのつるぎ / もろみのつるぎ / モロッコのつるぎ / もつのにこみ
+; C - sound-alike answers adapted
+Q: In Dragon Quest III, which sword hurts its own user?
+A: Double Edge | Double Egg | Morocco Sword | Tripe Stew
+
+#1814
+; JP: 「ドラクエ{III}」で、商人の為だけの鎧はどれ？ | てつのまえかけ / はがねのよろい / まほうのよろい / てつのふんどし
+; K
+Q: In Dragon Quest III, which armor is only for merchants?
+A: Iron Apron | Steel Armor | Magic Armor | Iron Loincloth
+
+#1815
+; JP: 「ドラクエ{III}」で、敵の素早さを　下げるアイテムはどれ？ | まだらくもいと / らくだのいと / つりのいと / アンモナイト
+; K
+Q: In Dragon Quest III, which item lowers enemy speed?
+A: Spider Silk | Camel Silk | Fishing Line | Ammonite
+
+#1816
+; JP: 「ＦＦ{IV}・{V}・{VI}」で、死を除く　全てを治療出来るアイテムはどれ？ | ばんのうやく / べんとうやく / ばんとうやく / のうやく
+; C - sound-alike answers adapted
+Q: In Final Fantasy IV-VI, which item cures all but death?
+A: Remedy | Remody | Comedy | Pesticide
+
+#1817
+; JP: 「ＦＦ{IV}」で、モンスターのＨＰ等を知る事の出来るアイテムはどれ？ | かいじゅうずかん / ひゃっかじてん / こうじえん / スーパーヅカン
+; K
+Q: In Final Fantasy IV, which item shows a monster's HP?
+A: Bestiary | Encyclopedia | Dictionary | Super Guide
+
+#1818
+; JP: 「ＦＦ{IV}」で、一口飲むと狂暴に　なってしまう酒はどれ？ | バッカスのさけ / あまざけ / バカのさけ / スーパードライ
+; C - Super Dry = Asahi beer
+Q: In Final Fantasy IV, which drink drives you berserk in one sip?
+A: Bacchus's Wine | Sweet Sake | Fool's Wine | Super Dry
+
+#1819
+; JP: 「ＦＦ{IV}」で、これを装備すると　勝手に逃げだしてしまう剣は？ | チキンナイフ / チカンナイフ / ムキンナイフ / ビーフスプーン
+; C - sound-alike answers adapted
+Q: In Final Fantasy IV, which blade makes you run from battle?
+A: Chicken Knife | Chicken Fork | Turkey Knife | Beef Spoon
+
+#1820
+; JP: 「ＦＦ{V}」で時魔導士は何を操る？ | ジカン / チカン / ドカン / コカン
+; C - jikan/chikan/dokan/kokan, adapted
+Q: In Final Fantasy V, what does a Time Mage control?
+A: Time | Thyme | Tide | Tim
+
+#1821
+; JP: 「ドラスレ英雄伝説」で、次の中で一番高い剣はどれ？ | ギンノケン / テツノケン / ハガネノケン / ナガノケン
+; C - Nagano = Japanese prefecture
+Q: In Dragon Slayer: Legend of Heroes, which sword costs most?
+A: Silver Sword | Iron Sword | Steel Sword | Nagano Sword
+
+#1822
+; JP: 「ドラスレ」で、「守る」を選ぶと５００ＨＰを回復するのはどれ？ | いやしのローブ / いやしいローブ / いやらしいローブ / いやみのローブ
+; C - sound-alike answers adapted
+Q: In Dragon Slayer, which robe heals 500 HP when you Defend?
+A: Healing Robe | Heeling Robe | Hurling Robe | Heckling Robe
+
+#1823
+; JP: 「ドラスレ英雄伝説」で、気絶した者を起こすアイテムはどれ？ | きつけぐすり / きおつけぐすり / きよすくぐすり / きつつきぐすり
+; C - sound-alike answers adapted
+Q: In Dragon Slayer: Legend of Heroes, what wakes the fainted?
+A: Smelling Salts | Smelling Malts | Spelling Salts | Spelling Bee
+
+#1824
+; JP: 「ＦＦ{VI}」の防具で、特殊戦用帽子と言えばどれ？ | グリーンベレー / オレンジベレー / シルクンハット / グリーンピース
+; K
+Q: In Final Fantasy VI, which is the special forces hat?
+A: Green Beret | Orange Beret | Silk Hat | Greenpeace
+
+#1825
+; JP: 「ファイナルファンタジー{VI}」で、金メッキの兜はどれ？ | ゴールドヘルム / シルバーヘルム / プラチナヘルム / ゴートゥーヘル
+; K
+Q: In Final Fantasy VI, which helmet is gold-plated?
+A: Gold Helmet | Silver Helmet | Platinum Helmet | Go To Hell
+
+#1826
+; JP: 「ＦＦ{VI}」で、王家の血を引く者　しか装備できないのは？ | ロイヤルクラウン / ロイヤルシーマ / ロイヤルホスト / ロイヤルゼリー
+; C - Royal Cima (car), Royal Host (restaurant chain), adapted
+Q: In Final Fantasy VI, what can only those of royal blood wear?
+A: Royal Crown | Royal Flush | Royal Host | Royal Jelly
+
+#1827
+; JP: 「ＦＦ{VI}」で、王女の身を守る為に作られた防具はどれ？ | プリンセスドレス / プリンスドレス / プリンドレス / プリンスメーカー
+; C - Princess Maker = Japanese game
+Q: In Final Fantasy VI, which armor was made to protect a princess?
+A: Princess Dress | Prince Dress | Pudding Dress | Princess Maker
+
+#1828
+; JP: 「ＦＦ{VI}」でＭＰを一番回復させるのはどれ？ | エーテルスーパー / エーテルターボ / エーテル{I} / ゲキカラエーテル
+; C - English item name
+Q: In Final Fantasy VI, which item restores the most MP?
+A: X-Ether | Ether Turbo | Ether Lite | Spicy Ether
+
+#1829
+; JP: 「ＦＦ{VI}」で全員を完全回復させるアイテムは？ | ラストエリクサー / ポストエリクサー / タンゴエリクサー / ミントエリクサー
+; C - Last Elixir = Megalixir in the US
+Q: In Final Fantasy VI, which item fully heals the whole party?
+A: Megalixir | Minilixir | Tangolixir | Mintlixir
+
+#1830
+; JP: 「ＦＦ{VI}」で、カッパの状態を戻すアイテムは？ | イエローチェリー / イエローキャブ / イエローマジック / イエロサブマリン
+; C - kappa status = Imp in the US
+Q: In Final Fantasy VI, which item cures the Imp status?
+A: Yellow Cherry | Yellow Cab | Yellow Magic | Yellow Sub
+
+#1831
+; JP: ＲＰＧで、主に敵の攻撃を防ぐ為のものはどれ？ | 盾 / 剣 / 杖 / 傘
+; K
+Q: In RPGs, what do you mainly use to block attacks?
+A: Shield | Sword | Staff | Umbrella
+
+#1832
+; JP: 格闘ゲームなどで、一定時間ボタンを押して使う技を何技と言う？ | タメ技 / メタン技 / カメ技 / タル技
+; C - tame/metan/kame/taru, adapted
+Q: In fighting games, what's a move you hold a button to use?
+A: Charge move | Chard move | Turtle move | Barrel move
+
+#1833
+; JP: 「ＦＦ{V}」で、敵に向かってはね　飛ばすボールを何という？ | スーパーボール / ボーリング / ビーチボール / デッドボール
+; K
+Q: In Final Fantasy V, which ball do you bounce at enemies?
+A: Superball | Bowling ball | Beach ball | Dead ball
+
+#1834
+; JP: 「ＦＦ{V}」で、戦闘から逃げ出す為のアイテムは、次のどれ？ | ケムリダマ / オテダマ / ビーダマ / ケンダマ
+; K
+Q: In Final Fantasy V, which item lets you escape a battle?
+A: Smoke Bomb | Bean Bag | Marbles | Cup and Ball
+
+#1835
+; JP: 「ＦＦ{V}」で“ぜになげ”を使えるようになるアイテムはどれ？ | へいじのじって / けいじのじって / えいじのじって / はいじのじって
+; C - Zenigata Heiji = TV detective who throws coins
+Q: In Final Fantasy V, which item unlocks the "Coin Toss" skill?
+A: Heiji's Jitte | Cop's Jitte | Eiji's Jitte | Heidi's Jitte
+
+#1836
+; JP: マリオシリーズの、マリオと言えばどの服？ | オーバーオール / ミンクノコート / レインコート / オーバーホール
+; K
+Q: In the Mario series, what does Mario wear?
+A: Overalls | Mink coat | Raincoat | Overhaul
+
+#1837
+; JP: マリオシリーズのマリオのトレードマークと言えば、赤い帽子と？ | ひげ / めがね / ながぐつ / かつら
+; K
+Q: Mario's trademarks are his red cap and his ____.
+A: Mustache | Glasses | Rain boots | Toupee
+
+#1838
+; JP: マリオシリーズでダッシュと言えば何ボタン？ | Ｂ / Ｃ / Ｄ / カフスボタン
+; C - cuff button joke -> belly button
+Q: In the Mario series, which button makes Mario dash?
+A: B | C | D | Belly button
+
+#1839
+; JP: マリオシリーズで、甲羅を付けて　武器を投げるマリオはどれ？ | ハンマーマリオ / パーママリオ / トンママリオ / アンママリオ
+; C - sound-alike answers adapted
+Q: In the Mario series, which Mario wears a shell and throws?
+A: Hammer Mario | Hammock Mario | Hamster Mario | Ham Mario
+
+#1840
+; JP: マリオシリーズで、泳ぎの得意な　マリオと言えばどのマリオ？ | カエルマリオ / シッポマリオ / モエルマリオ / アメンボマリオ
+; K
+Q: In the Mario series, which Mario is the best swimmer?
+A: Frog Mario | Raccoon Mario | Fire Mario | Skater Mario
+
+#1841
+; JP: マリオシリーズで化ける事の出来るマリオはどのマリオ？ | タヌキマリオ / キツネマリオ / モグラマリオ / コロッケマリオ
+; K
+Q: In the Mario series, which Mario can disguise himself?
+A: Tanooki Mario | Fox Mario | Mole Mario | Croquette Mario
+
+#1842
+; JP: マリオシリーズの敵キャラノコノコマリオが踏むとどうなる？ | 中身が飛び出る / 割れる / 噛まれる / 転ぶ
+; K
+Q: In the Mario series, what does a stomped Koopa do?
+A: It pops out | It cracks | It bites | It trips
+
+#1843
+; JP: マリオシリーズで飛べない敵キャラは、次のうちどれ？ | フグマンエン / パタパタ / マッドガメ / コモリン
+; K - Japanese enemy names kept
+Q: In the Mario series, which of these enemies can't fly?
+A: Fugumanen | Paratroopa | Mad Kame | Komorin
+
+#1844
+; JP: 「ロマサガ２」で、虫を呼び寄せる技が使える剣はどれ？ | ワームスレイヤー / ウームスレイヤー / マームスレイヤー / キムコスレイヤー
+; C - sound-alike answers adapted
+Q: In Romancing SaGa 2, which sword can summon bugs?
+A: Worm Slayer | Warm Slayer | Mom Slayer | Wormhole Slayer
+
+#1845
+; JP: 「ロマサガ２」で、頭にかぶる防具と言えばどれ？ | フェイスマスク / ボディマスク / アームマスク / ラーメンマスク
+; C - Ramen Man = manga wrestler
+Q: In Romancing SaGa 2, which armor goes on your head?
+A: Face Mask | Body Mask | Arm Mask | Ramen Mask
+
+#1846
+; JP: 「ロマサガ２」で、腕に付ける防具はどれ？ | ナックルカバー / ナッツカバー / ワッフルカバー / ブックカバー
+; K
+Q: In Romancing SaGa 2, which armor goes on your arm?
+A: Knuckle Cover | Nut Cover | Waffle Cover | Book Cover
+
+#1847
+; JP: マリオシリーズ、鎖につながれた　敵キャラと言えばどれ？ | ワンワン / ニャーニャー / モーモー / プンプン
+; C - Wanwan = Chain Chomp; sound-word answers adapted
+Q: In the Mario series, which enemy is held by a chain?
+A: Chain Chomp | Chain Champ | Chain Chimp | Chain Chump
+
+#1848
+; JP: ゲームを操作する為のパッド等を何と呼ぶ？ | コントローラー / モトローラー / ローラースルー / コントロール
+; C - sound-alike answers adapted
+Q: What's the pad you use to play a game called?
+A: Controller | Contraller | Patroller | Comptroller
+
+#1849
+; JP: ＳＦＣなどで、ボタンを押したままにしておける機能を何と呼ぶ？ | ホールド / コールド / ゴールド / チルド
+; C - sound-alike answers adapted
+Q: On the Super Famicom, what keeps a button held down for you?
+A: Hold | Fold | Gold | Mold
+
+#1850
+; JP: ゲームをスローモーションで出来る機能を何と呼ぶ？ | スロー機能 / モーション機能 / スロープ機能 / ストロー機能
+; C - sound-alike answers adapted
+Q: What's the feature that plays a game in slow motion?
+A: Slow motion | Slow lotion | Snow motion | Slow ocean
+
+#1851
+; JP: ゲームボーイで、対戦するために　必要なのはどれ？ | 通信ケーブル / ケーブルテレビ / 送信ケーブル / ミシンケーブル
+; C - sound-alike answers adapted
+Q: What do you need for a 2-player Game Boy match?
+A: Link cable | Cable TV | Lynx cable | Mink cable
+
+#1852
+; JP: ゲームボーイでバーコードを使って遊べるゲームはどれ？ | バーコードボーイ / バーコードガール / バーコードアタマ / バニーガール
+; K - Barcode Boy = Japan-only accessory
+Q: Which game do you play with barcodes?
+A: Barcode Boy | Barcode Girl | Barcode Head | Bunny Girl
+
+#1853
+; JP: ゲーム機で、３人以上でする時に　必要なのはどれ？ | マルチタップ / マンゴータップ / マルチタラップ / マルチタレント
+; C - sound-alike answers adapted
+Q: What do you need to play a console with 3 or more people?
+A: Multitap | Multitrap | Multi-tub | Multitalent
+
+#1854
+; JP: 体感銃とソフトがいっしょになったゲームはどれ？ | ハイパーショット / アイパーショット / ワイパーショット / ロンパーショット
+; C - sound-alike answers adapted
+Q: Which game came packaged with its own gun?
+A: Hyper Shot | Hyper Shut | Wiper Shot | Diaper Shot
+
+#1855
+; JP: ゲームボーイの画面を拡大してジョイスティックも使えるのはどれ？ | ハイパーボーイ / ハイパーボール / ハイパービーム / ハイパーボート
+; K
+Q: Which add-on enlarged the Game Boy screen and added a joystick?
+A: Hyper Boy | Hyper Ball | Hyper Beam | Hyper Boat
+
+#1856
+; JP: ＦＣの十字ボタンに取り付け操作をスムーズにするコインは何？ | ファミコイン / ファミボイン / ファミクイーン / ファミナイン
+; K - Japan-only accessory
+Q: Which coin attaches to the Famicom D-pad for smoother play?
+A: Famicoin | Famiboin | Famiqueen | Faminine
+
+#1857
+; JP: ＦＣ「ファミリートレーナー」の　ソフトで出ていたのはどれ？ | エアロビクス / アロエビクス / スカイビクス / アロエクリーム
+; C - Family Trainer = Power Pad in the US
+Q: Which game came out for the Famicom Family Trainer mat?
+A: Aerobics | Aloebics | Airobics | Aloe Cream
+
+#1858
+; JP: ゲーム機とコントローラーを、線で結ばなくてもよい物を何と言う？ | ワイヤレス / タイヤレス / ロープレス / チューブレス
+; K
+Q: What's it called when the controller needs no cord?
+A: Wireless | Tireless | Ropeless | Tubeless
+
+#1859
+; JP: ゲームボーイと、スーパーゲーム　ボーイの大きな違いは？ | 色がつく / しゃべる / 立体 / お絵描き機能
+; K
+Q: What does Super Game Boy add to Game Boy games?
+A: Color | It talks | 3D | Drawing tools
+
+#1860
+; JP: マリオシリーズで、マリオが出来　ないのはどれ？ | 穴掘り / ジャンプ / 殴る / 走る
+; K - original answer kept
+Q: In the Mario series, what can't Mario do?
+A: Dig holes | Jump | Punch | Run
+
+#1861
+; JP: マリオシリーズの土管と言えば、　何が出来る所？ | ワープ / スープ / ソープ / ロープ
+; C - sound-alike answers adapted
+Q: In the Mario series, what can you do in a pipe?
+A: Warp | Burp | Wasp | Wrap
+
+#1862
+; JP: マリオシリーズでは、何を１００　集めると１ＵＰ？ | コイン / ボイン / シビン / パイン
+; C - sound-alike answers adapted
+Q: In the Mario series, collecting 100 of what gives a 1UP?
+A: Coins | Corns | Cones | Coils
+
+#1863
+; JP: 「ロードランナー」シリーズ、　　ゲームジャンルはどれになる？ | アクションパズル / ボールパズル / タチションパズル / ハクションパズル
+; C - sound-alike answers adapted
+Q: What genre is the Lode Runner series?
+A: Action puzzle | Traction puzzle | Fraction puzzle | Lotion puzzle
+
+#1864
+; JP: 「ハローパックマン」の中のゲームセンターで遊べる、昔のゲームは？ | パックマン / バッグマン / ポップマン / ビッグマン
+; K
+Q: In Hello! Pac-Man (JPN), which old game is at the arcade?
+A: Pac-Man | Bag-Man | Pop-Man | Big-Man
+
+#1865
+; JP: 「ドンキーコング」の主人公は何？ | マリオ / ドンキーコング / クッパ / ワリオ
+; K
+Q: Who is the hero of Donkey Kong?
+A: Mario | Donkey Kong | Bowser | Wario
+
+#1866
+; JP: 「スト{II}」シリーズの、ダルシムが使う必殺技はどれ？ | ヨガファイヤー / ヨガプレス / ヨガスルー / ヨガダッシュ
+; K
+Q: In Street Fighter II, which is Dhalsim's special move?
+A: Yoga Fire | Yoga Press | Yoga Through | Yoga Dash
+
+#1867
+; JP: マリオシリーズで、いつも寝ているキャラは？ | グースカ / パースカ / ポースカ / ピースカ
+; C - Guusuka = Rip Van Fish
+Q: In the Mario series, which fish is always asleep?
+A: Rip Van Fish | Rip Van Bass | Rip Van Cod | Rip Van Carp
+
+#1868
+; JP: 「ロマサガ２」の、術法研究所で　覚えられるのはどれ？ | 魔術 / 奇術 / トリック / 料理
+; K
+Q: In Romancing SaGa 2, what's taught at the Magic Institute?
+A: Sorcery | Conjuring | Card tricks | Cooking
+
+#1869
+; JP: ＳＬＧに取り入れられる事が、多くなってきたゲームジャンルはどれ？ | ＫＰＧ / ＲＰＧ / ＷＷＡ / ＫＲＧ
+; K - original's first answer is KPG, kept
+Q: Which genre is more and more often mixed into strategy games?
+A: KPG | RPG | WWA | KRG
+
+#1870
+; JP: 「スト{II}」キャラ“春麗”と書いて何と読む？ | チュンリー / チュンチー / シュンチー / ハルウララ
+; C - reading the kanji 春麗; Haru Urara = a racehorse name
+Q: In Street Fighter II, how do you read the name {jp:春}{jp:麗}?
+A: Chun-Li | Chun-Chi | Shun-Chi | Haru Urara
+
+#1871
+; JP: 「ＦＦ{V}」でチョコボを召喚すると時々出てくるのはどのチョコボ？ | デブチョコボ / ヤセチョコボ / モモチョコボ / チョコボ
+; K
+Q: In Final Fantasy V, which Chocobo is sometimes summoned?
+A: Fat Chocobo | Thin Chocobo | Pink Chocobo | Chocobo
+
+#1872
+; JP: 「ＦＦ{IV}」で、新たに現れた、　　黒チョコボの特徴は何？ | 飛べる / 食べる / 潜る / 死んだふり
+; K
+Q: In Final Fantasy IV, what's special about the black chocobo?
+A: It flies | It eats | It dives | It plays dead
+
+#1873
+; JP: 「ドラクエ」シリーズ、伝説の勇者の名前は？ | ロト / トロ / トロロ / トトロ
+; K
+Q: In the Dragon Quest series, what is the legendary hero's name?
+A: Roto | Toro | Tororo | Totoro
+
+#1874
+; JP: ゲーム攻略本、正規のものは[?][?]　ガイドと呼ばれる？ | オフィシャル / コマーシャル / シャルダン / フィッシング
+; C - sound-alike answers adapted
+Q: Strategy books from the maker are called ____ guides.
+A: Official | Offishal | Artificial | Superficial
+
+#1875
+; JP: ＲＰＧでは相手モンスターの何を　奪って倒す？ | ＨＰ / ＭＰ / ＡＩ / ＩＣ
+; K
+Q: In RPGs, you beat a monster by taking away its what?
+A: HP | MP | AI | IC
+
+#1876
+; JP: ＦＣ「ドラクエ{I}」の時はバッテリーバックアップではなく何だった？ | パスワード / パスポート / パスワーク / パスタソース
+; K
+Q: The Famicom Dragon Quest used what instead of a battery save?
+A: Password | Passport | Pass rush | Pasta sauce
+
+#1877
+; JP: 複数の敵が現れた時、敵を選ぶ矢印を何と呼ぶ？ | カーソル / タートル / カートン / カーキン
+; C - sound-alike answers adapted
+Q: What's the arrow you use to pick one of several enemies?
+A: Cursor | Curser | Cursive | Corsair
+
+#1878
+; JP: 一定のボタンを押して入力することを何と言う？ | コマンド / アマンド / アマゾン / ポマード
+; C - sound-alike answers adapted
+Q: What's a set sequence of button presses called?
+A: Command | Commando | Comma | Pomade
+
+#1879
+; JP: パスワードに対して、ソフトが記憶してくれることを何という？ | バックアップ / ヒップアップ / レベルアップ / バックアタック
+; K
+Q: Unlike a password, what's a save kept by the game called?
+A: Backup | Hip-up | Level up | Back attack
+
+#1880
+; JP: 「ゼビウス」「パックマン」などを作った会社はどこ？ | ナムコ / ニャームコ / ナメコ / キムコ
+; K
+Q: Which company made Xevious and Pac-Man?
+A: Namco | Nyamco | Nameko | Kimco
+
+#1881
+; JP: ゲームの始まりを表す言葉は？ | オープニング / ハプニング / ランイング / シャイニング
+; K
+Q: Which word means the start of a game?
+A: Opening | Happening | Running | Shining
+
+#1882
+; JP: 「ドラクエ{I}」で、自分より弱い　モンスターなら確実なコマンドは？ | 逃げる / 走る / 守る / だます
+; K
+Q: In Dragon Quest, which command always works on weaker monsters?
+A: Flee | Run | Defend | Deceive
+
+#1883
+; JP: 「キングオブファイターズ’９４」草薙京の必殺技は[?][?]式？ | 百 / オギノ / 始業 / 極真
+; C - 100 Shiki (Hyaku Shiki) moves; joke answers are Japanese words
+Q: In King of Fighters '94, Kyo's moves are "____ Shiki".
+A: 100 | Ogino | Shigyo | Kyokushin
+
+#1884
+; JP: 「真・サムライスピリッツ」の登場人物でハゲ頭（幻庵も含む）は？ | ５人 / 一人残らずハゲ / 片っ端からハゲ / みんなヅラ
+; K
+Q: In Samurai Shodown II, how many fighters are bald (with Gen-an)?
+A: 5 | Every last one | All of them | They wear wigs
+
+#1885
+; JP: 「ヴァンパイア」でプレイヤーと　して使用できないキャラは？ | パイロン / デミトリ / モリガン / ガロン
+; K
+Q: In Darkstalkers (Vampire), who can't you play as?
+A: Pyron | Demitri | Morrigan | Gallon
+
+#1886
+; JP: 「キングオブファイターズ’９４」のキャラでハゲ頭は？ | 一人 / いない / 一億総ハゲ頭 / ハゲばっかり
+; K
+Q: In King of Fighters '94, how many fighters are bald?
+A: One | None | 100 million | All of them
+
+#1887
+; JP: 「ヴァンパイア」の海外バージョンのタイトルは何？ | ダークストーカー / シカゴ / やまねこバブシー / ベイビージョー
+; K
+Q: What is Vampire called outside Japan?
+A: Darkstalkers | Chicago | Bubsy | Baby Joe
+
