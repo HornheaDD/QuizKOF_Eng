@@ -88,83 +88,83 @@ Status: ok
 #1702
 ; WAS: In Dragon Quest V, battles are AI Battle or ____. | Manual / Easy / Polygon / Intifada
 Q: In Mortal Kombat, a finishing move is called a ____.
-A: Fatality | Finale | Knockout | Intifada
+A: Fatality | Finale | Knockout | Noogy
 Src: https://en.wikipedia.org/wiki/Fatality_(Mortal_Kombat)
-Status: draft
+Status: ok
 
 #1703
 ; WAS: In Dragon Quest V, which of these is a real command? | Go all out / Bring it on / ... (DQ V tactics)
 Q: In Final Fantasy III (US), what is Sabin's special command?
 A: Blitz | Bash | Brawl | Bop
 Src: https://en.wikipedia.org/wiki/Final_Fantasy_VI (Sabin's Blitz)
-Status: draft
+Status: ok
 
 #1710
 ; WAS: In Dragon Quest V, which of these can hide an item? | Barrels / Trunks / Empty cans / Coffins
 Q: In Zelda: A Link to the Past, Link lifts what to find items?
 A: Bushes | Clouds | Houses | Rivers
 Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past
-Status: draft
+Status: ok
 
 #1711
 ; WAS: In Dragon Quest V, treasure chests hold items and ____. | Monsters / Dreams / Karaoke / Karateka
 Q: In Castlevania, Simon finds hidden meat inside ____.
 A: Walls | Coffins | Barrels | Karaoke
 Src: https://en.wikipedia.org/wiki/Castlevania_(1986_video_game) (wall meat / pot roast)
-Status: draft
+Status: ok
 
 #1714
 ; WAS: In Dragon Quest V, which command fully restores HP on its own? | Full Up / Full Gold / Full Dumb / Slack Off
 Q: In The Legend of Zelda, what can restore all of Link's hearts?
 A: A fairy | A bomb | A key | A compass
 Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)
-Status: draft
+Status: ok
 
 #1729
 ; WAS: In Torneko's Great Adventure (Japan-only), what's on Torneko's head? | A hat / A helmet / A sun visor / A slime
 Q: In Earthworm Jim, what does Jim wear?
 A: A super suit | A tuxedo | A toga | A scuba suit
 Src: https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)
-Status: draft
+Status: ok
 
 #1731
 ; WAS: In Torneko's Great Adventure (Japan-only), what do you eat when hungry? | Big bread / Screamer / Slime / Shoes
 Q: In Final Fight, what food restores your health?
 A: Roast meat | Shoes | Screws | Bricks
 Src: https://en.wikipedia.org/wiki/Final_Fight
-Status: draft
+Status: ok
 
 #1749
 ; WAS: In Dragon Quest V, which armor does NOT appear? | Silk Panties / Naughty Undies / Long Johns / Warrior PJs
 Q: In Super Mario Bros. 3, which suit does NOT appear?
 A: Penguin Suit | Frog Suit | Tanooki Suit | Hammer Suit
 Src: https://en.wikipedia.org/wiki/Super_Mario_Bros._3 (Penguin Suit first appears in 2009)
-Status: draft
+Status: ok
 
 #1750
 ; WAS: In Dragon Quest V, which of these items appears in the game? | Fight Ippatsu / Muscle Drinko / ...
 Q: In Street Fighter II, which bonus stage really exists?
-A: Smash a car | Bake a cake | Wash a dog | Eat a pizza
+A: Smash a car | Bake a cake | Wash a dog | Break ice
 Src: https://en.wikipedia.org/wiki/Street_Fighter_II (car-smashing bonus stage)
-Status: draft
+Status: ok
 
 #1778
 ; WAS: In Dragon Quest V, what does the Medal King trade items for? | Medals / Cards / Monsters / Swap tickets
 Q: In Sonic the Hedgehog, 100 of what give you an extra life?
 A: Rings | Medals | Emeralds | Stars
 Src: https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)
-Status: draft
+Status: ok
 
 #1780
 ; WAS: On the (Japanese) Dragon Quest box, which letter is drawn as a sword? | T / Q / E / Su
 Q: In Donkey Kong Country, who is Donkey Kong's sidekick?
 A: Diddy Kong | Cranky Kong | Funky Kong | Candy Kong
 Src: https://en.wikipedia.org/wiki/Donkey_Kong_Country
-Status: draft
+Status: ok
 
 #1789
 ; WAS: In Dragon Quest V, what is the hero's father's name? | Papas / Mamas / Grampas / Grammas
 Q: In Mega Man, who built Mega Man?
 A: Dr. Light | Dr. Wily | Dr. Cossack | Dr. Mario
 Src: https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)
-Status: draft
+Status: ok
