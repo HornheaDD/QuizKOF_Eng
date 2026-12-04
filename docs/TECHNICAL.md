@@ -1,0 +1,112 @@
+# Quiz King of Fighters (Saurus/SNK 1995, NGM-080) — technical notes
+
+ROM set `quizkof` (MAME). Files in `orig/`: `080-p1.bin` (1 MB 68000 program, stored word-swapped —
+`work/p1_be.bin` is the byte-swapped big-endian view; all offsets below are in that view = 68k address),
+`080-s1.bin` fix layer, `080-c1..c4.bin` sprites (c1/c2 = tiles 0x0000-0x7FFF, c3/c4 = 0x8000-0xFFFF),
+`080-m1` Z80, `080-v1..v3` ADPCM.
+
+## Running in MAME
+
+BIOS set copied to `work/roms/neogeo.zip`; run with `-bios japan -rompath work/roms`.
+Lua drivers in `work/`: `play.lua` (scripted inputs `QSCRIPT="frame:coin,frame:start,frame:A,..."`,
+snapshot + VRAM dump every `QEVERY` frames), `ramdump.lua`, `tap.lua` (write-tap on RAM, prints PC).
+VRAM is read through 0x3C0000/0x3C0002 (address / data). `tools/vramrender.py` rebuilds the sprite layer
+from a dump and lists the tile per sprite cell.
+
+## Main text font (sprite tiles)
+
+Sprite tiles 0x000-0xD59: 16x16 font, colours 1-3 (outlined), in JIS X 0208 order with the gaps removed
+(`tools/charset.py`): row 1 symbols (0x000 = blank), part of row 2, digits / Latin (0x06C-0x0A9),
+hiragana 0x0AA, katakana 0x0FD, Greek 0x153, Cyrillic 0x183 (lowercase а-р replaced by 8 arrows 0x1A4 and
+roman numerals I-X 0x1AC), level-1 kanji 0x1C5 (亜) - 0xD59 (腕). 0xD60+ = some level-2 kanji (unmapped yet).
+**The text code is the tile number** (12 bits).
+
+## Text encoding
+
+12-bit codes packed big-endian, 3 bytes = 2 codes (`tools/questions.py: unpack12`).
+
+### Question bank — 6069 questions
+- Pointer table 0x98000 (longs, terminated by 0xFFFFFFFF); record i spans ptr[i]..ptr[i+1] (low 20 bits).
+- Data 0x9E800-0xFFFFF.
+- Top 12 bits of the pointer: four 3-bit fields = (length-1) of answers 1..4 (bits 31-29, 28-26, 25-23, 22-20).
+  Answers are the tail of the record; the question is the rest.
+- Question: max 32 codes = 2 lines x 16 (lines padded with code 0). Answers: max 8 codes each.
+- Answer 1 is the correct one (shuffled at display time).
+- Decoder: 0x12500 (called with A0 -> table entry), output RAM 0x103D10.
+
+### Dialogue / messages — 1318 strings
+- Pointer table 0x96B00 (address read from 0x3C004), plain 32-bit pointers, data 0x89CEA-0x967E2.
+- `＃` = new page, `＊` = number inserted at runtime, lines are 16 codes (padded with blanks).
+
+## UI strings inside the program (16-bit codes)
+
+A third kind of text: short strings stored as plain 16-bit tile codes in the code area, handled by
+`tools/uistr.py` from `translation/ui.txt`:
+- Chapter titles 「...」 drawn tile by tile after the 第N章 graphic: 0x4D4E (13 tiles; 0x4D68 is code), 0x91B0 (7),
+  0xBEF4 (8), 0xC1CE (7). Fixed length, padded with blanks.
+- How-to-play (controls) screen after Start: 3 lines x 10 tiles, interleaved table at 0x202A2 (stride 6; draw loop
+  0x2025A). The orange レバー label is font-range tiles 0x343-0x346 holding art (table 0x202DE) — reserved in build.py.
+- Gold message, built at 0x6080: `<name> + は/たちは + <amount> + ゴールド獲得した。`. Each piece is
+  `word count-1, codes...`. Name pointers at 0x615C-0x6170 (the code indexes 0x6158 + char*4, char from 1;
+  0x6158 itself is code), は/たちは pointers at 0x6174/0x6178, amounts via 0x61A4+, suffix at 0x621E (9 codes max).
+  Names are relocated to 0x21000+ (inside the 0xFF run 0x20B24-0x25FFF, verified never read in play).
+- Scanning for kana-heavy 16-bit runs (see TODO) finds more: e.g. a name list at 0xBD48.
+
+## Code patches (`tools/codepatch.py`)
+
+- Chapter title cards: state machine per chapter (state index -$43E8(a5), timer -$4392(a5)): fade-in 0x20 frames,
+  hold 0xB4 frames (set at 0x4D8A/0x91E0/0xBF26/0xC1FE), fade-out 0x20. The hold handlers (0x4D92/0x91E8/0xBF2E/0xC206)
+  ended the hold on any newly pressed A-D (-$3B90(a5) = OR of BIOS P1/P2 CHANGE bytes; chapter 3: any input).
+  Patched: hold 240 frames, input ignored for the first 120, via `jmp $25F00` to a shared routine.
+
+## Demo builds
+
+`python3 tools/build.py --demo` fills every untranslated question with a copy of a translated one from the
+same genre+tier (else same genre, else any), so the game shows only English questions and no Japanese
+question text keeps kanji codes reserved. Demo only: it repeats questions.
+
+## Graphic text (not in the text banks)
+- Attract story crawl: 20x11 sprite block from a packed map at 0x34113 (+ closing line, 20x1 map at 0x340F3), one
+  glyph tile per Japanese character (0x3C13-0x3C4F), blank 0x3A96, palette byte 9. Same map format as the title
+  logo, but runs continue across columns. English via `tools/crawlgfx.py` + `translation/crawl.txt`: pair-letter
+  tiles in the original diagonal colour gradient (index ~7.4+0.31y-0.35x, shadow F), new tiles 0xFD00+/0xFE00+.
+  Other attract scenes may use more glyph sets around 0x3C00 (not checked).
+  Sprite objects for the scene at 0x2676E+ (sprite no., size, map pointer, palette, y, ..., 16.16 speed). The scene
+  itself is on a timer (closing line at ~frame 2920 from power-on), so the crawl speed only changes how much empty
+  screen follows: patched 0xA000 -> 0x8000 (0.625 -> 0.5 px/frame, codepatch.py), text clears just in time.
+- Mode-select items: tiles 0xB580-0xB588 (C3/C4), drawn from byte lists at 0x69AE8 (`b5 01 <low bytes> ff`, more
+  lists follow for other menus). Redrawn in English by `tools/menugfx.py` (glyphs `font/menu_glyphs.txt`); the repeated
+  ー of ストーリー (5th byte, 0x69AEE) is repointed to blank tile 0xB59A.
+- Quota-clear banner ノルマクリア + 万歳: sprite def at 0x673DE (`0600`, then 12 columns x 4 tile words), tiles
+  0xB4F9-0xB512, palette 22; 0xB411 = shared blank cell (also filler elsewhere — keep empty). Fill colours run in
+  2-row bands 7,6,5,4,3,2,1,8, outline F, drop shadow D; 万歳 is A with outline 9. Redrawn by `menugfx.py` from
+  `font/banner_glyphs.txt` (QUOTA CLEAR! / BANZAI!, pre-rendered from Roboto Black Italic).
+- Title logo: one 18x10-cell block from a packed map at 0x383B3 (pointers 0x3E02, 0x26778; format in
+  `tools/titlegfx.py`), original tiles 0x56F5-0x5761 (72 cells on blank 0x56F5), palettes 64 chrome / 65 red / 66 blue
+  by cell. Rebuilt in English by `titlegfx.py`: every cell gets its own tile 0xFC00+col*10+row (C3/C4 padding) and
+  the map is rewritten in place (<=341 bytes); each cell's palette byte follows the art (KING OF blue may tuck behind
+  the F). Masks `font/title_glyphs.txt` (QUIZ / F / KING OF / IGHTERS / ENGLISH). Keep the logo above y~148: the
+  INSERT COIN / PUSH START line is fix-layer text drawn on top at y~150.
+- 第一章 chapter numbers, 正解率, OK/途中参加, slot reels, shop menu — graphics, to be inventoried.
+
+## English text: pair tiles (proof of concept working, 2026-12-04)
+
+English is drawn with **pair tiles**: each 16x16 font tile holds two 8x16 characters (glyphs from
+`font/font8x12.txt`, drawn 2 rows down, colour 1 ink + colour 3 shadow one pixel below, like the original).
+Every distinct character pair used by the translation gets its own font code (`tools/entext.py: PairAlloc`),
+and `tools/pairfont.py` writes the tiles into `080-c1/c2`. No 68000 code changes are needed: the game draws
+whatever tile the code names, typewriter effect, answer shuffle and `＊` number substitution all work.
+
+- Codes 0x000-0x0AA (symbols, digits, Latin) are kept as-is (may be used by fixed UI). Pair tiles are taken
+  from 0x153-0xD59 codes not used by any Japanese text still in the build (PoC: ~780 free; once everything
+  is translated the whole kana/kanji range, ~3000 tiles, is free).
+- Limits (checked by `tools/build.py`): question 2 lines x 32 chars; answers 15 chars (16 touches the next
+  column's letter); dialogue pages 2 lines x 32 chars, `{page}` only where the Japanese has `＃`.
+- The mode-select help box (strings 0, 1) shows exactly 2 lines and does not page.
+
+## Build
+
+`python3 tools/build.py` -> `build/mame/quizkof/` with MAME file names (`080-p1.p1`, `080-c1.c1`, ...).
+Run: `mame quizkof -bios japan -rompath "build/mame;work/roms"` (MAME warns about checksums; that's expected).
+Note: MAME finds ROMs by CRC, so the original set must not be in the rompath (it would be used instead).
+`work/play.lua`: set `QNOVRAM=1` for dense snapshots — VRAM dumps during boot trip the BIOS VRAM test.

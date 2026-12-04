@@ -1,0 +1,51 @@
+; UI strings embedded in the program code (see tools/uistr.py for where each one lives).
+; One line each. Trailing spaces matter for the gold message pieces, which are glued together:
+; "<name> " + "got " + <amount in full-width digits> + " gold!"
+
+#howto1
+Move on map, options
+
+#howto2
+Pick answers and
+
+#howto3
+confirm selections
+
+#chapter1
+"Yuri, Kidnapped Again"
+
+#chapter2
+"Mystery Q"
+
+#chapter3
+"Foul Play"
+
+#chapter4
+"Imperial Ire"
+
+#gold.Haohmaru
+Haohmaru 
+
+#gold.Ryo
+Ryo 
+
+#gold.Terry
+Terry 
+
+#gold.Mai
+Mai 
+
+#gold.Robert
+Robert 
+
+#gold.Nakoruru
+Nakoruru 
+
+#gold.single
+got 
+
+#gold.team
+& co. got 
+
+#gold.suffix
+ gold!

@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Build the English ROM set: build/mame/quizkof/ (run MAME with -rompath build/mame) and build/zip/quizkof.zip.
+
+Reads translation/questions.txt and translation/dialogue.txt; untranslated entries keep the Japanese.
+"""
+import os, re, shutil, sys, zipfile
+sys.path.insert(0, os.path.dirname(__file__))
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ORIG = os.path.join(ROOT, 'orig')
+OUT = os.path.join(ROOT, 'build', 'mame', 'quizkof')
+ZIP = os.path.join(ROOT, 'build', 'zip', 'quizkof.zip')
+PAGE_LINES = 2           # dialogue box: 2 lines of 32 characters per page
+ANSWER_CHARS = 15        # 16 would touch the next column's A-D label
+FONT_END = 0xD5A          # codes below this are font tiles (level-1 set); pair tiles go into unused ones
+
+
+def mame_name(f):
+    base = f[:-4]; return base + '.' + base.split('-')[1]
+
+
+def swap16(b):
+    s = bytearray(len(b)); s[0::2] = b[1::2]; s[1::2] = b[0::2]; return s
+
+
+def parse_entries(path, keyed=False):
+    """'#NNNN' (or '#key' if keyed) header followed by 'Key: value' lines (or plain text lines)."""
+    ents = {}; cur = None
+    if not os.path.exists(path): return ents
+    for line in open(path, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith(';'): continue
+        m = re.match(r'#(\S+)\s*$', line) if keyed else re.match(r'#(\d+)\s*$', line)
+        if m: cur = m.group(1) if keyed else int(m.group(1)); ents[cur] = []; continue
+        if cur is not None: ents[cur].append(line)
+    return ents
+
+
+def wrap_pages(text, max_lines=None):
+    pages = text.split('{page}')
+    return '{page}'.join(entext.wrap(p.strip()) for p in pages)
+
+
+def genre_tiers(d):
+    """(genre, tier) -> list of question indices, from the picker table at 0x14334."""
+    out = {}
+    for g in range(10):
+        o = 0x14334 + g * 16
+        for t in range(4):
+            n = int.from_bytes(d[o + t*2:o + t*2 + 2], 'big') * 16
+            b = int.from_bytes(d[o + 8 + t*2:o + 10 + t*2], 'big')
+            out[(g, t)] = list(range(b, b + n))
+    return out
+
+
+def main():
+    demo = '--demo' in sys.argv
+    d = bytearray(swap16(open(os.path.join(ORIG, '080-p1.bin'), 'rb').read()))
+    qs = tb.read_questions(d); ds = tb.read_dialogue(d)
+    tq = parse_entries(os.path.join(ROOT, 'translation', 'questions.txt'))
+    td = parse_entries(os.path.join(ROOT, 'translation', 'dialogue.txt'))
+
+    # codes still needed by Japanese text that stays -> not available for pair tiles
+    keep = set()
+    for i, (q, a) in enumerate(qs):
+        if i not in tq and not demo: keep.update(q); [keep.update(x) for x in a]
+    for i, s in enumerate(ds):
+        if i not in td: keep.update(s)
+    reserved = set(range(0, 0x6C + 62 + 1))       # symbols/digits/Latin: may be used by fixed UI
+    reserved |= set(range(0x343, 0x347))          # レバー label art on the How-to-play screen (drawn from table 0x202DE)
+    free = [c for c in range(0x153, FONT_END) if c not in keep and c not in reserved]
+    alloc = entext.PairAlloc(free)
+    errors = []
+
+    for i, lines in sorted(tq.items()):
+        kv = dict(l.split(':', 1) for l in lines)
+        try:
+            qtxt = entext.wrap(kv['Q'].strip())
+            ql = entext.encode_lines(qtxt, alloc)
+            if len(ql) > 2: raise ValueError('question needs %d lines: %r' % (len(ql), qtxt))
+            q = entext.join_lines(ql)
+            ans = []
+            for a in kv['A'].split('|'):
+                al = entext.encode_lines(a.strip(), alloc)
+                if len(al) != 1 or not 1 <= entext.visible_len(a.strip()) <= ANSWER_CHARS:
+                    raise ValueError('answer must be 1-%d characters: %r' % (ANSWER_CHARS, a.strip()))
+                ans.append(al[0])
+            if len(ans) != 4: raise ValueError('need 4 answers')
+            qs[i] = (q, ans)
+        except (ValueError, KeyError) as e:
+            errors.append('question #%04d: %s' % (i, e))
+
+    for i, lines in sorted(td.items()):
+        try:
+            txt = wrap_pages(' '.join(l.strip() for l in lines))
+            if '{page}' in txt and entext.CHAR['＃'] not in ds[i]:
+                raise ValueError('{page} used, but the original has no page break (box may not page)')
+            for pg in txt.split('{page}'):
+                n = len(pg.split('\\n'))
+                if n > PAGE_LINES: raise ValueError('page needs %d lines (max %d): %r' % (n, PAGE_LINES, pg))
+            ds[i] = entext.join_lines(entext.encode_lines(txt, alloc))
+        except ValueError as e:
+            errors.append('dialogue #%04d: %s' % (i, e))
+
+    tu = {}
+    for k, lines in parse_entries(os.path.join(ROOT, 'translation', 'ui.txt'), keyed=True).items():
+        tu[k] = lines[0] if lines else ''
+    errors += uistr.apply(d, tu, alloc)
+    codepatch.apply(d)
+    # graphics in C3/C4 (title logo also rewrites its tile map in the P ROM, so do it before the P ROM is saved)
+    c3 = bytearray(open(os.path.join(ORIG, '080-c3.bin'), 'rb').read())
+    c4 = bytearray(open(os.path.join(ORIG, '080-c4.bin'), 'rb').read())
+    titlegfx.apply(d, open(os.path.join(ORIG, '080-c1.bin'), 'rb').read(), open(os.path.join(ORIG, '080-c2.bin'), 'rb').read(), c3, c4)
+    menugfx.apply(c3, c4, d)
+    crawlgfx.apply(d, c3, c4)
+
+    if errors:
+        print('\n'.join(errors)); sys.exit(1)
+
+    if demo:
+        # DEMO ONLY: fill every untranslated question slot with a translated question,
+        # same genre+tier if possible, else same genre, else any.
+        gt = genre_tiers(d); slot = {}
+        for (g, t), idx in gt.items():
+            for i in idx: slot[i] = (g, t)
+        done = sorted(tq)
+        k = 0
+        for i in range(len(qs)):
+            if i in tq: continue
+            g, t = slot.get(i, (None, None))
+            pool = [j for j in done if slot.get(j) == (g, t)] or [j for j in done if slot.get(j, (None,))[0] == g] or done
+            qs[i] = qs[pool[k % len(pool)]]; k += 1
+        print('DEMO build: untranslated question slots filled with copies of translated ones')
+
+    lay = tb.write_banks(d, qs, ds)
+    os.makedirs(OUT, exist_ok=True)
+    for f in os.listdir(ORIG):          # MAME names: 080-p1.p1, 080-c1.c1, ...
+        if f.endswith('.bin'):
+            shutil.copyfile(os.path.join(ORIG, f), os.path.join(OUT, mame_name(f)))
+    open(os.path.join(OUT, mame_name('080-p1.bin')), 'wb').write(swap16(d))
+
+    c1 = bytearray(open(os.path.join(ORIG, '080-c1.bin'), 'rb').read())
+    c2 = bytearray(open(os.path.join(ORIG, '080-c2.bin'), 'rb').read())
+    for pair, code in alloc.map.items():
+        if code: pairfont.put_tile(c1, c2, code, pairfont.pair_pixels(pair))
+    open(os.path.join(OUT, mame_name('080-c1.bin')), 'wb').write(c1)
+    open(os.path.join(OUT, mame_name('080-c2.bin')), 'wb').write(c2)
+    open(os.path.join(OUT, mame_name('080-c3.bin')), 'wb').write(c3)
+    open(os.path.join(OUT, mame_name('080-c4.bin')), 'wb').write(c4)
+
+    print('questions translated %d, dialogue %d' % (len(tq), len(td)))
+    print('pair tiles used %d, free left %d' % (len(alloc.map) - 1, len(alloc.free)))
+    print('text pool: dialogue table 0x%x, question table 0x%x, end 0x%x (%d bytes free)'
+          % (lay['dtable'], lay['qtable'], lay['end'], tb.POOL_END - lay['end']))
+    os.makedirs(os.path.dirname(ZIP), exist_ok=True)
+    with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
+        for f in sorted(os.listdir(OUT)): z.write(os.path.join(OUT, f), f)
+    print('-> %s' % OUT)
+    print('-> %s%s' % (ZIP, '  (DEMO build)' if demo else ''))
+
+
+if __name__ == '__main__':
+    main()

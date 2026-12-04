@@ -1,0 +1,11 @@
+# game data and build output (never commit)
+orig/
+build/
+work/
+*.zip
+*.bin
+*.neo
+*.xdelta
+*.ips
+__pycache__/
+*.pyc

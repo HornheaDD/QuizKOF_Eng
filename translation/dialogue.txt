@@ -1,0 +1,2368 @@
+; Dialogue / messages. '#NNNN' = string number (see script/dialogue_jp.txt).
+; Wrapped automatically to 32 characters per line, max 2 lines per page.
+; {page} = new page (only where the Japanese has one), {num} = number filled in by the game.
+
+#0000
+Move the stick up/down to pick a mode, and press A-D to confirm.
+
+#0001
+What happened to Yuri? Use your brains and brawn to save her!
+
+#0002
+Head-to-head fight quiz! Drain your rival's life to win!
+
+#0003
+The hottest news about the SNK characters!
+
+#0004
+Press A-D to stop the counter and set how far you move.
+
+#0005
+Andy Bogard appears!\nYour quota: {num} questions!
+
+#0006
+Joe Higashi appears!\nYour quota: {num} questions!
+
+#0007
+Jubei Yamada appears!\nYour quota: {num} questions!
+
+#0008
+Cheng Sinzan appears!\nYour quota: {num} questions!
+
+#0009
+Kim Kaphwan appears!\nYour quota: {num} questions!
+
+#0010
+Tung Fu Rue appears!\nYour quota: {num} questions!
+
+#0011
+Billy Kane appears!\nYour quota: {num} questions!
+
+#0012
+Axel Hawk appears!\nYour quota: {num} questions!
+
+#0013
+Lawrence Blood appears!\nYour quota: {num} questions!
+
+#0014
+Ryuhaku Todoh appears!\nYour quota: {num} questions!
+
+#0015
+Lee Pai Long appears!\nYour quota: {num} questions!
+
+#0016
+King appears!\nYour quota: {num} questions!
+
+#0017
+Micky Rogers appears!\nYour quota: {num} questions!
+
+#0018
+John Crawley appears!\nYour quota: {num} questions!
+
+#0019
+Eiji Kisaragi appears!\nYour quota: {num} questions!
+
+#0020
+Temjin appears!\nYour quota: {num} questions!
+
+#0021
+Ukyo Tachibana appears!\nYour quota: {num} questions!
+
+#0022
+Hanzo Hattori appears!\nYour quota: {num} questions!
+
+#0023
+Galford appears!\nYour quota: {num} questions!
+
+#0024
+Charlotte appears!\nYour quota: {num} questions!
+
+#0025
+Tam Tam appears!\nYour quota: {num} questions!
+
+#0026
+Kyoshiro Senryo appears!\nYour quota: {num} questions!
+
+#0027
+Wan-Fu appears!\nYour quota: {num} questions!
+
+#0028
+Gen-An Shiranui appears!\nYour quota: {num} questions!
+
+#0029
+Welcome! This is the item shop.
+
+#0030
+Choose an item with A-D!
+
+#0031
+3 Choices! The next quiz has only 3 answers to pick from.
+
+#0032
+2 Choices! The next quiz has only 2 answers to pick from.
+
+#0033
+Genre Select!{page}Choose your favorite genre from the four below!
+
+#0034
+Choose your favorite genre with A-D!
+
+#0035
+Sports!{page}For one quiz, all questions will be about sports.
+
+#0036
+General Knowledge!{page}For one quiz, questions come from every field.
+
+#0037
+Anime & Manga!{page}For one quiz, all questions will be about anime and manga.
+
+#0038
+Literature & History!{page}For one quiz, all questions will be about literature and history.
+
+#0039
+Games!{page}For one quiz, all questions will be about games.
+
+#0040
+Cars & Bikes!{page}For one quiz, all questions will be about cars and bikes.
+
+#0041
+Neo Geo Trivia!{page}For one quiz, all questions will be about Neo Geo.
+
+#0042
+Showbiz & Music!{page}For one quiz, all questions will be about showbiz and music.
+
+#0043
+Politics & Economy!{page}For one quiz, all questions will be about politics and economy.
+
+#0044
+Movies!{page}For one quiz, all questions will be about movies.
+
+#0045
+Life 1UP! You gain one extra life.
+
+#0046
+Life 2UP! You gain two extra lives.
+
+#0047
+Full Heal! Your life is restored to its maximum.
+
+#0048
+Quota -1!{page}For one quota quiz, your quota is cut by one.
+
+#0049
+Quota -2!{page}For one quota quiz, your quota is cut by two.
+
+#0050
+Time Slow!{page}For one quiz, the countdown runs more slowly.
+
+#0051
+Double Count!{page}For one quota quiz, each right answer counts as two.
+
+#0052
+A real bargain, sir!{page}Full heal, Time Slow and Double Count, all in one!
+
+#0053
+Speed Up! You can spin the counter twice on the board.
+
+#0054
+All Specials! What a deal, sir!{page}For one fight quiz, your attack gauge is all special moves!
+
+#0055
+All Big Kicks!{page}For one fight quiz, your attack gauge is all big kicks.
+
+#0056
+All Big Punches!{page}For one fight quiz, your attack gauge is all big punches!
+
+#0057
+Power x2!{page}For one fight quiz, you deal double damage to your opponent.
+
+#0058
+Foe Life Down!{page}For one fight quiz, your opponent's life is reduced.
+
+#0059
+You can't carry any more items.
+
+#0060
+Throw an item away?\nA = Yes  B = No
+
+#0061
+Choose an item to discard with A-D!
+
+#0062
+Item A, then.
+
+#0063
+Item B, then.
+
+#0064
+Item C, then.
+
+#0065
+Item D, then.
+
+#0066
+Quota -1, then.
+
+#0067
+Quota -2, then.
+
+#0068
+Time Slow, then.
+
+#0069
+Double Count, then.
+
+#0070
+?=Bargain, then.
+
+#0071
+All Specials, then.
+
+#0072
+All Big Kicks, then.
+
+#0073
+All Big Punches, then.
+
+#0074
+Power x2, then.
+
+#0075
+Foe Life Down, then.
+
+#0076
+Genre Select
+
+#0077
+Sports, then.
+
+#0078
+Anime & Manga, then.
+
+#0079
+Showbiz & Music, then.
+
+#0080
+Games, then.
+
+#0081
+Movies, then.
+
+#0082
+Cars & Bikes, then.
+
+#0083
+Politics & Economy, then.
+
+#0084
+Literature & History, then.
+
+#0085
+Neo Geo Trivia, then.
+
+#0086
+General Knowledge, then.
+
+#0087
+You don't have enough gold!
+
+#0088
+Thank you! Come again!
+
+#0089
+Choose an item to use with A-D.
+
+#0090
+3 Choices
+
+#0091
+2 Choices
+
+#0092
+Quota -1
+
+#0093
+Quota -2
+
+#0094
+Time Slow
+
+#0095
+Double Count
+
+#0096
+?=Bargain
+
+#0097
+All Specials
+
+#0098
+All Big Kicks
+
+#0099
+All Big Punches
+
+#0100
+Power x2
+
+#0101
+Foe Life Down
+
+#0102
+Sports
+
+#0103
+Anime & Manga
+
+#0104
+Showbiz & Music
+
+#0105
+Games
+
+#0106
+Movies
+
+#0107
+Cars & Bikes
+
+#0108
+Politics & Econ
+
+#0109
+Lit. & History
+
+#0110
+Neo Geo Trivia
+
+#0111
+General
+
+#0112
+How's the case going? Here, I've got a present for you!
+
+#0113
+It's 3 Choices!{page}Use it and the quiz has only 3 answers to pick from!
+
+#0114
+It's 2 Choices!{page}Use it and the quiz has only 2 answers to pick from!
+
+#0115
+It's Quota -1!{page}Use it in a quota quiz to cut the quota by one!
+
+#0116
+It's Quota -2!{page}Use it in a quota quiz to cut the quota by two!
+
+#0117
+It's Time Slow!{page}Use it in a quota quiz to slow down the countdown!
+
+#0118
+It's Double Count!{page}Use it in a quota quiz and each answer clears two!
+
+#0119
+It's ?=Bargain!{page}Use it in a quota quiz. It's a real bargain!
+
+#0120
+It's All Specials!{page}Use it in a fight quiz and you're unbeatable!
+
+#0121
+It's All Big Kicks!{page}Use it in a fight quiz: your whole gauge becomes big kicks!
+
+#0122
+It's All Big Punches!{page}Use it in a fight quiz: your whole gauge becomes big punches!
+
+#0123
+It's Power x2!{page}Use it in a fight quiz to deal double damage!
+
+#0124
+It's Foe Life Down!{page}Use it in a fight quiz to cut your foe's life!
+
+#0125
+Makin' any progress, then? Here, have a li'l present!
+
+#0126
+It's 3 Choices!{page}Use it and the quiz has only 3 answers to pick from!
+
+#0127
+It's 2 Choices!{page}Use it and the quiz has only 2 answers to pick from!
+
+#0128
+It's Quota -1!{page}Use it in a quota quiz to cut the quota by one!
+
+#0129
+It's Quota -2!{page}Use it in a quota quiz to cut the quota by two!
+
+#0130
+It's Time Slow!{page}Use it in a quota quiz to slow down the countdown!
+
+#0131
+It's Double Count!{page}Use it in a quota quiz and each answer clears two!
+
+#0132
+It's ?=Bargain!{page}Use it in a quota quiz. It's a real bargain!
+
+#0133
+It's All Specials!{page}Use it in a fight quiz and you're unbeatable!
+
+#0134
+It's All Big Kicks!{page}Use it in a fight quiz: your whole gauge becomes big kicks!
+
+#0135
+It's All Big Punches!{page}Use it in a fight quiz: your whole gauge becomes big punches!
+
+#0136
+It's Power x2!{page}Use it in a fight quiz to deal double damage!
+
+#0137
+It's Foe Life Down!{page}Use it in a fight quiz to cut your foe's life!
+
+#0138
+How's it going? I've got a present for you!
+
+#0139
+It's 3 Choices!{page}Use it and the quiz has only 3 answers to pick from!
+
+#0140
+It's 2 Choices!{page}Use it and the quiz has only 2 answers to pick from!
+
+#0141
+It's Quota -1!{page}Use it in a quota quiz to cut the quota by one!
+
+#0142
+It's Quota -2!{page}Use it in a quota quiz to cut the quota by two!
+
+#0143
+It's Time Slow!{page}Use it in a quota quiz to slow down the countdown!
+
+#0144
+It's Double Count!{page}Use it in a quota quiz and each answer clears two!
+
+#0145
+It's ?=Bargain!{page}Use it in a quota quiz. It's a real bargain!
+
+#0146
+It's All Specials!{page}Use it in a fight quiz and you're unbeatable!
+
+#0147
+It's All Big Kicks!{page}Use it in a fight quiz: your whole gauge becomes big kicks!
+
+#0148
+It's All Big Punches!{page}Use it in a fight quiz: your whole gauge becomes big punches!
+
+#0149
+It's Power x2!{page}Use it in a fight quiz to deal double damage!
+
+#0150
+It's Foe Life Down!{page}Use it in a fight quiz to cut your foe's life!
+
+#0151
+Don't Use
+
+#0152
+Not buying anything? Aww...
+
+#0153
+Not throwing anything away? Very well!
+
+#0154
+It missed Terry!
+
+#0155
+It missed Mai Shiranui!
+
+#0156
+It missed Ryo!
+
+#0157
+It missed Robert!
+
+#0158
+It missed Haohmaru!
+
+#0159
+It missed Nakoruru!
+
+#0160
+It missed Terry and co.!
+
+#0161
+It missed Mai Shiranui and co.!
+
+#0162
+It missed Ryo and co.!
+
+#0163
+It missed Robert and co.!
+
+#0164
+It missed Haohmaru and co.!
+
+#0165
+It missed Nakoruru and co.!
+
+#0166
+It missed completely!
+
+#0167
+Not bad! Let's settle this with a Spot the Difference quiz!{page}Find all 8 differences before time runs out!{page}Lose, and you're dead!
+
+#0168
+Not bad! Let's settle this with a Button Mash quiz!{page}Mash the button to fill the gauge, then answer!
+
+#0169
+Not bad! Let's settle this with a Slot quiz!{page}Stop the three spinning reels to set the genre, difficulty and{page}number of choices, then answer!
+
+#0170
+The hit man fled in a panic!
+
+#0171
+Argh! Missed again!{page}You're a slippery one! I'll let you off this time!
+
+#0172
+Hold it right there! Ain't seen you folks 'round here before.{page}Mind if I check you out?
+
+#0173
+Well then, how 'bout a Spot the Difference quiz?{page}You find 8 differences before the time runs out.{page}Easy as pie, right?
+
+#0174
+Well then, how 'bout a Button Mash quiz?{page}You mash the button to fill the gauge, then answer.{page}Easy as pie, right?
+
+#0175
+Well then, how 'bout a Slot quiz?{page}Stop the three reels to set the genre, difficulty and choices,{page}then answer. Easy as pie, right?
+
+#0176
+The cop ran off in a panic!
+
+#0177
+Well! Guess that'll do!
+
+#0178
+Find the 8 differences in picture B before time runs out.
+
+#0179
+Pick a panel with the stick and answer with A-D.
+
+#0180
+Stop the reels with A-C to set genre, difficulty and choices.
+
+#0181
+Power Geyser!\nTerry deals {num}{num} damage!
+
+#0182
+Burn Knuckle!\nTerry deals {num}{num} damage!
+
+#0183
+Rising Tackle!\nTerry deals {num}{num} damage!
+
+#0184
+Power Wave!\nTerry deals {num}{num} damage!
+
+#0185
+Crack Shoot!\nTerry deals {num}{num} damage!
+
+#0186
+Jumping Terry Kick!\nTerry deals {num}{num} damage!
+
+#0187
+Jumping Front Kick!\nTerry deals {num}{num} damage!
+
+#0188
+Jumping Front Kick!\nTerry deals {num}{num} damage!
+
+#0189
+High Kick!\nTerry deals {num}{num} damage!
+
+#0190
+Roundhouse Kick!\nTerry deals {num}{num} damage!
+
+#0191
+Slide Kick!\nTerry deals {num}{num} damage!
+
+#0192
+Straight!\nTerry deals {num}{num} damage!
+
+#0193
+Body Blow!\nTerry deals {num}{num} damage!
+
+#0194
+Crouching Straight!\nTerry deals {num}{num} damage!
+
+#0195
+Knee Kick!\nTerry deals {num}{num} damage!
+
+#0196
+Middle Kick!\nTerry deals {num}{num} damage!
+
+#0197
+Sweep Kick!\nTerry deals {num}{num} damage!
+
+#0198
+Jab!\nTerry deals {num}{num} damage!
+
+#0199
+Elbow!\nTerry deals {num}{num} damage!
+
+#0200
+Crouching Straight!\nTerry deals {num}{num} damage!
+
+#0201
+Super Ninja Bee!\nMai deals {num}{num} damage!
+
+#0202
+Ninja Bee!\nMai deals {num}{num} damage!
+
+#0203
+Kachosen!\nMai deals {num}{num} damage!
+
+#0204
+Ryuenbu!\nMai deals {num}{num} damage!
+
+#0205
+Flying Squirrel Dance!\nMai deals {num}{num} damage!
+
+#0206
+Falcon Kick!\nMai deals {num}{num} damage!
+
+#0207
+Butterfly Kick!\nMai deals {num}{num} damage!
+
+#0208
+Soaring Kick!\nMai deals {num}{num} damage!
+
+#0209
+Tornado Kick!\nMai deals {num}{num} damage!
+
+#0210
+Mai Kick!\nMai deals {num}{num} damage!
+
+#0211
+Arching Kick!\nMai deals {num}{num} damage!
+
+#0212
+Big Fan Strike!\nMai deals {num}{num} damage!
+
+#0213
+Anti-Air Fan Thrust!\nMai deals {num}{num} damage!
+
+#0214
+Back Elbow!\nMai deals {num}{num} damage!
+
+#0215
+Tornado Kick!\nMai deals {num}{num} damage!
+
+#0216
+Mai Kick!\nMai deals {num}{num} damage!
+
+#0217
+Arching Kick!\nMai deals {num}{num} damage!
+
+#0218
+Fan Strike!\nMai deals {num}{num} damage!
+
+#0219
+Fan Thrust!\nMai deals {num}{num} damage!
+
+#0220
+Back Elbow!\nMai deals {num}{num} damage!
+
+#0221
+Haoh Sho-ko-ken!\nRyo deals {num}{num} damage!
+
+#0222
+Ko-oh-ken!\nRyo deals {num}{num} damage!
+
+#0223
+Zanretsuken!\nRyo deals {num}{num} damage!
+
+#0224
+Hien Shippu Kyaku!\nRyo deals {num}{num} damage!
+
+#0225
+Ko-hou!\nRyo deals {num}{num} damage!
+
+#0226
+Jump Kick!\nRyo deals {num}{num} damage!
+
+#0227
+Jumping Spin Kick!\nRyo deals {num}{num} damage!
+
+#0228
+Jump Kick!\nRyo deals {num}{num} damage!
+
+#0229
+Back Spin Kick!\nRyo deals {num}{num} damage!
+
+#0230
+Crescent Kick!\nRyo deals {num}{num} damage!
+
+#0231
+Spinning Sweep!\nRyo deals {num}{num} damage!
+
+#0232
+Right Punch!\nRyo deals {num}{num} damage!
+
+#0233
+Body Blow!\nRyo deals {num}{num} damage!
+
+#0234
+Crouching Uppercut!\nRyo deals {num}{num} damage!
+
+#0235
+Side Kick!\nRyo deals {num}{num} damage!
+
+#0236
+Crouching Sweep!\nRyo deals {num}{num} damage!
+
+#0237
+Left Punch!\nRyo deals {num}{num} damage!
+
+#0238
+Crouching Punch!\nRyo deals {num}{num} damage!
+
+#0239
+Haoh Sho-ko-ken!\nRobert deals {num}{num} damage!
+
+#0240
+Ryugeki-ken!\nRobert deals {num}{num} damage!
+
+#0241
+Gen-ei Kyaku!\nRobert deals {num}{num} damage!
+
+#0242
+Hien Shippu Kyaku!\nRobert deals {num}{num} damage!
+
+#0243
+Ryuga!\nRobert deals {num}{num} damage!
+
+#0244
+Jumping Side Kick!\nRobert deals {num}{num} damage!
+
+#0245
+Jumping Back Kick!\nRobert deals {num}{num} damage!
+
+#0246
+Jumping Side Kick!\nRobert deals {num}{num} damage!
+
+#0247
+High Spin Kick!\nRobert deals {num}{num} damage!
+
+#0248
+Axe Kick!\nRobert deals {num}{num} damage!
+
+#0249
+Spinning Sweep!\nRobert deals {num}{num} damage!
+
+#0250
+Right Straight!\nRobert deals {num}{num} damage!
+
+#0251
+Body Blow!\nRobert deals {num}{num} damage!
+
+#0252
+Crouching Uppercut!\nRobert deals {num}{num} damage!
+
+#0253
+Left Side Kick!\nRobert deals {num}{num} damage!
+
+#0254
+Crouching Sweep!\nRobert deals {num}{num} damage!
+
+#0255
+Left Jab!\nRobert deals {num}{num} damage!
+
+#0256
+Crouching Jab!\nRobert deals {num}{num} damage!
+
+#0257
+Super Kogetsuzan!\nHaohmaru deals {num}{num} damage!
+
+#0258
+Kogetsuzan!\nHaohmaru deals {num}{num} damage!
+
+#0259
+Senpu Retsuzan!\nHaohmaru deals {num}{num} damage!
+
+#0260
+Helmet Splitter!\nHaohmaru deals {num}{num} damage!
+
+#0261
+Jump Slash!\nHaohmaru deals {num}{num} damage!
+
+#0262
+Helmet Splitter!\nHaohmaru deals {num}{num} damage!
+
+#0263
+Swallow Slash!\nHaohmaru deals {num}{num} damage!
+
+#0264
+Zantetsusen!\nHaohmaru deals {num}{num} damage!
+
+#0265
+Rising Slash!\nHaohmaru deals {num}{num} damage!
+
+#0266
+Diagonal Slash!\nHaohmaru deals {num}{num} damage!
+
+#0267
+Thrust!\nHaohmaru deals {num}{num} damage!
+
+#0268
+Low Sweep Slash!\nHaohmaru deals {num}{num} damage!
+
+#0269
+Pommel Strike!\nHaohmaru deals {num}{num} damage!
+
+#0270
+Vertical Slash!\nHaohmaru deals {num}{num} damage!
+
+#0271
+Knee Strike!\nHaohmaru deals {num}{num} damage!
+
+#0272
+Knee Kick!\nHaohmaru deals {num}{num} damage!
+
+#0273
+Knee Strike Kick!\nHaohmaru deals {num}{num} damage!
+
+#0274
+Super Amube Yatoro!\nNakoruru deals {num}{num} damage!
+
+#0275
+Amube Yatoro!\nNakoruru deals {num}{num} damage!
+
+#0276
+Kamui Mutsube!\nNakoruru deals {num}{num} damage!
+
+#0277
+Annu Mutsube!\nNakoruru deals {num}{num} damage!
+
+#0278
+Rera Mutsube!\nNakoruru deals {num}{num} damage!
+
+#0279
+Yatoro Pokku!\nNakoruru deals {num}{num} damage!
+
+#0280
+Rising Thrust!\nNakoruru deals {num}{num} damage!
+
+#0281
+Rising Rend!\nNakoruru deals {num}{num} damage!
+
+#0282
+Rising Strike!\nNakoruru deals {num}{num} damage!
+
+#0283
+Spiral Wing!\nNakoruru deals {num}{num} damage!
+
+#0284
+Heaven-Earth Combo!\nNakoruru deals {num}{num} damage!
+
+#0285
+Rising Slash!\nNakoruru deals {num}{num} damage!
+
+#0286
+Sky Moon Slash!\nNakoruru deals {num}{num} damage!
+
+#0287
+Side Slash!\nNakoruru deals {num}{num} damage!
+
+#0288
+Crouching Side Slash!\nNakoruru deals {num}{num} damage!
+
+#0289
+Half-Moon Slash!\nNakoruru deals {num}{num} damage!
+
+#0290
+Side Slash!\nNakoruru deals {num}{num} damage!
+
+#0291
+Crouching Side Slash!\nNakoruru deals {num}{num} damage!
+
+#0292
+Chest Kick!\nNakoruru deals {num}{num} damage!
+
+#0293
+Gut Kick!\nNakoruru deals {num}{num} damage!
+
+#0294
+Kaiser Wave!\nKrauser deals {num}{num} damage!
+
+#0295
+Blitz Ball!\nKrauser deals {num}{num} damage!
+
+#0296
+Kaiser Kick!\nKrauser deals {num}{num} damage!
+
+#0297
+Kaiser Attack!\nKrauser deals {num}{num} damage!
+
+#0298
+High Kick!\nKrauser deals {num}{num} damage!
+
+#0299
+Middle Kick!\nKrauser deals {num}{num} damage!
+
+#0300
+Ground Kick!\nKrauser deals {num}{num} damage!
+
+#0301
+Double Death Claw!\nKrauser deals {num}{num} damage!
+
+#0302
+Submarine Upper!\nKrauser deals {num}{num} damage!
+
+#0303
+Ground Cutter!\nKrauser deals {num}{num} damage!
+
+#0304
+Low Kick!\nKrauser deals {num}{num} damage!
+
+#0305
+Side Kick!\nKrauser deals {num}{num} damage!
+
+#0306
+Delayed Kick!\nKrauser deals {num}{num} damage!
+
+#0307
+Death Claw!\nKrauser deals {num}{num} damage!
+
+#0308
+Vertical Hook!\nKrauser deals {num}{num} damage!
+
+#0309
+Delayed Cutter!\nKrauser deals {num}{num} damage!
+
+#0310
+Raging Storm!\nGeese deals {num}{num} damage!
+
+#0311
+Reppuken!\nGeese deals {num}{num} damage!
+
+#0312
+Kasumi Kick!\nGeese deals {num}{num} damage!
+
+#0313
+Jumping Lightning Kick!\nGeese deals {num}{num} damage!
+
+#0314
+Jumping Life-Death Kick!\nGeese deals {num}{num} damage!
+
+#0315
+Life-Death Double Kick!\nGeese deals {num}{num} damage!
+
+#0316
+Lightning Spin Kick!\nGeese deals {num}{num} damage!
+
+#0317
+Kusazuri Gaeshi!\nGeese deals {num}{num} damage!
+
+#0318
+Solar Plexus Strike!\nGeese deals {num}{num} damage!
+
+#0319
+Stepping Mid Strike!\nGeese deals {num}{num} damage!
+
+#0320
+Rising Star Strike!\nGeese deals {num}{num} damage!
+
+#0321
+Thunderbolt Kick!\nGeese deals {num}{num} damage!
+
+#0322
+Vital Point Kick!\nGeese deals {num}{num} damage!
+
+#0323
+Snap Kick!\nGeese deals {num}{num} damage!
+
+#0324
+Murasame Strike!\nGeese deals {num}{num} damage!
+
+#0325
+Tenpa-ken!\nGeese deals {num}{num} damage!
+
+#0326
+Night Light Thrust!\nGeese deals {num}{num} damage!
+
+#0327
+Haoh Shiko-ken!\nTakuma deals {num}{num} damage!
+
+#0328
+Ko-oh-ken!\nTakuma deals {num}{num} damage!
+
+#0329
+Jump Kick!\nTakuma deals {num}{num} damage!
+
+#0330
+Jumping Spin Kick!\nTakuma deals {num}{num} damage!
+
+#0331
+Jump Kick!\nTakuma deals {num}{num} damage!
+
+#0332
+Roundhouse Kick!\nTakuma deals {num}{num} damage!
+
+#0333
+Knee Kick!\nTakuma deals {num}{num} damage!
+
+#0334
+Roundhouse Kick!\nTakuma deals {num}{num} damage!
+
+#0335
+Right Punch!\nTakuma deals {num}{num} damage!
+
+#0336
+Body Blow!\nTakuma deals {num}{num} damage!
+
+#0337
+Rising Uppercut!\nTakuma deals {num}{num} damage!
+
+#0338
+Side Kick!\nTakuma deals {num}{num} damage!
+
+#0339
+Crouching Sweep!\nTakuma deals {num}{num} damage!
+
+#0340
+Left Punch!\nTakuma deals {num}{num} damage!
+
+#0341
+Crouching Punch!\nTakuma deals {num}{num} damage!
+
+#0342
+Super Ongoku Shiryo-to!\nAmakusa deals {num}{num} damage!
+
+#0343
+Ongoku Shiryo-to!\nAmakusa deals {num}{num} damage!
+
+#0344
+Dark Thunder!\nAmakusa deals {num}{num} damage!
+
+#0345
+Perish into darkness!\nAmakusa deals {num}{num} damage!
+
+#0346
+Hyoooooh!\nAmakusa deals {num}{num} damage!
+
+#0347
+Hyoooooh!\nAmakusa deals {num}{num} damage!
+
+#0348
+Hyoooooh!\nAmakusa deals {num}{num} damage!
+
+#0349
+Hyoooooh!\nAmakusa deals {num}{num} damage!
+
+#0350
+Hyoooooh!\nAmakusa deals {num}{num} damage!
+
+#0351
+Double Reppuken!\nGeese deals {num}{num} damage!
+
+#0352
+Rapid attack!\nTerry deals {num}{num} damage!
+
+#0353
+Rapid attack!\nMai deals {num}{num} damage!
+
+#0354
+Rapid attack!\nRyo deals {num}{num} damage!
+
+#0355
+Rapid attack!\nRobert deals {num}{num} damage!
+
+#0356
+Rapid attack!\nHaohmaru deals {num}{num} damage!
+
+#0357
+Rapid attack!\nNakoruru deals {num}{num} damage!
+
+#0358
+Rapid attack!\nGeese deals {num}{num} damage!
+
+#0359
+Rapid attack!\nKrauser deals {num}{num} damage!
+
+#0360
+Rapid attack!\nTakuma deals {num}{num} damage!
+
+#0361
+Rapid attack!\nAmakusa deals {num}{num} damage!
+
+#0362
+Finally, a sparring partner! I've been itching to fight!
+
+#0363
+The man who brings the storm! Genius Joe Higashi is here!
+
+#0364
+Hmph! Wet-behind-the-ears pups! I won't make it easy for you!
+
+#0365
+I'm sho hungry! Food tastesh great after training!{page}Let'sh get thish over with!
+
+#0366
+Show some respect to your elders, youngster!
+
+#0367
+Why don't you ask my staff?
+
+#0368
+Got a death wish? I'll count you out on your way to hell!
+
+#0369
+Fight me!
+
+#0370
+Brats! Ask my fists if you want answers!
+
+#0371
+Hyah hyah hyah... You're 100 years too early to talk to me!
+
+#0372
+You want to challenge me? This could be fun!
+
+#0373
+Ask my fists!
+
+#0374
+Heh! My lessons hurt a little!
+
+#0375
+Enough talk! Draw your sword and face me!
+
+#0376
+Fwaaah! Would you care to be my opponent?
+
+#0377
+Don't you wish to become a flower blooming by the wayside?{page}Allow me to help you!
+
+#0378
+The ninja walks in darkness. Now you have seen me, you die!
+
+#0379
+Got something to ask? Then fight me first!
+
+#0380
+You'll cure my boredom. Come at me, and be quick about it!
+
+#0381
+You ask question, you bow head! No manners! Tam Tam angry!
+
+#0382
+Hmm! How rude, to accost a star of the stage!
+
+#0383
+Hmph! Let me see for myself what you're made of!
+
+#0384
+Kekekeke, the blood calls to me, ke. Become a corpse, ke!
+
+#0385
+They say there are lots of perverts around here!
+
+#0386
+There's lots of perverts here, they say... Same everywhere!
+
+#0387
+It's the business district! Don't lurk around looking shady!{page}Oh, wait, me too...
+
+#0388
+It's the business district! Can you see me as an office lady?
+
+#0389
+They say the discos in Quiz City are wild!{page}Wanna go between training sessions?
+
+#0390
+They say the discos in Quiz City are wild!{page}Maybe I should get dolled up for once?
+
+#0391
+Been to the disco yet?{page}Heh heh heh... I was drooling all night!
+
+#0392
+Have you been to the disco yet? Wish someone would take me!
+
+#0393
+The bar...?{page}Go straight down this road! It's under an old gray building!
+
+#0394
+The bar...?{page}That's where you get great cocktails.
+
+#0395
+The bar...?{page}It's just around the next corner.{page}They play jazz there. It's my favorite place.
+
+#0396
+The bar...?{page}It's just around the next corner.{page}They play jazz there. It's my favorite place!
+
+#0397
+Did you hear? The yearly Fight Quiz Tournament is on!
+
+#0398
+Hey, did you hear? The yearly Fight Quiz Tournament is on!{page}How exciting!
+
+#0399
+I'm gonna win the Fight Quiz Tournament and the prize money!
+
+#0400
+Maybe I'll enter the Fight Quiz Tournament too...
+
+#0401
+The Fight Quiz Tournament takes brains, not just brawn!
+
+#0402
+The Fight Quiz Tournament takes brains, not just brawn!{page}I just love smart men!
+
+#0403
+Once I win the prize money, I'm leaving this town!{page}I wanna make it big!
+
+#0404
+When I get the prize money, I'm going on vacation!{page}Waikiki, Tahiti, New Caledonia... What would you do?
+
+#0405
+The Fight Quiz Tournament is super tough! Better train up!
+
+#0406
+The Fight Quiz Tournament is super tough! I'd better study!
+
+#0407
+Answer quizzes and you'll earn gold!
+
+#0408
+Answer quizzes and you'll earn gold!
+
+#0409
+Got gold? Then go to the shop!{page}The cute girl there has good stuff!
+
+#0410
+If you've got gold, you can buy good stuff at the shop!
+
+#0411
+Wanna go shopping? Hit the shop. It comes in handy!
+
+#0412
+You can buy things at the shop! Don't waste your money!
+
+#0413
+The shop girl plays hard to get!
+
+#0414
+Don't forget to bring gold to the shop!
+
+#0415
+Quiz City, pal! Suck at quizzes and you'll never get a girl!
+
+#0416
+This is Quiz City! This town is just crazy about quizzes!
+
+#0417
+This is the east side of Quiz City! These quiz nuts amaze me!
+
+#0418
+This is the east side of Quiz City! These quiz nuts amaze me!
+
+#0419
+In Quiz City, they say guys pick up girls with quizzes!
+
+#0420
+That's Quiz City for you. A guy hit on me with a quiz!
+
+#0421
+You know the ? marks are the fishy spots, right?
+
+#0422
+You know the ? marks are the suspicious spots, right?
+
+#0423
+The Tournament is soon! All sorts of people are in town!{page}My fists are itching!
+
+#0424
+The Tournament starts soon! Fighters keep pouring into town!{page}Any cute guys, I wonder?
+
+#0425
+Yuri...?{page}Not interested in her!
+
+#0426
+Yuri...?{page}Oh, how awful! I don't know her!
+
+#0427
+Yuri...?{page}She's a looker! Introduce me sometime!
+
+#0428
+Yuri...?{page}I'll keep an eye out for her!
+
+#0429
+Yuri...?{page}Two or three days ago, I fought her and she beat me easily!
+
+#0430
+Yuri...?{page}I saw her two or three days ago. She looked a bit down.
+
+#0431
+Yuri...?{page}I only care about quizzes! Go ask someone else!
+
+#0432
+Yuri...?{page}I only care about quizzes right now! Do excuse me!
+
+#0433
+Your sister...?{page}Shall I help you look for her, sir?{page}...Oh, not needed?
+
+#0434
+Your sister...?{page}How worrying! I'll tell you if I hear anything!
+
+#0435
+Yuri...?{page}And what is she to you?
+
+#0436
+Yuri...?{page}And what is she to you?
+
+#0437
+Yuri...?{page}Hmph, a bit too childish. Not my type!
+
+#0438
+Yuri...?{page}She's in this town? Disappearing all of a sudden... How worrying!
+
+#0439
+Yuri...?{page}I passed her in the street. She looked troubled.
+
+#0440
+Yuri...?{page}I passed her in the street. She looked troubled.
+
+#0441
+Yuri...?{page}I heard a woman was kidnapped. Is this her?
+
+#0442
+Yuri...?{page}I heard a girl was kidnapped. Is it her?
+
+#0443
+The slums are up ahead! Be ready, those guys show no mercy!
+
+#0444
+The slums are up ahead! Be ready when you go through.
+
+#0445
+I just got unlucky. I'll get you next time!
+
+#0446
+I just got unlucky. You'll pay for this next time!
+
+#0447
+I've seen someone causing trouble over by the slums!
+
+#0448
+I've seen someone causing trouble over by the slums!
+
+#0449
+Things are getting dangerous in this town! Not that I mind!
+
+#0450
+Things are getting dangerous here! At least it's not boring.
+
+#0451
+Don't wander around at night! There's nasty types everywhere!
+
+#0452
+Don't wander around at night! Don't say I didn't warn you!
+
+#0453
+Hmph, I'm off! My training never ends!
+
+#0454
+Hmph, I'm off! My training never ends!
+
+#0455
+Losing to the likes of you... Back to training for me!
+
+#0456
+Losing to the likes of you... Back to training for me!
+
+#0457
+Yuri...?{page}I'll keep an eye out for her!
+
+#0458
+Yuri...?{page}I'll keep an eye out for her!
+
+#0459
+Yuri...?{page}I hope she hasn't stuck her nose into something dangerous!
+
+#0460
+Yuri...?{page}I hope she hasn't stuck her nose into something dangerous!
+
+#0461
+Beaten half to death over a quiz, can you believe it?{page}Lots of nasty stuff going on lately!
+
+#0462
+Beaten half to death over a quiz, can you believe it?{page}Lots of nasty stuff going on lately!
+
+#0463
+You need to get stronger! At the Fight Quiz Tournament,{page}this won't cut it!
+
+#0464
+At the Fight Quiz Tournament, this won't cut it!
+
+#0465
+This is Chinatown! There's a Chinese place down this street!
+
+#0466
+This is Chinatown! There's a Chinese place down this street!
+
+#0467
+I hear some gang called "Q" is tearing up the town!{page}If I see 'em, I'll teach 'em a lesson!
+
+#0468
+I hear some gang called "Q" is tearing up the town!{page}If I see them, I'll punish them for you!
+
+#0469
+"Q"...?{page}They're a pain! Rumor is someone scary is backing them!
+
+#0470
+"Q"...?{page}Rumor is someone scary is backing them!
+
+#0471
+"Q"...?{page}Weird name! What, like a pool cue?
+
+#0472
+"Q"...?{page}Weird name! I only know the letter after P!
+
+#0473
+"Q"...?{page}I hear they're recruiting tough guys!
+
+#0474
+"Q"...?{page}I hear they're recruiting strong fighters!
+
+#0475
+"Q"...?{page}Rumor is they're plotting something at the tournament!
+
+#0476
+"Q"...?{page}Rumor is they're plotting something at the tournament!
+
+#0477
+"Q"...?{page}They kidnapped someone the other day, I hear...{page}He was "no use", so they sent him back half dead!
+
+#0478
+"Q"...?{page}They kidnapped someone the other day, I hear...{page}He was "no use", so they sent him back half dead!
+
+#0479
+"Q"...?{page}Rumor is they mess with the heads of the people they take!
+
+#0480
+"Q"...?{page}Rumor is they mess with your head if they take you!
+
+#0481
+They say the Fight Quiz Champion is one awesome fighter!
+
+#0482
+They say the Fight Quiz Champion is one awesome fighter!
+
+#0483
+They say the Fight Quiz Champion isn't from this town!
+
+#0484
+They say the Fight Quiz Champion isn't from this town!
+
+#0485
+Become the Fight Quiz Champ and you're set for life!
+
+#0486
+Become the Fight Quiz Champ and you're set for life!
+
+#0487
+They say Q's hit man is a real pro!
+
+#0488
+Rumor is Q's hit man is a real pro!
+
+#0489
+They say Q hires professional hit men too. Watch yourself!
+
+#0490
+They say Q hires professional hit men too!{page}You'd better be careful!
+
+#0491
+Rumor is the shop sometimes has bargains!
+
+#0492
+I heard the shop sometimes has bargains!{page}Why not drop by often?
+
+#0493
+I fell for the waitress at the cafe up ahead!{page}Do I have to woo her with a quiz too?
+
+#0494
+There's a cafe up ahead. You look tired, why not rest a bit?
+
+#0495
+Couldn't you hear all kinds of stuff at the cafe?
+
+#0496
+Couldn't you hear all kinds of things at the cafe?
+
+#0497
+This is the west side of Quiz City! How's the training going?
+
+#0498
+This is the west side of Quiz City! How's the training going?
+
+#0499
+The old guy at the Chinese restaurant is an old-timer here.{page}Bet he knows everything!
+
+#0500
+The old man at the Chinese restaurant is an old-timer here.{page}I bet he knows everything!
+
+#0501
+The park is up ahead! Sometimes you see weirdos there, though!
+
+#0502
+The park is up ahead! Sometimes you see shady types there!
+
+#0503
+The casino bar...?{page}Regulars only, they say!
+
+#0504
+The casino bar...?{page}Regulars only, they say!
+
+#0505
+The casino bar...?{page}I heard the "Q" bunch hang out there a lot!
+
+#0506
+The casino bar...?{page}I heard the "Q" bunch hang out there a lot!
+
+#0507
+The casino bar...?{page}Go if you want, just don't get fleeced!
+
+#0508
+The casino bar...?{page}Go if you want, just don't get fleeced!
+
+#0509
+The park is right there! There are weirdos sometimes, though!
+
+#0510
+The park is right there! There are weirdos sometimes, though!
+
+#0511
+They say you can use super special moves!
+
+#0512
+They say you can use super special moves!
+
+#0513
+You're still hiding your true power...{page}Try something while the attack gauge flashes!
+
+#0514
+You're still hiding your true power...{page}Try something while the attack gauge flashes!
+
+#0515
+Use that hidden move of yours!{page}It's not easy to pull off, though!
+
+#0516
+Use that hidden move of yours!{page}It's not easy to pull off, though!
+
+#0517
+The park...?{page}Find it yourself!
+
+#0518
+The park...?{page}Go find it yourself!
+
+#0519
+Looks like "Q" brainwashes people to control them!
+
+#0520
+Looks like "Q" brainwashes people to control them!
+
+#0521
+The park's a hangout for Quiz City's riffraff. Too bad!
+
+#0522
+The park is Quiz City's place to relax!
+
+#0523
+The old guy at the Chinese place knows everything!{page}But don't make him mad! His snort'll blow you away!
+
+#0524
+The old man at the Chinese place knows everything!{page}But don't make him mad! His snort will blow you away!
+
+#0525
+You look tired! Why not take a breather at the cafe up ahead?
+
+#0526
+You look tired! Why not take a break at the cafe up ahead?
+
+#0527
+This is the west side of Quiz City! You're looking for Yuri?{page}Any luck?
+
+#0528
+This is the west side of Quiz City! You're looking for Yuri?{page}Any luck?
+
+#0529
+Hmph! The real thing won't be this easy!
+
+#0530
+Hmph! The real thing won't be this easy on you!
+
+#0531
+Don't think you've won! This isn't all I've got!
+
+#0532
+Don't think you've won! This isn't all I've got!
+
+#0533
+Let's both give it our all at the tournament!
+
+#0534
+Let's both give it our all at the tournament!
+
+#0535
+What "Q" is doing is way out of line!{page}Not as bad as me, though!
+
+#0536
+What "Q" is doing is way out of line!{page}Everyone in town is scared!
+
+#0537
+Yuri's not the only one "Q" tried to recruit!{page}They say they're after the fighters at the tournament too!
+
+#0538
+Yuri's not the only one "Q" tried to recruit!{page}They say they're after the fighters at the tournament too!
+
+#0539
+Yuri...?{page}They say "Q" are a nasty bunch!{page}Should you be taking it easy here?
+
+#0540
+Yuri...?{page}They say "Q" are a nasty bunch!{page}Should you be taking it easy here?
+
+#0541
+Yuri...?{page}The "Q" guys were crowing about finding a pretty girl.{page}Is that her?
+
+#0542
+Yuri...?{page}I heard the "Q" guys kidnapped a girl.{page}Is that her?
+
+#0543
+The white building ahead is the lab. Best quiz research around!
+
+#0544
+The white building ahead is the lab. Best quiz research around!
+
+#0545
+That's the lab. Rumor is they're researching brainwashing now!
+
+#0546
+That's the lab. Rumor is they're researching brainwashing now!
+
+#0547
+Anything about quizzes, the lab will know!
+
+#0548
+Anything about quizzes, the lab will know!
+
+#0549
+There's a lab up ahead! They say a mad scientist there{page}is obsessed with brainwashing!
+
+#0550
+There's a lab up ahead! I heard a mad scientist there{page}is obsessed with brainwashing!
+
+#0551
+Don't walk around out in the open like that!{page}Word is "Q" wants you dead!
+
+#0552
+Oh no! Word is "Q" wants you dead!
+
+#0553
+The "Q" guys fight dirty! Watch yourself!
+
+#0554
+The "Q" guys fight dirty! Be careful!
+
+#0555
+Value your life!
+
+#0556
+You should value your life!
+
+#0557
+"Q" are searching high and low for you!{page}Your folks gave you that life. Don't throw it away!
+
+#0558
+"Q" are hunting high and low for you! Don't throw your life away!
+
+#0559
+They say "Q" has more than one hit man!
+
+#0560
+They say "Q" has more than one hit man!
+
+#0561
+"Q" is out to get you!{page}What? "Bring it on", you say?
+
+#0562
+"Q" is out to get you!{page}What? "Just what I wanted", you say?
+
+#0563
+"Q" is out to get you!{page}Not that they're the only ones!
+
+#0564
+"Q" is out to get you!{page}Not that they're the only ones!
+
+#0565
+You're picking a fight with "Q"?
+
+#0566
+You're picking a fight with "Q"?
+
+#0567
+The tournament's almost here! Learned any new moves?
+
+#0568
+The tournament's almost here! Learned any new moves?
+
+#0569
+Visit the dojo before the tournament! Great practice!
+
+#0570
+Visit the dojo before the tournament! Great practice!
+
+#0571
+Go to the dojo if you want to test your skills!
+
+#0572
+Go to the dojo if you want to test your skills!
+
+#0573
+Everyone's at the dojo for some last-minute training.{page}Not that cramming will help.
+
+#0574
+Everyone's at the dojo for some last-minute training.{page}Maybe I should go too?
+
+#0575
+The dojo master was looking for you!{page}You two an item or what?
+
+#0576
+The dojo master was looking for you!{page}What's going on between you two?
+
+#0577
+Watch out for "Q"! No telling where they're hiding!
+
+#0578
+Watch out for "Q"! No telling where they're hiding!
+
+#0579
+The tournament's almost here! I'm psyched!{page}Wanna come watch my one-man show?
+
+#0580
+The tournament's almost here! Want to come see me shine?
+
+#0581
+The whole world is watching the Fight Quiz Tournament!
+
+#0582
+The whole world is watching the Fight Quiz Tournament!
+
+#0583
+Those "Q" punks are getting cockier by the day!{page}Maybe I'll knock 'em down a peg!
+
+#0584
+The "Q" gang is running wild all over town!{page}Maybe I'll teach them a lesson!
+
+#0585
+Robbery, fraud, kidnapping...{page}They say all the crime in Quiz City is "Q"'s doing!
+
+#0586
+Robbery, fraud, kidnapping...{page}They say all the crime in Quiz City is "Q"'s doing!
+
+#0587
+There's a dojo up ahead! I went, and got my butt kicked!
+
+#0588
+There's a dojo up ahead!
+
+#0589
+The dojo's up ahead! I'm off to go take their sign!
+
+#0590
+The dojo's up ahead! I'm off for a practice bout myself!
+
+#0591
+Bought the shop's bargain yet?
+
+#0592
+Did you buy the shop's bargain?
+
+#0593
+The Fight Quiz Tournament is held in the Colosseum downtown.
+
+#0594
+The Fight Quiz Tournament is held in the Colosseum downtown.
+
+#0595
+I want to fight in the Colosseum tournament one day!
+
+#0596
+I want to fight in the Colosseum one day!
+
+#0597
+This is the outskirts of Quiz City!{page}I'm talking with the bunnies here! Move along!
+
+#0598
+This is the outskirts of Quiz City!{page}Maybe I'll go chat with the bunnies!
+
+#0599
+Should you be dawdling? Who knows what'll happen to Yuri!
+
+#0600
+Should you be dawdling? Who knows what'll happen to Yuri!
+
+#0601
+You really love to fight!{page}So "Q" is just another opponent to you, huh?
+
+#0602
+You really love to fight!{page}So "Q" is just one more opponent to you?
+
+#0603
+There's always a smell of blood around you!
+
+#0604
+There's always a smell of blood around you!
+
+#0605
+These are Quiz City's outskirts! Being close to nature is nice!
+
+#0606
+These are Quiz City's outskirts! Being close to nature is nice!
+
+#0607
+This is the outskirts of Quiz City!{page}Might be a good place to focus your mind before a fight!
+
+#0608
+This is the outskirts of Quiz City!{page}Might be a good place to focus your mind before a fight!
+
+#0609
+Want to enter the tournament? Test yourself at the dojo!
+
+#0610
+Want to enter the tournament? Test yourself at the dojo!
+
+#0611
+So, any hot babes on this cruiser?
+
+#0612
+This cruiser is gorgeous!
+
+#0613
+Hmph! If you can only afford this train,{page}we're both equally broke!
+
+#0614
+I'm not on this train because I'm broke, you know!
+
+#0615
+This road leads to the dojo!
+
+#0616
+This road leads to the dojo!
+
+#0617
+See you at the tournament! I'll be the one in the final, though!
+
+#0618
+I've decided to enter the tournament too. What about you?
+
+#0619
+Damn it! Don't get cocky! I'm far stronger{page}than this!
+
+#0620
+Hmph!
+
+#0621
+Want to enter the tournament? Go to the dojo!{page}You might get some good advice!
+
+#0622
+Want to enter the tournament? Go to the dojo!{page}You might get some good advice.
+
+#0623
+Everybody, do best! Tam Tam cheer for you!
+
+#0624
+Kekeke... All I can smell is corpses, kekeke!
+
+#0625
+Miss Yuri... is that so? I'm worried, I am.
+
+#0626
+Mish Yuri...?{page}Good queshtion! I don't know!
+
+#0627
+Hyah, hyah, hyah... Chinese herbs are the best medicine!
+
+#0628
+Amazing fighters keep pouring in!{page}I'm getting excited! Will you spar with me?
+
+#0629
+I hate working hard! Wanna dance?
+
+#0630
+I'd hate housework even if I married! Would you do it?
+
+#0631
+I hear there's a pervert around!{page}Don't get the wrong idea! It's not me!
+
+#0632
+I came to catch the pervert!{page}I won't let him get away!
+
+#0633
+Come have a drink! Your treat, of course!
+
+#0634
+Ahh... I'm starting to feel good!{page}Wanna go somewhere?
+
+#0635
+I'm a fan of the girl who works here!{page}Think she'll notice me?
+
+#0636
+The coffee here is something else!
+
+#0637
+The old guy's cooking is the best there is!
+
+#0638
+Ahh, they say the food here is delicious, but...{page}I'll get fat, so I'm holding back!
+
+#0639
+They say couples who come here break up!{page}Don't make it a bloodbath!
+
+#0640
+Don't bother hitting on me!{page}I'm not interested in men!
+
+#0641
+How alluring that figure looks in the sunset...{page}Whoa, I've turned into a poet!
+
+#0642
+I love the sea at sunset!
+
+#0643
+I'm tired of fighting! Somebody give me a break!
+
+#0644
+Wouldn't you like to be my clown?
+
+#0645
+A suspicious man is standing here.
+
+#0646
+The dirty old man appears!\nYour quota: {num} questions!
+
+#0647
+Tch! A guy? Whaddaya want?{page}Wanna know about Yuri? Answer my quiz first!
+
+#0648
+Hey, cutie! Wanna have some fun?{page}Wanna know about Yuri? Answer my quiz first!
+
+#0649
+Hey, I'm a busy man, y'know!{page}Wanna know about Yuri? Answer my quiz first!
+
+#0650
+Like I'd ever leave a cutie like that alone!{page}But at the bar, the biker gang suddenly dragged her off!{page}I'm so sad! No more looking at that cute behind!
+
+#0651
+The disco queen appears!\nYour quota: {num} questions!
+
+#0652
+Ooh! What a hunk! Hey, wanna have some fun?{page}Wanna know about Yuri? Answer my quiz first!
+
+#0653
+Hey, know any hunks around here?{page}Wanna know about Yuri? Answer my quiz first!
+
+#0654
+Hurry it up! I wanna go dance!{page}Wanna know about Yuri? Answer my quiz first!
+
+#0655
+She was cute, so I remember her!{page}They say someone took her away at the bar up ahead!{page}This town's getting dangerous. You be careful too!{page}...Not that I mind bad boys, if they're strong!
+
+#0656
+There are two suspicious people. Who will you talk to?{page}Choose with the A or B button.
+
+#0657
+You talk to person A.
+
+#0658
+You talk to person B.
+
+#0659
+Person A appears!\nYour quota: {num} questions.
+
+#0660
+Person B appears!\nYour quota: {num} questions.
+
+#0661
+A mystery person appears!\nYour quota: {num} questions.
+
+#0662
+If you want to ask me something, answer this quiz!
+
+#0663
+It's Big Bear!\nLife {num}{num}. Fight quiz, go!
+
+#0664
+It's Duck King!\nLife {num}{num}. Fight quiz, go!
+
+#0665
+It's Mr. Big!\nLife {num}{num}. Fight quiz, go!
+
+#0666
+It's Jack Turner!\nLife {num}{num}. Fight quiz, go!
+
+#0667
+It's Jubei Yagyu!\nLife {num}{num}. Fight quiz, go!
+
+#0668
+It's Earthquake!\nLife {num}{num}. Fight quiz, go!
+
+#0669
+Came to ask about the girl who got snatched?{page}Hmph! Anyone who sticks their nose in gets dealt with here!
+
+#0670
+Yuri's not here anymore!{page}Oh, you really want to know? Then answer my quiz!
+
+#0671
+You came to ask about Yuri?{page}That's none of your business! I'll crush you!
+
+#0672
+You came looking for Yuri?{page}Wasted trip! You want to disappear too?
+
+#0673
+Yuri's whereabouts?{page}My sword shall answer for me!
+
+#0674
+You wanna know about Yuri?{page}Hmph! You sure don't look like you're carrying treasure!{page}Oh well! I'll take all your cash, then!
+
+#0675
+You've stuck your nose into something nasty...{page}Yuri won't ever be coming back here!{page}The biker brats from the slums took her!{page}Whoa, I can't say any more. I value my life!
+
+#0676
+On a stormy day the biker gang showed up and grabbed her!{page}The yearly Fight Quiz Tournament starts soon.{page}All sorts of people are scheming all sorts of stuff!{page}Well! I'm one of them myself!
+
+#0677
+Poor thing, the biker gang from the slums took her!{page}Pretty rough work for a bunch of kids!{page}Where they went from there, I don't know!
+
+#0678
+Heh... She's not here anymore. Too bad!{page}The biker brats snatched her away!{page}The yearly Fight Quiz Tournament is held at the Colosseum.{page}Time for me to change my luck around here.
+
+#0679
+It no longer concerns me. You must find her yourselves!
+
+#0680
+Heh heh, I introduced a fine girl to some customers!{page}The biker brats were happy to take her! Good business!{page}Hey, don't blame me! Blame this dark world!
+
+#0681
+The mystery person was Terry Bogard!
+
+#0682
+The mystery person was Mai Shiranui!
+
+#0683
+The mystery person was Ryo Sakazaki!
+
+#0684
+The mystery person was Robert Garcia!
+
+#0685
+The mystery person was Haohmaru!
+
+#0686
+The mystery person was Nakoruru!
+
+#0687
+It's me! Ow, that hurts!{page}More importantly, the guy next to me is bugging me!
+
+#0688
+Ow! It's me!{page}The one next to me looks suspicious!
+
+#0689
+Hey, hey, it's me!{page}The guy next to me is suspicious!
+
+#0690
+It's me! How's it goin'?{page}Fella next to me looks shady. Try him!
+
+#0691
+Ugh... it's me!{page}Why not ask the gentleman next to me?
+
+#0692
+No... it's me!{page}I've got a feeling the one next to me is suspicious!
+
+#0693
+Looks like this is where Yuri vanished after all!
+
+#0694
+Have you heard that someone took Yuri away?
+
+#0695
+Who the hell took Yuri away! Damn it!
+
+#0696
+Who took little Yuri? I'll beat 'em to a pulp!
+
+#0697
+Who kidnapped Lady Yuri? I know not...
+
+#0698
+So this is where poor Yuri was kidnapped...
+
+#0699
+The biker gang appears!\nYour quota: {num} questions.
+
+#0700
+If you've got business with us, answer this quiz!
+
+#0701
+The biker gang's leader, Geese Howard, appears!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0702
+The biker gang's leader, Wolfgang Krauser, appears!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0703
+The biker gang's leader, Shiro Tokisada Amakusa, appears!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0704
+How dare you, to my men! I am the ruler of this town!{page}Those who defy me shall be erased!
+
+#0705
+How dare you hurt my men! What folly, to defy me!{page}I'll split your skull with my toughest questions!
+
+#0706
+What a racket! I shall punish you!{page}Can you answer the riddles I set?
+
+#0707
+Too late! The girl has been offered to the Emperor!{page}His Majesty was delighted beyond measure!{page}Don't even think of defying us, "Q"!{page}It won't end with your corpse alone!
+
+#0708
+Too late! The girl's been offered to the Emperor!{page}Fools, to defy us, "Q"!
+
+#0709
+Too late, it seems! The girl was offered to the Emperor!{page}Fools, to defy us, "Q"! Hyoh hyoh hyoh...{page}His dark power will drench this peaceful world in blood...
+
+#0710
+The old chef appears!\nYour quota: {num} questions!
+
+#0711
+"Q"... First, answer my quiz!
+
+#0712
+I can't say it too loud, but they're the gang{page}that's been tearing up Quiz City!{page}Cross them and you're dead, so everyone just keeps quiet!{page}I hear a "Q" regular from here often hangs out in the park.{page}Go there if you've got the guts!
+
+#0713
+The waitress appears!\nYour quota: {num} questions!
+
+#0714
+Welcome! Answer my quiz and maybe I'll give you a discount!
+
+#0715
+"Q"...?{page}Don't talk about that here!{page}Who knows what they'd do to me if I crossed them!{page}But if you'll beat them up, I'll tell you a little!{page}One of Q's flunkies hangs out in the park!{page}Eek, my heart's pounding!
+
+#0716
+Suspicious people are here. Choose with A, B or C.
+
+#0717
+Suspicious people are here. Choose with A or B.
+
+#0718
+Suspicious people are here. Choose with B or C.
+
+#0719
+Suspicious people are here. Choose with A or C.
+
+#0720
+Someone suspicious is here. Choose with A.
+
+#0721
+Someone suspicious is here. Choose with B.
+
+#0722
+Someone suspicious is here. Choose with C.
+
+#0723
+You talk to person A.
+
+#0724
+You talk to person B.
+
+#0725
+You talk to person C.
+
+#0726
+Person A appears!\nYour quota: {num} questions.
+
+#0727
+Person B appears!\nYour quota: {num} questions.
+
+#0728
+Person C appears!\nYour quota: {num} questions.
+
+#0729
+A mystery person appears!\nYour quota: {num} questions.
+
+#0730
+If you've got business with me, answer this quiz!
+
+#0731
+It's Big Bear!\nLife {num}{num}. Fight quiz, go!
+
+#0732
+It's Duck King!\nLife {num}{num}. Fight quiz, go!
+
+#0733
+It's Mr. Big!\nLife {num}{num}. Fight quiz, go!
+
+#0734
+It's Jack Turner!\nLife {num}{num}. Fight quiz, go!
+
+#0735
+It's Jubei Yagyu!\nLife {num}{num}. Fight quiz, go!
+
+#0736
+It's Earthquake!\nLife {num}{num}. Fight quiz, go!
+
+#0737
+You want to know about "Q"?{page}Then ask at the risk of your life! Think you can beat me?
+
+#0738
+Tell you about "Q"?{page}This is my precious stage! Anyone in my way disappears!
+
+#0739
+Tell you about "Q"?{page}You brats won't be able to stand when I'm done!
+
+#0740
+Who is "Q"?{page}Don't hang around me, you brats!
+
+#0741
+You want to know about "Q"?{page}Then learn the essence of the Yagyu Shinkage style!
+
+#0742
+Tell you about "Q"?{page}Hmph, you don't look too flush with cash!{page}Want to work for me? Treasure hunting is fun!
+
+#0743
+I-I don't know nothin'! I just helped out a little!{page}Rumor is the bosses are at the casino bar!{page}I won't say another word, even if you kill me!
+
+#0744
+Stop it! I just deliver the tournament quiz cheat books!{page}They say the bosses are at the casino bar!{page}Don't tell 'em I told you! I'm begging you!
+
+#0745
+Gimme a break... I'm just a gofer!{page}Go to the casino bar and you'll meet the bosses!{page}Watch out, they show no mercy!
+
+#0746
+Stop it! I'm just working part-time!{page}I can't say much, but they say the "Q" gang{page}often hangs out at the casino bar!
+
+#0747
+......All I can say is: go to the casino bar!
+
+#0748
+"Q"...?{page}Looks like "Q" are raking it in, in Quiz City.{page}I get a share too! At the casino bar, they say you can{page}meet the "Q" bosses! Watch out! They're supposed to be tough!
+
+#0749
+The mystery person was Terry Bogard!
+
+#0750
+The mystery person was Mai Shiranui!
+
+#0751
+The mystery person was Ryo Sakazaki!
+
+#0752
+The mystery person was Robert Garcia!
+
+#0753
+The mystery person was Haohmaru!
+
+#0754
+The mystery person was Nakoruru!
+
+#0755
+It's me! Ow, that hurts! Things are starting to look bad!
+
+#0756
+Ow! It's me! Well? Did you find anything out?
+
+#0757
+Hey, hey, it's me! Something smells fishy around here!
+
+#0758
+It's me! Aren't things gettin' kinda dangerous?
+
+#0759
+Ugh... it's me! Was Lady Yuri investigating something?{page}Is that why "Q"...?
+
+#1290
+Got the item "3 Choices"!{page}For one quiz, there are only 3 answers to pick from.
+
+#1291
+Got the item "2 Choices"!{page}For one quiz, there are only 2 answers to pick from.
+
+#1292
+Got the item "Genre Select"!
+
+#1293
+Choose your favorite genre with A-D!
+
+#1294
+Sports!{page}For one quiz, all questions will be about sports.
+
+#1295
+General Knowledge!{page}For one quiz, questions come from every field.
+
+#1296
+Anime & Manga!{page}For one quiz, all questions will be about anime and manga.
+
+#1297
+Literature & History!{page}For one quiz, all questions will be about literature and history.
+
+#1298
+Games!{page}For one quiz, all questions will be about games.
+
+#1299
+Cars & Bikes!{page}For one quiz, all questions will be about cars and bikes.
+
+#1300
+Neo Geo Trivia!{page}For one quiz, all questions will be about Neo Geo.
+
+#1301
+Showbiz & Music!{page}For one quiz, all questions will be about showbiz and music.
+
+#1302
+Politics & Economy!{page}For one quiz, all questions will be about politics and economy.
+
+#1303
+Movies!{page}For one quiz, all questions will be about movies.
+
+#1304
+Got the item "Life 1UP"!{page}You gain one extra life.
+
+#1305
+Got the item "Life 2UP"!{page}You gain two extra lives.
+
+#1306
+Got the item "Full Heal"!{page}Your life is restored to its maximum.
+
+#1307
+Got the item "Quota -1"!{page}For one quota quiz, your quota is cut by one.
+
+#1308
+Got the item "Quota -2"!{page}For one quota quiz, your quota is cut by two.
+
+#1309
+Got the item "Time Slow"!{page}For one quiz, the countdown runs more slowly.
+
+#1310
+Got the item "Double Count"!{page}For one quota quiz, each right answer counts as two.
+
+#1311
+Got the item "?=Bargain"!{page}Full heal, Time Slow and Double Count, all in one!
+
+#1312
+Got the item "Speed Up"!{page}You can spin the counter twice on the board.
+
+#1313
+Got the item "All Specials"!{page}For one fight quiz, your attack gauge is all special moves!
+
+#1314
+Got the item "All Big Kicks"!{page}For one fight quiz, your attack gauge is all big kicks.
+
+#1315
+Got the item "All Big Punches"!{page}For one fight quiz, your attack gauge is all big punches!
+
+#1316
+Got the item "Power x2"!{page}For one fight quiz, you deal double damage to your opponent.
+
+#1317
+Got the item "Foe Life Down"!{page}For one fight quiz, your opponent's life is reduced.
+

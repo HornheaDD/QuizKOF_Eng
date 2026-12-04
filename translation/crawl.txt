@@ -1,0 +1,31 @@
+; Attract-mode story crawl (blue-green text over the villain holding Yuri). Drawn by tools/crawlgfx.py.
+; One line each, max 38 characters (19 tiles, two letters per tile). Lines start at the left margin.
+; Japanese:
+;   1 「お兄ちゃん！」
+;   2 「クイズシティーが危ないわ！」
+;   3 謎の言葉を残してユリが失踪した。
+;   4 謎が謎を呼ぶクイズシティーに
+;   5 新たに巻き起こる事件とは？
+;   6 ユリの行方は？
+;   final (shown alone afterwards, max 40 characters, centred): 今、勇者達が結集する。
+
+#1
+"Big brother, help!"
+
+#2
+"Quiz City is in danger!"
+
+#3
+Yuri has vanished, leaving a riddle!
+
+#4
+In Quiz City, mystery breeds mystery.
+
+#5
+What new trouble is about to unfold?
+
+#6
+And where is Yuri now?
+
+#final
+Now, legendary heroes assemble.

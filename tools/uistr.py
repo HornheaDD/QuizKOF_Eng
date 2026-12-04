@@ -1,0 +1,72 @@
+"""UI strings stored as 16-bit tile codes inside the program (not in the text banks).
+
+Kinds:
+  inline  N tiles written in place, padded with blank tiles (chapter titles, drawn tile by tile)
+  lstr    length-prefixed string (word = count-1, then codes) written in place, max N tiles
+  reloc   length-prefixed string moved to free space; the long at `ptr` is repointed
+  strided N tiles at addr, addr+stride, ... (interleaved rows of a table), padded with 0xFFF
+"""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+import entext
+
+FREE_START, FREE_END = 0x21000, 0x25F00      # 0xFF-filled, verified unread during play (0x25F00+: codepatch.py)
+
+SPEC = {
+    # chapter title cards (「...」 drawn after the 第N章 graphic)
+    'chapter1': ('inline', 0x4D4E, 13),   # 13, not 14: 0x4D68 is code (card fade-in)
+    'chapter2': ('inline', 0x91B0, 7),
+    'chapter3': ('inline', 0xBEF4, 8),
+    'chapter4': ('inline', 0xC1CE, 7),
+    # "How to play" controls screen after Start: 10 sprite columns x 3 lines, table at 0x202A2 (draw loop 0x2025A)
+    'howto1': ('strided', 0x202A2, 10, 6),   # next to the lever:  スゴロク移動・諸設定
+    'howto2': ('strided', 0x202A4, 10, 6),   # next to A-D bracket: 解答決定と
+    'howto3': ('strided', 0x202A6, 10, 6),   #                      諸選択の決定時に使用
+    # "<name> got <amount> gold!" (built at 0x6080); name table at 0x615C (indexed from 1: the 68k reads 0x6158 + char*4)
+    'gold.Haohmaru': ('reloc', 0x615C),
+    'gold.Ryo':      ('reloc', 0x6160),
+    'gold.Terry':    ('reloc', 0x6164),
+    'gold.Mai':      ('reloc', 0x6168),
+    'gold.Robert':   ('reloc', 0x616C),
+    'gold.Nakoruru': ('reloc', 0x6170),
+    'gold.single':   ('reloc', 0x6174),   # は
+    'gold.team':     ('reloc', 0x6178),   # たちは
+    'gold.suffix':   ('lstr', 0x621E, 9), # ゴールド獲得した。
+}
+
+
+def apply(d, entries, alloc):
+    """d: bytearray (big-endian P ROM). entries: {key: text}. Returns list of errors."""
+    errors = []; free = FREE_START
+    for key, text in entries.items():
+        if key not in SPEC: errors.append('ui: unknown key %s' % key); continue
+        kind = SPEC[key][0]
+        try:
+            lines = entext.encode_lines(text, alloc, strip=(kind in ('inline', 'strided')))
+            if len(lines) != 1: raise ValueError('must be one line')
+            codes = lines[0]
+        except ValueError as e:
+            errors.append('ui %s: %s' % (key, e)); continue
+        if kind == 'inline':
+            n = SPEC[key][2]
+            if len(codes) > n: errors.append('ui %s: %d tiles, max %d' % (key, len(codes), n)); continue
+            codes = codes + [0] * (n - len(codes))
+            for i, c in enumerate(codes): d[SPEC[key][1] + 2*i:SPEC[key][1] + 2*i + 2] = c.to_bytes(2, 'big')
+        elif kind == 'strided':
+            _, a, n, stride = SPEC[key]
+            if len(codes) > n: errors.append('ui %s: %d tiles, max %d' % (key, len(codes), n)); continue
+            codes = codes + [0xFFF] * (n - len(codes))
+            for i, c in enumerate(codes): d[a + stride*i:a + stride*i + 2] = c.to_bytes(2, 'big')
+        elif kind == 'lstr':
+            n = SPEC[key][2]
+            if len(codes) > n: errors.append('ui %s: %d tiles, max %d' % (key, len(codes), n)); continue
+            a = SPEC[key][1]
+            blob = (len(codes) - 1).to_bytes(2, 'big') + b''.join(c.to_bytes(2, 'big') for c in codes)
+            d[a:a + len(blob)] = blob
+        elif kind == 'reloc':
+            blob = (len(codes) - 1).to_bytes(2, 'big') + b''.join(c.to_bytes(2, 'big') for c in codes)
+            if free + len(blob) > FREE_END: errors.append('ui: free space full'); continue
+            d[free:free + len(blob)] = blob
+            d[SPEC[key][1]:SPEC[key][1] + 4] = free.to_bytes(4, 'big')
+            free += len(blob)
+    return errors
