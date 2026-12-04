@@ -2,7 +2,12 @@
 
 ## Next
 - [ ] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
-- [ ] Translate questions block by block (questions.txt = straight translation of every question); replacements
+- [ ] Localized Games policy (decided 2026-12-04): 106 of 400 Games questions are Dragon Quest. Keep DQ I-IV /
+      general DQ ones a Dragon Warrior player could answer; replace DQ V/VI, Torneko and Japanese-only details,
+      and thin the tier-2 run #1977-#2022 (46 DQ in a row) to about half. Replacements favour series that are
+      scarce in the category (Zelda, Sonic, Mortal Kombat, Castlevania, DKC, Mega Man...), not more Mario.
+      Naming: keep "Dragon Quest" and its Japanese-version names (not "Dragon Warrior"/Ragnar/Taloon).
+- [ ] Translate questions block by block (translation/questions/STRAIGHT_<subject>.txt = straight translation of every question); replacements
       go in translation/questions_localized.txt with Src: + Status: draft/ok for review
 - [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
       character profile database (#0875-#1229, how is it reached?), the command-input quiz (#0997-#1021), VS win

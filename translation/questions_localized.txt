@@ -1,10 +1,10 @@
 ; LOCALIZED EDITION ONLY: replacement questions for Japan-specific ones.
 ; The straight edition ignores this file; the localized edition uses these entries instead of the same numbers in
-; questions.txt (which keeps the faithful translation of every question).
+; translation/questions/STRAIGHT_<subject>.txt (which keep the faithful translation of every question).
 ;
-; Format, same as questions.txt plus two fields:
+; Format, same as the STRAIGHT_ files plus two fields:
 ;   #NNNN          question number being replaced (see script/questions_jp.txt for the original)
-;   Q: / A:        as in questions.txt (correct answer first; max 15 characters per answer)
+;   Q: / A:        as in the STRAIGHT_ files (correct answer first; max 15 characters per answer)
 ;   Src:           where the fact was checked (one or more Src: lines; URL or book/page)
 ;   Status:        draft  = waiting for review   |   ok = reviewed and approved
 ;   ; WAS ...      comment with the original question, so the replacement can be judged against it
@@ -20,11 +20,19 @@
 ; Status: draft
 
 ; ---- Games ----
+#1697
+; WAS: What genre of game is Drakky's A League Soccer? | Sports / RPG / Shooter / Fighting
+Q: What genre of game is DOOM II?
+A: FPS | RPG | Puzzle | Fighting
+Src: written by HornheaDD
+Status: ok
+
 #1701
 ; WAS: Ultra Super Baseball 2 in Japanese is how many characters? | 15 / 8 / 1 / ∞ (counts katakana)
-Q: How many letters are in the title SUPER MARIO WORLD?
-A: 15 | 8 | 1 | 45
-Src: count: SUPER (5) + MARIO (5) + WORLD (5)
+; earlier approved alternative: How many letters are in the title SUPER MARIO WORLD? | 15 / 8 / 1 / 45
+Q: How many playable characters were in Street Fighter II?
+A: 8 | 12 | 2 | 7
+Src: written by HornheaDD (the 8 World Warriors; the 4 bosses were not playable)
 Status: ok
 
 #1707
@@ -75,3 +83,88 @@ Q: Which of these is a real video game series?
 A: Mega Man | Giga Man | Mega Mom | Kilo Kid
 Src: https://en.wikipedia.org/wiki/Mega_Man
 Status: ok
+
+; Dragon Quest V / Torneko (Japan-only in 1995) and the Japanese DQ logo -> games Western players knew in 1995
+#1702
+; WAS: In Dragon Quest V, battles are AI Battle or ____. | Manual / Easy / Polygon / Intifada
+Q: In Mortal Kombat, a finishing move is called a ____.
+A: Fatality | Finale | Knockout | Intifada
+Src: https://en.wikipedia.org/wiki/Fatality_(Mortal_Kombat)
+Status: draft
+
+#1703
+; WAS: In Dragon Quest V, which of these is a real command? | Go all out / Bring it on / ... (DQ V tactics)
+Q: In Final Fantasy III (US), what is Sabin's special command?
+A: Blitz | Bash | Brawl | Bop
+Src: https://en.wikipedia.org/wiki/Final_Fantasy_VI (Sabin's Blitz)
+Status: draft
+
+#1710
+; WAS: In Dragon Quest V, which of these can hide an item? | Barrels / Trunks / Empty cans / Coffins
+Q: In Zelda: A Link to the Past, Link lifts what to find items?
+A: Bushes | Clouds | Houses | Rivers
+Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past
+Status: draft
+
+#1711
+; WAS: In Dragon Quest V, treasure chests hold items and ____. | Monsters / Dreams / Karaoke / Karateka
+Q: In Castlevania, Simon finds hidden meat inside ____.
+A: Walls | Coffins | Barrels | Karaoke
+Src: https://en.wikipedia.org/wiki/Castlevania_(1986_video_game) (wall meat / pot roast)
+Status: draft
+
+#1714
+; WAS: In Dragon Quest V, which command fully restores HP on its own? | Full Up / Full Gold / Full Dumb / Slack Off
+Q: In The Legend of Zelda, what can restore all of Link's hearts?
+A: A fairy | A bomb | A key | A compass
+Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)
+Status: draft
+
+#1729
+; WAS: In Torneko's Great Adventure (Japan-only), what's on Torneko's head? | A hat / A helmet / A sun visor / A slime
+Q: In Earthworm Jim, what does Jim wear?
+A: A super suit | A tuxedo | A toga | A scuba suit
+Src: https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)
+Status: draft
+
+#1731
+; WAS: In Torneko's Great Adventure (Japan-only), what do you eat when hungry? | Big bread / Screamer / Slime / Shoes
+Q: In Final Fight, what food restores your health?
+A: Roast meat | Shoes | Screws | Bricks
+Src: https://en.wikipedia.org/wiki/Final_Fight
+Status: draft
+
+#1749
+; WAS: In Dragon Quest V, which armor does NOT appear? | Silk Panties / Naughty Undies / Long Johns / Warrior PJs
+Q: In Super Mario Bros. 3, which suit does NOT appear?
+A: Penguin Suit | Frog Suit | Tanooki Suit | Hammer Suit
+Src: https://en.wikipedia.org/wiki/Super_Mario_Bros._3 (Penguin Suit first appears in 2009)
+Status: draft
+
+#1750
+; WAS: In Dragon Quest V, which of these items appears in the game? | Fight Ippatsu / Muscle Drinko / ...
+Q: In Street Fighter II, which bonus stage really exists?
+A: Smash a car | Bake a cake | Wash a dog | Eat a pizza
+Src: https://en.wikipedia.org/wiki/Street_Fighter_II (car-smashing bonus stage)
+Status: draft
+
+#1778
+; WAS: In Dragon Quest V, what does the Medal King trade items for? | Medals / Cards / Monsters / Swap tickets
+Q: In Sonic the Hedgehog, 100 of what give you an extra life?
+A: Rings | Medals | Emeralds | Stars
+Src: https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)
+Status: draft
+
+#1780
+; WAS: On the (Japanese) Dragon Quest box, which letter is drawn as a sword? | T / Q / E / Su
+Q: In Donkey Kong Country, who is Donkey Kong's sidekick?
+A: Diddy Kong | Cranky Kong | Funky Kong | Candy Kong
+Src: https://en.wikipedia.org/wiki/Donkey_Kong_Country
+Status: draft
+
+#1789
+; WAS: In Dragon Quest V, what is the hero's father's name? | Papas / Mamas / Grampas / Grammas
+Q: In Mega Man, who built Mega Man?
+A: Dr. Light | Dr. Wily | Dr. Cossack | Dr. Mario
+Src: https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)
+Status: draft

@@ -1,0 +1,121 @@
+; STRAIGHT EDITION - GENERAL KNOWLEDGE questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
+; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
+; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+
+; ---- General knowledge, tier 1 ----
+#3520
+Q: Who invented the pneumatic rubber tire in 1888?
+A: Dunlop | Bridgestone | Goodyear | Tunlop
+
+#3522
+Q: Name the first nuclear submarine, built in 1954.
+A: Nautilus | Douglas | Manchester | Euphrates
+
+#3523
+Q: Which Philippine volcano had the century's biggest eruption?
+A: Pinatubo | Mont Pelee | St. Helens | Mont Blanc
+
+#3525
+Q: In 1992, astronaut Mamoru Mohri flew on which space shuttle?
+A: Endeavour | Sundeavour | Rendeavour | Discovery
+
+#3528
+Q: What 1993 fashion trend was built around secondhand clothes?
+A: Grunge | Ivy | Workwear | Preppy
+
+#3531
+Q: What is the maximum playing time of a CD?
+A: 74 minutes | 4 minutes | 34 seconds | Unlimited
+
+#3532
+Q: Which of these must an F1 car be fitted with?
+A: Rear mirrors | Wipers | Turn signals | Airbag
+
+#3533
+Q: What is the driver's seat of an F1 car or a plane called?
+A: Cockpit | Kickpit | Cackpit | Keckpit
+
+#3538
+Q: Which of these is the largest continent?
+A: Africa | Honshu | Australia | Antarctica
+
+#3541
+Q: Which New York art museum holds about 3 million works?
+A: Metropolitan | Louvre | Buckingham | Notre Dame
+
+; ---- General knowledge, tier 2 ----
+#4881
+Q: Which antibiotic did Fleming report in 1929?
+A: Penicillin | Pectin | Smallpox shot | Cabbagin
+
+#4885
+Q: In 1992, which nation marked 20 years of ties with Japan?
+A: China | America | Taiwan | Germany
+
+#4886
+Q: Which Nobel physicist became Tsukuba Univ. president in 1992?
+A: Leo Esaki | Hideyo Noguchi | Hideki Yukawa | Y. Kawabata
+
+#4889
+Q: Which composer moved house 79 times?
+A: Beethoven | Brahms | Bach | Mozart
+
+#4891
+Q: What is the birthstone for January?
+A: Garnet | Amethyst | Sapphire | Emerald
+
+#4894
+Q: What are UN peacekeeping troops commonly called?
+A: Blue Helmets | Blue Neckties | Blue SWAT | Blue Angels
+
+; ---- General knowledge, tier 3 ----
+#5442
+Q: What is Saigon, in former South Vietnam, called now?
+A: Ho Chi Minh | Tonkin City | Hanoi | Cochinchina
+
+#5446
+Q: Aborigines are from Australia. Where are the Maori from?
+A: New Zealand | Indonesia | New Guinea | Philippines
+
+#5448
+Q: The Mississippi flows into the Gulf of what?
+A: Mexico | Florida | Alaska | Bosnia
+
+#5449
+Q: In the US Air Force, "F" means fighter. What does "B" mean?
+A: Bomber | Scout | Escort | Defender
+
+#5450
+Q: What does the word "alkali" originally mean?
+A: Ashes | Charcoal | Soot | Tar
+
+#5454
+Q: Which famous river flows through Baghdad, the capital of Iraq?
+A: Tigris | Amazon | Nile | Ganges
+
+; ---- General knowledge, tier 4 ----
+#5763
+Q: Which element's name means "heavy stone" in Swedish?
+A: Tungsten | Barium | Iridium | Strontium
+
+#5765
+Q: Spica is the alpha star of which constellation?
+A: Virgo | Cygnus | Cancer | Ursa Major
+
+#5769
+Q: Tequila is a Mexican liquor. Which country is Campari from?
+A: Italy | Jamaica | Greece | Cuba
+
+#5770
+Q: Which fruit is said to have caused the Trojan War?
+A: Apple | Melon | Banana | Lychee
+
+#5772
+Q: In what year was Napoleon born on Corsica?
+A: 1769 | 1775 | 1754 | 1761
+
+#5773
+Q: In what year was New York's Statue of Liberty completed?
+A: 1886 | 1887 | 1889 | 1890

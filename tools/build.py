@@ -4,9 +4,9 @@
 usage: build.py [--edition localized|straight] [--demo]
 
 Editions (same story, menus and graphics; only the question set differs):
-  localized  (default) translation/questions.txt with translation/questions_localized.txt on top: Japan-specific
+  localized  (default) translation/questions/STRAIGHT_*.txt with translation/questions_localized.txt on top: Japan-specific
              questions replaced by English-language ones
-  straight   translation/questions.txt only: every original question, translated as-is
+  straight   translation/questions/STRAIGHT_*.txt only: every original question, translated as-is
 Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/mame) and
         build/<edition>/zip/quizkof.zip. Untranslated entries keep the Japanese.
 """
@@ -76,11 +76,9 @@ def main():
     if OUT is None: OUT, ZIP = out_paths(edition)
     d = bytearray(swap16(open(os.path.join(ORIG, '080-p1.bin'), 'rb').read()))
     qs = tb.read_questions(d); ds = tb.read_dialogue(d)
-    # straight translation: questions.txt + one file per subject in translation/questions/
-    qfiles = [os.path.join(ROOT, 'translation', 'questions.txt')]
+    # straight translation: one file per subject, translation/questions/STRAIGHT_<subject>.txt
     qdir = os.path.join(ROOT, 'translation', 'questions')
-    if os.path.isdir(qdir):
-        qfiles += sorted(os.path.join(qdir, f) for f in os.listdir(qdir) if f.endswith('.txt'))
+    qfiles = sorted(os.path.join(qdir, f) for f in os.listdir(qdir) if f.startswith('STRAIGHT_') and f.endswith('.txt'))
     tq = {}
     for fp in qfiles:
         part = parse_entries(fp)

@@ -1,0 +1,89 @@
+; STRAIGHT EDITION - ANIME & MANGA questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
+; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
+; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+
+; ---- Anime & manga, tier 1 ----
+#0548
+Q: In "Astro Boy", Astro's siblings are Uran and who?
+A: Cobalt | Nickel | Manganese | Chrome
+
+#0549
+Q: In "Mobile Suit Gundam", who was fighting the Federation?
+A: Zeon | Zanscare Empire | Axis | AEUG
+
+#0550
+Q: In "Doraemon", what's the nickname of Nobita's big bully?
+A: Gian | Butagorilla | Gorilla-imo | Suneo
+
+#0552
+Q: Who is the heroine of the film "Kiki's Delivery Service"?
+A: Kiki | Totoro | Nausicaa | Sheeta
+
+#0555
+Q: Which sport is the manga "Slam Dunk" about?
+A: Basketball | Soccer | Dodgeball | Football
+
+; ---- Anime & manga, tier 2 ----
+#0738
+Q: In the manga "Shonen Ashibe", what is the baby seal called?
+A: Goma-chan | Koma-chan | Todo-chan | Kona-chan
+
+#0740
+Q: Anpanman was made by Uncle {blank}?
+A: Jam | Marmalade | Mustard | Butter
+
+#0741
+Q: In "Anpanman", who is Anpanman's arch-enemy?
+A: Baikinman | Currypanman | Saikinman | Kosakinman
+
+#0744
+Q: In "Cutie Honey", what is the name of Honey's enemy group?
+A: Panther Claw | Jaguar Claw | Iron Claw | Brain Claw
+
+#0747
+Q: Who created "Pretty Soldier Sailor Moon"?
+A: Naoko Takeuchi | Aoi Hiiragi | Megumi Mizusawa | K. Mitsuishi
+
+; ---- Anime & manga, tier 3 ----
+#0832
+Q: In "Legend of Galactic Heroes", who is the Empire's genius?
+A: Reinhard | Yang | Annerose | Kircheis
+
+#0835
+Q: In "Dougram", which colony planet fights for independence?
+A: Deloyer | Sansa | Kukto | Earth
+
+#0837
+Q: In "Macross", what are the invading aliens called?
+A: Zentradi | Kuktonians | Buff Clan | Marduk
+
+#0841
+Q: In animation, what holds cels in register when they're stacked?
+A: Peg bar | Pin | Holder | Clip
+
+#0842
+Q: What camera technique gives flat animation cels a sense of depth?
+A: Multiplane | Double exposure | Halation | Effects
+
+; ---- Anime & manga, tier 4 ----
+#0915
+Q: How many episodes did the first "Astro Boy" anime series have?
+A: 193 | 176 | 201 | 185
+
+#0916
+Q: When did "Steamboat Willie", the first sound cartoon, come out?
+A: 1928 | 1930 | 1941 | 1948
+
+#0918
+Q: Which president gave Walt Disney the Medal of Freedom?
+A: Johnson | Kennedy | Nixon | Eisenhower
+
+#0920
+Q: Which of these anime heroines was on TV first?
+A: Heidi | Sara | Anne | Pollyanna
+
+#0921
+Q: What was the first "House Masterpiece Theater" anime?
+A: Princess Sara | Dog of Flanders | Anne | Little Women

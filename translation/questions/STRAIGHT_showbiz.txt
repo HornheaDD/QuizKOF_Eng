@@ -1,0 +1,89 @@
+; STRAIGHT EDITION - SHOWBIZ & MUSIC questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
+; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
+; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+
+; ---- Showbiz & music, tier 1 ----
+#0976
+Q: Which kind of music came from Jamaica in the 1960s?
+A: Reggae | Salsa | Heavy metal | Jazz
+
+#0977
+Q: Which Pink Lady song won the 1978 Japan Record Award?
+A: UFO | Wanted | Pepper Keibu | Southpaw
+
+#0980
+Q: Freddie Mercury died of AIDS in 1991. Which band was he in?
+A: Queen | Kiss | Eagles | The Police
+
+#0983
+Q: Which US cable channel plays rock videos 24 hours a day?
+A: MTV | ABC | CNN | C-SPAN
+
+#0987
+Q: Which show did Canada's Cirque du Soleil perform?
+A: Saltimbanco | Cats | Annie | Oklahoma!
+
+; ---- Showbiz & music, tier 2 ----
+#1313
+Q: In kabuki, men play every part. What are male roles called?
+A: Tachiyaku | Onnagata | Katakiyaku | Koyaku
+
+#1314
+Q: Which singer received Japan's People's Honor Award in 1992?
+A: Ichiro Fujiyama | C. Shimakura | Hibari Misora | Kenji Sawada
+
+#1318
+Q: Where did the Hibari Misora museum open in 1993?
+A: Kyoto | Tokyo | Hakodate | Fukuoka
+
+#1319
+Q: Whitney Houston won 1993's female pop vocal Grammy. Male?
+A: Sting | Spielberg | Billy Joel | Guns N' Roses
+
+#1322
+Q: At the 1984 Grammys, how many awards did Michael Jackson win?
+A: 8 | 7 | 6 | 5
+
+; ---- Showbiz & music, tier 3 ----
+#1478
+Q: Which famous composer had as many as 20 children?
+A: Bach | Beethoven | Mozart | Ryoichi Hattori
+
+#1479
+Q: Which Beethoven work set the maximum length of a CD?
+A: Symphony No. 9 | Fur Elise | Pastoral | Moonlight
+
+#1485
+Q: Which word, meaning "little opera", is a light comic opera?
+A: Operetta | Operoperon | Opera seria | Opera buffa
+
+#1493
+Q: Which Billie Holiday song is about racism?
+A: Strange Fruit | Strange People | Strange Animals | Strange Land
+
+#1495
+Q: Jazz great Keith Jarrett is a master of which instrument?
+A: Piano | Guitar | Trumpet | Tenor sax
+
+; ---- Showbiz & music, tier 4 ----
+#1602
+Q: What nickname was given to Eric Clapton's guitar playing?
+A: Slowhand | Rabbithand | Fasthand | Godhand
+
+#1603
+Q: In which country was Gilbert O'Sullivan born?
+A: Ireland | Canada | America | Australia
+
+#1606
+Q: Which Shakespeare tragedy is about a king and 3 daughters?
+A: King Lear | Macbeth | Hamlet | Othello
+
+#1608
+Q: Schubert's "Unfinished Symphony" is which number?
+A: No. 8 | No. 4 | No. 6 | No. 10
+
+#1609
+Q: On which Mediterranean island did Chopin and George Sand stay?
+A: Majorca | Corsica | Malta | Sicily

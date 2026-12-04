@@ -18,7 +18,7 @@ and a straight translation that keeps every original question.
 
 Two editions share the story, menus and graphics and differ only in the questions:
 **localized** (Japan-specific questions replaced with English-language ones, `translation/questions_localized.txt`)
-and **straight** (every original question translated as-is, `translation/questions.txt`).
+and **straight** (every original question translated as-is, `translation/questions/STRAIGHT_<subject>.txt`).
 
     python3 tools/build.py --demo                      # localized edition (default)
     python3 tools/build.py --demo --edition straight

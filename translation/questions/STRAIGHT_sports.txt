@@ -1,0 +1,90 @@
+; STRAIGHT EDITION - SPORTS questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
+; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
+; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+
+; ---- Sports, tier 1 ----
+#0002
+Q: Who faced Yasuhiro Yamashita in the 1984 Olympic judo final?
+A: Rashwan | Ryoko Tamura | Naoya Ogawa | Hitoshi Saito
+
+#0005
+Q: Who first won 3 straight world judo open titles, in 1991?
+A: Naoya Ogawa | Hitoshi Saito | Y. Yamashita | S. Narimatsu
+
+#0006
+Q: In 1991, who became the first Japanese driver in the Indy 500?
+A: Hiro Matsushita | Aguri Suzuki | Satoru Nakajima | Ukyo Katayama
+
+#0007
+Q: In 1992, who became the first Russian world boxing champion?
+A: Yuri | Ali | Guts | Tokyo Santa
+
+#0010
+Q: Who won the 1994 Brazilian GP, that year's first F1 race?
+A: Schumacher | Ukyo Katayama | Senna | Hill
+
+; ---- Sports, tier 2 ----
+#0336
+Q: In which country is Albertville, host of the 1992 Winter Games?
+A: France | Switzerland | Spain | Norway
+
+#0341
+Q: Which ball game is said to have been invented in the US in 1891?
+A: Basketball | Softball | Tennis | Dodgeball
+
+#0342
+Q: Who won marathon silver for Japan at Barcelona 1992?
+A: Yuko Arimori | S. Yamashita | Yumi Kokamo | Akemi Masuda
+
+#0343
+Q: Takanohana became the youngest ozeki in 1993. His real name?
+A: Koji Hanada | Hideo Hanada | Masaru Hanada | Taro Hanada
+
+#0345
+Q: How many players does an ice hockey team have on the ice?
+A: 6 | 10 | 8 | 4
+
+; ---- Sports, tier 3 ----
+#0434
+Q: Nick Price won the 1994 British Open. Where is he from?
+A: Zimbabwe | Britain | South Africa | India
+
+#0436
+Q: The term "dead heat" comes from which sport?
+A: Horse racing | Marathon | Auto racing | Weightlifting
+
+#0438
+Q: How many players does a football team have on the field?
+A: 11 | 12 | 14 | 15
+
+#0440
+Q: Who first ran the Olympic men's 100m in under 10 seconds?
+A: Hines | Lewis | Johnson | Smith
+
+#0443
+Q: How many jumpers are on a ski jumping team?
+A: 4 | 3 | 6 | 5
+
+; ---- Sports, tier 4 ----
+#0497
+; NOTE: the original marks "16th" as correct; Lillehammer 1994 was the 17th Winter Games.
+Q: The 1994 Lillehammer Olympics were which Winter Olympic Games?
+A: 17th | 16th | 15th | 14th
+
+#0499
+Q: An archery target has five colors. Which is in the middle?
+A: Yellow | Red | Blue | White
+
+#0500
+Q: What is "Handsome Dan", the Yale University mascot?
+A: A bulldog | A bald eagle | A bunny | A brown bear
+
+#0502
+Q: Under golf rules, how long may you search for a lost ball?
+A: 5 minutes | 3 minutes | 10 minutes | 15 minutes
+
+#0503
+Q: In soccer, how far is the penalty mark from the goal?
+A: About 11 m | About 9 m | About 10 m | About 12 m

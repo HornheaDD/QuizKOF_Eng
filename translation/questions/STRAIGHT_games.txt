@@ -1,9 +1,11 @@
-; GAMES questions (straight translation; both editions use these unless questions_localized.txt replaces one).
-; Format as questions.txt. Each entry also shows the original Japanese (; JP:) and a review tag:
+; STRAIGHT EDITION - GAMES questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Each entry also shows the original Japanese (; JP:) and a review tag:
 ;   K = translated as-is   C = translated with context or adapted wording   R = Japan-specific: the localized
 ;   edition gets a replacement in questions_localized.txt
 ; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
-; Style: "In <game>, ...?" (not "<game>: ...?"). Fill-in questions use a blank: "... and ____." (4 underscores).
+; Style: "In <game>, ...?" (not "<game>: ...?").
+; Games never released outside Japan get a tag: "In Slapstick (JPN), ...?". Fill-in questions use a blank: "... and ____." (4 underscores).
 
 ; ---- Games, tier 1 (1696-1887) ----
 #1696
@@ -39,7 +41,7 @@ A: The jungle | A hot spring | The library | Modern society
 #1701
 ; JP: 「ウルトラスーパーベースボール２」このタイトルは何文字？ | １５ / ８ / １ / ∞
 ; R - counts the katakana of the Japanese title (15)
-Q: Ultra Super Baseball 2 in Japanese is how many characters?
+Q: Ultra Super Baseball 2 (JPN) in Japanese is how many characters?
 A: 15 | 8 | 1 | 17
 
 #1702
@@ -76,7 +78,7 @@ A: Time machine | Balloon | Wagon | Ship
 ; JP: 「ドラゴンクエスト{III}」で、海を　さまよい続けているのは、どれ？ | 幽霊船 / お墓 / 若人あきら / たこ八郎
 ; R - wrong answers are Japanese celebrities (Akira Wakato, Tako Hachiro)
 Q: In Dragon Quest III, which of these drifts the seas forever?
-A: Ghost ship | A grave | Akira Wakato | Tako Hachiro
+A: Ghost ship | A grave | Your mom | Harrison Ford
 
 #1708
 ; JP: 「ドラゴンクエスト{III}」モンスターとの遭遇率が上がるのは、いつ？ | 夜 / 昼 / 朝 / 夕方
@@ -106,7 +108,7 @@ A: Monsters | Dreams | Karaoke | Karateka
 ; JP: マリオの帽子についているマークは何？ | Ｍ / Ｒ / Ｎ / ￥
 ; K
 Q: What mark is on Mario's cap?
-A: M | R | N | {jp:￥}
+A: M | R | N | W
 
 #1713
 ; JP: 「ゼルダの伝説」迷宮の中で、真っ暗な部屋を明るくするのは何？ | ローソク / ファイアーボール / バクダン / 愛
@@ -129,7 +131,7 @@ A: Baby Metroid | Gold bars | Nuclear bomb | Heart
 #1716
 ; JP: 「ファイプロ女子」実際にある、　モードは次のうちどれ？ | バトルロイヤル / 騎馬戦 / 綱引き / 話合い
 ; K
-Q: In Fire Pro Joshi, which of these modes really exists?
+Q: In Fire Pro Joshi (JPN), which of these modes really exists?
 A: Battle royal | Cavalry battle | Tug of war | Discussion
 
 #1717
@@ -148,7 +150,7 @@ A: Fire | Water | Lightning | Wind
 ; JP: 「スーパースト{II}Ｘ」の隠れボス　キャラの名前は？ | 豪鬼 / 剛拳 / リョウ・サカザキ / ギース
 ; C - Gouki = Akuma in the West
 Q: In Super Street Fighter II X, what is the hidden boss's name?
-A: Gouki (Akuma) | Gouken | Ryo Sakazaki | Geese
+A: Gouki (Akuma) | Terry Bogard | Dan Hibiki | Geese
 
 #1720
 ; JP: 「龍虎の拳」に登場する、Ｍｒ．　ＢＩＧのヘアースタイルは？ | つるっぱげ / リーゼント / パンチパーマ / ワンレングス
@@ -166,7 +168,7 @@ A: Bajiquan | Drunken fist | Shorinji Kempo | Kyokushin
 ; JP: 「バーチャファイター」のキャラ、ジャッキーとサラの関係は？ | 兄妹 / 恋人 / 姉弟 / 赤の他人
 ; K
 Q: In Virtua Fighter, how are Jacky and Sarah related?
-A: Big bro/lil sis | Lovers | Big sis/lil bro | Strangers
+A: Siblings | Lovers | Friends | Strangers
 
 #1723
 ; JP: 「ウィザードリィ」の職業サムライが装備できる伝説の最強武器は何？ | 村正 / エクスカリバー / 蝶のナイフ / ラグナロク
@@ -195,19 +197,19 @@ A: Bow | Take off coat | Taunt | Brush teeth
 #1727
 ; JP: 「サンサーラナーガ２」は、何を　育てるＲＰＧ？ | 竜 / 馬 / 鷹 / カラテカ
 ; R - Japan-only game
-Q: Sansara Naga 2 is an RPG where you raise what?
+Q: Sansara Naga 2 (JPN) is an RPG where you raise what?
 A: Dragons | Horses | Hawks | Karateka
 
 #1728
 ; JP: 「スラップスティック」主人公の　代わりに戦ってくれる何を作れる？ | ロボット / こども / 戦車 / カラテカ
 ; R - Japan-only game
-Q: In Slapstick, what can you build to fight for you?
+Q: In Slapstick (JPN), what can you build to fight for you?
 A: Robots | Children | Tanks | Karateka
 
 #1729
 ; JP: 「トルネコの大冒険」、主人公　　トルネコの頭にかぶっているのは？ | 帽子 / 兜 / サンバイザー / スライム
 ; C - Torneko = Taloon in Dragon Warrior IV
-Q: In Torneko's Great Adventure, what's on Torneko's head?
+Q: In Torneko's Great Adventure (JPN), what's on his head?
 A: A hat | A helmet | A sun visor | A slime
 
 #1730
@@ -219,7 +221,7 @@ A: Tsuri Taro | Tsuri Baka | Tsuri Gaki | Gabuccho
 #1731
 ; JP: 「トルネコの大冒険」お腹がへったら食べるものはどれ？ | 大きなパン / スクリーマー / スライム / 靴
 ; K
-Q: In Torneko's Great Adventure, what do you eat when hungry?
+Q: In Torneko's Great Adventure (JPN), what fills you up?
 A: Big bread | Screamer | Slime | Shoes
 
 #1732
@@ -291,25 +293,25 @@ A: A novel | An anime | A theme song | A huge painting
 #1743
 ; JP: 「リブルラブル」で敵やキノコ等を取り囲む事を何という？ | バシシ / ハシシ / クラック / エンジェル
 ; K
-Q: In Libble Rabble, what's it called to surround enemies?
+Q: In Libble Rabble (JPN), what's it called to surround enemies?
 A: Bashishi | Hashishi | Crack | Angel
 
 #1744
 ; JP: 「リブルラブル」魔法を掛けられたキノコを、何と呼ぶ？ | マシュリン / マーキー / キノッピー / シュルム
 ; K
-Q: In Libble Rabble, what are the enchanted mushrooms called?
+Q: In Libble Rabble (JPN), what are the enchanted mushrooms called?
 A: Mushlin | Marky | Kinoppy | Shulm
 
 #1745
 ; JP: 「リブルラブル」宝箱出現と同時に飛び出してくる妖精を何と呼ぶ？ | トプカプ / ピカパカ / プカプカ / カッピカピ
 ; K
-Q: In Libble Rabble, what is the fairy that pops out of chests?
+Q: In Libble Rabble (JPN), what fairy pops out of chests?
 A: Topcup | Pikapaka | Pukapuka | Kappikapi
 
 #1746
 ; JP: 「ドルアーガの塔」ブルークリスタルロッドは、元々誰のものだった？ | イシター / アヌ / ギルガメス / カイ
 ; K
-Q: In Tower of Druaga, who first owned the Blue Crystal Rod?
+Q: In Tower of Druaga (JPN), whose was the Blue Crystal Rod?
 A: Ishtar | Anu | Gilgamesh | Ki
 
 #1747
