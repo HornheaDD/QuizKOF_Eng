@@ -4,9 +4,13 @@
 - [ ] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
 - [ ] Translate questions block by block; replacements in a separate reviewed list with sources
 - [ ] Dialogue 760-1289 (chapters 2-4, endings) — 0-759 and 1290-1317 done
-- [ ] Text pool space: only ~0.5 KB left in 0x89CEA-0xFFFFF with 88 questions. English is longer than the
-      packed Japanese, so the full translation needs more room: move the question bank (or part of it) to
-      the free 0xFF run at 0x26000+ / elsewhere, or squeeze questions (e.g. drop 16-tile line padding)
+- [ ] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
+      Japanese (questions x1.00, dialogue x1.01); original Japanese leaves 18.3 KB free, full English projected
+      ~462 KB of the 484 KB pool (~20 KB spare). "558 bytes free" was the demo filler (build now also prints the real
+      figure). Watch the real figure as replacements come in; reserves if needed: move the dialogue pointer table
+      (5 KB) to the 0xFF block at 0x20B24, drop line padding (~16 KB, needs decoder changes), 4 KB at 0x3B002.
+- [ ] Pair tiles: ~1700 distinct pairs projected for the full text vs 3075 font codes once all Japanese is gone.
+      Partial non-demo builds run out (untranslated Japanese holds its kanji codes) — use --demo until most text is done.
 - [ ] Remaining 16-bit "UI strings" in the program (tools/uistr.py has chapter titles + gold message);
       inventory the rest (name lists at 0xBD48, shop/genre reels, etc.). NB: any such table we don't know about
       loses glyphs silently, because build.py hands its codes to pair tiles (seen: 移 on the How-to-play

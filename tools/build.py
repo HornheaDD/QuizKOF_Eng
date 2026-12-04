@@ -118,6 +118,9 @@ def main():
     if errors:
         print('\n'.join(errors)); sys.exit(1)
 
+    # real space use, before any demo filling: untranslated slots keep their Japanese
+    real_free = tb.POOL_END - tb.write_banks(bytearray(d), qs, ds)['end']
+
     if demo:
         # DEMO ONLY: fill every untranslated question slot with a translated question,
         # same genre+tier if possible, else same genre, else any.
@@ -153,6 +156,8 @@ def main():
     print('pair tiles used %d, free left %d' % (len(alloc.map) - 1, len(alloc.free)))
     print('text pool: dialogue table 0x%x, question table 0x%x, end 0x%x (%d bytes free)'
           % (lay['dtable'], lay['qtable'], lay['end'], tb.POOL_END - lay['end']))
+    print('text pool, real use (untranslated text kept as Japanese): %d bytes free%s'
+          % (real_free, '' if not demo else '  [the demo figure above is lower: filler copies are bigger]'))
     os.makedirs(os.path.dirname(ZIP), exist_ok=True)
     with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
         for f in sorted(os.listdir(OUT)): z.write(os.path.join(OUT, f), f)

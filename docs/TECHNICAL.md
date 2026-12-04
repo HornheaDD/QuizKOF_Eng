@@ -59,6 +59,15 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
   ended the hold on any newly pressed A-D (-$3B90(a5) = OR of BIOS P1/P2 CHANGE bytes; chapter 3: any input).
   Patched: hold 240 frames, input ignored for the first 120, via `jmp $25F00` to a shared routine.
 
+## Space budget (measured 2026-12-04)
+
+Pool 0x89CEA-0xFFFFF = 484,118 bytes for both banks + tables. Original Japanese repacked: 18,333 bytes free.
+Japanese 255,164 question codes + 34,467 dialogue codes. English via pair tiles measured x1.00 (questions) and x1.01
+(dialogue) in codes; projected full English ~462 KB. Distinct pair tiles fit V = 60.8 n^0.265 -> ~1700 for the whole
+text (3075 codes free once no Japanese is left). Question/dialogue records must stay contiguous (length = next
+pointer - this pointer); the pointer tables can live anywhere below 0x100000. Unused 0xFF runs outside the pool:
+0x20B24-0x25FFF (partly used: uistr 0x21000+, codepatch 0x25F00+), 0x3B002-0x3BFFF.
+
 ## Demo builds
 
 `python3 tools/build.py --demo` fills every untranslated question with a copy of a translated one from the
