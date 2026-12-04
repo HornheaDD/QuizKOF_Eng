@@ -1,0 +1,607 @@
+; GAMES questions (straight translation; both editions use these unless questions_localized.txt replaces one).
+; Format as questions.txt. Each entry also shows the original Japanese (; JP:) and a review tag:
+;   K = translated as-is   C = translated with context or adapted wording   R = Japan-specific: the localized
+;   edition gets a replacement in questions_localized.txt
+; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
+
+; ---- Games, tier 1 (1696-1887) ----
+#1696
+; JP: 「ワールドヒーローズ２」に、登場する日本人は、どの人？ | リョウコ / マッドマン / エリック / 東京凡太
+; K
+Q: In World Heroes 2, which fighter is Japanese?
+A: Ryoko | Mudman | Erik | Bonta Tokyo
+
+#1697
+; JP: 「ドラッキーのＡリーグサッカー」このゲームのジャンルは、どれ？ | スポーツ / ＲＰＧ / シューティング / 格闘アクション
+; K
+Q: Drakky's A League Soccer: what genre of game is it?
+A: Sports | RPG | Shooter | Fighting
+
+#1698
+; JP: 「美女と野獣」このゲームの元に　なったアニメは、どこの製作？ | ディズニー / マーベル / ワーナー / ２０世紀ＦＯＸ
+; K
+Q: Beauty and the Beast: who made the film the game is based on?
+A: Disney | Marvel | Warner | 20th Cent. Fox
+
+#1699
+; JP: 「テトリスフラッシュ」光る何を　消せばステージクリアとなる？ | ブロック / ハゲアタマ / カツラ / 宇宙
+; C - Tetris Flash = Tetris 2 in the West
+Q: Tetris Flash: clear the flashing what to finish a stage?
+A: Blocks | Bald heads | Toupees | Outer space
+
+#1700
+; JP: 「ジャングルブック」動物達をかわしつつ、どこから脱出するゲーム？ | ジャングル / 温泉 / 図書館 / 現代社会
+; K
+Q: The Jungle Book: dodging animals, you escape from where?
+A: The jungle | A hot spring | The library | Modern society
+
+#1701
+; JP: 「ウルトラスーパーベースボール２」このタイトルは何文字？ | １５ / ８ / １ / ∞
+; R - counts the katakana of the Japanese title (15)
+Q: Ultra Super Baseball 2 in Japanese is how many characters?
+A: 15 | 8 | 1 | {jp:∞}
+
+#1702
+; JP: 「ドラゴンクエスト{V}」敵との戦闘方法はＡＩバトルと、もう一つは？ | マニュアル / イージー / ポリゴン / インティファーダ
+; K
+Q: Dragon Quest V: battles can be AI Battle or what?
+A: Manual | Easy | Polygon | Intifada
+
+#1703
+; JP: 「ドラゴンクエスト{V}」実際にあるコマンドは次のうちどれ？ | みんながんばれ / やってやるぜ / がんばればー / よきにはからえっ
+; C - tactics commands, literal
+Q: Dragon Quest V: which of these is a real command?
+A: Go all out | Bring it on | Gimme effort | Do as you will
+
+#1704
+; JP: 「ドラゴンクエスト{IV}」ガーデン　ブルグは何を中心とした国？ | 女性 / 犬 / 相撲 / 怒り
+; K
+Q: Dragon Quest IV: the kingdom of Gardenburg centers on what?
+A: Women | Dogs | Sumo | Anger
+
+#1705
+; JP: 「ドラゴンクエスト{IV}」第４章の　主人公、マーニャの職業は？ | 踊り子 / ギャンブラー / プロゴルファー猿 / キックボクサー
+; C - Manya = Maya/Mara in English versions; Pro Golfer Saru = manga
+Q: Dragon Quest IV: in Chapter 4, what is Manya's job?
+A: Dancer | Gambler | Pro Golfer Saru | Kickboxer
+
+#1706
+; JP: 「ドラゴンクエスト{IV}」次のうち、実際に出てこない乗り物は？ | タイムマシン / 気球 / 馬車 / 船
+; K
+Q: Dragon Quest IV: which vehicle does NOT appear?
+A: Time machine | Balloon | Wagon | Ship
+
+#1707
+; JP: 「ドラゴンクエスト{III}」で、海を　さまよい続けているのは、どれ？ | 幽霊船 / お墓 / 若人あきら / たこ八郎
+; R - wrong answers are Japanese celebrities (Akira Wakato, Tako Hachiro)
+Q: Dragon Quest III: which of these drifts the seas forever?
+A: Ghost ship | A grave | Akira Wakato | Tako Hachiro
+
+#1708
+; JP: 「ドラゴンクエスト{III}」モンスターとの遭遇率が上がるのは、いつ？ | 夜 / 昼 / 朝 / 夕方
+; K
+Q: Dragon Quest III: when does the monster encounter rate go up?
+A: Night | Day | Morning | Evening
+
+#1709
+; JP: 「ドラゴンクエスト{III}」でセーブをしてもらうのは、何の書？ | 冒険の書 / 記憶の書 / 死者の書 / 禁断の書
+; K
+Q: Dragon Quest III: your progress is saved in which book?
+A: Adventure Log | Book of Memory | Book of Death | Forbidden Book
+
+#1710
+; JP: 「ドラゴンクエスト{V}」次の中で、アイテムが隠されているのはどれ？ | たる / トランク / あきかん / 棺桶
+; K
+Q: Dragon Quest V: which of these can have an item hidden in it?
+A: Barrels | Trunks | Empty cans | Coffins
+
+#1711
+; JP: 「ドラゴンクエスト{V}」宝箱の中に入っているのはアイテム類と何？ | モンスター / 夢 / カラオケ / カラテカ
+; K
+Q: Dragon Quest V: treasure chests hold items and what else?
+A: Monsters | Dreams | Karaoke | Karateka
+
+#1712
+; JP: マリオの帽子についているマークは何？ | Ｍ / Ｒ / Ｎ / ￥
+; K
+Q: What mark is on Mario's cap?
+A: M | R | N | {jp:￥}
+
+#1713
+; JP: 「ゼルダの伝説」迷宮の中で、真っ暗な部屋を明るくするのは何？ | ローソク / ファイアーボール / バクダン / 愛
+; K
+Q: The Legend of Zelda: what lights up a pitch-dark dungeon room?
+A: Candle | Fireball | Bomb | Love
+
+#1714
+; JP: 「ドラゴンクエスト{V}」体力を自動的に全回復してくれるコマンドは？ | まんたん / まんきんたん / あんぽんたん / だらく
+; C - まんたん/まんきんたん/あんぽんたん/だらく: Japanese wordplay, adapted
+Q: Dragon Quest V: which command fully restores HP on its own?
+A: Full Up | Full Gold | Full Dumb | Slack Off
+
+#1715
+; JP: 「スーパーメトロイド」主人公サムスは奪われた何を取り返しに行く？ | ベビーメトロイド / 金塊 / ニュークリアボム / ハート
+; K
+Q: Super Metroid: Samus sets out to recover what stolen thing?
+A: Baby Metroid | Gold bars | Nuclear bomb | Heart
+
+#1716
+; JP: 「ファイプロ女子」実際にある、　モードは次のうちどれ？ | バトルロイヤル / 騎馬戦 / 綱引き / 話合い
+; K
+Q: Fire Pro Joshi: which of these modes really exists?
+A: Battle royal | Cavalry battle | Tug of war | Discussion
+
+#1717
+; JP: 「スーパースト{II}」で、はげあたまは何人いる？ | ２人 / １人 / ３人 / １７人
+; K
+Q: Super Street Fighter II: how many bald fighters are there?
+A: 2 | 1 | 3 | 17
+
+#1718
+; JP: キング・オブ・ファイターズ’９４の草薙京は何の使い手？ | 炎 / 水流 / 稲妻 / 疾風
+; K
+Q: In King of Fighters '94, Kyo Kusanagi wields what?
+A: Fire | Water | Lightning | Wind
+
+#1719
+; JP: 「スーパースト{II}Ｘ」の隠れボス　キャラの名前は？ | 豪鬼 / 剛拳 / リョウ・サカザキ / ギース
+; C - Gouki = Akuma in the West
+Q: Super Street Fighter II X: the hidden boss's name?
+A: Gouki (Akuma) | Gouken | Ryo Sakazaki | Geese
+
+#1720
+; JP: 「龍虎の拳」に登場する、Ｍｒ．　ＢＩＧのヘアースタイルは？ | つるっぱげ / リーゼント / パンチパーマ / ワンレングス
+; K
+Q: Art of Fighting: what is Mr. Big's hairstyle?
+A: Bald | Pompadour | Punch perm | Bob cut
+
+#1721
+; JP: 「バーチャファイター」で主人公、晶の使う拳法は何？ | 八極拳 / 酔拳 / 少林寺拳法 / 極真空手
+; K
+Q: Virtua Fighter: what martial art does hero Akira use?
+A: Bajiquan | Drunken fist | Shorinji Kempo | Kyokushin
+
+#1722
+; JP: 「バーチャファイター」のキャラ、ジャッキーとサラの関係は？ | 兄妹 / 恋人 / 姉弟 / 赤の他人
+; K
+Q: Virtua Fighter: how are Jacky and Sarah related?
+A: Big bro/lil sis | Lovers | Big sis/lil bro | Strangers
+
+#1723
+; JP: 「ウィザードリィ」の職業サムライが装備できる伝説の最強武器は何？ | 村正 / エクスカリバー / 蝶のナイフ / ラグナロク
+; K
+Q: Wizardry: the legendary top weapon a Samurai can equip?
+A: Muramasa | Excalibur | Butterfly Knife | Ragnarok
+
+#1724
+; JP: 「ワールドヒーローズ２」で精霊　戦士の超イロモノキャラといえば？ | マッドマン / ラスプーチン / ネオ・ギガス / カルノフ
+; K
+Q: World Heroes 2: the super-oddball spirit warrior is?
+A: Mudman | Rasputin | Neo Dio | Karnov
+
+#1725
+; JP: 「ファイターズヒストリー・ダイナマイト」の隠しキャラクターは何？ | 牛 / チェルノブ / 呪われた羊 / カラテカ
+; K - original answer kept
+Q: Fighter's History Dynamite: who is the hidden character?
+A: A cow | Chelnov | A cursed sheep | Karateka
+
+#1726
+; JP: いかす格闘アクション「カラテカ」で主人公が闘う前に必ずする事は？ | おじぎ / 上着を脱ぐ / 挑発する / 歯磨き
+; K
+Q: Karateka: what does the hero always do before a fight?
+A: Bow | Take off coat | Taunt | Brush teeth
+
+#1727
+; JP: 「サンサーラナーガ２」は、何を　育てるＲＰＧ？ | 竜 / 馬 / 鷹 / カラテカ
+; R - Japan-only game
+Q: Sansara Naga 2 is an RPG where you raise what?
+A: Dragons | Horses | Hawks | Karateka
+
+#1728
+; JP: 「スラップスティック」主人公の　代わりに戦ってくれる何を作れる？ | ロボット / こども / 戦車 / カラテカ
+; R - Japan-only game
+Q: Slapstick: what can you build to fight for you?
+A: Robots | Children | Tanks | Karateka
+
+#1729
+; JP: 「トルネコの大冒険」、主人公　　トルネコの頭にかぶっているのは？ | 帽子 / 兜 / サンバイザー / スライム
+; C - Torneko = Taloon in Dragon Warrior IV
+Q: Torneko's Great Adventure: what does Torneko wear on his head?
+A: A hat | A helmet | A sun visor | A slime
+
+#1730
+; JP: 次のうち釣りをモチーフにしたＴＶゲームはどれ？ | つり太郎 / つりバカ大将 / つりガキ大統領 / ガブッチョ魚つり
+; R - all four are Japanese pun titles
+Q: Which of these is a fishing video game?
+A: Tsuri Taro | Tsuri Baka | Tsuri Gaki | Gabuccho
+
+#1731
+; JP: 「トルネコの大冒険」お腹がへったら食べるものはどれ？ | 大きなパン / スクリーマー / スライム / 靴
+; K
+Q: Torneko's Great Adventure: what do you eat when you're hungry?
+A: Big bread | Screamer | Slime | Shoes
+
+#1732
+; JP: 「ファイナルファンタジー{VI}」敵から物を取るコマンドはどれ？ | ぬすむ / にげる / おどる / あやまる
+; C - FF VI = FF III in the US
+Q: Final Fantasy VI: which command takes items from enemies?
+A: Steal | Run | Dance | Apologize
+
+#1733
+; JP: 「ポピュラス{II}」味方は青で、表示されるが、敵はなに色？ | 赤 / 黒 / 緑 / 黄
+; K
+Q: Populous II: you are blue. What color is the enemy?
+A: Red | Black | Green | Yellow
+
+#1734
+; JP: 「ポピュラス{II}」ステージ１の、敵の名前は？ | アルゴス / デロス / ラリッサ / トラキア
+; K
+Q: Populous II: what is the name of the stage 1 enemy?
+A: Argos | Delos | Larissa | Thrace
+
+#1735
+; JP: 「メトロクロス」次のうち、実際には出てこないのはどれ？ | カエル / スケボー / ネズミ / クラッカー
+; K
+Q: Metro-Cross: which of these does NOT appear?
+A: Frogs | Skateboards | Rats | Firecrackers
+
+#1736
+; JP: 「パックランド」次のうち、隠し　フィーチャーでないのはどれ？ | スケボー / ワープ / ヘルメット / フウセン
+; K
+Q: Pac-Land: which of these is NOT a hidden feature?
+A: Skateboard | Warp | Helmet | Balloon
+
+#1737
+; JP: 「パックマン」敵モンスターの名前でないものは次のうちどれ？ | グズオ / ピンキー / アカベイ / アオスケ
+; R - Japanese ghost names (Akabei = Blinky, Aosuke = Inky)
+Q: In the Japanese Pac-Man, which is NOT a ghost's name?
+A: Guzuo | Pinky | Akabei | Aosuke
+
+#1738
+; JP: 業務用「パックマン」何面までいくと画面がバグった？ | ２５６面 / １２８面 / １００面 / ５１２面
+; K
+Q: Arcade Pac-Man: on which level does the screen glitch out?
+A: 256 | 128 | 100 | 512
+
+#1739
+; JP: 初代「ギャラクシアン」で、自機のバトルシップを何という？ | ギャラクシップ / ギャラクシー / ギャラン / ギャラクター
+; K
+Q: The original Galaxian: what is your ship called?
+A: Galaxip | Galaxy | Galant | Gatchaman
+
+#1740
+; JP: 「キング＆バルーン」王様を助けると何と言って降りてくる？ | サンキュー / ソーリー / ワンダフル / ブラボー
+; K
+Q: King & Balloon: what does the king say when you save him?
+A: Thank you | Sorry | Wonderful | Bravo
+
+#1741
+; JP: 「ディグダグ」次のうち、ベジ　　タブルターゲットで無いものは？ | カボチャ / トマト / パイナップル / ナス
+; K
+Q: Dig Dug: which of these is NOT a vegetable target?
+A: Pumpkin | Tomato | Pineapple | Eggplant
+
+#1742
+; JP: 「ゼビウス」が製作されるに当たって、まず作られたのは？ | 小説 / アニメ / テーマソング / 大絵画
+; K
+Q: When Xevious was being made, what was created first?
+A: A novel | An anime | A theme song | A huge painting
+
+#1743
+; JP: 「リブルラブル」で敵やキノコ等を取り囲む事を何という？ | バシシ / ハシシ / クラック / エンジェル
+; K
+Q: Libble Rabble: what is it called when you surround enemies?
+A: Bashishi | Hashishi | Crack | Angel
+
+#1744
+; JP: 「リブルラブル」魔法を掛けられたキノコを、何と呼ぶ？ | マシュリン / マーキー / キノッピー / シュルム
+; K
+Q: Libble Rabble: what are the enchanted mushrooms called?
+A: Mushlin | Marky | Kinoppy | Shulm
+
+#1745
+; JP: 「リブルラブル」宝箱出現と同時に飛び出してくる妖精を何と呼ぶ？ | トプカプ / ピカパカ / プカプカ / カッピカピ
+; K
+Q: Libble Rabble: the fairy that pops out with a treasure chest?
+A: Topcup | Pikapaka | Pukapuka | Kappikapi
+
+#1746
+; JP: 「ドルアーガの塔」ブルークリスタルロッドは、元々誰のものだった？ | イシター / アヌ / ギルガメス / カイ
+; K
+Q: Tower of Druaga: who first owned the Blue Crystal Rod?
+A: Ishtar | Anu | Gilgamesh | Ki
+
+#1747
+; JP: 「メトロクロス」アルミ缶を踏み　つぶすとどうなる？ | タイムストップ / ジャンプ / コロブ / スピードダウン
+; K
+Q: Metro-Cross: what happens when you crush an aluminum can?
+A: Time stops | You jump | You trip | You slow down
+
+#1748
+; JP: 「ファイナルファンタジー{VI}」で、ガストラ帝国軍の、将軍の名は？ | レオ / ジオ / カラテカ / アストラ
+; K
+Q: Final Fantasy VI: what is the name of the Empire's general?
+A: Leo | Gio | Karateka | Astra
+
+#1749
+; JP: 「ドラゴンクエスト{V}」次のうち、ゲーム中登場しない坊具はどれ？ | シルクのパンティ / エッチな下着 / ステテコパンツ / 戦士のパジャマ
+; K
+Q: Dragon Quest V: which armor does NOT appear in the game?
+A: Silk Panties | Naughty Undies | Long Johns | Warrior PJs
+
+#1750
+; JP: 「ドラゴンクエスト{V}」次のうち、ゲーム中登場するアイテムはどれ？ | ファイトいっぱつ / マッスルドリンコ / チカラウドン / 夜明けのコーヒー
+; K - item names literal
+Q: Dragon Quest V: which of these items appears in the game?
+A: Fight Ippatsu | Muscle Drinko | Power Udon | Dawn Coffee
+
+#1751
+; JP: 「ファイナルファンタジー{VI}」次のうち、属性のある幻獣はどれ？ | ビスマルク / オーディン / バハムート / フェニックス
+; K
+Q: Final Fantasy VI: which of these Espers has an element?
+A: Bismarck | Odin | Bahamut | Phoenix
+
+#1752
+; JP: 「スーパーマリオ」最初にできる　攻撃は踏みつけと何？ | パンチ / ビーム / ボンバー / シッペ
+; K - original answer kept (Punch)
+Q: Super Mario Bros.: your first attacks are stomping and what?
+A: Punch | Beam | Bomber | Finger flick
+
+#1753
+; JP: マリオを乗せてくれる恐竜と言えばどれ？ | ヨッシー / ネッシー / レックス / フォックス
+; K
+Q: Which dinosaur lets Mario ride on its back?
+A: Yoshi | Nessie | Rex | Fox
+
+#1754
+; JP: マリオシリーズ代表的な敵キャラと言えば、「クリボー」とどれ？ | ノコノコ / ポコポコ / カラテカ / ムチムチ
+; K - English names (Nokonoko = Koopa Troopa)
+Q: The classic Mario enemies are the Goomba and which?
+A: Koopa Troopa | Pokopoko | Karateka | Muchimuchi
+
+#1755
+; JP: マリオシリーズ、水中の敵キャラ　「プクプク」目に何を付けている？ | 水中メガネ / サングラス / コンタクト / ピアス
+; K
+Q: Mario series: what does the fish enemy Cheep Cheep wear?
+A: Goggles | Sunglasses | Contacts | Earrings
+
+#1756
+; JP: 「マリオカートＧＰ」出てこない　ドライバーは誰？ | ソニック / ヨッシー / クッパ / ピーチ姫
+; K
+Q: Super Mario Kart: which driver does NOT appear?
+A: Sonic | Yoshi | Bowser | Princess Peach
+
+#1757
+; JP: 「Ｄｒ．マリオ」何のカプセルを　ぶつけて敵を倒す？ | クスリ / ビール / ファイアー / カラテカ
+; K
+Q: Dr. Mario: what capsules do you throw to beat enemies?
+A: Medicine | Beer | Fire | Karateka
+
+#1758
+; JP: 超いかすアクション「カラテカ」、このゲームの最後の敵は誰？ | 恋人マリア / 将軍アクマ / カラス / 落し鉄柵
+; K
+Q: In the super cool Karateka, who is the final enemy?
+A: Lover Maria | Akuma | A hawk | Falling gate
+
+#1759
+; JP: 「クロノトリガー」で話題になったのは鳥山明と誰の参加？ | 堀井雄二 / すぎやまこういち / 中村光一 / カラテカ
+; K
+Q: Chrono Trigger made news with Akira Toriyama and who?
+A: Yuji Horii | Koichi Sugiyama | Koichi Nakamura | Karateka
+
+#1760
+; JP: 「アウターワールド」はどんな手法でキャラをリアルに動かしていた？ | ポリゴン / 画像取り込み / 影絵 / 人形アニメ
+; K - Outer World = Out of This World
+Q: Out of This World: how were its lifelike moves made?
+A: Polygons | Captured images | Shadow puppets | Puppet film
+
+#1761
+; JP: マリオシリーズでマリオとルイージの関係は？ | 兄弟 / 恋人 / 親子 / 他人
+; K
+Q: In the Mario series, how are Mario and Luigi related?
+A: Brothers | Lovers | Father & son | Strangers
+
+#1762
+; JP: マリオシリーズで、マリオとワリオの関係は？ | 幼なじみ / ペンフレンド / 他人 / 同級生
+; K
+Q: In the Mario series, how are Mario and Wario related?
+A: Childhood pals | Pen pals | Strangers | Classmates
+
+#1763
+; JP: マリオシリーズ、ノコノコに羽が　生えたキャラを何と言う？ | パタパタ / チョコチョコ / ピチピチ / プリプリ
+; C - English name; Japanese answers were sound-words
+Q: Mario series: what's a Koopa with wings called?
+A: Paratroopa | Toddletroopa | Flippatroopa | Wobbletroopa
+
+#1764
+; JP: マリオシリーズ、マリオができないアクションは、次のうちどれ？ | ナンパ / 泳ぐ / 飛ぶ / 走る
+; K
+Q: Mario series: which of these can Mario NOT do?
+A: Pick up girls | Swim | Fly | Run
+
+#1765
+; JP: マリオシリーズ、次のうちゲームに出てこないマリオはどれ？ | ビンボーマリオ / タヌキマリオ / カエルマリオ / ハンマーマリオ
+; K
+Q: Mario series: which Mario does NOT appear in the games?
+A: Broke Mario | Tanooki Mario | Frog Mario | Hammer Mario
+
+#1766
+; JP: マリオシリーズ、ヨッシーはどんなアイテムから出てくる？ | タマゴ / キノコ / ゴミバコ / 宝箱
+; K
+Q: Mario series: what does Yoshi come out of?
+A: An egg | A mushroom | A trash can | A treasure box
+
+#1767
+; JP: 「ロマンシング・サガ２」主人公の職業は次のうちどれ？ | 皇帝 / 役者 / 暗殺者 / サラリーマン
+; K - Japan-only in 1995
+Q: Romancing SaGa 2: which of these is the hero's job?
+A: Emperor | Actor | Assassin | Salaryman
+
+#1768
+; JP: 「ロマンシングサガ２」白蟻の軍隊を退治するには、何を倒せばいい？ | 女王蟻 / 兵隊蟻 / 働き蟻 / キリギリス
+; K
+Q: Romancing SaGa 2: beat what to wipe out the termite army?
+A: Queen termite | Soldier termite | Worker termite | Grasshopper
+
+#1769
+; JP: 「スーパースト{II}」、ごっつぁん　チョップを使う男は誰？ | エドモンド本田 / Ｔ．ホーク / ケン / サガット
+; K
+Q: Street Fighter II: who uses the Hundred Hand Slap?
+A: E. Honda | T. Hawk | Ken | Sagat
+
+#1770
+; JP: 「ＳＵＰＥＲスト{II}」次の中の、　女の子は誰？ | キャミイ / バルログ / ガイル / リュウ
+; C - Balrog (claw) = Vega in the West
+Q: Super Street Fighter II: which of these is a girl?
+A: Cammy | Vega | Guile | Ryu
+
+#1771
+; JP: 「ＦＦ{VI}」で、前衛、後衛を入れ　替えるコマンドは？ | チェンジ / リリーフ / ストッパー / スリーアウト
+; C - baseball joke answers
+Q: Final Fantasy VI: which command swaps front and back rows?
+A: Change | Relief | Closer | Three outs
+
+#1772
+; JP: 「ＦＦ{VI}」で、シリーズ名物の動物を貸してくれるのは何屋さん？ | チョコボヤ / ブキヤ / ボウグヤ / ヤオヤ
+; K
+Q: Final Fantasy VI: who lends you the series' famous bird?
+A: Chocobo stable | Weapon shop | Armor shop | Greengrocer
+
+#1773
+; JP: 次のうちマウス付きで売り出されたゲームはどれ？ | マリオペイント / マリオワールド / マリオカート / マウスピース
+; K
+Q: Which of these games came with a mouse?
+A: Mario Paint | Mario World | Mario Kart | Mouthpiece
+
+#1774
+; JP: 「ＳＵＰＥＲスト{II}」で、まげを　結っているのは誰？ | ホンダ / キャミイ / ダルシム / サガット
+; K
+Q: Super Street Fighter II: who wears his hair in a topknot?
+A: Honda | Cammy | Dhalsim | Sagat
+
+#1775
+; JP: 「ドラクエ{I}」で、ダンジョンと　いえば、宝箱と何？ | モンスター / バズーカ / マシンガン / デススター
+; K
+Q: Dragon Quest: dungeons mean treasure chests and what?
+A: Monsters | Bazookas | Machine guns | Death Star
+
+#1776
+; JP: 「ソニック・ザ・ヘッジホッグ」で黒メガネの、敵の名前は？ | Ｄｒエッグマン / Ｄｒマリオ / Ｄｒマンボウ / ブラックジャック
+; R - Dr. Mambo/Black Jack are Japanese references; Eggman = Robotnik in the West
+Q: Sonic the Hedgehog: the villain in dark glasses?
+A: Dr. Eggman | Dr. Mario | Dr. Mambo | Black Jack
+
+#1777
+; JP: 「ドラクエ{IV}」で、ライアンが使えないのはどれ？ | 呪文 / お金 / 武器 / 防具
+; C - Ryan = Ragnar in English versions
+Q: Dragon Quest IV: what can Ryan NOT use?
+A: Spells | Money | Weapons | Armor
+
+#1778
+; JP: 「ドラクエ{V}」のメダル王、何を　アイテムに取り替えてくれる？ | メダル / トランプ / モンスター / ヒキカエケン
+; K
+Q: Dragon Quest V: what does the Medal King trade items for?
+A: Medals | Cards | Monsters | Swap tickets
+
+#1779
+; JP: 「Ｐｏｐ’ｎツインビー」でハートを取った時の音声はどれ？ | ラッキー / ウイッキー / ミッキー / ポッキー
+; K
+Q: Pop'n TwinBee: what does the voice say when you grab a heart?
+A: Lucky | Wicky | Mickey | Pocky
+
+#1780
+; JP: 「ドラクエ」のパッケージで、剣の絵になっている文字はどれ？ | Ｔ / Ｑ / Ｅ / ス
+; C - ス = the katakana "su"
+Q: On the Dragon Quest box, which letter is drawn as a sword?
+A: T | Q | E | Su
+
+#1781
+; JP: 次の中で、ゲームのタイトルでは　ないものはどれ？ | ステレオグラム / ドラゴンクエスト / マリオブラザーズ / 餓狼伝説
+; K
+Q: Which of these is NOT a game title?
+A: Stereogram | Dragon Quest | Mario Bros. | Fatal Fury
+
+#1782
+; JP: ＳＦＣの、パッドのボタンに無い色はどれ？ | メタリックピンク / 青 / 赤 / 黄
+; C - Japanese Super Famicom pad (red/yellow/green/blue)
+Q: Which color is NOT on the Super Famicom pad's buttons?
+A: Metallic pink | Blue | Red | Yellow
+
+#1783
+; JP: 「ドラクエ{I}」で、主人公の職業はどれ？ | ゆうしゃ / どろぼう / げいにん / プロレスラー
+; K
+Q: Dragon Quest: what is the hero's job?
+A: Hero | Thief | Comedian | Pro wrestler
+
+#1784
+; JP: 「テトリス」でレバーを下に入れるとブロックの落ちるスピードが？ | 速くなる / 遅くなる / 回転する / 止まる
+; K
+Q: Tetris: pressing down makes the falling block do what?
+A: Speed up | Slow down | Rotate | Stop
+
+#1785
+; JP: 「ＭＯＴＨＥＲ２」では、魔法の　変わりに何を使う？ | ＰＳＩ / ＢＶＤ / ＴＲＦ / ＢＣＧ
+; K
+Q: Mother 2 (EarthBound): what do you use instead of magic?
+A: PSI | BVD | TRF | BCG
+
+#1786
+; JP: これを使うと、ゲームが正常に動かなくなることがある技は？ | バグワザ / バクワザ / パクワザ / ハブワザ
+; C - Japanese sound-alike answers, adapted
+Q: What do you call a trick that can stop a game working right?
+A: Glitch trick | Glint trick | Gulch trick | Itch trick
+
+#1787
+; JP: スーパーファミコンで、実際にあるゲーム名は　どれ？ | ロックマン / キックマン / ビックマン / ヘビメタマン
+; R - Rockman = Mega Man; wrong answers are -man puns
+Q: Which of these is a real Super Famicom game?
+A: Rockman | Kickman | Bigman | Metalhead Man
+
+#1788
+; JP: ファイナルファンタジーシリーズで登場しない職業は？ | シンタイソウ / オドリコ / サムライ / ギャンブラー
+; K
+Q: Which job does NOT appear in the Final Fantasy series?
+A: Gymnast | Dancer | Samurai | Gambler
+
+#1789
+; JP: 「ドラクエ{V}」の、主人公の父親の名前は？ | パパス / ママス / ジジス / ババス
+; C - Papas/Mamas/Jijis/Babas pun kept
+Q: Dragon Quest V: what is the hero's father's name?
+A: Papas | Mamas | Grampas | Grammas
+
+#1790
+; JP: 「ゼルダの伝説」で、地震を起こす魔法はどれ？ | シェイク / ボンバー / エーテル / コーラ
+; C - English spell names
+Q: The Legend of Zelda: which spell causes an earthquake?
+A: Quake | Bombos | Ether | Cola
+
+#1791
+; JP: 「ボンバーマン」の主人公は、元は何を作らされていた？ | バクダン / ビール / コーラ / パンツ
+; K
+Q: Bomberman: what was the hero originally forced to make?
+A: Bombs | Beer | Cola | Underpants
+
+#1792
+; JP: 「熱血硬派くにおくん」の主人公の親友の名前は？ | ヒロシ / マユミ / ヒロコ / アケミ
+; K - Kunio-kun = Renegade in the West
+Q: Kunio-kun (Renegade): what is the hero's best friend's name?
+A: Hiroshi | Mayumi | Hiroko | Akemi
+
+#1793
+; JP: 「ロックマン」のロボット犬ラッシュ。この犬の空を飛ぶ機能は？ | ラッシュジェット / ラッシュビーム / ラッシュブラシ / ラッシュパンチ
+; K
+Q: Mega Man: what is Rush the robot dog's flying form?
+A: Rush Jet | Rush Beam | Rush Brush | Rush Punch
+
+#1794
+; JP: 「ゼルダの伝説」のシリーズにあるタイトルは、次のうちどれ？ | リンクノボウケン / リンクノケンケン / リンデボン / リンクノオニ
+; C - Japanese sound-alike titles, adapted
+Q: Which of these is a real Legend of Zelda title?
+A: Adv. of Link | Link Hopscotch | Lindebon | Link's Ogre
+
+#1795
+; JP: 「ロックマン５」で実際に出てくるアイテムはどれ？ | エネルギーガン / アルミカン / ドカン / ミカン
+; C - E-can pun (エネルギー缶/アルミ缶/ドカン/ミカン), adapted
+Q: Mega Man 5: which of these items is really in the game?
+A: Energy Tank | Soda Can | Ka-boom Can | Tangerine
+

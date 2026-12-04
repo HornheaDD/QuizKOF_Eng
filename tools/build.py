@@ -76,7 +76,17 @@ def main():
     if OUT is None: OUT, ZIP = out_paths(edition)
     d = bytearray(swap16(open(os.path.join(ORIG, '080-p1.bin'), 'rb').read()))
     qs = tb.read_questions(d); ds = tb.read_dialogue(d)
-    tq = parse_entries(os.path.join(ROOT, 'translation', 'questions.txt'))
+    # straight translation: questions.txt + one file per subject in translation/questions/
+    qfiles = [os.path.join(ROOT, 'translation', 'questions.txt')]
+    qdir = os.path.join(ROOT, 'translation', 'questions')
+    if os.path.isdir(qdir):
+        qfiles += sorted(os.path.join(qdir, f) for f in os.listdir(qdir) if f.endswith('.txt'))
+    tq = {}
+    for fp in qfiles:
+        part = parse_entries(fp)
+        dup = sorted(set(part) & set(tq))
+        if dup: raise SystemExit('%s: questions already translated elsewhere: %s' % (fp, dup[:10]))
+        tq.update(part)
     loc = parse_entries(os.path.join(ROOT, 'translation', 'questions_localized.txt'))
     drafts = [i for i, lines in loc.items() if any(l.split(':', 1)[0].strip() == 'Status' and
                                                     l.split(':', 1)[1].strip() != 'ok' for l in lines)]
@@ -93,8 +103,7 @@ def main():
     reserved |= set(entext.CMD_ARROWS.values())   # command arrows, written as plain ↑↗→↘↓↙←↖ in the text
     reserved |= set(range(0x343, 0x347))          # レバー label art on the How-to-play screen (drawn from table 0x202DE)
     # full-width symbols the English text uses directly ({jp:X}, e.g. arrows) must keep their tiles
-    for fn in ('questions.txt', 'questions_localized.txt', 'dialogue.txt', 'ui.txt'):
-        fp = os.path.join(ROOT, 'translation', fn)
+    for fp in qfiles + [os.path.join(ROOT, 'translation', fn) for fn in ('questions_localized.txt', 'dialogue.txt', 'ui.txt')]:
         if os.path.exists(fp):
             reserved |= {entext.CHAR[m] for m in re.findall(r'\{jp:(.)\}', open(fp, encoding='utf-8').read())}
     free = [c for c in range(0x153, FONT_END) if c not in keep and c not in reserved]

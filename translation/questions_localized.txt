@@ -18,3 +18,60 @@
 ; A: Patty Sheehan | Laura Davies | Annika Sorenstam | Nancy Lopez
 ; Src: https://en.wikipedia.org/wiki/1994_U.S._Women%27s_Open
 ; Status: draft
+
+; ---- Games ----
+#1701
+; WAS: Ultra Super Baseball 2 in Japanese is how many characters? | 15 / 8 / 1 / ∞ (counts katakana)
+Q: How many letters are in the title SUPER MARIO WORLD?
+A: 15 | 8 | 1 | 45
+Src: count: SUPER (5) + MARIO (5) + WORLD (5)
+Status: ok
+
+#1707
+; WAS: same question; wrong answers were Japanese celebrities (Akira Wakato, Tako Hachiro)
+Q: Dragon Quest III: which of these drifts the seas forever?
+A: Ghost ship | A grave | Gilligan | Captain Ahab
+Src: same fact as the original question
+Status: ok
+
+#1727
+; WAS: Sansara Naga 2 (Japan-only) is an RPG where you raise what? | Dragons / Horses / Hawks / Karateka
+Q: Breath of Fire: what can the hero Ryu turn into?
+A: Dragons | Horses | Hawks | Karateka
+Src: https://en.wikipedia.org/wiki/Breath_of_Fire_(video_game)
+Status: ok
+
+#1728
+; WAS: Slapstick (Japan-only): what can you build to fight for you? | Robots / Children / Tanks / Karateka
+Q: Lemmings: which job makes a lemming stop the others?
+A: Blocker | Builder | Basher | Karateka
+Src: https://en.wikipedia.org/wiki/Lemmings_(video_game)
+Status: ok
+
+#1730
+; WAS: which is a fishing game? | Tsuri Taro / Tsuri Baka Taisho / Tsuri Gaki Daitoryo / Gabuccho (Japanese puns)
+Q: Which of these is a fishing video game?
+A: The Black Bass | Black Belt | Black Tiger | The Black Onyx
+Src: https://en.wikipedia.org/wiki/The_Black_Bass
+Status: ok
+
+#1737
+; WAS: in Japanese Pac-Man, which is NOT a ghost? | Guzuo / Pinky / Akabei / Aosuke
+Q: Which of these is NOT one of the Pac-Man ghosts?
+A: Stinky | Pinky | Blinky | Inky
+Src: https://en.wikipedia.org/wiki/Ghosts_(Pac-Man)
+Status: ok
+
+#1776
+; WAS: Sonic: villain in dark glasses? | Dr. Eggman / Dr. Mario / Dr. Mambo / Black Jack
+Q: Who is the villain in dark glasses in Sonic the Hedgehog?
+A: Dr. Robotnik | Dr. Mario | Dr. Wily | Dr. Doom
+Src: https://en.wikipedia.org/wiki/Doctor_Eggman (Robotnik in the West in 1995)
+Status: ok
+
+#1787
+; WAS: which is a real Super Famicom game? | Rockman / Kickman / Bigman / Metalhead Man (-man puns on Rockman)
+Q: Which of these is a real video game series?
+A: Mega Man | Giga Man | Mega Mom | Kilo Kid
+Src: https://en.wikipedia.org/wiki/Mega_Man
+Status: ok
