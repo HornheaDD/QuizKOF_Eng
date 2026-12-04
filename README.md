@@ -4,13 +4,12 @@ Fan translation of Quiz King of Fighters (Saurus/SNK, 1995, Neo-Geo). HornheaDD,
 
 ## Status: playable demo slice
 
-- All story/menu dialogue through chapter 1 and the first bosses, help texts, shop and item messages
+- All dialogue: story through the ending, help texts, shop and item messages, character profiles
 - 88 translated questions (sports, anime, showbiz/music, general). The demo build repeats them to fill every
   question slot, so you'll see repeats — the real question bank is not translated yet
 - Chapter titles and the gold message
 - English title logo, attract-mode story crawl, mode select, How to Play screen, "Quota Clear!" banner
-- Still Japanese: some pre-drawn graphics (slot reels, shop labels, 正解率/OK labels, 勝ち banner), later chapters,
-  most of the question bank
+- Still Japanese: some pre-drawn graphics (slot reels, shop labels, 正解率/OK labels, 勝ち banner), most of the question bank
 
 Planned: two editions — a localized one (Japan-specific questions replaced with English-language references)
 and a straight translation that keeps every original question.

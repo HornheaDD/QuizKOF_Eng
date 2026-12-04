@@ -4,7 +4,11 @@
 - [ ] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
 - [ ] Translate questions block by block (questions.txt = straight translation of every question); replacements
       go in translation/questions_localized.txt with Src: + Status: draft/ok for review
-- [ ] Dialogue 760-1289 (chapters 2-4, endings) — 0-759 and 1290-1317 done
+- [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
+      character profile database (#0875-#1229, how is it reached?), the command-input quiz (#0997-#1021), VS win
+      quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
+- [ ] Names to confirm: the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Granmar";
+      the Ryo/Robert fence pun (#1267-1268) is localized, not literal
 - [ ] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
       Japanese (questions x1.00, dialogue x1.01); original Japanese leaves 18.3 KB free, full English projected
       ~462 KB of the 484 KB pool (~20 KB spare). "558 bytes free" was the demo filler (build now also prints the real
@@ -22,7 +26,7 @@
 
 ## Graphics (pre-drawn text)
 - [ ] 第一章 chapter cards,
-      正解率 / OK / 途中参加 labels, slot-machine reels (スポーツ, 難易度...), shop menu labels, 勝ち banners
+      正解率 / OK / 途中参加 labels (decided: the 2-player OK/途中参加 box becomes "P2 START!" or "P2 JOIN IN!"), slot-machine reels (スポーツ, 難易度...), shop menu labels, 勝ち banners
 
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
@@ -37,6 +41,7 @@
       `tools/build.py --demo` fills untranslated question slots with translated ones (demo only!)
 - [x] Chapter 1 card fix (title overran into code at 0x4D68); card hold 4 s, input locked 2 s (codepatch.py)
 - [x] How-to-play screen text (ui.txt howto1-3)
+- [x] All 1318 dialogue strings translated (2026-12-04); command arrows ↑↗→↘↓↙←↖ = game tiles 0x1A4-0x1AB
 - [x] Two editions: build.py --edition localized|straight (questions_localized.txt overrides)
 - [x] Attract-mode story crawl (crawlgfx.py, translation/crawl.txt)
 - [x] Title logo QUIZ / KING OF / FIGHTERS (titlegfx.py)

@@ -18,7 +18,7 @@ from a dump and lists the tile per sprite cell.
 Sprite tiles 0x000-0xD59: 16x16 font, colours 1-3 (outlined), in JIS X 0208 order with the gaps removed
 (`tools/charset.py`): row 1 symbols (0x000 = blank), part of row 2, digits / Latin (0x06C-0x0A9),
 hiragana 0x0AA, katakana 0x0FD, Greek 0x153, Cyrillic 0x183 (lowercase а-р replaced by 8 arrows 0x1A4 and
-roman numerals I-X 0x1AC), level-1 kanji 0x1C5 (亜) - 0xD59 (腕). 0xD60+ = some level-2 kanji (unmapped yet).
+roman numerals I-X 0x1AC; arrow order 0x1A4.. = ↑↗→↘↓↙←↖, the coloured command arrows), level-1 kanji 0x1C5 (亜) - 0xD59 (腕). 0xD60+ = some level-2 kanji (unmapped yet).
 **The text code is the tile number** (12 bits).
 
 ## Text encoding

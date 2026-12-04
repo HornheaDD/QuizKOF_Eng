@@ -90,7 +90,13 @@ def main():
     for i, s in enumerate(ds):
         if i not in td: keep.update(s)
     reserved = set(range(0, 0x6C + 62 + 1))       # symbols/digits/Latin: may be used by fixed UI
+    reserved |= set(entext.CMD_ARROWS.values())   # command arrows, written as plain ↑↗→↘↓↙←↖ in the text
     reserved |= set(range(0x343, 0x347))          # レバー label art on the How-to-play screen (drawn from table 0x202DE)
+    # full-width symbols the English text uses directly ({jp:X}, e.g. arrows) must keep their tiles
+    for fn in ('questions.txt', 'questions_localized.txt', 'dialogue.txt', 'ui.txt'):
+        fp = os.path.join(ROOT, 'translation', fn)
+        if os.path.exists(fp):
+            reserved |= {entext.CHAR[m] for m in re.findall(r'\{jp:(.)\}', open(fp, encoding='utf-8').read())}
     free = [c for c in range(0x153, FONT_END) if c not in keep and c not in reserved]
     alloc = entext.PairAlloc(free)
     errors = []

@@ -5,11 +5,13 @@ Markup in translation files:
   {num}    runtime number (the game's ＊, takes a whole tile)
   {blank}  the game's two-tile [?] box (fill-in-the-blank questions)
   {jp:X}   original full-width character X (one whole tile)
+  ↑↗→↘↓↙←↖ the game's coloured command arrows (one whole tile each, as in the move-command texts)
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from charset import CHAR
 
+CMD_ARROWS = {a: 0x1A4 + i for i, a in enumerate('↑↗→↘↓↙←↖')}   # 0x1A4-0x1AB (replaced Cyrillic)
 LINE_TILES = 16          # 16 tiles = 32 characters per line
 TOKEN = re.compile(r'\{page\}|\{num\}|\{blank\}|\{jp:(.)\}|\\n|.', re.S)
 
@@ -35,6 +37,7 @@ def tokens(s):
         elif t == '{num}': yield ('tile', CHAR['＊'])
         elif t == '{blank}': yield ('tile', 0x42); yield ('tile', 0x43)   # the game's [?] box
         elif m.group(1): yield ('tile', CHAR[m.group(1)])
+        elif t in CMD_ARROWS: yield ('tile', CMD_ARROWS[t])
         else: yield ('ch', t)
 
 

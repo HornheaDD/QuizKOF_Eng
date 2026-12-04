@@ -1,6 +1,7 @@
 ; Dialogue / messages. '#NNNN' = string number (see script/dialogue_jp.txt).
 ; Wrapped automatically to 32 characters per line, max 2 lines per page.
 ; {page} = new page (only where the Japanese has one), {num} = number filled in by the game.
+; ↑↗→↘↓↙←↖ = the game's command arrows (one tile each).
 
 #0000
 Move the stick up/down to pick a mode, and press A-D to confirm.
@@ -2282,6 +2283,1596 @@ It's me! Aren't things gettin' kinda dangerous?
 #0759
 Ugh... it's me! Was Lady Yuri investigating something?{page}Is that why "Q"...?
 
+#0760
+No... it's me!{page}Yuri has a strong sense of justice. She sensed something...
+
+#0761
+Something's fishy over by the bench!
+
+#0762
+Something's fishy near the railing!
+
+#0763
+Something's fishy in the shade of the trees!
+
+#0764
+"Q", huh? Sounds like a nasty bunch!
+
+#0765
+Just hearing the name "Q" shuts everyone up!
+
+#0766
+"Q" took Yuri...
+
+#0767
+They're sayin' "Q" took little Yuri away!
+
+#0768
+"Q" took Lady Yuri... Unforgivable!
+
+#0769
+"Q" took Yuri... We must hurry, or it will be terrible!
+
+#0770
+A drag queen appears!\nYour quota: {num} questions!
+
+#0771
+Ooh, what a handsome man! Hey, wanna come play?{page}If you want to know about "Q", answer my quiz!
+
+#0772
+Don't get cocky just 'cause you're kinda cute!{page}If you want to know about "Q", answer my quiz!
+
+#0773
+Don't you mock me! Everybody says I'm cute!{page}If you want to know about "Q", answer my quiz!
+
+#0774
+"Q"...?{page}The customers at my bar are all tough guys!{page}But one of them stopped coming, and rumor has it{page}he joined "Q". They say he's not the same anymore!{page}...It kinda scares me!
+
+#0775
+Mafia men appear!\nYour quota: {num} questions!
+
+#0776
+Hey, pal, you can't just walk in here!
+
+#0777
+A "Q" top boss, Mafia don Geese Howard, appears!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0778
+A "Q" top boss, Mafia don Wolfgang Krauser, appears!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0779
+A "Q" top boss, Mafia don Shiro Tokisada Amakusa, appears!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0780
+You dare touch my men?!{page}The immortal Geese will deal with you himself!
+
+#0781
+You dare touch my men?!{page}Don't think you can defy me!
+
+#0782
+You dare harm my followers?!{page}Foolish lambs! I shall send you up to heaven.
+
+#0783
+"Q" has gained a terrible power...{page}Everyone will be drunk on evil...{page}lost in a dream they will never wake from...
+
+#0784
+No one can defy "Q"... It's a terrible power...{page}A terrible power that turns even a just heart to evil...
+
+#0785
+Resistance is useless...{page}It is the power of darkness that will cover the world...{page}You too shall sleep in darkness's embrace...
+
+#0786
+The Quiz Lab. There are two doors. Choose with A or B.
+
+#0787
+The Quiz Lab. There are two doors. Choose with A.
+
+#0788
+The Quiz Lab. There are two doors. Choose with B.
+
+#0789
+You go through door A.
+
+#0790
+You go through door B.
+
+#0791
+A scientist appears!\nYour quota: {num} questions!
+
+#0792
+If you've got business here, answer my quiz!
+
+#0793
+The terrible power of "Q"...?{page}You know we do quiz research here, yes?{page}Lately our work has gone deep into brain science, too!{page}We had a colleague, Kyurich, who became obsessed{page}with "brainwashing". Mad research to control minds...{page}He was thrown out of academia and vanished...{page}If that research were put to evil use...{page}It must never be allowed!
+
+#0794
+It's Big Bear!\nLife {num}{num}. Fight quiz, go!
+
+#0795
+It's Duck King!\nLife {num}{num}. Fight quiz, go!
+
+#0796
+It's Mr. Big!\nLife {num}{num}. Fight quiz, go!
+
+#0797
+It's Jack Turner!\nLife {num}{num}. Fight quiz, go!
+
+#0798
+It's Jubei Yagyu!\nLife {num}{num}. Fight quiz, go!
+
+#0799
+It's Earthquake!\nLife {num}{num}. Fight quiz, go!
+
+#0800
+You talked too much, old man!{page}Dead? Oops, my bad...
+
+#0801
+He had a bigger mouth than me! Talked himself to death!
+
+#0802
+Blabbing like that, at his age!
+
+#0803
+Sorry, but you'll keep this secret too!{page}As a corpse!
+
+#0804
+Forgive me, but he had to go!{page}I must guard the secrets of "Q" with my sword!
+
+#0805
+Gramps talked a little too much.{page}Emperor's orders! So tell me, what's your life worth?
+
+#0806
+Glory to "Q"!
+
+#0807
+Long live "Q"!
+
+#0808
+Blessings on "Q"!
+
+#0809
+"Q" forever!
+
+#0810
+"Q" is immortal!
+
+#0811
+All hail "Q"!
+
+#0812
+Terry Bogard was in disguise!
+
+#0813
+Mai Shiranui was in disguise!
+
+#0814
+Ryo Sakazaki was in disguise!
+
+#0815
+Robert Garcia was in disguise!
+
+#0816
+Haohmaru was in disguise!
+
+#0817
+Nakoruru was in disguise!
+
+#0818
+It's me! Ow, that hurts!{page}Looks like the "Q" gang has their eye on this place!
+
+#0819
+Ow! It's me!{page}The "Q" gang seems to be sniffing around here!
+
+#0820
+Hey, hey, it's me!{page}"Q" has its eye on this place! Something's gonna happen!
+
+#0821
+It's me!{page}"Q" seems mighty interested in this place. Wonder why!
+
+#0822
+Ugh... it's me!{page}It seems "Q" has designs on this place as well.
+
+#0823
+No... it's me!{page}"Q" is sniffing around here too, it seems!
+
+#0824
+So they wanted to round us all up as their flunkies!{page}Is Yuri OK?
+
+#0825
+So "Q" means to brainwash us too!
+
+#0826
+"Brainwashing"... No wonder those guys turned flunky!
+
+#0827
+Brainwashing... No way! Nobody's messin' with my head!
+
+#0828
+Brainwashing... Surely not Lady Yuri too...
+
+#0829
+Brainwashing... Something so cruel can't be forgiven!
+
+#0830
+A clown appears!
+
+#0831
+You wake to an animal tamer!\nYour quota: {num} questions!
+
+#0832
+Hyah hyah! Fools, to defy "Q"!{page}Be a good boy and feed my tiger!
+
+#0833
+You wake to a vagrant!\nYour quota: {num} questions!
+
+#0834
+Don't think you can defy "Q"! Shut up and{page}let my Dobermans tear you to shreds!
+
+#0835
+The dojo master, Takuma Sakazaki, appears! Life {num}{num}{num}.{page}Fight quiz, go!
+
+#0836
+So, you've come! Let me test your strength!
+
+#0837
+You're quite skilled!{page}You've trained hard in Quiz City!{page}The last "Q" boss is disguised as the champion.{page}You can fight through the tournament to the champion!{page}Hurry! The tournament is at the Colosseum!{page}No one has a heart as evil as the Emperor's!{page}Smash the ambitions of "Q"!
+
+#0838
+It's Big Bear!\nLife {num}{num}{num}. Fight quiz, go!
+
+#0839
+It's Duck King!\nLife {num}{num}{num}. Fight quiz, go!
+
+#0840
+It's Mr. Big!\nLife {num}{num}{num}. Fight quiz, go!
+
+#0841
+It's Jack Turner!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#0842
+It's Jubei Yagyu!\nLife {num}{num}{num}. Fight quiz, go!
+
+#0843
+It's Earthquake!\nLife {num}{num}{num}. Fight quiz, go!
+
+#0844
+Defying "Q" is out of the question! Now quietly disappear!
+
+#0845
+Only a fool would think of defying "Q"!{page}You soft in the head?
+
+#0846
+In the name of "Q", I'll beat you down!
+
+#0847
+Orders from "Q"! Time to die!
+
+#0848
+By order of "Q", your life is mine!
+
+#0849
+Orders from "Q"!{page}Get lost fast, or die!
+
+#0850
+I'm not the only assassin "Q" has. Be ready!
+
+#0851
+I'm not "Q"'s only hitman! You've got a long way to go!
+
+#0852
+I ain't "Q"'s only agent! You won't make it out alive!
+
+#0853
+I ain't "Q"'s only hitman! Tough luck!
+
+#0854
+I am not "Q"'s only assassin!
+
+#0855
+I'm not "Q"'s only henchman! Scared yet?
+
+#0856
+I'll crush you and become a "Q" boss!
+
+#0857
+Beat you, and I'm a "Q" boss! Time to die!
+
+#0858
+To become a "Q" boss, I need your corpse!
+
+#0859
+I'm the one who beats you and becomes a "Q" boss!{page}Remember that!
+
+#0860
+'Tis I who shall slay thee and join "Q"'s leaders!{page}Take a look at my Yagyu Shinkage style to the grave!
+
+#0861
+I'll be a "Q" boss and grab all the treasure in the world!
+
+#0862
+Long live "Q"!
+
+#0863
+Cheers for "Q"!
+
+#0864
+"Q" forever!
+
+#0865
+"Q" is my sun!
+
+#0866
+"Q" for eternity!
+
+#0867
+Blessings on "Q"!
+
+#0868
+It was the top "Q" boss, disguised as the champion!{page}Geese Howard! Life {num}{num}{num}. Fight quiz, go!
+
+#0869
+It was the top "Q" boss, disguised as the champion!{page}Wolfgang Krauser! Life {num}{num}{num}. Fight quiz, go!
+
+#0870
+It was the top "Q" boss, disguised as the champion!{page}Amakusa! Life {num}{num}{num}. Fight quiz, go!
+
+#0871
+I'll stop your breath for good! Taste my invincible fist!
+
+#0872
+Fwahahaha!{page}What a fool, to come strolling all the way here!{page}Be shamed before the whole crowd!
+
+#0873
+Ohohohoho!{page}Let my sword drown you in the pleasures of darkness!
+
+#0874
+This is the Quiz City Colosseum.{page}Home of the yearly Fight Quiz Tournament for quiz buffs!
+
+#0875
+Choose a name with the lever (left/right), confirm with A.
+
+#0876
+Lever: choose menu. B = character select, EXIT = quit.
+
+#0877
+Terry Bogard
+
+#0878
+Andy Bogard
+
+#0879
+Joe Higashi
+
+#0880
+Big Bear
+
+#0881
+Jubei Yamada
+
+#0882
+Cheng Sinzan
+
+#0883
+Kim Kaphwan
+
+#0884
+Mai Shiranui
+
+#0885
+Duck King
+
+#0886
+Tung Fu Rue
+
+#0887
+Billy Kane
+
+#0888
+Axel Hawk
+
+#0889
+Lawrence Blood
+
+#0890
+Geese Howard
+
+#0891
+Wolfgang Krauser
+
+#0892
+Martial arts plus Jeff's street brawling. OK?
+
+#0893
+March 15, 1971.
+
+#0894
+Type O.
+
+#0895
+South Town, USA!
+
+#0896
+182cm, 77kg.
+
+#0897
+Video games. Come at me from any angle, I won't lose!
+
+#0898
+If you see me at the arcade, say hi! OK?
+
+#0899
+Koppo. I don't go down easy!
+
+#0900
+August 16, 1972.
+
+#0901
+Type A.
+
+#0902
+South Town, USA.
+
+#0903
+171cm, 69kg.
+
+#0904
+My favorite food is natto spaghetti!
+
+#0905
+My training is always a real fight!{page}Looking forward to our match at the arcade!
+
+#0906
+Muay Thai! Make way for the genius, Joe Higashi!
+
+#0907
+March 29, 1972.
+
+#0908
+Type AB.
+
+#0909
+Japan!
+
+#0910
+180cm, 72kg.
+
+#0911
+My favorite food? Fried alligator! What else?
+
+#0912
+After a sweat at the arcade, let's go sing enka at karaoke!{page}The real old-school stuff! What else?
+
+#0913
+Wrestling. Don't you call these koala ears!{page}You've been warned!
+
+#0914
+A wrestler needs no age! I'll only tell you it's March 3!
+
+#0915
+Type O.
+
+#0916
+Australia!
+
+#0917
+202cm, 210kg.
+
+#0918
+Amusement parks, any of 'em! Fuggaah!
+
+#0919
+Aussie beef is real tasty!{page}Remember that!
+
+#0920
+In judo they called me "Yamada the Demon"!
+
+#0921
+July 7, 1922!
+
+#0922
+Type A.
+
+#0923
+Japan, of course!
+
+#0924
+156cm, 50kg.
+
+#0925
+Soft-boiled hot spring eggs are my favorite!
+
+#0926
+Mm! Girls are always welcome! Drop by anytime!
+
+#0927
+Hello-shoo! Cheng is sooo hungry-shoo!{page}Cheng is good at Taikyoku Kung Fu-shoo!
+
+#0928
+August 10, 1952-shoo!
+
+#0929
+Type O-shoo!
+
+#0930
+Taiwan-shoo!
+
+#0931
+160cm, 100kg.
+
+#0932
+Cheng loves ramen-shoo!
+
+#0933
+Let Cheng tell you-shoo: Cheng hates being poor-shoo!
+
+#0934
+Annyeong haseyo!{page}The martial art I use is Tae Kwon Do!
+
+#0935
+December 21, 1964!
+
+#0936
+Type A.
+
+#0937
+Korea!
+
+#0938
+176cm, 78kg.
+
+#0939
+Karaoke!
+
+#0940
+Come at me anytime! I'll give you a lesson!
+
+#0941
+Hello! Ever since I was little, I've been taught ninjutsu!
+
+#0942
+January 1, 1974! A very lucky day in Japan!
+
+#0943
+Type B! People say I'm a bit headstrong!{page}Do you think so too?
+
+#0944
+Japan!
+
+#0945
+164cm, 50kg.{page}Measurements: B85, W54, H90.
+
+#0946
+Cooking New Year's feasts!
+
+#0947
+Don't go easy on me just 'cause I'm a girl! You'll get hurt!{page}...Don't you like strong-willed women?
+
+#0948
+Wonderful! How ya doin'?{page}My specialty is martial arts! You know that, right?
+
+#0949
+February 2, 1967!
+
+#0950
+Type B!
+
+#0951
+USA!
+
+#0952
+179cm, 62kg.
+
+#0953
+Dance! Dance! Dance! C'mon, baby!{page}What else?
+
+#0954
+I'll teach you my best steps anytime!
+
+#0955
+You look well! I'm in fine shape myself!{page}My fist style is Hakkyoku Seiken.
+
+#0956
+April 14, 1924!
+
+#0957
+Type A!
+
+#0958
+China!
+
+#0959
+163cm, 46kg.
+
+#0960
+Meditation.
+
+#0961
+Come at me anytime! I'll treat you to some Hakkyoku Seiken.
+
+#0962
+Nobody beats Billy's staff, man!
+
+#0963
+December 25, 1966!
+
+#0964
+Type B!
+
+#0965
+England!
+
+#0966
+179cm, 77kg.
+
+#0967
+I love doing laundry. Know a good detergent? Tell me!{page}Don't forget the fabric softener!
+
+#0968
+I'm gonna be the strongest in the world! Just watch!
+
+#0969
+I'm the former world heavyweight champion!
+
+#0970
+June 13, 1954!
+
+#0971
+Type AB!
+
+#0972
+USA!
+
+#0973
+196cm, 125kg.
+
+#0974
+Radio-control cars, I guess!
+
+#0975
+When I get back in the ring, I'll hit the boxing world{page}with a Tornado Upper whirlwind!
+
+#0976
+My own matador fighting style.
+
+#0977
+September 4, 1960!
+
+#0978
+Type B! My blood is redder than roses!
+
+#0979
+Spain!
+
+#0980
+195cm, 95kg.
+
+#0981
+On a moonlit Madrid night, I may play guitar for a lady.
+
+#0982
+Perhaps your blood will dye my cape red!
+
+#0983
+Ancient martial arts.
+
+#0984
+January 21, 1953!
+
+#0985
+Type B!
+
+#0986
+USA!
+
+#0987
+183cm, 82kg.
+
+#0988
+Nothing in particular.
+
+#0989
+Those in my way will be erased.
+
+#0990
+Total martial arts!
+
+#0991
+That is none of your concern.
+
+#0992
+Type A!
+
+#0993
+Germany!
+
+#0994
+200cm, 145kg.
+
+#0995
+I collect medieval antiques!{page}All far beyond your reach!
+
+#0996
+Those in my way will be erased.
+
+#0997
+Input the command shown the set number of times in 30 sec!{page}1P faces right, 2P faces left when using the lever.
+
+#0998
+Input Terry's super move command 4 times.
+
+#0999
+P1: ↓↙←↙→ + BC\nP2: ↓↘→↘← + BC
+
+#1000
+Input Ryo's Ryuko Ranbu command 4 times.
+
+#1001
+P1: ↓↘→↘↓↙← + C\nP2: ↓↙←↙↓↘→ + C
+
+#1002
+Input Yuri's Hien Hoo Kyaku command 4 times.
+
+#1003
+P1: →←→↘↓↙← + BC\nP2: ←→←↙↓↘→ + BC
+
+#1004
+Input Geese's super move command 4 times.
+
+#1005
+P1: ↙→↘↓↙←↘ + BC\nP2: ↘←↙↓↘→↙ + BC
+
+#1006
+Input Lawrence's Bloody Flash command 4 times!
+
+#1007
+P1: ↘←↙↓↘→↙→ + BD\nP2: ↙→↘↓↙←↘← + BD
+
+#1008
+Ryugeki Ken + Saiha - weak Shoryu Dan: input 4 times.
+
+#1009
+P1: ↓↙← + A (Saiha)\nP2: ↓↘→ + A
+
+#1010
+Zanretsu Ken + Sasameyuki - Beat Rush: input 4 times!
+
+#1011
+P1: ↓↙← + A (Sasameyuki)\nP2: ↓↘→ + A
+
+#1012
+Ko-Ou Ken + Kogetsuzan - Mozu Otoshi: input 4 times.
+
+#1013
+P1: →↙↓↘ + A (Kogetsuzan)\nP2: ←↘↓↙ + A
+
+#1014
+Input Ahm Beh Yatoro's lever command upside down 4 times!
+
+#1015
+P1: →↗↑↖← + A\nP2: ←↖↑↗→ + A
+
+#1016
+Input Takuma's Ryuko Ranbu lever command reversed 4 times!
+
+#1017
+P1: →←→↘↓ + AC\nP2: ←→←↙↓ + AC
+
+#1018
+Input Tung's Senpu Goken lever command reversed 4 times!
+
+#1019
+P1: ↑↓↘→ + BC\nP2: ↑↓↙← + BC
+
+#1020
+Input Blaster Wave's lever command upside down 4 times!
+
+#1021
+P1: ←↖↑↗→← + A\nP2: →↗↑↖←→ + A
+
+#1022
+Haohmaru
+
+#1023
+Ukyo Tachibana
+
+#1024
+Hanzo Hattori
+
+#1025
+Galford
+
+#1026
+Nakoruru
+
+#1027
+Charlotte
+
+#1028
+Jubei Yagyu
+
+#1029
+Tam Tam
+
+#1030
+Kyoshiro Senryo
+
+#1031
+Wan-Fu
+
+#1032
+Gen-an Shiranui
+
+#1033
+Earthquake
+
+#1034
+Shiro Tokisada Amakusa
+
+#1035
+I'm Haohmaru!{page}I walk my own way of the sword. With my partner, Fugudoku!
+
+#1036
+September 5, 1763, age 25.
+
+#1037
+Type A.
+
+#1038
+Musashi Province.
+
+#1039
+5 shaku 8 sun, 18 kan (176cm, 68kg).
+
+#1040
+Traveling the world, fighting strong guys!
+
+#1041
+How about a match? I'll teach you the way of a man!
+
+#1042
+...Good day.{page}...My style is Shin Muso Itto-ryu. I forged my own blade.
+
+#1043
+...September 20, 1764, age 24.
+
+#1044
+...Type AB.
+
+#1045
+...Magusa Village, Koka, Omi Province.
+
+#1046
+...5 shaku 8 sun, 11 kan (176cm, 41kg).
+
+#1047
+...Embroidery.
+
+#1048
+...I'm lonely.
+
+#1049
+Iga-ryu.
+
+#1050
+I cannot say.
+
+#1051
+Type A.
+
+#1052
+The mountains of Dewa.
+
+#1053
+5 shaku 9 sun, 16 kan (179cm, 60kg).
+
+#1054
+On my days off, I enjoy tea.
+
+#1055
+A ninja walks in darkness. We meet only in battle. Fate...
+
+#1056
+I'm Galford!{page}I use Koga-ryu plus Galford-style ninjutsu!{page}My sword is the Justice Blade!
+
+#1057
+December 22, 1768. I'm 20.
+
+#1058
+Type O.
+
+#1059
+San Francisco, USA!
+
+#1060
+71 inches, 143 pounds!
+
+#1061
+Inventing new ninja moves, I guess!
+
+#1062
+I'm working on a new move! You'll be the first to see it!
+
+#1063
+Shikanna Kamui Ryu sword dance.{page}My sword is Chichiushi, a treasure left by my father.
+
+#1064
+October 11, 1771, age 17.
+
+#1065
+Type AB! Don't blame me if you get burned!
+
+#1066
+Kamui Kotan, in Ainu Mosir!
+
+#1067
+5 shaku 1 sun (155cm), weight... Measurements: 73-50-82.{page}Eek, I said it!
+
+#1068
+Listening to the voice of nature.
+
+#1069
+If you see me at the arcade, feel free to say hello!
+
+#1070
+I am Charlotte! Good day to you!{page}No particular school! Don't swoon at my strength!{page}My saber's name is La Roche.
+
+#1071
+February 4, 1761. I'm 27!
+
+#1072
+Type B.
+
+#1073
+France!
+
+#1074
+72 inches tall, 105 pounds.{page}Measurements: 86-55-89.
+
+#1075
+Embroidery!
+
+#1076
+Once a battle's over, I'm bored to tears! Someone fight me!
+
+#1077
+Nothing surpasses the revised Yagyu Shinkage style!{page}My sword is Yamato-no-Kami Kotetsu Sukehiro.
+
+#1078
+March 6, 1746, age 39!
+
+#1079
+Type O!
+
+#1080
+Tosa!
+
+#1081
+6 shaku 1 sun, 19 kan (185cm, 71kg)!
+
+#1082
+Cutting things down!
+
+#1083
+At the arcade, watch my swordplay closely!
+
+#1084
+Tam Tam sword, Maya style. Fight for justice.{page}Tam Tam precious sword, name Henge Hange Zange.
+
+#1085
+April 1, 1769, age 19.
+
+#1086
+Maya type A. Tam Tam has justice blood.
+
+#1087
+Green Hell.
+
+#1088
+285cm, 55kg.
+
+#1089
+Beat bad guys.
+
+#1090
+Tam Tam gentle! Everyone scared. Strange.
+
+#1091
+Butoh kabuki, indeed. A duel is a stage of life and death.{page}My naginata is named Sewa Nyobo, indeed.
+
+#1092
+December 14, 1758, age 30, indeed.
+
+#1093
+Type B, indeed.
+
+#1094
+Flowery Edo, indeed!
+
+#1095
+5 shaku 4 sun, 16 kan (164cm, 60kg), indeed.
+
+#1096
+Caring for this hair, indeed.
+
+#1097
+Kabuki is a fine art, indeeeed.
+
+#1098
+I am Wan-Fu. A man among men!{page}I use Shaolin sword-drawing. My blade is the Zanniku Daihocho.
+
+#1099
+Qing year 89, January 2, age 35.
+
+#1100
+Type O!
+
+#1101
+China. I'm of royal descent!
+
+#1102
+6 shaku 6 sun, 30 kan (200cm, 113kg)!
+
+#1103
+I never skip my strength training!
+
+#1104
+If you're skilled enough, maybe I'll make you my underling!{page}But first, show me what you can do in a fight!
+
+#1105
+Kekeke! My demonic claw will turn you into a corpse! Kekeke!{page}The claw that rips the darkness is named Azami!
+
+#1106
+March 25, 1762, age 26! Kekeke!
+
+#1107
+No blood type for demon blood! Kekeke!
+
+#1108
+Demon Island! Kekeke!
+
+#1109
+5 shaku, 18 kan (152cm, 68kg)! Kekeke!
+
+#1110
+Wicked times with the family! Kekeke!
+
+#1111
+Become a demon, and feast on wicked pleasures! Kekeke!
+
+#1112
+Guhih! I steal treasure with my ninjutsu!{page}My precious kusarigama is named FUJIYAMA!
+
+#1113
+July 25, 1759, age 29!
+
+#1114
+Type A!
+
+#1115
+Texas, USA!
+
+#1116
+112 inches, 1380 pounds.
+
+#1117
+Collecting treasure! I'll go anywhere!
+
+#1118
+What's your treasure? I'll snatch it anytime!
+
+#1119
+I watch you from the dark side.
+
+#1120
+......
+
+#1121
+......
+
+#1122
+......
+
+#1123
+......
+
+#1124
+......
+
+#1125
+I watch you from the dark side.{page}When your soul turns to evil, I shall come for you at once!
+
+#1126
+Ryo Sakazaki
+
+#1127
+Robert Garcia
+
+#1128
+Yuri Sakazaki
+
+#1129
+Takuma Sakazaki
+
+#1130
+Eiji Kisaragi
+
+#1131
+Temjin
+
+#1132
+Jack Turner
+
+#1133
+Lee Pai Long
+
+#1134
+King
+
+#1135
+Micky Rogers
+
+#1136
+John Crawley
+
+#1137
+Mr. Big
+
+#1138
+Ryuhaku Todoh
+
+#1139
+I'm Ryo Sakazaki! How'd you like the quiz?{page}Keep cheering for Kyokugen Karate!
+
+#1140
+August 2, age 22.
+
+#1141
+Type O.
+
+#1142
+Japan.
+
+#1143
+179cm, 68kg.
+
+#1144
+I'm Japanese, so I like mochi and natto.
+
+#1145
+Sorry Yuri made everyone worry!{page}After the quiz, let me test your fists!
+
+#1146
+Kyokugen Karate! Pretty cool, huh?
+
+#1147
+December 25, age 22!
+
+#1148
+Type AB!
+
+#1149
+Italy!
+
+#1150
+180cm, 85kg!
+
+#1151
+My favorite foods? Yakisoba and sushi!
+
+#1152
+All you Robert fans out there, watch me in the quiz!{page}Burn it into your memory, ya hear!
+
+#1153
+Did you enjoy the quiz? ...Piece of cake?{page}Kyokugen Karate is powerful, but{page}look forward to my graceful style of it too!
+
+#1154
+December 7, age 18.
+
+#1155
+Type A.
+
+#1156
+Japan.
+
+#1157
+168cm, 50kg. My measurements are...{page}B82, W56, H80!
+
+#1158
+I love any kind of Japanese food.
+
+#1159
+I'm going to get a lot stronger! Just you wait!
+
+#1160
+I run a Kyokugen Karate dojo.
+
+#1161
+February 4, age 48.
+
+#1162
+Type O.
+
+#1163
+Japan. I haven't been back in a while.
+
+#1164
+180cm, 70kg.
+
+#1165
+Rice and miso soup are all I need.
+
+#1166
+I want Ryo and Yuri to grow up strong.
+
+#1167
+I am heir to Kisaragi-ryu ninjutsu!
+
+#1168
+December 25, age 26.
+
+#1169
+Type B!
+
+#1170
+Japan!
+
+#1171
+172cm, 70kg.
+
+#1172
+Play? Out of the question! My path is the path of battle.
+
+#1173
+Ridiculous! You think you can match my fists?
+
+#1174
+Mongolian sumo, dasu!
+
+#1175
+May 10, age 34, dasu!
+
+#1176
+Type A, dasu.
+
+#1177
+Mongolia, dasu!
+
+#1178
+150cm, 85kg.
+
+#1179
+Lately I watch Japanese sumo a lot, dasu. Very helpful, dasu.
+
+#1180
+Mongolian sumo is deep, dasu! Want to try it, dasu?
+
+#1181
+My own street fighting style.
+
+#1182
+March 24, age 27!
+
+#1183
+Type O!
+
+#1184
+USA!
+
+#1185
+184cm, 138kg.
+
+#1186
+I always listen to hard rock. Electrifying!
+
+#1187
+If you love bikes and can fight, maybe I'll let you{page}join the Neo Black Cats!
+
+#1188
+Chinese kenpo.
+
+#1189
+January 7, age 67.
+
+#1190
+Type O.
+
+#1191
+Taiwan.
+
+#1192
+171cm, 62kg.
+
+#1193
+Peking opera is always a joy! Hyo hyo hyo hyo...
+
+#1194
+If you need help, come to my shop! I have good medicine!
+
+#1195
+Muay Thai. Can your eyes keep up with my sharpened kicks?
+
+#1196
+April 8, age 22.
+
+#1197
+Type A.
+
+#1198
+France.
+
+#1199
+175cm, 58kg. Measurements: B86, W56, H85.
+
+#1200
+I'm a vegetarian, so I only eat vegetables.
+
+#1201
+I want Jan to be happy. That's my biggest wish.
+
+#1202
+I'm a pro boxer.
+
+#1203
+August 16, age 27!
+
+#1204
+Type A!
+
+#1205
+USA!
+
+#1206
+189cm, 80kg.
+
+#1207
+I'm a good dancer, too!
+
+#1208
+Someday, that belt's gonna be mine!{page}Get my autograph while you can!
+
+#1209
+Martial arts plus my own killing art. I'm the Blue Hurricane!
+
+#1210
+February 15, age 30!
+
+#1211
+Type B!
+
+#1212
+USA!
+
+#1213
+182cm, 76kg.
+
+#1214
+If you're cute, I'd take you on a sky date in my jet{page}"FIRE BOY"!
+
+#1215
+Maybe I'm just a shell now, still dragging along...{page}the false glory of war.
+
+#1216
+Stick fighting.
+
+#1217
+July 4, age 33!
+
+#1218
+Type B!
+
+#1219
+Hmph! None of your business!
+
+#1220
+187cm, 81kg.
+
+#1221
+Caviar and foie gras! My tongue only takes the finest!
+
+#1222
+Hmph! South Town stays under my thumb.{page}No matter who shows up!
+
+#1223
+I work to pass on old Japanese martial arts.
+
+#1224
+September 30, age 46!
+
+#1225
+Type A!
+
+#1226
+Japan!
+
+#1227
+174cm, 65kg.
+
+#1228
+My favorite music is enka.
+
+#1229
+Lately I feel left behind... It's lonely...{page}But I'll keep doing my best!
+
+#1230
+That's all? You're no match for me! Buy me dinner!{page}Gauge flashing: ↓↙←↙→+BC\nfor Power Geyser! (2P mirrored)
+
+#1231
+I'm stronger than you! Want to try again?{page}Gauge flashing: →↙→+BC for\nSuper Ninja Bee! (2P mirrored)
+
+#1232
+I don't want to hear any whining! Come at me!{page}Gauge flashing: →←↙↓↘→+A\nfor Haoh Shoukou Ken! (2P mirr.)
+
+#1233
+How 'bout my quiz power! Got guts? Then come on!{page}Gauge flashing: →←↙↓↘→+A\nfor Haoh Shoukou Ken! (2P mirr.)
+
+#1234
+You won't master the way of the quiz like that!{page}Gauge flashing: →↙↓↘+A for\nSuper Kogetsuzan! (2P mirrored)
+
+#1235
+No blood gets spilled in a quiz! Let's keep going!{page}Gauge flashing: →↘↓↙←+A for\nSuper Amube Yatoro! (2P mirr.)
+
+#1236
+Go back and start over! I'll take you on anytime!{page}Gauge lit: ↙→↘↓↙←↘+BC\nfor a super move! (2P mirrored)
+
+#1237
+I am the Emperor of Darkness! Keep that head bowed!{page}Gauge flashing: ←↗+AC for\nKaiser Wave! (2P mirrored)
+
+#1238
+Hmph, is that all? Train harder and come back!{page}Gauge flashing: →←↙↓↘→+A\nfor Haoh Shikou Ken! (2P mirr.)
+
+#1239
+None can match me, blessed by the dark god!{page}Gauge flashing: ←↗+AC: Super\nEngoku Shiryo Jin! (2P mirrored)
+
+#1240
+Everyone will come for you after this!{page}Hahaha... Gather, heroes! And bow down before me!
+
+#1241
+Well? What are you waiting for? Sweep away this pesky trash!
+
+#1242
+Behold, Yuri. The source of my power: the Granmar!{page}With this, I can brainwash every person in the world!
+
+#1243
+What are you dawdling for? Geese!
+
+#1244
+What are you dawdling for? Krauser!
+
+#1245
+What are you dawdling for? Amakusa!
+
+#1246
+...Seems I've finally woken up.{page}I may be evil, but being this guy's lackey? Never!{page}See who he really is!
+
+#1247
+Seems I was having a bad dream. I am the true emperor!{page}Even in a dream, I will not allow it!{page}See who he really is!
+
+#1248
+What a pleasant dream you showed me!{page}Though for a servant of my dark god, it was lacking...{page}Behold his true face, and pity your own weakness!
+
+#1249
+Before you stands the doddering scientist who fled the lab...{page}Kyurich!
+
+#1250
+Wahahaha! My ambition to rule the world has no end!{page}Granmar! Grant me power! Wrap the world in terror!
+
+#1251
+The Emperor transforms before your eyes!{page}Life {num}{num}{num}. Fight quiz, go!
+
+#1252
+Learn to fear me!{page}Not just Quiz City... I'll bury the whole world in darkness!
+
+#1253
+This is the root of all evil!
+
+#1254
+Destroy it now, Terry!
+
+#1255
+Destroy it now, Mai!
+
+#1256
+Destroy it now, Ryo!
+
+#1257
+Destroy it now, Robert!
+
+#1258
+Destroy it now, Haohmaru!
+
+#1259
+Destroy it now, Nakoruru!
+
+#1260
+Everyone...
+
+#1261
+The heroes have assembled!
+
+#1262
+Big brother! Thank you for saving me!
+
+#1263
+Right! Now big bro's gonna check you weren't brainwashed!{page}Robert! Let's test her with our usual routine!
+
+#1264
+This bit'll crack you up for sure, Yuri.
+
+#1265
+I'm Ryo!
+
+#1266
+And I'm Robert!
+
+#1267
+Hey, didja hear the neighbors put up a new fence?
+
+#1268
+Wow, that's de-fence-ly impressive! Heh heh!
+
+#1269
+What was THAT?!
+
+#1270
+......
+
+#1271
+Robert! Thank you for saving me!{page}Now Quiz City is saved, too!
+
+#1272
+For you, Yuri, I'd go through fire and water, anywhere...
+
+#1273
+Yuri, are you OK?
+
+#1274
+You had me worried, Yuri!
+
+#1275
+Are you hurt? They didn't do anything awful to you?
+
+#1276
+You're safe now! Come on, let's go home!
+
+#1277
+Terry! Thank you for saving me!
+
+#1278
+That's the end of "Q"! Well, with my brains and brawn,{page}it was only natural!
+
+#1279
+Then, Terry, here's one last question.
+
+#1280
+Who's the guy I like...?
+
+#1281
+Mai! Thank you for saving me!
+
+#1282
+I'm so glad you're safe, Yuri! Now, after brains, it's brawn!{page}Your King of Fighters opponents are waiting!
+
+#1283
+Haohmaru! Thank you for saving me!{page}But why did you help me?
+
+#1284
+Heh, you just look a little like a woman I once loved!{page}But a swordsman has no room for women! Don't stop me, Lady Yuri!
+
+#1285
+......I wasn't stopping you!
+
+#1286
+Nakoruru, and everyone. Thank you for saving me!
+
+#1287
+I'm so glad you're safe, Yuri!{page}The townspeople are free of the brainwashing, too.{page}The water and air the Emperor fouled should recover!{page}Everyone, please help keep the town's nature safe!
+
+#1288
+Oh, stop it! Terry, honestly!
+
+#1289
+Me! Me!
+
 #1290
 Got the item "3 Choices"!{page}For one quiz, there are only 3 answers to pick from.
 
@@ -2365,4 +3956,3 @@ Got the item "Power x2"!{page}For one fight quiz, you deal double damage to your
 
 #1317
 Got the item "Foe Life Down"!{page}For one fight quiz, your opponent's life is reduced.
-
