@@ -229,9 +229,10 @@ Status: ok
 
 #1820
 ; WAS: In Final Fantasy V (Japan-only then), what does a Time Mage control? | Time / Thyme / Tide / Tim
-Q: In Final Fantasy III (US), what is Setzer's battle command?
-A: Slot | Blitz | Tools | Runic
-Src: https://en.wikipedia.org/wiki/Final_Fantasy_VI
+; (was replaced by a Setzer question, now a duplicate of straight #1943)
+Q: In Paperboy, what do you deliver?
+A: Newspapers | Pizza | Mail | Milk
+Src: https://en.wikipedia.org/wiki/Paperboy_(video_game)
 Status: ok
 
 #1833
@@ -358,4 +359,356 @@ Status: ok
 Q: What is Darkstalkers called in Japan?
 A: Vampire | Chicago | Bubsy | Baby Joe
 Src: https://en.wikipedia.org/wiki/Darkstalkers
+Status: ok
+
+; ---- Games tier 2 (#1904-#2031): Dragon Quest V, half of the Dragon Quest I-IV run, Final Fantasy V,
+; ---- Romancing SaGa 2 and Japan-only games -> Western games of the time
+#1904
+; WAS: In Shin Megami Tensei II (JPN), fusions sometimes cause what? | Accident
+Q: Beat Metroid (NES) in under 1 hour and Samus is shown in ____.
+A: A purple bikini | A red sash | A crown | Her helmet
+Src: https://en.wikipedia.org/wiki/Metroid_(video_game) (endings by clear time; under 1 hour = bikini)
+Status: ok
+
+#1905
+; WAS: In Wagyan Land (JPN), which item powers up the sound cannon? | Wagyanizer
+Q: In Mortal Kombat, which fighter is a movie star?
+A: Johnny Cage | Liu Kang | Kano | Raiden
+Src: https://en.wikipedia.org/wiki/Johnny_Cage
+Status: ok
+
+#1908
+; WAS: In Dragon Quest V, which item poisons and damages at once? | Devil's Claw
+Q: In the first Mortal Kombat, who is the four-armed sub-boss?
+A: Goro | Kintaro | Sheeva | Shang Tsung
+Src: https://en.wikipedia.org/wiki/Goro_(Mortal_Kombat)
+Status: ok
+
+#1912
+; WAS: Who is the star of Wagyan Land 2 (JPN)? | Wagyan Jr.
+Q: In Street Fighter II, which fighter is from Brazil?
+A: Blanka | Zangief | Guile | E. Honda
+Src: https://en.wikipedia.org/wiki/Blanka
+Status: ok
+
+#1913
+; WAS: In Super Wagyan Land 2 (JPN), what does Wagyan go to find? | Sleepweed
+Q: In Sonic the Hedgehog, what are the special-stage gems called?
+A: Chaos Emeralds | Power Stones | Star Gems | Sky Rubies
+Src: https://en.wikipedia.org/wiki/Chaos_Emeralds
+Status: ok
+
+#1914
+; WAS: In Final Fantasy V, learning enemy spells is what magic? | Blue magic
+Q: In Sonic 2, what is Robotnik's giant space station called?
+A: Death Egg | Death Star | Doom Egg | Egg Fortress
+Src: https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2
+Status: ok
+
+#1915
+; WAS: In Final Fantasy V, ____ magic uses both white and black. | Red
+Q: In Sonic 3, which character is an echidna?
+A: Knuckles | Tails | Amy | Mighty
+Src: https://en.wikipedia.org/wiki/Knuckles_the_Echidna
+Status: ok
+
+#1920
+; WAS: In Final Fantasy V, which sword weakens each time you flee? | Brave Blade
+Q: In Castlevania, what weapon does Simon Belmont use?
+A: Whip | Sword | Bow | Axe
+Src: https://en.wikipedia.org/wiki/Simon_Belmont
+Status: ok
+
+#1923
+; WAS: Which game add-on lets you feel deep bass? The ____ Cushion. | Virtual
+Q: In Contra, which letter gives you the Spread Gun?
+A: S | M | L | F
+Src: https://en.wikipedia.org/wiki/Contra_(video_game)
+Status: ok
+
+#1926
+; WAS: In Final Fantasy V, which of these is a ninja sword? | Sasuke
+Q: In Tetris, what is clearing four lines at once called?
+A: A Tetris | A Quad | A Bingo | A Jackpot
+Src: https://en.wikipedia.org/wiki/Tetris
+Status: ok
+
+#1933
+; WAS: In Super Mario Land, which enemy appears with Buro and Boocho? | Boopon
+Q: Which country did Tetris come from?
+A: Soviet Union | Japan | USA | Hungary
+Src: https://en.wikipedia.org/wiki/Tetris
+Status: ok
+
+#1934
+; WAS: In Super Mario Land, which of these is a boss? | Kloss
+Q: In Pac-Man, which ghost is red?
+A: Blinky | Pinky | Inky | Clyde
+Src: https://en.wikipedia.org/wiki/Ghosts_(Pac-Man)
+Status: ok
+
+#1938
+; WAS: In Derby Stallion II (JPN), what if you overspend at an auction? | Bankruptcy
+Q: In Donkey Kong, what does Donkey Kong throw at Mario?
+A: Barrels | Bananas | Rocks | Coconuts
+Src: https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)
+Status: ok
+
+#1939
+; WAS: In Shin Megami Tensei II (JPN), which place does NOT appear? | Phone booth
+Q: What is the world of Super Mario World called?
+A: Dinosaur Land | Sarasaland | Subcon | Kong Island
+Src: https://en.wikipedia.org/wiki/Super_Mario_World
+Status: ok
+
+#1940
+; WAS: In Dragon Quest V, who collects medals as a hobby? | Medal King
+Q: In The Legend of Zelda, what is Ganon's weakness?
+A: Silver Arrows | Fire | Bombs | Boomerang
+Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)
+Status: ok
+
+#1941
+; WAS: In Dragon Quest V, Bianca is the daughter of which shop? | Inn
+Q: In A Link to the Past, what stops Link becoming a bunny?
+A: Moon Pearl | Magic Cape | Magic Mirror | Pegasus Boots
+Src: https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past
+Status: ok
+
+#1950
+; WAS: In Sansara Naga 2 (JPN), what is the hero an apprentice of? | Dragon tamer
+Q: In the first Final Fantasy, how many Light Warriors are there?
+A: 4 | 3 | 5 | 6
+Src: https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)
+Status: ok
+
+#1971
+; WAS: In Wario Land, what are the tropical snowman pirates called? | Ishidaruma
+Q: In Final Fantasy III (US), Celes sings in an opera as whom?
+A: Maria | Draco | Ralse | Gogo
+Src: https://en.wikipedia.org/wiki/Celes_Chere
+Status: ok
+
+#1972
+; WAS: In Wario Land, what's Wario's clay-figure-like helper called? | Hanihani
+Q: Who is the jester villain of Final Fantasy III (US)?
+A: Kefka | Gestahl | Leo | Kafka
+Src: https://en.wikipedia.org/wiki/Kefka_Palazzo
+Status: ok
+
+#1980
+; WAS: In Dragon Quest, which wall is in the town of Garai? | Dark Wall
+Q: In Chrono Trigger, which party member is a frog knight?
+A: Frog | Robo | Ayla | Magus
+Src: https://en.wikipedia.org/wiki/Chrono_Trigger
+Status: ok
+
+#1983
+; WAS: In Dragon Quest, which item lures monsters when played? | Silver Harp
+Q: In Chrono Trigger, in which year does Lavos rise?
+A: 1999 AD | 2300 AD | 600 AD | 1000 AD
+Src: https://en.wikipedia.org/wiki/Lavos
+Status: ok
+
+#1986
+; WAS: In Dragon Quest II, which thread did the goddess spin? | Dew Yarn
+Q: In Secret of Mana, what is the flying dragon you ride?
+A: Flammie | Booskaboo | Spike | Puff
+Src: https://en.wikipedia.org/wiki/Secret_of_Mana
+Status: ok
+
+#1988
+; WAS: In Dragon Quest II, which cloak glides when you fall? | Wind Cloak
+Q: In EarthBound, what is the hero's default name?
+A: Ness | Paula | Jeff | Poo
+Src: https://en.wikipedia.org/wiki/EarthBound
+Status: ok
+
+#1989
+; WAS: In Dragon Quest II, which item restores a little MP? | Prayer Ring
+Q: In Super Metroid, what is the name of the planet?
+A: Zebes | SR388 | Norfair | Brinstar
+Src: https://en.wikipedia.org/wiki/Super_Metroid
+Status: ok
+
+#1993
+; WAS: In Dragon Quest II, which helmet is there besides Roto's? | Iron Helmet
+Q: In Kirby's Dream Land, who is the greedy king?
+A: King Dedede | King Koopa | King K. Rool | King Hippo
+Src: https://en.wikipedia.org/wiki/King_Dedede
+Status: ok
+
+#1995
+; WAS: In Dragon Quest III, which item cures paralysis? | Full Moon Herb
+Q: In Mike Tyson's Punch-Out!!, who is Little Mac's trainer?
+A: Doc Louis | Doc Brown | Mickey | Mr. Sandman
+Src: https://en.wikipedia.org/wiki/Punch-Out!!_(NES)
+Status: ok
+
+#1996
+; WAS: In Dragon Quest III, which item confuses one enemy? | Moth Powder
+Q: In Punch-Out!!, which boxer is from Spain?
+A: Don Flamenco | Soda Popinski | King Hippo | Piston Honda
+Src: https://en.wikipedia.org/wiki/Punch-Out!!_(NES)
+Status: ok
+
+#1998
+; WAS: In Dragon Quest III, which staff casts Baggi? | Judgment Staff
+Q: In Duck Hunt, who laughs at you when you miss?
+A: The dog | The duck | Mario | The hunter
+Src: https://en.wikipedia.org/wiki/Duck_Hunt
+Status: ok
+
+#1999
+; WAS: In Dragon Quest III, which staff uses 3 MP for big damage? | Staff of Force
+Q: In Gauntlet, the announcer says "Elf needs ____ badly!"
+A: food | magic | a key | a nap
+Src: https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)
+Status: ok
+
+#2000
+; WAS: In Dragon Quest III, which sword lowers enemy defense? | Kusanagi Sword
+Q: In Frogger, what must the frog cross besides a busy road?
+A: A river | A desert | A volcano | A mall
+Src: https://en.wikipedia.org/wiki/Frogger
+Status: ok
+
+#2002
+; WAS: In Dragon Quest III, which robe resists Zaki spells? | Angel's Robe
+Q: Which company made Space Invaders?
+A: Taito | Namco | Atari | Nintendo
+Src: https://en.wikipedia.org/wiki/Space_Invaders
+Status: ok
+
+#2004
+; WAS: In Dragon Quest III, the best helmet for merchants is a ____. | Turban
+Q: In Galaga, how do enemies capture your ship?
+A: Tractor beam | Net | Lasso | Magnet
+Src: https://en.wikipedia.org/wiki/Galaga
+Status: ok
+
+#2014
+; WAS: In Dragon Quest IV's casino, how many medals play a fanfare? | 10,000 or more
+Q: What does Q*bert change by hopping on the cubes?
+A: Their color | Their shape | Their size | Their name
+Src: https://en.wikipedia.org/wiki/Q*bert
+Status: ok
+
+#2015
+; WAS: In Dragon Quest V, who is Poan's helper in the fairy village? | Pera
+Q: How does Dig Dug defeat his enemies?
+A: Pumps them up | Freezes them | Shrinks them | Hugs them
+Src: https://en.wikipedia.org/wiki/Dig_Dug
+Status: ok
+
+#2016
+; WAS: In Dragon Quest V, who announces the change of seasons? | Poan
+Q: In Bubble Bobble, what are Bub and Bob?
+A: Dragons | Frogs | Turtles | Penguins
+Src: https://en.wikipedia.org/wiki/Bubble_Bobble
+Status: ok
+
+#2017
+; WAS: In Dragon Quest V, which women-only weapon hits twice? | Killer Earrings
+Q: In Double Dragon, what are the two brothers called?
+A: Billy & Jimmy | Bill & Ted | Mario & Luigi | Axel & Blaze
+Src: https://en.wikipedia.org/wiki/Double_Dragon
+Status: ok
+
+#2018
+; WAS: In Dragon Quest V, which staff casts Behoimi? | Blessed Staff
+Q: In Streets of Rage, who is the boss of the crime syndicate?
+A: Mr. X | Mr. Big | Mr. Y | Dr. X
+Src: https://en.wikipedia.org/wiki/Streets_of_Rage_(video_game)
+Status: ok
+
+#2019
+; WAS: In Dragon Quest V, which men's armor equals Scale Armor? | Boxer Shorts
+Q: In the Ninja Turtles games, which turtle uses nunchucks?
+A: Michelangelo | Leonardo | Donatello | Raphael
+Src: https://en.wikipedia.org/wiki/Michelangelo_(Teenage_Mutant_Ninja_Turtles)
+Status: ok
+
+#2020
+; WAS: In Dragon Quest V, which armor is for pure-hearted women only? | Princess Robe
+Q: Altered Beast begins with "Rise from your ____!"
+A: grave | bed | couch | bath
+Src: https://en.wikipedia.org/wiki/Altered_Beast
+Status: ok
+
+#2021
+; WAS: In Dragon Quest V, which armor can only monsters wear? | Satan Helm
+Q: In Golden Axe, who sneaks in to steal your magic potions?
+A: Gnomes | Goblins | Ghosts | Ninjas
+Src: https://en.wikipedia.org/wiki/Golden_Axe_(video_game)
+Status: ok
+
+#2022
+; WAS: In Dragon Quest V, which armor heals 30 HP each turn? | Mystic Armor
+Q: In Shinobi, what is the ninja hero's name?
+A: Joe Musashi | Ryu Hayabusa | Hanzo | Kage
+Src: https://en.wikipedia.org/wiki/Joe_Musashi
+Status: ok
+
+#2023
+; WAS: In Romancing SaGa 2, which Seven Hero do you fight first? | Kzinssie
+Q: DOOM begins on a moon of which planet?
+A: Mars | Venus | Jupiter | Saturn
+Src: https://en.wikipedia.org/wiki/Doom_(1993_video_game)
+Status: ok
+
+#2024
+; WAS: In Romancing SaGa 2, which hero is in the floating castle? | Wagnas
+Q: In Mortal Kombat II, who is the emperor of Outworld?
+A: Shao Kahn | Shang Tsung | Goro | Kano
+Src: https://en.wikipedia.org/wiki/Shao_Kahn
+Status: ok
+
+#2025
+; WAS: In Romancing SaGa 2, which hero uses marionettes? | Bokhohn
+Q: In Pitfall!, what is the hero's name?
+A: Pitfall Harry | Pitfall Larry | Jungle Jim | Indiana
+Src: https://en.wikipedia.org/wiki/Pitfall!
+Status: ok
+
+#2026
+; WAS: In Romancing SaGa 2, which hero was in the moving lake? | Noel
+Q: In Star Fox, which of Fox's wingmen is a hare?
+A: Peppy | Slippy | Falco | Andross
+Src: https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)
+Status: ok
+
+#2027
+; WAS: In Romancing SaGa 2, which of the Seven Heroes always wanders? | Dantarg
+Q: In Street Fighter II, Guile's special move is the Sonic ____.
+A: Boom | Wave | Blast | Kick
+Src: https://en.wikipedia.org/wiki/Guile_(Street_Fighter)
+Status: ok
+
+#2028
+; WAS: In Romancing SaGa 2, which of the Seven Heroes is in the sea? | Subier
+Q: In Mega Man 3, who is the mysterious whistling robot?
+A: Proto Man | Quick Man | Roll | Cut Man
+Src: https://en.wikipedia.org/wiki/Proto_Man
+Status: ok
+
+#2029
+; WAS: In Romancing SaGa 2, who seduced every man in a land? | Rocbouquet
+Q: In F-Zero, who drives the Blue Falcon?
+A: Captain Falcon | Samurai Goroh | Dr. Stewart | Pico
+Src: https://en.wikipedia.org/wiki/Captain_Falcon
+Status: ok
+
+#2030
+; WAS: In Final Fantasy V, which is a Knight ability? | Two-Handed
+Q: In Final Fight, which of the heroes is a ninja?
+A: Guy | Cody | Haggar | Ryu
+Src: https://en.wikipedia.org/wiki/Final_Fight
+Status: ok
+
+#2031
+; WAS: In Final Fantasy V, which is a Monk ability? | Chakra
+Q: In Ghosts 'n Goblins, what does Arthur lose when he's hit?
+A: His armor | His sword | His horse | His helmet
+Src: https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_(video_game)
 Status: ok

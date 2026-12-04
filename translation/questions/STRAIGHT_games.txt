@@ -1160,3 +1160,773 @@ A: One | None | 100 million | All of them
 Q: What is Vampire called outside Japan?
 A: Darkstalkers | Chicago | Bubsy | Baby Joe
 
+
+; ---- Games, tier 2 (1904-2031) ----
+#1904
+; JP: 「真・女神転生{II}」の邪教の館で、悪魔合体の時、たまに起こる事は？ | 事故 / 暴動 / 爆発 / 夢
+; K
+Q: In Shin Megami Tensei II (JPN), fusions sometimes cause what?
+A: Accident | Riot | Explosion | A dream
+
+#1905
+; JP: 「ワギャンランド」で、音波砲を　強力にするアイテムは？ | ワギャナイザー / ギャナイザー / ナイザー / ボギャナイザー
+; K
+Q: In Wagyan Land (JPN), which item powers up the sound cannon?
+A: Wagyanizer | Gyanizer | Nizer | Bogyanizer
+
+#1906
+; JP: 「ロックマン」の主人公は元々、　何用のロボット？ | お手伝い / 水泳 / 交通整理 / 軍事
+; K
+Q: In Mega Man, what was Mega Man first built to be?
+A: Lab helper | Swimmer | Traffic cop | Soldier
+
+#1907
+; JP: 「ソニック・ザ・ヘッジホッグ」のステルスのモデルになった動物は？ | キツネ / トラ / タヌキ / ネコ
+; K
+Q: In Sonic the Hedgehog, what animal is Tails?
+A: Fox | Tiger | Raccoon dog | Cat
+
+#1908
+; JP: 「ドラクエ{V}」で、毒とダメージを一度に与えるアイテムは？ | あくまのつめ / じごくのつめ / つめえり / つめのあか
+; C - sound-alike answers adapted
+Q: In Dragon Quest V, which item poisons and damages at once?
+A: Devil's Claw | Hell's Claw | Claw Collar | Nail Grime
+
+#1909
+; JP: 「ＰＯＰ’ｎツインビー」で、ツインビーがパトロールしていたのは？ | ドンブリトウ / ブリブリトウ / ドンドントウ / ブリトントウ
+; K
+Q: In Pop'n TwinBee, which island did TwinBee patrol?
+A: Donburi Island | Buriburi Island | Dondon Island | Buriton Island
+
+#1910
+; JP: 「ＰＯＰ’ｎツインビー」で、　　まどかを追ってきた敵は？ | ドングリタイ / メデタイ / ネムタイ / カエリタイ
+; C - -tai word puns adapted
+Q: In Pop'n TwinBee, which enemy chased after Madoka?
+A: Acorn Squad | Happy Squad | Sleepy Squad | Homesick Squad
+
+#1911
+; JP: 「ＰＯＰ’ｎツインビー」のツインビーが撃てるのは？ | キャノン砲 / バズーカ砲 / ボガーン砲 / ズバーン砲
+; K
+Q: In Pop'n TwinBee, what can TwinBee fire?
+A: Cannon | Bazooka | Bogaan cannon | Zubaan cannon
+
+#1912
+; JP: 「ワギャンランド２」の主役は？ | ワギャンＪｒ / Ｄｒワギャン / ギャイーン / ワーギャン
+; K
+Q: Who is the star of Wagyan Land 2 (JPN)?
+A: Wagyan Jr. | Dr. Wagyan | Gyaiin | Waagyan
+
+#1913
+; JP: 「スーパーワギャンランド２」で　ワギャンは何を探しに行った？ | ネムリソウ / ネムリゾウ / ネムリンキュー / ネムラーソウ
+; C - sound-alike answers adapted
+Q: In Super Wagyan Land 2 (JPN), what does Wagyan go to find?
+A: Sleepweed | Sleep Seed | Sheep Weed | Sleepy Steed
+
+#1914
+; JP: 「ＦＦ{V}」で、敵の魔法を覚える　ラーニングとは？ | 青魔法 / 白魔法 / 赤魔法 / 魔法瓶
+; C - mahoubin (thermos) joke adapted
+Q: In Final Fantasy V, learning enemy spells is what magic?
+A: Blue magic | White magic | Red magic | Magic Marker
+
+#1915
+; JP: 「ＦＦ{V}」で、白魔法と黒魔法の　両方を使えるのは[?][?]魔法？ | 赤 / 青 / 黄 / ない
+; K
+Q: In Final Fantasy V, ____ magic uses both white and black.
+A: Red | Blue | Yellow | No such
+
+#1916
+; JP: 「ＰＯＰ’ｎツインビー」で、　　まどかが住んでいる街は？ | タンポポタウン / ヒマワリタウン / ダウンタウン / ノックダウン
+; K
+Q: In Pop'n TwinBee, which town does Madoka live in?
+A: Dandelion Town | Sunflower Town | Downtown | Knockdown
+
+#1917
+; JP: 「ドラクエ{III}」の防具で、次の内、布地が一番少ないのは？ | あぶないみずぎ / ハイレグみずぎ / スクールみずぎ / ミンクのコート
+; K
+Q: In Dragon Quest III, which armor uses the least fabric?
+A: Risky Swimsuit | High-leg Suit | School Swimsuit | Mink Coat
+
+#1918
+; JP: 「ドラクエ{III}」で、呪われていない防具は、次の内どれ？ | ヌイグルミ / はんにゃのめん / なげきのたて / ふこうのかぶと
+; K
+Q: In Dragon Quest III, which armor is NOT cursed?
+A: Animal Suit | Hannya Mask | Sorrow Shield | Unlucky Helm
+
+#1919
+; JP: ［ＦＦ{IV}」のアイテムで、敵のＭＰを奪えるのはどれ？ | リリスのくちづけ / サリスのくちづけ / リリスのくちひげ / リリスのしばづけ
+; C - sound-alike answers adapted
+Q: In Final Fantasy IV, which item steals enemy MP?
+A: Lilith's Kiss | Salith's Kiss | Lilith's Beard | Lilith's Pickle
+
+#1920
+; JP: 「ＦＦ{V}」で、逃げるたびに攻撃力が減っていく剣は？ | ブレイブブレイド / チキンナイフ / レイブレイド / ほうちょう
+; K
+Q: In Final Fantasy V, which sword weakens each time you flee?
+A: Brave Blade | Chicken Knife | Ray Blade | Kitchen Knife
+
+#1921
+; JP: タヌキマリオが変身するのは？ | 地蔵 / 標識 / 帽子 / ブロック
+; K
+Q: What does Tanooki Mario turn into?
+A: A statue | A sign | A hat | A block
+
+#1922
+; JP: ＰＣエンジンの、バージョンＵＰの為のカードは？ | システムカード / ヒューカード / クレジットカード / キャッシュカード
+; K
+Q: Which PC Engine card upgrades the system?
+A: System Card | HuCard | Credit card | Cash card
+
+#1923
+; JP: ゲームの周辺機器で、重低音を体感できるのは、[?][?]クッション？ | バーチャル / バーチャン / チャーハン / スピーカー
+; C - baachan/chahan puns adapted
+Q: Which game add-on lets you feel deep bass? The ____ Cushion.
+A: Virtual | Virtuous | Fried Rice | Speaker
+
+#1924
+; JP: 「スト{II}」シリーズで帽子をかぶっているのはキャミィとだれ？ | ベガ / サガット / ダルシム / オヤジ
+; C - Vega = M. Bison in the West
+Q: In Street Fighter II, who wears a cap besides Cammy?
+A: M. Bison | Sagat | Dhalsim | Old Man
+
+#1925
+; JP: 「ドラクエ」シリーズで宿屋を表す看板はどれ？ | ＩＮＮ / Ｐ / ＳＮＫ / ＩＭＦ
+; K
+Q: In the Dragon Quest series, which sign marks an inn?
+A: INN | P | SNK | IMF
+
+#1926
+; JP: 「ＦＦ{V}」で忍者刀は次の内どれ？ | さすけのかたな / エクスカリバー / エクスカリパー / かぜきりのやいば
+; K
+Q: In Final Fantasy V, which of these is a ninja sword?
+A: Sasuke | Excalibur | Excalipoor | Windslicer
+
+#1927
+; JP: マリオシリーズのマリオの国籍は？ | イタリア / イギリス / フランス / 日本
+; K
+Q: What nationality is Mario?
+A: Italian | British | French | Japanese
+
+#1928
+; JP: 「スーパーマリオ」シリーズの、　大ボスは？ | クッパ / ユッケ / ミノ / タン
+; C - Koopa/yukke/mino/tan = Korean BBQ puns, adapted
+Q: Who is the big boss of the Super Mario series?
+A: Bowser | Brisket | Tripe | Tongue
+
+#1929
+; JP: 「スーパーマリオＵＳＡ」のボス　キャラは？ | キャサリン / ヨッシー / ピーチ / オヤジ
+; C - Super Mario USA = Super Mario Bros. 2 (US); Catherine = Birdo
+Q: In Super Mario Bros. 2, which of these is a boss?
+A: Birdo | Yoshi | Peach | Old Man
+
+#1930
+; JP: 「マリオ」シリーズで、空を飛べるのは、[?][?]ヨッシー？ | ブルー / レッド / いない / オヤジ
+; K
+Q: In the Mario series, ____ Yoshi can fly.
+A: Blue | Red | No | Old Man
+
+#1931
+; JP: 「スーパーマリオＵＳＡ」のマムーの弱点は？ | 野菜 / 肉 / タン塩 / おやじ
+; K
+Q: In Super Mario Bros. 2, what is Wart's weakness?
+A: Vegetables | Meat | Salted tongue | Old men
+
+#1932
+; JP: 「スーパーマリオランド」で、　　タタンガの武器は？ | ハナビミサイル / ハナヤミサイル / バナナミサイル / オヤジミサイル
+; K
+Q: In Super Mario Land, what kind of missiles does Tatanga fire?
+A: Firework | Flower shop | Banana | Old Man
+
+#1933
+; JP: 「スーパーマリオランド」に同時に出るのは、ブロー、ブーチョと？ | ブーポン / ブートン / イカトン / チーポン
+; K - Japanese enemy names kept
+Q: In Super Mario Land, which enemy appears with Buro and Boocho?
+A: Boopon | Booton | Ikaton | Cheepon
+
+#1934
+; JP: 「スーパーマリオランド」のボス　キャラはどれ？ | クロス / トロス / シラス / メロン
+; K - Japanese names kept
+Q: In Super Mario Land, which of these is a boss?
+A: Kloss | Toros | Shirasu | Melon
+
+#1935
+; JP: マリオで、キノコ王国の住民を、岩やレンガにしてしまったのは？ | クッパ / カッパ / ナッパ / オヤジ
+; C - Koopa/kappa/nappa puns adapted
+Q: In Mario, who turned the Mushroom folk into bricks?
+A: Bowser | Bowler | Browser | Old Man
+
+#1936
+; JP: マリオシリーズで、ピーチ姫に結婚を迫ったのは？ | クッパ / カッパ / ナッパ / オヤジ
+; C - puns adapted
+Q: In the Mario series, who tries to force Peach to marry him?
+A: Bowser | Bouncer | Boxer | Old Man
+
+#1937
+; JP: マリオで出てくる、大きなトゲで　体当りしてくるのは？ | ブンブン / タタンガ / フンフン / オヤジ
+; K
+Q: In Mario, who charges at you with big spikes?
+A: Boom Boom | Tatanga | Fum Fum | Old Man
+
+#1938
+; JP: 「ダービースタリオン{II}」のセリで予算以上の馬を買うとどうなる？ | 破産 / 夜逃 / 借金 / 政治改革
+; K
+Q: In Derby Stallion II (JPN), what if you overspend at an auction?
+A: Bankruptcy | Skip town | Debt | Reform politics
+
+#1939
+; JP: 「真・女神転生{II}」で、実際には　出てこない場所は？ | 電話ボックス / ディスコ / カジノ / バー
+; K
+Q: In Shin Megami Tensei II (JPN), which place does NOT appear?
+A: Phone booth | Disco | Casino | Bar
+
+#1940
+; JP: 「ドラクエ{V}」で、メダルを集める趣味をもっているのは誰？ | メダル王 / メダルスライム / メダル人 / メダルおやじ
+; K
+Q: In Dragon Quest V, who collects medals as a hobby?
+A: Medal King | Medal Slime | Medal Man | Medal Old Man
+
+#1941
+; JP: 「ドラクエ{V}」のビアンカは、何屋の娘？ | 宿屋 / 八百屋 / 肉屋 / 武器屋
+; K
+Q: In Dragon Quest V, Bianca is the daughter of which shop?
+A: Inn | Greengrocer | Butcher | Weapon shop
+
+#1942
+; JP: 「ＦＦ{VI}」で、野生児ガウのオリジナルコマンドは？ | あばれる / あきれる / ものれーる / おそうじ
+; C - abareru/akireru puns adapted
+Q: In Final Fantasy VI, which is wild child Gau's command?
+A: Rage | Range | Rouge | Rogue
+
+#1943
+; JP: 「ＦＦ{VI}」ギャンブラー、セッツアーのオリジナルコマンドは？ | スロット / ナンパ / サラリーマン / オヤジ
+; K
+Q: In Final Fantasy VI, which is gambler Setzer's command?
+A: Slot | Flirt | Salaryman | Old Man
+
+#1944
+; JP: 「スーパーマリオ」で、コインを　１００枚集めると？ | １ＵＰ / 無敵 / オヤジマリオ / １００人マリオ
+; K
+Q: In Super Mario, what do you get for 100 coins?
+A: 1UP | Invincibility | Old Man Mario | 100 Marios
+
+#1945
+; JP: 「マリオとワリオ」のマリオは、　ワリオに何をかぶせられた？ | バケツ / ちゃわん / どびん / ズラ
+; K
+Q: In Mario & Wario, what did Wario put on Mario's head?
+A: Bucket | Rice bowl | Teapot | Wig
+
+#1946
+; JP: マリオシリーズで、ファイアマリオになれるアイテムは？ | ファイアフラワー / ファイアスター / ファイアキノコ / ファイアオヤジ
+; K
+Q: In the Mario series, which item makes Fire Mario?
+A: Fire Flower | Fire Star | Fire Mushroom | Fire Old Man
+
+#1947
+; JP: マリオシリーズで、風船マリオに　なれるアイテムは？ | パワーバルーン / パワーバゴーン / パワーストーン / パワーオヤジ
+; K
+Q: In the Mario series, which item makes Balloon Mario?
+A: P-Balloon | P-Baboon | Power Stone | Power Old Man
+
+#1948
+; JP: 「マリオワールド」土管に潜んで、近づくと飛び出してくるのは？ | Ｐパックン / Ｐポックン / Ｐコチャン / Ｐオヤジ
+; C - English name; puns adapted
+Q: In Mario World, what jumps out of a pipe as you near it?
+A: Piranha Plant | Piranha Pant | Pirate Plant | Old Man Plant
+
+#1949
+; JP: マリオシリーズで、マントマリオになれるアイテムは？ | マントバネ / マントヒヒ / マントオヤジ / トンマバネ
+; C - mantohihi (mandrill) pun adapted
+Q: In the Mario series, which item makes Cape Mario?
+A: Cape Feather | Cape Buffalo | Cape Cod | Old Man Cape
+
+#1950
+; JP: 「サンサーラナーガ２」の主人公はなんの見習い？ | 竜使い / お使い / お手伝い / 暗殺者
+; K
+Q: In Sansara Naga 2 (JPN), what is the hero an apprentice of?
+A: Dragon tamer | Errand boy | Helper | Assassin
+
+#1951
+; JP: マリオシリーズを作った会社は？ | 任天堂 / シャープ / ソニー / セガ
+; K
+Q: Which company makes the Mario series?
+A: Nintendo | Sharp | Sony | Sega
+
+#1952
+; JP: 次の中で「スト{II}」のシリーズに　付いていないタイトルは？ | ミラクル / ダッシュ / ターボ / スーパー
+; K - Dash = Champion Edition in Japan
+Q: Which title was never used for a Street Fighter II game?
+A: Miracle | Dash | Turbo | Super
+
+#1953
+; JP: マリオシリーズ、マントマリオで　ダッシュを続けると？ | 飛べる / 滑る / 消える / 踊る
+; K
+Q: In the Mario series, what if Cape Mario keeps dashing?
+A: He flies | He slides | He vanishes | He dances
+
+#1954
+; JP: マリオシリーズ、マリオの顔に付いているのは？ | くちひげ / めがね / にきび / こぶ
+; K
+Q: In the Mario series, what is on Mario's face?
+A: Mustache | Glasses | Pimple | Lump
+
+#1955
+; JP: 「スト{II}」シリーズ、ベガの帽子に付いているのは？ | ドクロ / マホウジン / ハンニャ / マヨケ
+; C - Vega = M. Bison in the West
+Q: In Street Fighter II, what's on M. Bison's cap?
+A: Skull | Magic circle | Hannya mask | Lucky charm
+
+#1956
+; JP: 「マリオワールド」天井に登って　落ちてくる敵はどれ？ | モートン / シートン / カートン / １０トン
+; K
+Q: In Mario World, which boss climbs the ceiling and drops?
+A: Morton | Seton | Carton | 10 Tons
+
+#1957
+; JP: 「マリオワールド」で、炎と甲羅　アタックをしてくるのは？ | ルドウィッグ / ルードヴィッヒ / ウイングマン / ラドン
+; K
+Q: In Mario World, which boss attacks with fire and its shell?
+A: Ludwig | Ludvig | Wingman | Rodan
+
+#1958
+; JP: 「マリオワールド」で早く倒さないと部屋が狭くなるのは、どの敵？ | ロイ / ロウ / ロム / ロア
+; K
+Q: In Mario World, which boss makes the room shrink?
+A: Roy | Ray | Rob | Ron
+
+#1959
+; JP: 「マリオワールド」で、傾く台座で対戦するボスキャラは？ | ラリー / ミリー / ラリルー / ラー
+; K
+Q: In Mario World, which boss do you fight on a tilting stage?
+A: Larry | Milly | Lalilu | Ra
+
+#1960
+; JP: 「スーパーマリオＵＳＡ」でドリームマシンを使っていたのは？ | マムー / マモー / アムー / ンムー
+; C - Mamu = Wart; puns adapted
+Q: In Super Mario Bros. 2, who used the Dream Machine?
+A: Wart | Wort | Warp | Wartz
+
+#1961
+; JP: 「スーパーマリオＵＳＡ」で、自分を女の子だと思っているのは？ | キャサリン / マリリン / アイリン / メイリン
+; C - Catherine = Birdo
+Q: In Super Mario Bros. 2, which boss thinks he's a girl?
+A: Birdo | Marilyn | Irene | Meiling
+
+#1962
+; JP: 「スーパーマリオＵＳＡ」で、卵を吐いてくるボスキャラは？ | キャサリン / マリリン / アイリン / メイリン
+; C - Catherine = Birdo
+Q: In Super Mario Bros. 2, which boss spits eggs?
+A: Birdo | Marilyn | Irene | Meiling
+
+#1963
+; JP: 「スーパーマリオＵＳＡ」で、爆弾好きのボスキャラは？ | ドンチュルゲ / ドンゲルゲ / ドガーンゲ / ドストエフスキー
+; C - Donchurge = Mouser
+Q: In Super Mario Bros. 2, which boss loves bombs?
+A: Mouser | Dongerge | Dogaange | Dostoevsky
+
+#1964
+; JP: 「スーパーマリオＵＳＡ」で、頭が３つある大蛇の名前は？ | ガプチョ / カプッチョ / カプリコ / ガキンチョ
+; C - Gapucho = Tryclyde
+Q: In Super Mario Bros. 2, what is the three-headed snake?
+A: Tryclyde | Cappuccino | Capriccio | Brat
+
+#1965
+; JP: 「スーパーマリオＵＳＡ」のボスキャラで分裂する火のモンスターは？ | ヒーボーボー / ヒーメラメラ / ピーコック / ビンボーボー
+; C - Hiiboboo = Fryguy
+Q: In Super Mario Bros. 2, which fire boss splits in pieces?
+A: Fryguy | Flyguy | Shyguy | Dryguy
+
+#1966
+; JP: 「スーパーマリオＵＳＡ」のボス　キャラでハサミで岩を投げるのは？ | チョッキー / ショッキー / ラッキー / ショッカー
+; C - Chokkie = Clawgrip
+Q: In Super Mario Bros. 2, which crab boss throws rocks?
+A: Clawgrip | Shockey | Lucky | Shocker
+
+#1967
+; JP: マリオで、口からシューリンガムを吐き出す敵キャラは？ | ガボン / ドボン / リボン / スポン
+; C - Gabon = Spike
+Q: In Mario, which enemy coughs up a spiked ball?
+A: Spike | Dobon | Ribbon | Spon
+
+#1968
+; JP: マリオシリーズで、空を飛ぶワリオはどれ？ | ジェットワリオ / マントワリオ / ショックワリオ / ロケットワリオ
+; K
+Q: In the Wario games, which Wario can fly?
+A: Jet Wario | Cape Wario | Shock Wario | Rocket Wario
+
+#1969
+; JP: マリオシリーズのワリオ、帽子の鼻から火を吹くのは？ | ドラゴンワリオ / ファイヤーワリオ / オヤジワリオ / シャッポワリオ
+; K
+Q: In the Wario games, which Wario breathes fire from his hat?
+A: Dragon Wario | Fire Wario | Old Man Wario | Chapeau Wario
+
+#1970
+; JP: マリオシリーズで、力自慢のワリオは何という？ | ブルワリオ / マッスルワリオ / デカワリオ / ブル中野
+; C - Bull Nakano = Japanese wrestler
+Q: In the Wario games, what is the strongman Wario called?
+A: Bull Wario | Muscle Wario | Big Wario | Bull Nakano
+
+#1971
+; JP: マリオシリーズ、南国に住む、雪　だるま海賊兵の名前は？ | いしだるま / いわだるま / いしあたま / いしおやじ
+; K - Japanese names kept
+Q: In Wario Land, what are the tropical snowman pirates called?
+A: Ishidaruma | Iwadaruma | Ishiatama | Ishioyaji
+
+#1972
+; JP: マリオシリーズ、ハニワに似た　　ワリオの味方の名前は？ | ハニハニ / ハニー / ホジホジ / ムニムニ
+; K
+Q: In Wario Land, what's Wario's clay-figure-like helper called?
+A: Hanihani | Honey | Hojihoji | Munimuni
+
+#1973
+; JP: マリオシリーズ、色々なアイテムが隠されているブロックは？ | ハテナブロック / ナゾノブロック / ハデナブロック / シベロンブロック
+; C - puns adapted
+Q: In the Mario series, which block hides all kinds of items?
+A: ? Block | Riddle Block | Gaudy Block | Siberia Block
+
+#1974
+; JP: マリオシリーズ、ヨッシーが履いている靴の色は？ | 赤 / 黄色 / 水玉 / ギンガムチェック
+; K
+Q: In the Mario series, what color are Yoshi's shoes?
+A: Red | Yellow | Polka dot | Gingham
+
+#1975
+; JP: 「マリオカート」に登場するキャラクターは？ | ルイージ / ワリオ / バリチェロ / アンドレッティ
+; K
+Q: Which of these drivers is in Super Mario Kart?
+A: Luigi | Wario | Barrichello | Andretti
+
+#1976
+; JP: 「マリオカート」で、踏むとスピンしてしまうアイテムは？ | バナナの皮 / スライム / バネ / 爆弾
+; K
+Q: In Super Mario Kart, which item makes you spin out?
+A: Banana peel | Slime | Spring | Bomb
+
+#1977
+; JP: 「ドラクエ{I}」で、ドムドーラの町のどこかにある鎧は？ | ロトの鎧 / 魔法の鎧 / ハイレグ水着 / トロの鎧
+; K
+Q: In Dragon Quest, which armor is hidden in the town of Domdora?
+A: Roto's Armor | Magic Armor | High-leg Suit | Toro's Armor
+
+#1978
+; JP: 「ドラクエ{I}」で、太陽の石を手に入れるために必要なアイテムは？ | 魔法の鍵 / 竜の鱗 / 雨雲の杖 / 最後の鍵
+; K
+Q: In Dragon Quest, which item do you need to get the Sun Stone?
+A: Magic Key | Dragon Scale | Staff of Rain | Last Key
+
+#1979
+; JP: 「ドラクエ{I}」で、ラダトームに　隠されていたのは？ | 太陽の石 / 銀のたてごと / 雨雲の杖 / 虹のしずく
+; K
+Q: In Dragon Quest, what is hidden in Radatome?
+A: Sun Stone | Silver Harp | Staff of Rain | Rainbow Drop
+
+#1980
+; JP: 「ドラクエ{I}」で、ガライの町に　ある壁はどれ？ | 暗闇の壁 / 光の壁 / 薄闇の壁 / 大昔の壁
+; K
+Q: In Dragon Quest, which wall is in the town of Garai?
+A: Dark Wall | Light Wall | Dusk Wall | Ancient Wall
+
+#1981
+; JP: 「ドラクエ{I}」で、経験値を一番　貰えるモンスターは？ | ゴーレム / キメラ / メタルスライム / ゴールドマン
+; K
+Q: In Dragon Quest, which monster gives the most EXP?
+A: Golem | Chimaera | Metal Slime | Goldman
+
+#1982
+; JP: 「ドラクエ{I}」で、貰える経験値が一番低いのは？ | スライム / ドラキー / スライムベス / マネマネ
+; K
+Q: In Dragon Quest, which monster gives the least EXP?
+A: Slime | Dracky | She-Slime | Mimic
+
+#1983
+; JP: 「ドラクエ{I}」で、奏でると敵が　よってくるアイテムは？ | 銀の竪琴 / 妖精の笛 / 黄金の爪 / 大地のドラム
+; K
+Q: In Dragon Quest, which item lures monsters when played?
+A: Silver Harp | Fairy Flute | Golden Claw | Earth Drum
+
+#1984
+; JP: 「ドラクエ{I}」で、虹の橋を掛けるために必要なアイテムは？ | 虹のしずく / 虹のなみだ / 虹のルーシー / 虹のかがみ
+; C - Rainbow Lucy = Japanese pun
+Q: In Dragon Quest, which item makes the rainbow bridge?
+A: Rainbow Drop | Rainbow Tear | Rainbow Lucy | Rainbow Mirror
+
+#1985
+; JP: 「ドラクエ{I}」で、雨をもたらす　アイテムといえば？ | 雨雲の杖 / 雨雲の鏡 / 呪いの杖 / 雨雲の鎧
+; K
+Q: In Dragon Quest, which item brings the rain?
+A: Staff of Rain | Mirror of Rain | Cursed Staff | Rain Armor
+
+#1986
+; JP: 「ドラクエ{II}」で、天上の女神が　紡いだ糸は？ | 雨露の糸 / 天使の糸 / 絹の糸 / 銀の糸
+; K
+Q: In Dragon Quest II, which thread did the goddess spin?
+A: Dew Yarn | Angel Thread | Silk Thread | Silver Thread
+
+#1987
+; JP: 「ドラクエ{II}」で、隠された真実を写す鏡は？ | ラーの鏡 / リーの鏡 / ルーの鏡 / レーの鏡
+; K
+Q: In Dragon Quest II, which mirror reveals the hidden truth?
+A: Mirror of Ra | Mirror of Ri | Mirror of Ru | Mirror of Re
+
+#1988
+; JP: 「ドラクエ{II}」で高所から落ちると滑空できるマントは？ | 風のマント / シルフのマント / 風のトンマ / 風のシルフィード
+; C - sound-alike answers adapted
+Q: In Dragon Quest II, which cloak glides when you fall?
+A: Wind Cloak | Sylph Cloak | Wind Clock | Wind Sylphid
+
+#1989
+; JP: 「ドラクエ{II}」で、少しＭＰを回復できるアイテムは？ | 祈りの指輪 / ルビスの恵み / 祈りの鏡 / 大自然の恵み
+; K
+Q: In Dragon Quest II, which item restores a little MP?
+A: Prayer Ring | Rubiss's Gift | Prayer Mirror | Nature's Gift
+
+#1990
+; JP: 「ドラクエ{II}」で、最高の守備力をもつ鎧はどれ？ | 悪魔の鎧 / 天使の鎧 / 鋼鉄の鎧 / 皮の鎧
+; K
+Q: In Dragon Quest II, which armor has the best defense?
+A: Demon Armor | Angel Armor | Steel Armor | Leather Armor
+
+#1991
+; JP: 「ドラクエ{II}」で、力尽きた仲間に与えて、生き返らせるアイテムは？ | 世界樹の葉 / 月の水 / 聖水 / 黄金水
+; C - golden water = pee joke
+Q: In Dragon Quest II, which item revives a fallen ally?
+A: World Tree Leaf | Moon Water | Holy Water | Golden Water
+
+#1992
+; JP: 「ドラクエ{II}」の剣で、一度に二回打撃を与えられるのは？ | 隼の剣 / 鷹の剣 / 鷺の剣 / 鳩の剣
+; K
+Q: In Dragon Quest II, which sword strikes twice at once?
+A: Falcon Sword | Hawk Sword | Heron Sword | Dove Sword
+
+#1993
+; JP: 「ドラクエ{II}」の防具で、兜と付くのはロトの兜と、もう一つは何？ | 鉄の兜 / 銀の兜 / 銅の兜 / 金の兜
+; K
+Q: In Dragon Quest II, which helmet is there besides Roto's?
+A: Iron Helmet | Silver Helmet | Copper Helmet | Gold Helmet
+
+#1994
+; JP: 「ドラクエ{III}」のアイテムで素早さが２倍になる腕輪は？ | 星降る腕輪 / 太陽の腕輪 / 大地の腕輪 / 月の腕輪
+; K
+Q: In Dragon Quest III, which bracelet doubles your speed?
+A: Meteorite Band | Sun Band | Earth Band | Moon Band
+
+#1995
+; JP: 「ドラクエ{III}」で、マヒした体からしびれを取り除くアイテムは？ | 満月草 / 三日月草 / 新月草 / 雨露草
+; K
+Q: In Dragon Quest III, which item cures paralysis?
+A: Full Moon Herb | Crescent Herb | New Moon Herb | Dew Herb
+
+#1996
+; JP: 「ドラクエ{III}」のアイテムで敵一匹を混乱に陥れるのは？ | 毒蛾の粉 / コブラの粉 / 白い粉 / モスラの粉
+; K
+Q: In Dragon Quest III, which item confuses one enemy?
+A: Moth Powder | Cobra Powder | White Powder | Mothra Powder
+
+#1997
+; JP: 「ドラクエ{III}」で歩くだけで経験値が貰える靴は？ | 幸せの靴 / 不思議な靴 / 天使の靴 / 運動靴
+; K
+Q: In Dragon Quest III, which shoes earn EXP as you walk?
+A: Happy Shoes | Mystic Shoes | Angel Shoes | Sneakers
+
+#1998
+; JP: 「ドラクエ{III}」で、バギの効果を　持つ杖はどれ？ | 裁きの杖 / 怒りの杖 / 嘆きの杖 / 不幸の杖
+; K
+Q: In Dragon Quest III, which staff casts Baggi?
+A: Judgment Staff | Wrath Staff | Sorrow Staff | Woe Staff
+
+#1999
+; JP: 「ドラクエ{III}」で３ＭＰを消費してかなりのダメージを与える杖は？ | 理力の杖 / 封魔の杖 / 破魔の杖 / 怒りの杖
+; K
+Q: In Dragon Quest III, which staff uses 3 MP for big damage?
+A: Staff of Force | Sealing Staff | Exorcist Staff | Staff of Wrath
+
+#2000
+; JP: 「ドラクエ{III}」の剣で、敵の守備力を下げる効果があるのは？ | 草薙の剣 / スサノオの剣 / スライムの剣 / 大地の剣
+; K
+Q: In Dragon Quest III, which sword lowers enemy defense?
+A: Kusanagi Sword | Susanoo Sword | Slime Sword | Earth Sword
+
+#2001
+; JP: 「ドラクエ{III}」で、ベギラゴンの効果を持っているのは、どの剣？ | 雷神の剣 / 稲妻の剣 / 雷光の剣 / 黄金の剣
+; K
+Q: In Dragon Quest III, which sword casts Begiragon?
+A: Thunder Sword | Lightning Sword | Flash Sword | Golden Sword
+
+#2002
+; JP: 「ドラクエ{III}」の防具で、ザキ系の魔法に耐性があるのは？ | 天使のローブ / 光のローブ / バスローブ / ワードローブ
+; C - bathrobe/wardrobe puns kept
+Q: In Dragon Quest III, which robe resists Zaki spells?
+A: Angel's Robe | Robe of Light | Bathrobe | Wardrobe
+
+#2003
+; JP: 「ドラクエ{III}」で、装備すると猫の姿になる防具は？ | ぬいぐるみ / きぐるみ / みぐるみ / 猫皮の鎧
+; C - puns adapted
+Q: In Dragon Quest III, which armor makes you look like a cat?
+A: Plush Suit | Mascot Suit | Birthday Suit | Catskin Armor
+
+#2004
+; JP: 「ドラクエ{III}」の、商人・遊び人用の最高級の兜は？ | ターバン / アーバン / レイバン / テイジン
+; C - Teijin = Japanese company
+Q: In Dragon Quest III, the best helmet for merchants is a ____.
+A: Turban | Urban | Ray-Ban | Teijin
+
+#2005
+; JP: 「ドラクエ{IV}」の、第一章の主人公は？ | ライアン / ライジン / ライデン / ライディーン
+; K
+Q: In Dragon Quest IV, who is the hero of Chapter 1?
+A: Ryan | Raijin | Raiden | Raideen
+
+#2006
+; JP: 「ドラクエ{IV}」の、第二章のおてんば姫の名前は？ | アリーナ / マリーナ / リアーナ / ナリーア
+; K
+Q: In Dragon Quest IV, who is the tomboy princess of Chapter 2?
+A: Arina | Marina | Riana | Naria
+
+#2007
+; JP: 「ドラクエ{IV}」で、第二章にでてくる神官の名前は？ | クリフト / クリフ / ドリフト / シェリフ
+; C - sound-alike answers adapted
+Q: In Dragon Quest IV, what's the Chapter 2 priest's name?
+A: Clift | Cliff | Drift | Sheriff
+
+#2008
+; JP: 「ドラクエ{IV}」の、第三章の主人公は？ | トルネコ / キリコ / チェルネンコ / ネネ
+; K
+Q: In Dragon Quest IV, who is the hero of Chapter 3?
+A: Torneko | Kiriko | Chernenko | Nene
+
+#2009
+; JP: 「ドラクエ{IV}」の第二章にでてくる魔法使いの老人の名前は？ | ブライ / ミライ / トライ / エライ
+; C - sound-alike answers adapted
+Q: In Dragon Quest IV, who is the old Chapter 2 wizard?
+A: Brey | Brie | Pray | Prey
+
+#2010
+; JP: 「ドラクエ{IV}」の第四章の主人公でお姉さんのほうの名前は？ | マーニャ / トーニャ / イヤニャ / ニャームコ
+; K
+Q: In Dragon Quest IV, who is the older sister in Chapter 4?
+A: Manya | Tonya | Iyanya | Nyamco
+
+#2011
+; JP: 「ドラクエ{IV}」の第四章の主人公で妹のほうの名前は？ | ミネア / ラミア / ダミアン / リディア
+; K
+Q: In Dragon Quest IV, who is the younger sister in Chapter 4?
+A: Minea | Lamia | Damien | Lydia
+
+#2012
+; JP: 「ドラクエ{IV}」の第五章の主人公の職業は？ | 勇者 / 魔法使い / 医者 / 魔物使い
+; K
+Q: In Dragon Quest IV, what is the Chapter 5 hero's job?
+A: Hero | Wizard | Doctor | Monster tamer
+
+#2013
+; JP: 「ドラクエ{IV}」のダンジョンの中にないのは？ | エスカレーター / エレベーター / 地底湖 / 宝箱
+; K
+Q: In Dragon Quest IV, which is NOT found in dungeons?
+A: Escalator | Elevator | Cave lake | Treasure chest
+
+#2014
+; JP: 「ドラクエ{IV}」カジノの配当メダル、何枚からファンファーレが鳴る？ | １万枚以上 / ９百枚以上 / １０万枚以上 / ３枚以上
+; K
+Q: In Dragon Quest IV's casino, how many medals play a fanfare?
+A: 10,000 or more | 900 or more | 100,000 or more | 3 or more
+
+#2015
+; JP: 「ドラクエ{V}」で、妖精の村のポワンの側近の少女の名前は？ | ペラ / サラ / ベム / ベロ
+; K
+Q: In Dragon Quest V, who is Poan's helper in the fairy village?
+A: Pera | Sara | Bem | Bero
+
+#2016
+; JP: 「ドラクエ{V}」で、季節を告げる役目を持った女の子の名前は？ | ポワン / プワン / ワンワン / ポワトリン
+; K
+Q: In Dragon Quest V, who announces the change of seasons?
+A: Poan | Puwan | Wanwan | Poitrine
+
+#2017
+; JP: 「ドラクエ{V}」で、一度に二回攻撃できる女性専用の武器は？ | キラーピアス / キラーリング / キラーエイセイ / キラーピザ
+; K
+Q: In Dragon Quest V, which women-only weapon hits twice?
+A: Killer Earrings | Killer Ring | Killer Comet | Killer Pizza
+
+#2018
+; JP: 「ドラクエ{V}」のアイテムで、使うとベホイミの効果を発揮する杖は？ | 祝福の杖 / 好運の杖 / 開運の杖 / 復讐の杖
+; K
+Q: In Dragon Quest V, which staff casts Behoimi?
+A: Blessed Staff | Lucky Staff | Fortune Staff | Revenge Staff
+
+#2019
+; JP: 「ドラクエ{V}」で、うろこの鎧に匹敵する男性用防具は？ | ステテコパンツ / ラクダノモモヒキ / サルマタ / Ｔバックパンツ
+; K
+Q: In Dragon Quest V, which men's armor equals Scale Armor?
+A: Boxer Shorts | Camel Johns | Loincloth | Thong
+
+#2020
+; JP: 「ドラクエ{V}」で、純粋な心の女性専用防具は？ | プリンセスローブ / ミネルバローブ / バスローブ / プリンスグローブ
+; K
+Q: In Dragon Quest V, which armor is for pure-hearted women only?
+A: Princess Robe | Minerva Robe | Bathrobe | Prince Glove
+
+#2021
+; JP: 「ドラクエ{V}」で、モンスターしか装備できない防具は？ | サタンヘルム / ルシファーヘルム / タンツボ / ゴッドベル
+; K
+Q: In Dragon Quest V, which armor can only monsters wear?
+A: Satan Helm | Lucifer Helm | Spittoon | God Bell
+
+#2022
+; JP: 「ドラクエ{V}」で、戦闘中ＨＰが３０づつ回復する鎧は？ | 神秘の鎧 / 秘密の鎧 / 便秘の鎧 / 秘法の鎧
+; K
+Q: In Dragon Quest V, which armor heals 30 HP each turn?
+A: Mystic Armor | Secret Armor | Constipation | Arcane Armor
+
+#2023
+; JP: 「ロマサガ２」で、最初に闘う七英雄は誰？ | クジンシー / ボクオーン / ハイジ / パンシロン
+; K - English names from the 2016 release
+Q: In Romancing SaGa 2, which Seven Hero do you fight first?
+A: Kzinssie | Bokhohn | Heidi | Pansiron
+
+#2024
+; JP: 「ロマサガ２」で、浮遊城にいる七英雄は誰？ | ワグナス / スービエ / キグナス / ボケナス
+; K
+Q: In Romancing SaGa 2, which hero is in the floating castle?
+A: Wagnas | Subier | Cygnus | Bokenasu
+
+#2025
+; JP: 「ロマサガ２」で、マリオネットを使ってくるのは七英雄の誰？ | ボクオーン / ノエル / ボクダヨーン / イェナイ
+; K
+Q: In Romancing SaGa 2, which hero uses marionettes?
+A: Bokhohn | Noel | Bokudayon | Yenai
+
+#2026
+; JP: 「ロマサガ２」で、移動湖にいたのは七英雄の誰？ | ノエル / ロックブーケ / パンクロック / ミカエル
+; K
+Q: In Romancing SaGa 2, which hero was in the moving lake?
+A: Noel | Rocbouquet | Punk Rock | Michael
+
+#2027
+; JP: 「ロマサガ２」で、いつもさまよっている七英雄は誰？ | ダンターグ / ワグナス / ダンバイン / ボーナス
+; K
+Q: In Romancing SaGa 2, which of the Seven Heroes always wanders?
+A: Dantarg | Wagnas | Dunbine | Bonus
+
+#2028
+; JP: 「ロマサガ２」で、海にいる七英雄は誰？ | スービエ / クジンシー / ソコビエ / クジビキー
+; K
+Q: In Romancing SaGa 2, which of the Seven Heroes is in the sea?
+A: Subier | Kzinssie | Sokobie | Kujibiki
+
+#2029
+; JP: 「ロマサガ２」で、ある地方の男をすべて誘惑してしまったのは？ | ロックブーケ / ノエル / ブーケガルニ / ノルマンディ
+; K
+Q: In Romancing SaGa 2, who seduced every man in a land?
+A: Rocbouquet | Noel | Bouquet Garni | Normandy
+
+#2030
+; JP: 「ＦＦ{V}」でナイトのアビィリティにあるのは？ | 両手持ち / 防ぐ / 風船 / モテモテ
+; K
+Q: In Final Fantasy V, which is a Knight ability?
+A: Two-Handed | Block | Balloon | Popularity
+
+#2031
+; JP: 「ＦＦ{V}」で、モンクのアビリティにあるのは？ | チャクラ / クロスカウンター / モトクロス / アグラ
+; K
+Q: In Final Fantasy V, which is a Monk ability?
+A: Chakra | Cross Counter | Motocross | Cross-legged
+
