@@ -1,0 +1,20 @@
+; LOCALIZED EDITION ONLY: replacement questions for Japan-specific ones.
+; The straight edition ignores this file; the localized edition uses these entries instead of the same numbers in
+; questions.txt (which keeps the faithful translation of every question).
+;
+; Format, same as questions.txt plus two fields:
+;   #NNNN          question number being replaced (see script/questions_jp.txt for the original)
+;   Q: / A:        as in questions.txt (correct answer first; max 15 characters per answer)
+;   Src:           where the fact was checked (one or more Src: lines; URL or book/page)
+;   Status:        draft  = waiting for review   |   ok = reviewed and approved
+;   ; WAS ...      comment with the original question, so the replacement can be judged against it
+; Rules: keep the category and difficulty tier of the slot; prefer references from around 1995;
+; wrong answers should be plausible, plus the odd joke answer like the originals.
+;
+; Example (commented out):
+; #0000
+; ; WAS: 1994 Daikin Orchid Ladies winner? | Akiko Fukushima / ...
+; Q: Who won the 1994 U.S. Women's Open golf championship?
+; A: Patty Sheehan | Laura Davies | Annika Sorenstam | Nancy Lopez
+; Src: https://en.wikipedia.org/wiki/1994_U.S._Women%27s_Open
+; Status: draft

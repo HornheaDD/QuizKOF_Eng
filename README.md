@@ -17,11 +17,17 @@ and a straight translation that keeps every original question.
 
 ## Build and run (MAME)
 
-    python3 tools/build.py --demo
-    mame quizkof -bios japan -rompath "build/mame;work/roms"
+Two editions share the story, menus and graphics and differ only in the questions:
+**localized** (Japan-specific questions replaced with English-language ones, `translation/questions_localized.txt`)
+and **straight** (every original question translated as-is, `translation/questions.txt`).
 
-The build also writes `build/zip/quizkof.zip` (the same set, zipped) for use with your own MAME setup:
-put it in a ROM folder that doesn't also hold the original `quizkof.zip`, next to `neogeo.zip`.
+    python3 tools/build.py --demo                      # localized edition (default)
+    python3 tools/build.py --demo --edition straight
+    mame quizkof -bios japan -rompath "build/localized/mame;work/roms"
+
+Each edition is written to `build/<edition>/mame/quizkof/` and `build/<edition>/zip/quizkof.zip` (the same set,
+zipped) for use with your own MAME setup: put the zip in a ROM folder that doesn't also hold the original
+`quizkof.zip`, next to `neogeo.zip`.
 
 No game data is included in this repository: put your own `quizkof` ROM files in `orig/` (see `docs/TECHNICAL.md`).
 

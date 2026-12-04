@@ -2,7 +2,8 @@
 
 ## Next
 - [ ] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
-- [ ] Translate questions block by block; replacements in a separate reviewed list with sources
+- [ ] Translate questions block by block (questions.txt = straight translation of every question); replacements
+      go in translation/questions_localized.txt with Src: + Status: draft/ok for review
 - [ ] Dialogue 760-1289 (chapters 2-4, endings) — 0-759 and 1290-1317 done
 - [ ] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
       Japanese (questions x1.00, dialogue x1.01); original Japanese leaves 18.3 KB free, full English projected
@@ -36,6 +37,7 @@
       `tools/build.py --demo` fills untranslated question slots with translated ones (demo only!)
 - [x] Chapter 1 card fix (title overran into code at 0x4D68); card hold 4 s, input locked 2 s (codepatch.py)
 - [x] How-to-play screen text (ui.txt howto1-3)
+- [x] Two editions: build.py --edition localized|straight (questions_localized.txt overrides)
 - [x] Attract-mode story crawl (crawlgfx.py, translation/crawl.txt)
 - [x] Title logo QUIZ / KING OF / FIGHTERS (titlegfx.py)
 - [x] Quota-clear banner QUOTA CLEAR! / BANZAI! (menugfx.py)

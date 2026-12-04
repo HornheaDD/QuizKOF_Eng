@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
-"""Build the English ROM set: build/mame/quizkof/ (run MAME with -rompath build/mame) and build/zip/quizkof.zip.
+"""Build the English ROM set.
 
-Reads translation/questions.txt and translation/dialogue.txt; untranslated entries keep the Japanese.
+usage: build.py [--edition localized|straight] [--demo]
+
+Editions (same story, menus and graphics; only the question set differs):
+  localized  (default) translation/questions.txt with translation/questions_localized.txt on top: Japan-specific
+             questions replaced by English-language ones
+  straight   translation/questions.txt only: every original question, translated as-is
+Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/mame) and
+        build/<edition>/zip/quizkof.zip. Untranslated entries keep the Japanese.
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
@@ -9,8 +16,8 @@ import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, cr
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
-OUT = os.path.join(ROOT, 'build', 'mame', 'quizkof')
-ZIP = os.path.join(ROOT, 'build', 'zip', 'quizkof.zip')
+EDITIONS = ('localized', 'straight')
+OUT = ZIP = None          # set per edition in main()
 PAGE_LINES = 2           # dialogue box: 2 lines of 32 characters per page
 ANSWER_CHARS = 15        # 16 would touch the next column's A-D label
 FONT_END = 0xD5A          # codes below this are font tiles (level-1 set); pair tiles go into unused ones
@@ -54,11 +61,26 @@ def genre_tiers(d):
     return out
 
 
+def out_paths(edition):
+    return (os.path.join(ROOT, 'build', edition, 'mame', 'quizkof'),
+            os.path.join(ROOT, 'build', edition, 'zip', 'quizkof.zip'))
+
+
 def main():
+    global OUT, ZIP
     demo = '--demo' in sys.argv
+    edition = 'localized'
+    if '--edition' in sys.argv:
+        edition = sys.argv[sys.argv.index('--edition') + 1]
+        if edition not in EDITIONS: raise SystemExit('unknown edition %r (use %s)' % (edition, ' / '.join(EDITIONS)))
+    if OUT is None: OUT, ZIP = out_paths(edition)
     d = bytearray(swap16(open(os.path.join(ORIG, '080-p1.bin'), 'rb').read()))
     qs = tb.read_questions(d); ds = tb.read_dialogue(d)
     tq = parse_entries(os.path.join(ROOT, 'translation', 'questions.txt'))
+    loc = parse_entries(os.path.join(ROOT, 'translation', 'questions_localized.txt'))
+    drafts = [i for i, lines in loc.items() if any(l.split(':', 1)[0].strip() == 'Status' and
+                                                    l.split(':', 1)[1].strip() != 'ok' for l in lines)]
+    if edition == 'localized': tq.update(loc)
     td = parse_entries(os.path.join(ROOT, 'translation', 'dialogue.txt'))
 
     # codes still needed by Japanese text that stays -> not available for pair tiles
@@ -74,7 +96,7 @@ def main():
     errors = []
 
     for i, lines in sorted(tq.items()):
-        kv = dict(l.split(':', 1) for l in lines)
+        kv = dict((k.strip(), v) for k, v in (l.split(':', 1) for l in lines))   # Q, A (+ Src, Status: ignored here)
         try:
             qtxt = entext.wrap(kv['Q'].strip())
             ql = entext.encode_lines(qtxt, alloc)
@@ -152,7 +174,9 @@ def main():
     open(os.path.join(OUT, mame_name('080-c3.bin')), 'wb').write(c3)
     open(os.path.join(OUT, mame_name('080-c4.bin')), 'wb').write(c4)
 
-    print('questions translated %d, dialogue %d' % (len(tq), len(td)))
+    print('%s edition: questions translated %d (%d localized replacements%s), dialogue %d'
+          % (edition.upper(), len(tq), len(loc) if edition == 'localized' else 0,
+             ', %d still draft' % len(drafts) if edition == 'localized' and drafts else '', len(td)))
     print('pair tiles used %d, free left %d' % (len(alloc.map) - 1, len(alloc.free)))
     print('text pool: dialogue table 0x%x, question table 0x%x, end 0x%x (%d bytes free)'
           % (lay['dtable'], lay['qtable'], lay['end'], tb.POOL_END - lay['end']))
@@ -162,7 +186,7 @@ def main():
     with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
         for f in sorted(os.listdir(OUT)): z.write(os.path.join(OUT, f), f)
     print('-> %s' % OUT)
-    print('-> %s%s' % (ZIP, '  (DEMO build)' if demo else ''))
+    print('-> %s%s' % (ZIP, '  (%s, DEMO build)' % edition if demo else '  (%s)' % edition))
 
 
 if __name__ == '__main__':
