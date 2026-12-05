@@ -1010,3 +1010,194 @@ Q: Which KOF was the first to let you pick your own teammates?
 A: KOF '95 | KOF '94 | KOF '96 | KOF '97
 Src: https://en.wikipedia.org/wiki/The_King_of_Fighters_%2795 (Team Edit)
 Status: ok
+
+; ---- Movies tier 1 (#2160-#2287): Japanese films, actors and directors, Japan-only details
+; ---- -> Western films of the time (and classics)
+#2163
+; WAS: Who starred in the Tora-san film series? | Kiyoshi Atsumi
+Q: In Forrest Gump, "Life is like a box of ____."
+A: chocolates | candy | cookies | donuts
+Src: https://en.wikipedia.org/wiki/Forrest_Gump
+Status: ok
+
+#2166
+; WAS: Who starred in the 1993 film REX: A Dinosaur Story? | Yumi Adachi
+Q: In The Lion King, who is Simba's wicked uncle?
+A: Scar | Mufasa | Zazu | Rafiki
+Src: https://en.wikipedia.org/wiki/Scar_(The_Lion_King)
+Status: ok
+
+#2189
+; WAS: In Village of Eight Graves, the detective is ____ Kindaichi. | Kosuke
+Q: Who directed Pulp Fiction?
+A: Q. Tarantino | M. Scorsese | O. Stone | R. Rodriguez
+Src: https://en.wikipedia.org/wiki/Pulp_Fiction
+Status: ok
+
+#2194
+; WAS: In Japan Sinks, what makes Japan sink? | Earthquakes
+Q: In Speed, the bus blows up if it drops below what speed?
+A: 50 mph | 30 mph | 60 mph | 70 mph
+Src: https://en.wikipedia.org/wiki/Speed_(1994_film)
+Status: ok
+
+#2195
+; WAS: Which effects legend made The War of the Gargantuas? | Eiji Tsuburaya
+Q: Who animated the skeletons in Jason and the Argonauts?
+A: R. Harryhausen | Willis O'Brien | Stan Winston | Phil Tippett
+Src: https://en.wikipedia.org/wiki/Ray_Harryhausen
+Status: ok
+
+#2196
+; WAS: Who was NEVER in a Sukeban Deka film? | Arisa Mizuki
+Q: In Casablanca, Ilsa says, "Play it, ____."
+A: Sam | Rick | Louis | Victor
+Src: https://en.wikipedia.org/wiki/Casablanca_(film)
+Status: ok
+
+#2197
+; WAS: Which of these films did Beat Takeshi direct? | Sonatine
+Q: In The Wizard of Oz, what is Dorothy's dog called?
+A: Toto | Lassie | Benji | Rex
+Src: https://en.wikipedia.org/wiki/Toto_(Oz)
+Status: ok
+
+#2219
+; WAS: Who is the hero of the 1994 Japanese film RAMPO? | Edogawa Rampo
+Q: In Citizen Kane, what is Kane's famous last word?
+A: Rosebud | Moonbeam | Bluebird | Sunflower
+Src: https://en.wikipedia.org/wiki/Citizen_Kane
+Status: ok
+
+#2220
+; WAS: Which sport is the 1994 Japanese film Shoot! about? | Soccer
+Q: In the first Rocky, who does Rocky fight for the title?
+A: Apollo Creed | Ivan Drago | Clubber Lang | Tommy Gunn
+Src: https://en.wikipedia.org/wiki/Rocky
+Status: ok
+
+#2222
+; WAS: Which folk tale is the film Mizu no Tabibito based on? | Issun-boshi
+Q: In The Godfather, what is the family's name?
+A: Corleone | Soprano | Gambino | Capone
+Src: https://en.wikipedia.org/wiki/The_Godfather
+Status: ok
+
+#2223
+; WAS: In the film Inamura Jane, what comes to Inamura? | A typhoon
+Q: In Ghost (1990), who plays the psychic Oda Mae Brown?
+A: Whoopi Goldberg | Diana Ross | Oprah Winfrey | Tina Turner
+Src: https://en.wikipedia.org/wiki/Ghost_(1990_film)
+Status: ok
+
+#2224
+; WAS: What was Hidekazu Akai's nickname as a boxer? | Naniwa Rocky
+Q: Who dresses up as a nanny in Mrs. Doubtfire?
+A: R. Williams | S. Martin | B. Murray | T. Hanks
+Src: https://en.wikipedia.org/wiki/Mrs._Doubtfire
+Status: ok
+
+#2225
+; WAS: Who made his acting debut starring in Dotsuitarunen? | Hidekazu Akai
+Q: Who played the Joker in Tim Burton's Batman (1989)?
+A: J. Nicholson | M. Keaton | D. DeVito | C. Walken
+Src: https://en.wikipedia.org/wiki/Batman_(1989_film)
+Status: ok
+
+#2245
+; WAS: In a normal foreign film, what color are the subtitles? | White
+Q: In Raiders of the Lost Ark, what is Indiana Jones afraid of?
+A: Snakes | Spiders | Rats | Heights
+Src: https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark
+Status: ok
+
+#2246
+; WAS: In the Tora-san films, what is Tora-san's sister called? | Sakura
+Q: In Top Gun, what is Tom Cruise's call sign?
+A: Maverick | Iceman | Goose | Viper
+Src: https://en.wikipedia.org/wiki/Top_Gun
+Status: ok
+
+#2252
+; WAS: Who stars in Battles Without Honor and Humanity? | Bunta Sugawara
+Q: In Alien, what is the name of Ripley's cat?
+A: Jonesy | Alf | Orangey | Spot
+Src: https://en.wikipedia.org/wiki/Ellen_Ripley
+Status: ok
+
+#2256
+; WAS: In the film Koko Kyoshi, who plays the teacher in love? | T. Karasawa
+Q: Who stars in The Mask (1994)?
+A: Jim Carrey | Steve Martin | Robin Williams | Eddie Murphy
+Src: https://en.wikipedia.org/wiki/The_Mask_(1994_film)
+Status: ok
+
+#2257
+; WAS: In Yoji Yamada's Gakko, who plays the delinquent girl? | Nae Yuki
+Q: In Who Framed Roger Rabbit, who is Roger's wife?
+A: Jessica | Lola | Betty | Daisy
+Src: https://en.wikipedia.org/wiki/Jessica_Rabbit
+Status: ok
+
+#2263
+; WAS: Which Lucas film was first called Great Space War in Japan? | Star Wars
+Q: Which town are Wayne and Garth from in Wayne's World?
+A: Aurora | Peoria | Joliet | Springfield
+Src: https://en.wikipedia.org/wiki/Wayne%27s_World_(film)
+Status: ok
+
+#2269
+; WAS: Which film starred Brother Kon of the Bubblegum Brothers? | Nakayubi-hime
+Q: In Beauty and the Beast (1991), who is the candlestick?
+A: Lumiere | Cogsworth | Chip | Gaston
+Src: https://en.wikipedia.org/wiki/Lumi%C3%A8re_(Beauty_and_the_Beast)
+Status: ok
+
+#2270
+; WAS: Which film is Kome Kome Club's Carlsmokey Ishii's first? | Kappa
+Q: In Disney's Aladdin, what is Aladdin's monkey called?
+A: Abu | Iago | Rajah | Apu
+Src: https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)
+Status: ok
+
+#2272
+; WAS: Which film is about the dog who waited at Shibuya? | Hachiko
+Q: In Dirty Dancing, "Nobody puts ____ in a corner."
+A: Baby | Penny | Lisa | Johnny
+Src: https://en.wikipedia.org/wiki/Dirty_Dancing
+Status: ok
+
+#2273
+; WAS: Which film is based on Sakyo Komatsu's best seller? | Japan Sinks
+Q: In The Princess Bride, "My name is Inigo ____."
+A: Montoya | Morales | Martinez | Mendoza
+Src: https://en.wikipedia.org/wiki/Inigo_Montoya
+Status: ok
+
+#2275
+; WAS: What was the first film to star the comedy duo Tunnels? | Sorobanzuku
+Q: In Total Recall (1990), which planet does Quaid go to?
+A: Mars | Venus | The Moon | Titan
+Src: https://en.wikipedia.org/wiki/Total_Recall_(1990_film)
+Status: ok
+
+#2276
+; WAS: Which film has Nobuko Miyamoto as a tax inspector? | A Taxing Woman
+Q: Who wrote the novel Jurassic Park?
+A: M. Crichton | Stephen King | Tom Clancy | John Grisham
+Src: https://en.wikipedia.org/wiki/Jurassic_Park_(novel)
+Status: ok
+
+#2277
+; WAS: Which film is about Taro and Jiro, dogs left in Antarctica? | Antarctica
+Q: In Groundhog Day, what is Phil Connors' job?
+A: Weatherman | Reporter | Teacher | Police officer
+Src: https://en.wikipedia.org/wiki/Groundhog_Day_(film)
+Status: ok
+
+#2278
+; WAS: Which of these was Juzo Itami's first film as director? | The Funeral
+Q: Who directed Psycho (1960)?
+A: A. Hitchcock | O. Welles | B. Wilder | J. Ford
+Src: https://en.wikipedia.org/wiki/Psycho_(1960_film)
+Status: ok

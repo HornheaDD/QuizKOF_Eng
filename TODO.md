@@ -11,6 +11,9 @@
       Naming: keep "Dragon Quest" and its Japanese-version names (not "Dragon Warrior"/Ragnar/Taloon).
 - [ ] Translate questions block by block (translation/questions/STRAIGHT_<subject>.txt = straight translation of every question); replacements
       go in translation/questions_localized.txt with Src: + Status: draft/ok for review
+- [ ] Localized Movies tiers 2-4 (user, 2026-12-05): add Star Trek replacements (films/TV before 1995), spread by
+  difficulty since tiers are adaptive levels (docs/TECHNICAL.md): e.g. "Khaaan!" (Star Trek II), Kirk's middle name
+  Tiberius, Picard / Data (TNG), Klingon homeworld. Lit/History #3095 (Blish "Uchuu Daisakusen" = Star Trek) -> R.
 - [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
       character profile database (#0875-#1229, how is it reached?), the command-input quiz (#0997-#1021), VS win
       quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.

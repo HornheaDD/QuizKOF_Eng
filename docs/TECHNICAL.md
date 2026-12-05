@@ -68,6 +68,17 @@ text (3075 codes free once no Japanese is left). Question/dialogue records must 
 pointer - this pointer); the pointer tables can live anywhere below 0x100000. Unused 0xFF runs outside the pool:
 0x20B24-0x25FFF (partly used: uistr 0x21000+, codepatch 0x25F00+), 0x3B002-0x3BFFF.
 
+## Question picking: genres and tiers (read from code, 2026-12-05)
+- Picker table 0x14334: 10 genres x 16 bytes = 4 tier block counts (x16 questions) + 4 tier start indices
+  (`build.genre_tiers`). Init at 0x14270 gives each genre/tier a random start block; picker at 0x142AC takes
+  genre from a per-round table (0x144D4, indexed by $bc7e) and tier from $bc2e.
+- Tiers are adaptive difficulty levels 0-3 (our "tier 1-4"), not stages: $bc2e is copied from a per-mode level
+  ($bc34 / $bc3a / $bc40). A run of right answers raises it (0x5B44: not above 3; threshold table by DIP
+  difficulty $7d8c&7 and level), wrong answers lower it (0x5B10) - same pattern at 0x7990 and 0x169E0.
+  Some modes force tier 0 (0x39CA, 0x3C2E, 0x152B2).
+- So a question is only ever asked while the player is at its own tier: tier 1 is seen by everyone,
+  tier 4 only by players on a winning streak.
+
 ## Demo builds
 
 `python3 tools/build.py --demo` fills every untranslated question with a copy of a translated one from the

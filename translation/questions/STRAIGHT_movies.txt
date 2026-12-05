@@ -1,0 +1,778 @@
+; STRAIGHT EDITION - MOVIES questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Each entry also shows the original Japanese (; JP:) and a review tag:
+;   K = translated as-is   C = translated with context or adapted wording   R = Japan-specific: the localized
+;   edition gets a replacement in questions_localized.txt
+; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
+; Style: "In <film>, ...?" (not "<game>: ...?").
+; Fill-in questions use a blank: "... and ____." (4 underscores).
+
+; ---- Movies, tier 1 (2160-2287) ----
+#2160
+; JP: 映画「１３日の金曜日」シリーズの不死身の怪人の名前は？ | ジェイソン / フレディ / ヤシチ / チャーリィー
+; C - joke answer adapted
+Q: In the Friday the 13th films, who is the unkillable killer?
+A: Jason | Freddy | Charlie | Casper
+
+#2161
+; JP: 映画「スターウォーズ」で、黒ヘルメットの悪人の名前は？ | ダース・ベイダー / チュー・バッカ / Ｃ３ＰＯ / ポール牧
+; C - joke answer adapted
+Q: In Star Wars, who is the villain in the black helmet?
+A: Darth Vader | Chewbacca | C-3PO | Batman
+
+#2162
+; JP: 映画「００７」シリーズの主人公の名前は？ | Ｊ・ボンド / Ｊ・ボーイ / Ｊ・キャメロン / Ｊ・コネリー
+; K
+Q: What is the hero of the 007 films called?
+A: James Bond | Jimmy Bond | J. Cameron | J. Connery
+
+#2163
+; JP: 映画「男はつらいよ」シリーズの　主演俳優は？ | 渥美清 / 車寅二郎 / 前田吟 / 吉岡秀隆
+; K - Otoko wa Tsurai yo = the Tora-san series
+Q: Who starred in the Tora-san film series?
+A: Kiyoshi Atsumi | Tora Kuruma | Gin Maeda | H. Yoshioka
+
+#2164
+; JP: 映画「ジュラシックパーク」は何を題材にした映画？ | 恐竜公園の話 / ベトナム戦争の話 / 宇宙の話 / ただの歯無し
+; C - hanashi/hanashi (story/toothless) pun adapted
+Q: What is Jurassic Park about?
+A: A dinosaur park | Vietnam War | Outer space | A sore tooth
+
+#2165
+; JP: 映画「１３日の金曜日」で、ジェイソンが顔に付けている物は？ | ホッケーマスク / 防塵マスク / ガスマスク / ビオレＵ
+; C - face-wash joke adapted
+Q: In Friday the 13th, what does Jason wear on his face?
+A: Hockey mask | Dust mask | Gas mask | Face pack
+
+#2166
+; JP: 映画「ＲＥＸ」の主演女優は？ | 安達祐実 / 工藤静香 / 大竹しのぶ / 藤原喜明
+; K
+Q: Who starred in the 1993 film REX: A Dinosaur Story?
+A: Yumi Adachi | Shizuka Kudo | Shinobu Otake | Y. Fujiwara
+
+#2167
+; JP: 映画「ジュラシック・パーク」の　監督は？ | Ｓ・スピルバーグ / Ｆ・コッポラ / Ｊ・ルーカス / 黒<d82>　明
+; K
+Q: Who directed Jurassic Park?
+A: S. Spielberg | F. Coppola | G. Lucas | A. Kurosawa
+
+#2168
+; JP: アメリカの映画の都といえば？ | ハリウッド / パリウッド / メタルウッド / バリウッド
+; C - puns adapted
+Q: What is America's movie capital?
+A: Hollywood | Hollyweed | Metalwood | Bollywood
+
+#2169
+; JP: 映画「エルム街の悪夢」に出てくる怪人の名前は？ | フレディ / ジェイソン / チャーリー / ショーコスギ
+; K
+Q: In A Nightmare on Elm Street, what is the killer called?
+A: Freddy | Jason | Charlie | Sho Kosugi
+
+#2170
+; JP: 映画「ゴースト・バスターズ」で、最後に出てきた怪物は？ | マシュマロマン / キャラメルマン / アンパンマン / アックマン
+; C - Japanese characters adapted
+Q: In Ghostbusters, which monster shows up at the end?
+A: Marshmallow Man | Caramel Man | Gummy Man | Licorice Man
+
+#2171
+; JP: 映画「ダンボ」で主人公の動物は　何でしょう？ | 象 / 犬 / 猿 / ネズミ
+; K
+Q: In Dumbo, what kind of animal is the hero?
+A: Elephant | Dog | Monkey | Mouse
+
+#2172
+; JP: 映画「バック・トゥ・ザ・フュー　チャー」の博士のあだ名は？ | ドク / ダク / マック / ドナルド
+; K
+Q: In Back to the Future, what is the scientist's nickname?
+A: Doc | Duck | Mac | Donald
+
+#2173
+; JP: 映画「ランボー」シリーズの主演　俳優は？ | Ｓ・スタローン / Ｓ・スライ / Ｓ・ロッキー / Ｓ・オハラ
+; K
+Q: Who stars in the Rambo films?
+A: S. Stallone | S. Sly | S. Rocky | S. O'Hara
+
+#2174
+; JP: 映画「七人の侍」「羅生門」の監督は誰？ | 黒<d82>明 / 篠田正浩 / 今村昌平 / 黒沢年男
+; K
+Q: Who directed Seven Samurai and Rashomon?
+A: Akira Kurosawa | M. Shinoda | S. Imamura | T. Kurosawa
+
+#2175
+; JP: 映画「ビバリーヒルズ・コップ」の主演俳優は？ | Ｅ・マーフィー / Ｅ・コステロ / Ｅ・タウンゼント / 宝田明
+; K
+Q: Who stars in Beverly Hills Cop?
+A: E. Murphy | E. Costello | E. Townsend | A. Takarada
+
+#2176
+; JP: 映画「ブレード・ランナー」の主演俳優は誰？ | Ｈ・フォード / Ｈ・ウィリアムス / Ｈ・フェラーリ / Ｈ・ホンダ
+; K
+Q: Who stars in Blade Runner?
+A: H. Ford | H. Williams | H. Ferrari | H. Honda
+
+#2177
+; JP: 映画「クール・ランニング」で題材とされた競技は？ | ボブスレー / カヌー / 陸上 / アイススケート
+; K
+Q: Which sport is the film Cool Runnings about?
+A: Bobsled | Canoeing | Track | Figure skating
+
+#2178
+; JP: 映画「ダンス・ウィズ・ウルブス」の主演男優は？ | Ｋ・コスナー / Ｋ・マクラクラン / Ｋ・ウェズナー / Ｋ・ルイス
+; K
+Q: Who stars in Dances with Wolves?
+A: K. Costner | K. MacLachlan | K. Wessner | K. Lewis
+
+#2179
+; JP: 映画「ホーム・アローン」の主演の男の子の名前は？ | Ｍ・カルキン / Ｍ・カルメン / Ｍ・カルカン / Ｍ・カルガモ
+; C - duck pun adapted
+Q: Who plays the boy in Home Alone?
+A: M. Culkin | M. Carmen | M. Calkan | M. Duckling
+
+#2180
+; JP: 映画「ニューシネマ・パラダイス」で題材となった職業は？ | 映写技師 / 映画監督 / 漫才師 / マッサージ師
+; C - Japanese title New Cinema Paradise
+Q: Which job is Cinema Paradiso about?
+A: Projectionist | Film director | Comedian | Masseur
+
+#2181
+; JP: 映画「ドラキュラ」でドラキュラを退治する博士の名前は？ | ヘルシング教授 / ヘルシンキ教授 / ヘルバン教授 / 篠沢教授に千点
+; C - quiz-show joke adapted
+Q: In Dracula, which professor hunts down Dracula?
+A: Van Helsing | Van Helsinki | Van Halen | Van Gogh
+
+#2182
+; JP: 映画「フランケンシュタイン」の　怪物は何で出来ている？ | 死体 / 石 / 木材 / 鉄
+; K
+Q: In Frankenstein, what is the monster made from?
+A: Corpses | Stone | Wood | Iron
+
+#2183
+; JP: 映画「ケープ・フィアー」の主演　男優は？ | Ｒ・デ・ニーロ / Ｒ・ボーン / Ｒ・バリチェロ / ビートきよし
+; C - comedian joke adapted
+Q: Who stars in Cape Fear?
+A: R. De Niro | R. Vaughn | R. Barrichello | R. McDonald
+
+#2184
+; JP: 内臓や血しぶきを売りにする映画を何という？ | スプラッター / スプラッシュ / スプライト / モツ鍋
+; C - motsunabe joke adapted
+Q: What are gory, blood-soaked films called?
+A: Splatter | Splash | Sprite | Giblet stew
+
+#2185
+; JP: 特撮の事を英語で略して何と書く？ | ＳＦＸ / ＳＴＦ / ＳＶＸ / ＳＮＮ
+; K
+Q: What is the English short form for special effects?
+A: SFX | STF | SVX | SNN
+
+#2186
+; JP: 映画「ゴジラ」で怪獣ゴジラが口　から吐くのは何？ | 放射能 / 炎 / ＦＡ宣言 / 小言
+; C - puns adapted
+Q: In Godzilla, what does Godzilla breathe from his mouth?
+A: Radiation | Fire | Bad breath | Complaints
+
+#2187
+; JP: 映画１作目の「ゴジラ」でゴジラに破壊される東京のシンボルは何？ | 東京タワー / 新都庁 / 東京ドーム / 亀屋万年堂
+; C - NB: Tokyo Tower was built 1958; the original answer is kept
+Q: In the first Godzilla film, which Tokyo landmark is wrecked?
+A: Tokyo Tower | City Hall | Tokyo Dome | A sweet shop
+
+#2188
+; JP: 映画「ダイハード」で主人公と敵対しているのは、次のうちのどれ？ | テロリスト / 警備員 / 別れた女房 / ワクチン
+; K
+Q: In Die Hard, who is the hero up against?
+A: Terrorists | Security guards | His ex-wife | A vaccine
+
+#2189
+; JP: 映画「八つ墓村」で活躍する探偵の名前は？ | 金田一耕助 / 金田一京介 / 金田一一 / 金田正一
+; K
+Q: In Village of Eight Graves, the detective is ____ Kindaichi.
+A: Kosuke | Kyosuke | Hajime | Masaichi
+
+#2190
+; JP: 映画「スーパーマン」で、スーパーマンの地球での名前は？ | Ｃ・ケント / Ｋ・ギルバート / Ｋ・デリカット / ハヤタ隊員
+; C - Japanese TV names kept
+Q: In Superman, what is Superman's name on Earth?
+A: Clark Kent | Kent Gilbert | Kent Derricott | Shin Hayata
+
+#2191
+; JP: 映画「スーパーマン」で、スーパーマンの胸に描かれている文字は？ | Ｓ / Ｍ / Ｌ / 肉
+; C - Kinnikuman joke adapted
+Q: In Superman, which letter is on Superman's chest?
+A: S | M | L | XL
+
+#2192
+; JP: 映画「ダーティ・ハリー」で主人公が使っている拳銃は？ | ４４マグナム / ワルサーＰ３８ / ベレッタＭ９２ / マグナム北斗
+; C - pun adapted
+Q: In Dirty Harry, what gun does the hero use?
+A: .44 Magnum | Walther P38 | Beretta 92 | Magnum P.I.
+
+#2193
+; JP: 映画「クロコダイル・ダンディ」で主人公はどこからやってきた？ | オーストラリア / アマゾン / コロンビア / ハンドバック工場
+; K
+Q: In Crocodile Dundee, where does the hero come from?
+A: Australia | The Amazon | Colombia | A handbag plant
+
+#2194
+; JP: 映画「日本沈没」で、日本沈没の　キッカケとなったのは？ | 地震 / 核戦争 / ゴルフ場開発 / 中国人のジャンプ
+; K
+Q: In Japan Sinks, what makes Japan sink?
+A: Earthquakes | Nuclear war | Golf courses | China jumping
+
+#2195
+; JP: 映画「サンダ対ガイラ」を造った、特撮の神様は？ | 円谷英二 / 円谷幸吉 / 実相寺昭雄 / 細川ガラシャ
+; K
+Q: Which effects legend made The War of the Gargantuas?
+A: Eiji Tsuburaya | K. Tsuburaya | Akio Jissoji | G. Hosokawa
+
+#2196
+; JP: 映画「スケバン刑事」に出演した事のないタレントは？ | 観月ありさ / 南野陽子 / 大西結花 / 浅香唯
+; K
+Q: Who was NEVER in a Sukeban Deka film?
+A: Arisa Mizuki | Yoko Minamino | Yuka Onishi | Yui Asaka
+
+#2197
+; JP: 次のうち、ビートたけしが監督した映画作品は？ | ソナチネ / 仁義なき戦い / お葬式 / その男剛毛につき
+; C - parody of Violent Cop's Japanese title adapted
+Q: Which of these films did Beat Takeshi direct?
+A: Sonatine | Yakuza Papers | The Funeral | Hairy Cop
+
+#2198
+; JP: 映画「シンドラーのリスト」が題材としているのは何について？ | ユダヤ人虐殺 / 南京大虐殺 / 過労死 / 定時制の生徒
+; K
+Q: What is Schindler's List about?
+A: The Holocaust | Nanjing | Karoshi | Night school
+
+#2199
+; JP: 映画「セント・オブ・ウーマン」で主人公の障害の内容は？ | 目が見えない / 耳が聞こえない / 口が聞けない / 目が三つある
+; K
+Q: In Scent of a Woman, what is the hero's disability?
+A: He's blind | He's deaf | He's mute | He has 3 eyes
+
+#2200
+; JP: 映画「スター・トレック」で出て　くる、Ｍｒ．スポックの特徴は？ | 耳が大きい / 目が大きい / 口うるさい / 練馬に住んでいる
+; C - Nerima joke adapted
+Q: In Star Trek, what is special about Mr. Spock?
+A: Big ears | Big eyes | He nags | Lives in Ohio
+
+#2201
+; JP: 映画「幸福の条件」の舞台となった町はどこ？ | ラスベガス / パリ / ハリウッド / 川崎
+; K - Japanese title "Conditions of Happiness"
+Q: In which city is Indecent Proposal set?
+A: Las Vegas | Paris | Hollywood | Kawasaki
+
+#2202
+; JP: 映画「スターウォーズ」でＣ３ＰＯとコンビを組んでいたロボットは？ | Ｒ２Ｄ２ / チュー・バッカ / ハン・ソロ / Ｃ３Ｐ１
+; K
+Q: In Star Wars, which robot is C-3PO's partner?
+A: R2-D2 | Chewbacca | Han Solo | C-3P1
+
+#2203
+; JP: 映画「ジュラシック・パーク」に　登場した巨大な肉食恐竜は？ | ティラノサウルス / ステゴザウルス / トリケラトプス / ゴジラ
+; K
+Q: In Jurassic Park, which is the giant meat-eater?
+A: Tyrannosaurus | Stegosaurus | Triceratops | Godzilla
+
+#2204
+; JP: 映画「ジュラシック・パーク」で、ＤＮＡ抽出の鍵となった宝石は？ | <d7a><d7b> / トパーズ / ルビー / 三温糖
+; K
+Q: In Jurassic Park, which gem is the key to getting the DNA?
+A: Amber | Topaz | Ruby | Brown sugar
+
+#2205
+; JP: 映画「Ｅ．Ｔ．」で宇宙船が着陸　した場所は？ | 森 / 住宅地 / 図書館 / 山田邦子邸
+; C - celebrity joke adapted
+Q: In E.T., where does the spaceship land?
+A: A forest | A suburb | A library | Steven's yard
+
+#2206
+; JP: 映画「Ｅ．Ｔ．」で空飛ぶ自転車は何の前を横切った？ | 満月 / 三日月 / 火星 / 来々軒
+; C - ramen-shop joke adapted
+Q: In E.T., what does the flying bike cross in front of?
+A: Full moon | Crescent moon | Mars | A noodle shop
+
+#2207
+; JP: 映画「逃亡者」で主人公の職業は？ | 医者 / 殺し屋 / 警官 / 八百屋
+; K
+Q: In The Fugitive, what is the hero's job?
+A: Doctor | Hitman | Cop | Greengrocer
+
+#2208
+; JP: 映画「逃亡者」で逃げる主人公の　容疑は？ | 殺人 / 婦女暴行 / 詐欺 / 食い逃げ
+; K
+Q: In The Fugitive, what is the hero on the run accused of?
+A: Murder | Assault | Fraud | Dine-and-dash
+
+#2209
+; JP: 映画「ザ・シークレット・サービス」は誰を護衛する話？ | 大統領 / 首相 / 市長 / 天狗
+; K - Japanese title "The Secret Service"
+Q: Who is guarded in In the Line of Fire?
+A: The President | Prime Minister | A mayor | A tengu
+
+#2210
+; JP: 映画「ティナ」は誰の自伝？ | Ｔ・ターナー / Ｔ・オースチン / Ｔ・トーマス / Ｔ・ハーディング
+; K - Japanese title "Tina"
+Q: Whose life is told in What's Love Got to Do with It?
+A: T. Turner | T. Austin | T. Thomas | T. Harding
+
+#2211
+; JP: 映画「覇王別姫〜さらばわが愛〜」では、どんな愛が描かれる？ | 男と男 / 男と女 / 女と女 / 女と馬
+; K
+Q: What kind of love is shown in Farewell My Concubine?
+A: Man and man | Man and woman | Woman and woman | Woman and horse
+
+#2212
+; JP: 次のうち、映画「スタンド・バイ・ミー」に登場するのは？ | 子供たち / 宇宙人 / カウボーイ / ジャイアント馬場
+; C - Giant Baba joke adapted
+Q: Which of these appears in the film Stand by Me?
+A: Children | Aliens | Cowboys | A wrestler
+
+#2213
+; JP: 映画「燃えよドラゴン」の主演等で有名な俳優は？ | ブルース・リー / ブルー・スリー / ブルーズ・リー / ブ・ルースリー
+; K
+Q: Which actor is famous for Enter the Dragon?
+A: Bruce Lee | Blue Three | Bruise Lee | B. Ruthlee
+
+#2214
+; JP: 映画「アンタッチャブル」の悪役のギャングのボスの名前は？ | アル・カポネ / アル・パチーノ / アル・アンサー / アル・サロ
+; K
+Q: In The Untouchables, who is the gang boss villain?
+A: Al Capone | Al Pacino | Al Unser | Al Jolson
+
+#2215
+; JP: 映画「リーサル・ウェポン」の主演俳優は誰？ | Ｍ・ギブソン / Ｃ・シーン / Ｅ・マーフィー / Ｒ・デ・ニーロ
+; K
+Q: Who stars in Lethal Weapon?
+A: M. Gibson | C. Sheen | E. Murphy | R. De Niro
+
+#2216
+; JP: 映画「燃えよドラゴン」でブルース・リーが使い、人気を得た武器は？ | ヌンチャク / トンファー / クサリガマ / マシンガン
+; K
+Q: Which weapon did Bruce Lee make famous in Enter the Dragon?
+A: Nunchaku | Tonfa | Kusarigama | Machine gun
+
+#2217
+; JP: 映画「スタンド・バイ・ミー」で、主人公達の目的は？ | 死体探し / 母親探し / 修学旅行 / 徳川埋蔵金
+; C - Tokugawa gold = Japanese treasure legend
+Q: In Stand by Me, what are the boys looking for?
+A: A dead body | Their mom | A field trip | Buried gold
+
+#2218
+; JP: 映画「チャーリー」で、チャーリーとは誰の事？ | チャップリン / Ｃ・シーン / Ｃ・マニエル / 自転車小僧
+; C - Japanese title "Charlie"
+Q: The 1992 film Chaplin is about which Charlie?
+A: C. Chaplin | C. Sheen | C. Manuel | C. Brown
+
+#2219
+; JP: 映画「ＲＡＭＰＯ」の主人公は誰？ | 江戸川乱歩 / Ｅ・Ａ・ポー / ランポー / 乱暴者
+; C - pun answers adapted
+Q: Who is the hero of the 1994 Japanese film RAMPO?
+A: Edogawa Rampo | E. A. Poe | Rambo | A rowdy guy
+
+#2220
+; JP: 映画「シュート」は何のスポーツを題材にしている？ | サッカー / アイスホッケー / バスケット / 東尾の投球
+; C - Higashio = baseball pitcher, joke adapted
+Q: Which sport is the 1994 Japanese film Shoot! about?
+A: Soccer | Ice hockey | Basketball | Bean balls
+
+#2221
+; JP: 映画「ペリカン文書」主人公の職業は何でしょう？ | 学生 / 教授 / 警察官 / 弁護士
+; K
+Q: In The Pelican Brief, what is the heroine's job?
+A: Student | Professor | Police officer | Lawyer
+
+#2222
+; JP: 映画「水の旅人」の元となった、　おとぎ話は？ | 一寸法師 / 桃太郎 / 浦島太郎 / カチカチ山
+; K
+Q: Which folk tale is the film Mizu no Tabibito based on?
+A: Issun-boshi | Momotaro | Urashima Taro | Kachikachi-yama
+
+#2223
+; JP: 映画「稲村ジェーン」は稲村に何がやってくるお話？ | 台風 / 地震 / 原子力空母 / 金髪モデル
+; K
+Q: In the film Inamura Jane, what comes to Inamura?
+A: A typhoon | An earthquake | A carrier | A blonde model
+
+#2224
+; JP: 映画「どついたるねん」で主演した赤井英和のボクサー時代の愛称は？ | 浪速のロッキー / 浪速の仕事人 / 浪速のヒットマン / 浪速のヤンキー
+; K
+Q: What was Hidekazu Akai's nickname as a boxer?
+A: Naniwa Rocky | Naniwa Pro | Naniwa Hitman | Naniwa Yankee
+
+#2225
+; JP: 映画「どついたるねん」で主演し、俳優としてデビューした人は誰？ | 赤井英和 / 大和武士 / 大和田正春 / トミーズ・雅
+; K
+Q: Who made his acting debut starring in Dotsuitarunen?
+A: Hidekazu Akai | Takeshi Yamato | M. Owada | Tommy's Masa
+
+#2226
+; JP: 映画「ブラック・レイン」の悪役　ぶりが海外で評判になった俳優は？ | 松田優作 / ジョニー大倉 / 島木譲二 / 高倉健
+; K
+Q: Whose villain role in Black Rain was praised abroad?
+A: Yusaku Matsuda | Johnny Okura | Joji Shimaki | Ken Takakura
+
+#2227
+; JP: 映画「太陽の帝国」はどこの国の　軍隊を描いた物？ | 日本 / フランス / ベトナム / アメリカ
+; K
+Q: Which country's army is shown in Empire of the Sun?
+A: Japan | France | Vietnam | USA
+
+#2228
+; JP: 映画「ブラック・レイン」で日本人の刑事を演じていた人は？ | 高倉健 / 松田優作 / 田中邦衛 / 島木譲二
+; K
+Q: Who played the Japanese detective in Black Rain?
+A: Ken Takakura | Yusaku Matsuda | Kunie Tanaka | Joji Shimaki
+
+#2229
+; JP: 映画「氷の微笑」で使用された凶器は何でしょう？ | アイスピック / 凍った肉 / つらら / ゴシップネタ
+; K
+Q: What is the murder weapon in Basic Instinct?
+A: Ice pick | Frozen meat | Icicle | Gossip
+
+#2230
+; JP: 映画「ローマの休日」で主演して　いた女優は？ | Ａ・ヘップバーン / Ｇ・ケリー / Ｅ・テーラー / 山田五十鈴
+; K
+Q: Who starred in Roman Holiday?
+A: A. Hepburn | G. Kelly | E. Taylor | Isuzu Yamada
+
+#2231
+; JP: 映画「ホームアローン」でカルキン少年は何故、家に置いていかれた？ | 忘れられた / 誘拐された / 意地悪された / 玩具をねだるから
+; K
+Q: In Home Alone, why is the boy left behind?
+A: Forgotten | Kidnapped | Bullied | Begged for toys
+
+#2232
+; JP: 映画「未知との遭遇」は何と遭遇　する話？ | 異星人 / 海底人 / 地底人 / 未知やすえ
+; C - michi/Yasue Michi pun adapted
+Q: Close Encounters is about meeting what?
+A: Aliens | Mermen | Mole people | Old friends
+
+#2233
+; JP: 映画「アマデウス」で主人公の職業は？ | 作曲家 / 貴族 / 軍人 / 尼さん
+; K
+Q: In Amadeus, what is the hero's job?
+A: Composer | Nobleman | Soldier | Nun
+
+#2234
+; JP: 映画「Ｕ・ボート」で主人公達が乗り込む乗り物は？ | 潜水艦 / 駆逐艦 / 捕鯨船 / 救命ボート
+; K
+Q: In Das Boot, what do the heroes travel in?
+A: Submarine | Destroyer | Whaler | Lifeboat
+
+#2235
+; JP: 映画「オーバー・ザ・トップ」で、題材にされたスポーツは？ | アームレスリング / プロレス / 水泳 / Ｆ１
+; K
+Q: Which sport is Over the Top about?
+A: Arm wrestling | Pro wrestling | Swimming | F1
+
+#2236
+; JP: 映画「レッド・ブル」で、主人公はどこの国からやってきた？ | ロシア / 中国 / アメリカ / スペイン
+; K
+Q: In Red Heat, which country does the hero come from?
+A: Russia | China | USA | Spain
+
+#2237
+; JP: 映画「ＪＦＫ」で、暗殺されたのは誰？ | ケネディ大統領 / クリントン州知事 / リンカーン / ブッシュ大統領
+; K
+Q: In JFK, who is assassinated?
+A: Kennedy | Gov. Clinton | Lincoln | Bush
+
+#2238
+; JP: 映画「ラストエンペラー」は、どこの国の話？ | 中国 / イギリス / 日本 / ベトナム
+; K
+Q: Which country is The Last Emperor about?
+A: China | Britain | Japan | Vietnam
+
+#2239
+; JP: 映画「チャイルド・プレイ」で、　襲ってくるのは何？ | 人形 / 狂犬 / 人食いバクテリア / 義理の父
+; K
+Q: In Child's Play, what attacks people?
+A: A doll | A mad dog | Flesh bacteria | A stepfather
+
+#2240
+; JP: 映画「ロボコップ」でロボコップに改造された人の職業は？ | 警官 / 殺し屋 / 麻薬の売人 / ウェイター
+; K
+Q: In RoboCop, what was the man made into RoboCop?
+A: Police officer | Hitman | Drug dealer | Waiter
+
+#2241
+; JP: 映画「オーメン」でダミアンの頭にある数字は？ | ６６６ / ７７７ / ４４４ / １１９
+; K
+Q: In The Omen, which number is on Damien's head?
+A: 666 | 777 | 444 | 119
+
+#2242
+; JP: 映画「天と地と」は次のどの戦争を描いた作品？ | ベトナム戦争 / 川中島の戦い / 朝鮮戦争 / 夫婦戦争
+; K - Japanese title shared with a 1990 Kawanakajima film
+Q: Which war does Oliver Stone's Heaven & Earth show?
+A: Vietnam War | Kawanakajima | Korean War | A marital war
+
+#2243
+; JP: 映画「レインマン」で主人公の兄の病気は？ | 自閉症 / ガン / 筋ジストロフィー / ワーカホリック
+; K
+Q: In Rain Man, what condition does the hero's brother have?
+A: Autism | Cancer | Dystrophy | Workaholism
+
+#2244
+; JP: 映画の都「ハリウッド」のある　　アメリカの都市は？ | ロサンゼルス / ニューヨーク / ワシントン / 神戸
+; K
+Q: In which US city is Hollywood?
+A: Los Angeles | New York | Washington | Kobe
+
+#2245
+; JP: 通常の映画の場合、字幕スーパーの色は？ | 白 / 赤 / 黒 / 青
+; K - Japanese subtitles
+Q: In a normal foreign film, what color are the subtitles?
+A: White | Red | Black | Blue
+
+#2246
+; JP: 映画「男はつらいよ」の主人公、　車寅次郎の妹の名前は？ | さくら / きなこ / よもぎ / かがみ
+; K - food-name puns kept
+Q: In the Tora-san films, what is Tora-san's sister called?
+A: Sakura | Kinako | Yomogi | Kagami
+
+#2247
+; JP: 映画「スター・ウォーズ」の監督は誰？ | ルーカス / フォーカス / スピルバーグ / フライデー
+; K
+Q: Who directed Star Wars?
+A: Lucas | Focus | Spielberg | Friday
+
+#2248
+; JP: 映画「ジョーズ」は[?][?]に襲われる話？ | 鮫 / 熊 / 犬 / 痴漢
+; C - chikan joke adapted
+Q: Jaws is about people attacked by a ____.
+A: shark | bear | dog | creep
+
+#2249
+; JP: 映画「グレムリン」に登場する、　かわいい生物の名前は？ | モグワイ / ヨーダ / チャッキー / ムーミン
+; K
+Q: In Gremlins, what is the cute creature called?
+A: Mogwai | Yoda | Chucky | Moomin
+
+#2250
+; JP: ９４年現在、映画「スター・ウォーズ」は[?][?]部まで作られている？ | 三 / 一 / 二 / 五
+; K
+Q: As of 1994, how many Star Wars films have been made?
+A: 3 | 1 | 2 | 5
+
+#2251
+; JP: 映画「ターミネーター２」で最後に敵が落ちたのは？ | 溶鉱炉 / 原子炉 / 排水溝 / プール
+; K
+Q: In Terminator 2, what does the enemy fall into at the end?
+A: Molten steel | A reactor | A drain | A pool
+
+#2252
+; JP: 映画「仁義なき戦い」の主演は？ | 菅原文太 / 八名信夫 / 宍戸錠 / 二谷英明
+; K
+Q: Who stars in Battles Without Honor and Humanity?
+A: Bunta Sugawara | Nobuo Yana | Jo Shishido | Hideaki Nitani
+
+#2253
+; JP: 映画「ブラックレイン」の日本での舞台となった都市は？ | 大阪 / 川崎 / 東京 / 広島
+; K
+Q: In Black Rain, which Japanese city is the setting?
+A: Osaka | Kawasaki | Tokyo | Hiroshima
+
+#2254
+; JP: 映画「スター・ウォーズ」でルーク達と行動を共にする姫の名前は？ | レイア / セイラ / マイアー / ベイダー
+; K
+Q: In Star Wars, which princess travels with Luke?
+A: Leia | Sayla | Maia | Vader
+
+#2255
+; JP: 映画「ボディーガード」で、歌姫を演じたのは？ | ヒューストン / ワシントン / ウェリントン / ニューヨーク
+; K
+Q: In The Bodyguard, who plays the singer?
+A: Houston | Washington | Wellington | New York
+
+#2256
+; JP: 映画「高校教師」で女子高生繭を　愛する教師を演じたのは？ | 唐沢寿明 / 武田真治 / いしだ壱成 / 真田広之
+; K
+Q: In the film Koko Kyoshi, who plays the teacher in love?
+A: T. Karasawa | Shinji Takeda | Issei Ishida | H. Sanada
+
+#2257
+; JP: 山田洋次監督の映画「学校」で、　不良娘を演じた女優は誰？ | 裕木奈江 / 酒井法子 / 中江有里 / 松田聖子
+; K
+Q: In Yoji Yamada's Gakko, who plays the delinquent girl?
+A: Nae Yuki | Noriko Sakai | Yuri Nakae | Seiko Matsuda
+
+#2258
+; JP: 映画「プリティ・リーグ」で、描かれたスポーツは？ | 女子野球 / 女子アメフト / 女子サッカー / 女子プロレス
+; K
+Q: Which women's sport is shown in A League of Their Own?
+A: Baseball | Soccer | Football | Wrestling
+
+#2259
+; JP: 映画「フィラデルフィア」は、何の偏見と戦う作品？ | エイズ / 人種差別 / ゲイ / 民族紛争
+; K
+Q: Which prejudice does Philadelphia fight against?
+A: AIDS | Racism | Gay people | Ethnic conflict
+
+#2260
+; JP: 映画「めぐり逢えたら」の主演俳優は誰？ | トム・ハンクス / トム・バンクス / トム・パンクス / トム・サンクス
+; K
+Q: Who stars in Sleepless in Seattle?
+A: Tom Hanks | Tom Banks | Tom Punks | Tom Thanks
+
+#2261
+; JP: 人の皮を剥ぐ殺人鬼との死闘を描いたのは「羊たちの[?][?]」？ | 沈黙 / 挽歌 / 孤独 / 満足
+; C - Japanese title pun adapted to English
+Q: The film about a skinning killer is The ____ of the Lambs.
+A: Silence | Elegy | Solitude | Delight
+
+#2262
+; JP: かつてゴジラと戦った事もある、　巨大なゴリラの大暴れする映画は？ | キングコング / キングモンク / キングギドラ / キングシーサー
+; K
+Q: Which giant ape film's star once fought Godzilla?
+A: King Kong | King Monk | King Ghidorah | King Shisa
+
+#2263
+; JP: 始めは「宇宙大戦争」等と訳されたＪ・ルーカス監督作品といえば？ | スター・ウォーズ / スター・マン / スター・ザンス / スター・ボー
+; K
+Q: Which Lucas film was first called Great Space War in Japan?
+A: Star Wars | Starman | Star Zans | Star Bo
+
+#2264
+; JP: ジェイソンが次々と殺人を犯すスプラッター映画「[?][?]日の金曜日」？ | １３ / ３６５ / ２４ / 明
+; C - joke answer adapted
+Q: Jason keeps killing in the splatter film Friday the ____th.
+A: 13 | 365 | 24 | 99
+
+#2265
+; JP: 猿が人間を支配していたという世界を描いた映画のタイトルは？ | 猿の惑星 / 遠い惑星 / 日光の惑星 / 寛平の惑星
+; C - monkey puns adapted
+Q: Which film shows a world ruled by apes?
+A: Planet of Apes | Distant Planet | Planet Banana | Planet Chimp
+
+#2266
+; JP: ドレミの歌で有名なミュージカルは「サウンド・オブ・[?][?]」？ | ミュージック / ダンシング / サイレンス / こきりこ節
+; C - folk-song joke adapted
+Q: The musical with "Do-Re-Mi" is The Sound of ____.
+A: Music | Dancing | Silence | Kazoo
+
+#2267
+; JP: 映画「パトリオットゲーム」の　　主人公の名前は？ | ライアン / アリーナ / トルネコ / クリフト
+; C - wrong answers = Dragon Quest IV names (joke)
+Q: In Patriot Games, what is the hero's name?
+A: Ryan | Alena | Torneko | Clift
+
+#2268
+; JP: 顔に傷を負った元教師と教え子の心の交流を描いた映画は？ | 顔のない天使 / 傷だらけの天使 / 心のない天使 / 俺たちは天使だ
+; C - Japanese-title answers adapted
+Q: Which film is about a scarred ex-teacher and his pupil?
+A: Man w/o a Face | Scarred Angel | Heartless | We're No Angels
+
+#2269
+; JP: バブルガム・ブラザーズのブラザー・コンが主演した映画はどれ？ | 中指姫 / やんちゃ姫 / あんみつ姫 / おやゆび姫
+; K
+Q: Which film starred Brother Kon of the Bubblegum Brothers?
+A: Nakayubi-hime | Yancha-hime | Anmitsu-hime | Oyayubi-hime
+
+#2270
+; JP: 米米クラブ、カールスモーキー石井が初監督する映画の題名は？ | 河童 / 座敷童 / ぬりかべ / おたふく
+; K
+Q: Which film is Kome Kome Club's Carlsmokey Ishii's first?
+A: Kappa | Zashiki-warashi | Nurikabe | Otafuku
+
+#2271
+; JP: 「バック・トゥ・ザ・フューチャー」に登場するタイムマシーンは？ | デロリアン / ブライアン / チロリアン / メリーアン
+; K
+Q: In Back to the Future, what is the time machine?
+A: DeLorean | Brian | Tyrolean | Mary Ann
+
+#2272
+; JP: 渋谷で主人を待ち続けて、死んだ犬の話を描いた映画は？ | ハチ公物語 / ドン松五郎の冒険 / 南極物語 / 名犬ラッシー
+; K
+Q: Which film is about the dog who waited at Shibuya?
+A: Hachiko | Don Matsugoro | Antarctica | Lassie
+
+#2273
+; JP: 次のうち、小松左京原作のベスト　セラーを映画化したものはどれ？ | 日本沈没 / 日本陥没 / 日本崩壊 / 日本チャチャチャ
+; K
+Q: Which film is based on Sakyo Komatsu's best seller?
+A: Japan Sinks | Japan Caves In | Japan Crumbles | Japan Cha-Cha
+
+#2274
+; JP: 脱走したレプリカントを追う男の　死闘を描いたのは？ | ブレードランナー / 炎のランナー / ランナーズ / タマランナー
+; K
+Q: Which film is about a man hunting runaway replicants?
+A: Blade Runner | Fire Runner | Runners | Tamarunner
+
+#2275
+; JP: とんねるずが初主演した、映画の　タイトルは何？ | そろばんずく / けいさんずく / ずんどこずく / このはずく
+; K
+Q: What was the first film to star the comedy duo Tunnels?
+A: Sorobanzuku | Keisanzuku | Zundokozuku | Konohazuku
+
+#2276
+; JP: 宮本信子が国税局査察部の女性係官の奮闘を描いた映画は？ | マルサの女 / ヤマサの女 / 裸の女 / キッコーマンの女
+; K
+Q: Which film has Nobuko Miyamoto as a tax inspector?
+A: A Taxing Woman | A Soy Woman | Naked Woman | Kikkoman Woman
+
+#2277
+; JP: 南極越冬隊が残してきた犬、タローとジローがおりなす感動の物語は？ | 南極物語 / 北極物語 / タロー物語 / ジロー物語
+; K
+Q: Which film is about Taro and Jiro, dogs left in Antarctica?
+A: Antarctica | Arctic Story | Taro Story | Jiro Story
+
+#2278
+; JP: 次のうち、伊丹十三監督の初監督　作品はどれ？ | お葬式 / たんぽぽ / お通夜 / スウィートホーム
+; K
+Q: Which of these was Juzo Itami's first film as director?
+A: The Funeral | Tampopo | The Wake | Sweet Home
+
+#2279
+; JP: 偶然、追い抜いたトラックに追い　詰められる恐怖を描いた映画は？ | 激突 / 衝突 / 追突 / むち打ち
+; K
+Q: Which film is about a truck that hunts a driver who passed it?
+A: Duel | Collision | Rear-End | Whiplash
+
+#2280
+; JP: Ｎ．Ｙ．に巣喰う化物退治を描いた映画は「[?][?]バスターズ」？ | ゴースト / コースト / バースト / トースト
+; K
+Q: The film about monster-busting in New York is ____busters.
+A: Ghost | Coast | Burst | Toast
+
+#2281
+; JP: Ｓ・キング原作。幽霊車に魅せられた青年の恐怖を描いた作品は？ | クリスティーン / ルーシー / マデリーン / ナオコ
+; K
+Q: In which Stephen King story is a young man enthralled by a car?
+A: Christine | Lucy | Madeline | Naoko
+
+#2282
+; JP: ６６６という悪魔の数字を体にもつ少年の恐怖を描いた映画の題名は？ | オーメン / コテー / ドーウ / ツキー
+; C - puns adapted
+Q: Which film is about a boy marked with the devil's 666?
+A: The Omen | The Amen | The Oh-Men | The Ramen
+
+#2283
+; JP: パズズと悪魔払いの死闘を描いた　ホラー映画のタイトルは？ | エクソシスト / エクソシスタ / エクソエクソ / エクソでポン
+; C - puns adapted
+Q: Which horror film is about an exorcism and Pazuzu?
+A: The Exorcist | The Exorcista | Exorcise Me | Exo-Exo
+
+#2284
+; JP: 映画「Ｅ．Ｔ．」で少年を乗せて　空を飛んだ乗り物は？ | 自転車 / 飛行船 / ＵＦＯ / 一輪車
+; K
+Q: In E.T., what does the boy fly through the sky on?
+A: A bicycle | An airship | A UFO | A unicycle
+
+#2285
+; JP: 空も飛べれば海も走るポンコツ車の騒動を描いた映画は？ | チキチキバンバン / チキチキマシーン / チキチキパンパン / チキチキボンボン
+; C - title too long for an answer; fill-in
+Q: The film about a flying jalopy is Chitty Chitty ____.
+A: Bang Bang | Pang Pang | Bom Bom | Ding Dong
+
+#2286
+; JP: オリバー・ストーン監督の作品で、証券マンの不正を描いた映画は？ | ウォール街 / ムール街 / バカ街 / マキ街
+; C - puns adapted
+Q: Which Oliver Stone film is about a crooked stockbroker?
+A: Wall Street | Mall Street | Dumb Street | Sesame Street
+
+#2287
+; JP: デビット・リンチが監督し、日本　でも大ヒットした映画の題名は？ | ツイン・ピークス / ツイン・テール / ツイン・パークス / ツイン・ターボ
+; K
+Q: Which David Lynch work was a big hit in Japan too?
+A: Twin Peaks | Twin Tails | Twin Parks | Twin Turbo
+
