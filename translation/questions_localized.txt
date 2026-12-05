@@ -1357,3 +1357,187 @@ Q: Who played the monster in the 1931 Frankenstein?
 A: Boris Karloff | Bela Lugosi | Lon Chaney | Vincent Price
 Src: https://en.wikipedia.org/wiki/Frankenstein_(1931_film)
 Status: ok
+
+; ---- Movies tier 4 (#2432-#2463): Japanese films/people, and #2450 (original answer wrong) -> classic films, Star Trek
+; ---- Cars/Bikes tier 1 (#2480-#2559): Japanese traffic law, plates, slang and models -> Western cars, bikes and racing
+#2445
+; WAS: Which star once acted with Margaret O'Brien? | Hibari Misora
+Q: Which was the first feature film with synchronized talking?
+A: The Jazz Singer | Metropolis | Wings | The Gold Rush
+Src: https://en.wikipedia.org/wiki/The_Jazz_Singer
+Status: ok
+
+#2447
+; WAS: Battles Without Honor is based on whose memoir? | Kozo Mino
+Q: What was Marilyn Monroe's name at birth?
+A: Norma Jeane | Gladys Pearl | Jean Harlow | Betty Joan
+Src: https://en.wikipedia.org/wiki/Marilyn_Monroe
+Status: ok
+
+#2448
+; WAS: Who starred in the film of George Akiyama's Zeni Geba? | Juro Kara
+Q: In Star Trek II, what is the planet-making project called?
+A: Genesis | Exodus | Eden | Nexus
+Src: https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan
+Status: ok
+
+#2450
+; WAS: In The Godfather, what is Michael's mother's name? | Italia
+Q: Who plays Don Vito Corleone in The Godfather (1972)?
+A: Marlon Brando | Al Pacino | James Caan | Robert Duvall
+Src: https://en.wikipedia.org/wiki/Vito_Corleone
+Status: ok
+
+#2480
+; WAS: What is a rear-view mirror mounted on the door called? | Door mirror
+Q: In the US, what is a car's luggage space called?
+A: Trunk | Boot | Hood | Dash
+Src: https://en.wikipedia.org/wiki/Trunk_(car)
+Status: ok
+
+#2481
+; WAS: What two letters mean a car with automatic gears? | AT
+Q: BMW stands for Bavarian ____.
+A: Motor Works | Mercury Wagons | Magic Wheels | Mexican Women
+Src: https://en.wikipedia.org/wiki/BMW
+Status: ok
+
+#2486
+; WAS: In English, a car is a "car." How is it spelled? | CAR
+Q: How many laps is the Indianapolis 500?
+A: 200 | 250 | 500 | 100
+Src: https://en.wikipedia.org/wiki/Indianapolis_500
+Status: ok
+
+#2487
+; WAS: Which car is made in the greatest numbers in Japan? | Corolla
+Q: Which car maker builds the Corvette?
+A: Chevrolet | Ford | Dodge | Pontiac
+Src: https://en.wikipedia.org/wiki/Chevrolet_Corvette
+Status: ok
+
+#2488
+; WAS: As of Oct. 1994, what is the engine size of a kei car? | 660 cc
+Q: In which country is the 24 Hours of Le Mans held?
+A: France | Belgium | Italy | Monaco
+Src: https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans
+Status: ok
+
+#2491
+; WAS: What is placed every 15 km along an expressway? | Parking area
+Q: Who won the 1994 Formula One world title?
+A: M. Schumacher | D. Hill | A. Senna | N. Mansell
+Src: https://en.wikipedia.org/wiki/1994_Formula_One_World_Championship
+Status: ok
+
+#2495
+; WAS: What is the slang for 4WDs like the Pajero or Safari? | Yonku
+Q: Which NASCAR driver is known as "The King"?
+A: Richard Petty | D. Earnhardt | Cale Yarborough | Bill Elliott
+Src: https://en.wikipedia.org/wiki/Richard_Petty
+Status: ok
+
+#2499
+; WAS: An expressway is a road for speeds from 80 up to? | 100 km/h
+Q: In The Love Bug, what racing number does Herbie wear?
+A: 53 | 7 | 13 | 88
+Src: https://en.wikipedia.org/wiki/Herbie
+Status: ok
+
+#2506
+; WAS: What color are the plates on a passenger-hire car? | Green
+Q: What was Ford's first mass-produced car called?
+A: Model T | Model A | Model F | Model 1
+Src: https://en.wikipedia.org/wiki/Ford_Model_T
+Status: ok
+
+#2511
+; WAS: Flashing your headlights to overtake is called? | Passing
+Q: Which British maker built the Silver Shadow?
+A: Rolls-Royce | Jaguar | Bentley | Aston Martin
+Src: https://en.wikipedia.org/wiki/Rolls-Royce_Silver_Shadow
+Status: ok
+
+#2512
+; WAS: What is another name for a speed camera? | Orbis
+Q: Which of these car makers is from Sweden?
+A: Volvo | Peugeot | Opel | Skoda
+Src: https://en.wikipedia.org/wiki/Volvo_Cars
+Status: ok
+
+#2513
+; WAS: What is the slang for a car lowered by bikers and racers? | Shakotan
+Q: In Knight Rider, what is Michael's talking car called?
+A: KITT | HAL | KARR | MAX
+Src: https://en.wikipedia.org/wiki/KITT
+Status: ok
+
+#2516
+; WAS: What is the blinking turn indicator called? | Winker
+Q: Which company makes the Ninja motorbikes?
+A: Kawasaki | Honda | Yamaha | Suzuki
+Src: https://en.wikipedia.org/wiki/Kawasaki_Ninja
+Status: ok
+
+#2522
+; WAS: Which of these vehicles has an "88" number plate? | Police car
+Q: Which country do Ducati motorbikes come from?
+A: Italy | Germany | Spain | Britain
+Src: https://en.wikipedia.org/wiki/Ducati
+Status: ok
+
+#2530
+; WAS: As of 1994, when is a new car's first inspection? | After 3 years
+Q: In The Dukes of Hazzard, what is the Dodge Charger called?
+A: General Lee | General Grant | Colonel Lee | Major Lee
+Src: https://en.wikipedia.org/wiki/General_Lee_(car)
+Status: ok
+
+#2531
+; WAS: Which insurance must you buy with a car? ____ insurance. | Liability
+Q: What minimum car insurance is required in most US states?
+A: Liability | Collision | Fire | Life
+Src: https://en.wikipedia.org/wiki/Vehicle_insurance_in_the_United_States
+Status: ok
+
+#2542
+; WAS: Which hiragana on a number plate marks a rental car? | {jp:わ}
+Q: Which American city is nicknamed the "Motor City"?
+A: Detroit | Chicago | Cleveland | Dallas
+Src: https://en.wikipedia.org/wiki/Detroit
+Status: ok
+
+#2544
+; WAS: What must expressways have to keep drivers from dozing? | Gentle curves
+Q: Which flag is waved when a race is over?
+A: Checkered | Red | Yellow | Green
+Src: https://en.wikipedia.org/wiki/Racing_flags
+Status: ok
+
+#2549
+; WAS: What must you always do at a railroad crossing? | Stop
+Q: In racing, what does a yellow flag mean?
+A: Caution | Last lap | Stop | Pit now
+Src: https://en.wikipedia.org/wiki/Racing_flags
+Status: ok
+
+#2553
+; WAS: Which is the correct way to hold the wheel, as taught in Japan? | 10:10
+Q: Which American car maker has a "bowtie" logo?
+A: Chevrolet | Ford | Dodge | Buick
+Src: https://en.wikipedia.org/wiki/Chevrolet
+Status: ok
+
+#2554
+; WAS: Besides small bikes, which can't use an expressway? | Minicars
+Q: In Bullitt, Steve McQueen drives a Ford ____.
+A: Mustang | Thunderbird | Falcon | Galaxie
+Src: https://en.wikipedia.org/wiki/Bullitt
+Status: ok
+
+#2556
+; WAS: The beginner driver mark is green on the right. The left is? | Yellow
+Q: Which Chrysler brand makes the Viper?
+A: Dodge | Plymouth | Jeep | Eagle
+Src: https://en.wikipedia.org/wiki/Dodge_Viper
+Status: ok

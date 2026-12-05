@@ -6,6 +6,7 @@
 ; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
 ; Style: "In <game>, ...?" (not "<game>: ...?").
 ; Games never released outside Japan get a tag: "In Slapstick (JPN), ...?". Fill-in questions use a blank: "... and ____." (4 underscores).
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
 
 ; ---- Neo Geo, tiers 1-4 (3344-3391, 3408-3439, 3456-3471, 3488-3503) ----
 #3344

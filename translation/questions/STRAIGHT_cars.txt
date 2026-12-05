@@ -1,0 +1,491 @@
+; STRAIGHT EDITION - CARS / BIKES questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Each entry also shows the original Japanese (; JP:) and a review tag:
+;   K = translated as-is   C = translated with context or adapted wording   R = Japan-specific: the localized
+;   edition gets a replacement in questions_localized.txt
+; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
+; Style: "In <title>, ...?" (not "<game>: ...?").
+; Fill-in questions use a blank: "... and ____." (4 underscores).
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
+
+; ---- Cars/Bikes, tier 1 (2480-2639) ----
+#2480
+; JP: 後方を見る為のミラーで、ドアに　ついているものを何という？ | ドアミラー / フェンダーミラー / バックミラー / バニティミラー
+; C - Japanese "door mirror" = side mirror
+Q: What is a rear-view mirror mounted on the door called?
+A: Door mirror | Fender mirror | Back mirror | Vanity mirror
+
+#2481
+; JP: ギアを自動的に変換する車の事を、アルファベット２文字で何という？ | ＡＴ車 / ＭＴ車 / ＧＭ車 / ＡＭ車
+; K
+Q: What two letters mean a car with automatic gears?
+A: AT | MT | GM | AM
+
+#2482
+; JP: 日本語では“排気管”と呼ばれ、　冬に使う衣類と同じ名前なのは何？ | マフラー / セーター / オーバー / コート
+; K - muffler = scarf in Japanese, works in English too
+Q: Which car part shares its name with a winter scarf?
+A: Muffler | Sweater | Overcoat | Coat
+
+#2483
+; JP: ＴＯＹＯＴＡカローラの姉妹車は何という？ | スプリンター / カリーナ / コロナ / サニー
+; K
+Q: What is the Toyota Corolla's sister car called?
+A: Sprinter | Carina | Corona | Sunny
+
+#2484
+; JP: カウンタックで有名なイタリアの　自動車メーカーはどこ？ | ランボルギーニ / フィアット / マセラッティ / ランチャ
+; K
+Q: Which Italian car maker is famous for the Countach?
+A: Lamborghini | Fiat | Maserati | Lancia
+
+#2485
+; JP: ガソリンのグレードは通常２種類。ハイオクと後一つは何？ | レギュラー / マイルド / チューンド / 軽油
+; C - Japanese grades
+Q: Petrol usually comes in two grades: high-octane and ____.
+A: regular | mild | tuned | diesel
+
+#2486
+; JP: 英語で、車の事を“カー”というがそのスペルは？ | ＣＡＲ / ＫＡＲ / ＫＥＲ / ＣＥＲ
+; K
+Q: In English, a car is a "car." How is it spelled?
+A: CAR | KAR | KER | CER
+
+#2487
+; JP: 日本で一番生産台数の多い車は何？ | カローラ / パジェロ / シビック / サニー
+; K
+Q: Which car is made in the greatest numbers in Japan?
+A: Corolla | Pajero | Civic | Sunny
+
+#2488
+; JP: ’９４年１０月現在、軽自動車の　排気量は何ｃｃ？ | ６６０ｃｃ / ５５０ｃｃ / ８００ｃｃ / ３６０ｃｃ
+; K
+Q: As of Oct. 1994, what is the engine size of a kei car?
+A: 660 cc | 550 cc | 800 cc | 360 cc
+
+#2489
+; JP: エンジンの回転数を示すメーターは次のうちどれ？ | タコメーター / イカメーター / スピンメーター / エビメーター
+; C - tako/ika/ebi (octopus/squid/shrimp) puns adapted
+Q: Which gauge shows engine revs?
+A: Tachometer | Squidometer | Spinometer | Shrimpometer
+
+#2490
+; JP: ブレーキランプの色は何色？ | 赤 / 白 / 黄 / オレンジ
+; K
+Q: What color are brake lights?
+A: Red | White | Yellow | Orange
+
+#2491
+; JP: 高速道路に１５ｋｍおきに、設置　されているものは？ | パーキングエリア / 公衆電話 / オービス / インターチェンジ
+; K - Japanese expressways
+Q: What is placed every 15 km along an expressway?
+A: Parking area | Pay phone | Speed camera | Interchange
+
+#2492
+; JP: 東京モーターショーは、何年毎に　開かれる？ | ２年 / 毎年 / ３年 / 半年
+; K
+Q: How often is the Tokyo Motor Show held?
+A: Every 2 years | Every year | Every 3 years | Twice a year
+
+#2493
+; JP: 警察で使う、白黒ツートンの車の　呼び名は？ | パトロールカー / 消防車 / 救急車 / 装甲車
+; K
+Q: What is the black-and-white police car called?
+A: Patrol car | Fire engine | Ambulance | Armored car
+
+#2494
+; JP: レジャー用に車内に、キッチンや　ベッドを装備した車を何という？ | キャンピングカー / バキュームカー / シャベルカー / 巡回お風呂カー
+; C - joke answer adapted
+Q: What is a leisure car with a kitchen and beds called?
+A: Camper | Vacuum truck | Shovel car | Bath bus
+
+#2495
+; JP: 一般的にパジェロやサファリ等の　四輪駆動車を何と呼ぶ？ | ヨンク / ニク / サンク / ビスマルク
+; C - Japanese slang "yonku" (four-wheel) with number puns
+Q: What is the slang for 4WDs like the Pajero or Safari?
+A: Yonku | Niku | Sanku | Bismarck
+
+#2496
+; JP: アメリカで、有名なオートバイの　メーカーはハーレー[?][?]？ | ダビットソン / サイクロン / ブロンソン / コメット
+; K
+Q: America's famous motorbike maker is Harley-____.
+A: Davidson | Cyclone | Bronson | Comet
+
+#2497
+; JP: ブレーキをロックさせない事で、　より多く制動力を得る装置の名は？ | ＡＢＳ / ＢＢＳ / ＡＣＥ / ＲＡＣＥ
+; K
+Q: What is the system that stops brakes locking up?
+A: ABS | BBS | ACE | RACE
+
+#2498
+; JP: 車がバック中に、右に曲がる場合のハンドル操作で正しいのはどれ？ | 右に回す / 左に回す / 中央を押す / 外して降りる
+; K
+Q: Backing up and turning right, how do you turn the wheel?
+A: To the right | To the left | Push the middle | Take it off
+
+#2499
+; JP: 高速道路とは８０〜何キロまでの　速度で走行できる道路の事をいう？ | １００キロ / 速度無制限 / １２０キロ / １１０キロ
+; K - Japanese law, 1994
+Q: An expressway is a road for speeds from 80 up to?
+A: 100 km/h | No limit | 120 km/h | 110 km/h
+
+#2500
+; JP: 断続的にブレーキを踏んで止まる　方法を[?][?]ブレーキという？ | ポンピング / ホッピング / ドーピング / ピーピング
+; K
+Q: Braking in short bursts is called ____ braking.
+A: pumping | hopping | doping | peeping
+
+#2501
+; JP: タイヤの空気圧の変化によって、　内部から破裂する事を何という？ | バースト / ボム / クラッシュ / パンク
+; K
+Q: What is it called when a tire bursts from the pressure inside?
+A: Burst | Bomb | Crash | Flat
+
+#2502
+; JP: ４ＷＤやワゴン車を指す英語を略　したものは、次のうちどれ？ | ＲＶ / ＡＶ / ＶＲ / ＧＴ
+; K
+Q: Which abbreviation means 4WDs and wagons?
+A: RV | AV | VR | GT
+
+#2503
+; JP: 電動で窓を上げ下げできる装置の　一般的な呼び方は何？ | パワーウィンドー / オートウィンドー / エレキウィンドー / 自動窓
+; K
+Q: What do you call windows that go up and down electrically?
+A: Power windows | Auto windows | Electro windows | Self windows
+
+#2504
+; JP: 映画のバック・トゥ・ザ・フューチャーでタイムマシンになった車は？ | デロリアン / ムスタング / コルベット / ファントム
+; K
+Q: Which car became the time machine in Back to the Future?
+A: DeLorean | Mustang | Corvette | Phantom
+
+#2505
+; JP: アメリカの三大自動車メーカーは　クライスラー、フォードと何？ | ＧＭ / ルノー / ハート / ムゲン
+; K
+Q: America's Big Three car makers are Chrysler, Ford and ____.
+A: GM | Renault | Hart | Mugen
+
+#2506
+; JP: 普通自動車で旅客営業用の場合、　ナンバープレートの色は？ | 緑色 / 黄色 / 桃色 / 白色
+; K - Japanese plates
+Q: What color are the plates on a passenger-hire car?
+A: Green | Yellow | Pink | White
+
+#2507
+; JP: ブレーキを踏んだ時に点灯する、　ランプの名前は？ | テールランプ / ヘッドライト / フォグランプ / スポットランプ
+; K
+Q: Which lamp lights up when you press the brake?
+A: Tail lamp | Headlight | Fog lamp | Spot lamp
+
+#2508
+; JP: ポルシェ社は、どこの国の自動車　メーカー？ | ドイツ / イタリア / イギリス / スウェーデン
+; K
+Q: Which country is Porsche from?
+A: Germany | Italy | Britain | Sweden
+
+#2509
+; JP: 後輪を滑らせて曲がる走法で、土屋圭市の得意な走法といえば？ | ドリフト / リーンイン / ドラフト / タックイン
+; K
+Q: Keiichi Tsuchiya's trademark is sliding the rear wheels. It's?
+A: Drifting | Leaning in | Drafting | Tucking in
+
+#2510
+; JP: キャッチコピーが「羊の皮を被った狼」だった日産の名車は？ | スカイライン / シルビア / フェアレディＺ / プリメーラ
+; K
+Q: Which Nissan was sold as "a wolf in sheep's clothing"?
+A: Skyline | Silvia | Fairlady Z | Primera
+
+#2511
+; JP: 追い抜きの時に、ヘッドライトを　点滅させる事を何という？ | パッシング / バッシング / ジャミング / ケンカをうる
+; K - Japanese "passing"
+Q: Flashing your headlights to overtake is called?
+A: Passing | Bashing | Jamming | Picking a fight
+
+#2512
+; JP: 自動速度取締機の別の呼び方は、　次のうちのどれ？ | オービス / サービス / ノービス / デービス
+; K - Orbis = Japanese speed-camera brand
+Q: What is another name for a speed camera?
+A: Orbis | Service | Novice | Davis
+
+#2513
+; JP: 車高を低く落とした、暴走族に多く見られる車の俗称は何？ | シャコタン / ヒップアップ / ローライダー / ゾッキー
+; K
+Q: What is the slang for a car lowered by bikers and racers?
+A: Shakotan | Hip-up | Lowrider | Zokky
+
+#2514
+; JP: ドアを開いた姿がカモメに似ている事から名付けられた開閉方式は？ | ガルウイング / デビルウイング / ダックウイング / リアウイング
+; K
+Q: Which door style is named after a seagull's wings?
+A: Gull-wing | Devil wing | Duck wing | Rear wing
+
+#2515
+; JP: 板バネの事を英語でいうと、[?][?]　スプリングという？ | リーフ / チップ / コイル / ボード
+; K
+Q: In English, a leaf spring is a ____ spring.
+A: leaf | chip | coil | board
+
+#2516
+; JP: 車が曲がる時に点滅させる指示器の事を何という？ | ウィンカー / ウィンナー / ウィンダム / ウィンザー
+; C - Japanese "winker" = turn signal; puns kept
+Q: What is the blinking turn indicator called?
+A: Winker | Wiener | Windom | Windsor
+
+#2517
+; JP: サンバイザーの裏等にある小型の鏡は[?][?]ミラーという？ | バニティ / メイクアップ / アイラッシュ / ジョニー
+; K
+Q: The small mirror on the back of a sun visor is a ____ mirror.
+A: vanity | makeup | eyelash | Johnny
+
+#2518
+; JP: ミッションオイルの受け皿の名前は何という？ | オイルパン / フライパン / ミルクパン / カレーパン
+; C - curry-bread joke adapted
+Q: What is the tray under the transmission oil called?
+A: Oil pan | Frying pan | Milk pan | Peter Pan
+
+#2519
+; JP: テストコース等に多く見られる、　楕円形のコースを何という？ | オーバル / オービス / イリプス / サークル
+; K
+Q: What is the oval track often used for testing called?
+A: Oval | Orbis | Ellipse | Circle
+
+#2520
+; JP: 昔の車に、手動でエンジンをかける時に使った道具は次のうちのどれ？ | クランク / クラッチ / クラッパー / クライフ
+; K
+Q: Which tool was used to start old car engines by hand?
+A: Crank | Clutch | Clapper | Cruyff
+
+#2521
+; JP: 車を持ち上げる時に使う器具の名前は何という？ | ジャッキ / ジョッキ / チョッキ / ジャップ
+; C - offensive pun replaced
+Q: Which tool do you use to lift a car?
+A: Jack | Jug | Vest | Jacket
+
+#2522
+; JP: 次の車両の中で、８８ナンバーが　ついているのは？ | パトカー / タクシー / 乗用車 / 都バス
+; K
+Q: Which of these vehicles has an "88" number plate?
+A: Police car | Taxi | Car | Tokyo bus
+
+#2523
+; JP: 車が転倒した時に車体が、つぶれるのを防ぐパーツの名前は？ | ロールバー / キャッチバー / ガードバー / セーフティバー
+; K
+Q: What part stops the roof caving in when a car rolls?
+A: Roll bar | Catch bar | Guard bar | Safety bar
+
+#2524
+; JP: 粉塵公害が問題になり、使用禁止になったのは[?][?]タイヤ？ | スパイク / スリック / スタッドレス / バイアス
+; K
+Q: Which tires were banned over dust pollution?
+A: Spiked | Slick | Studless | Bias
+
+#2525
+; JP: 次のうち、バイクに乗る時、着用の義務のある物はどれ？ | ヘルメット / 木刀 / 旗 / 鉄パイプ
+; K
+Q: Which of these must you wear on a motorbike?
+A: Helmet | Wooden sword | Flag | Steel pipe
+
+#2526
+; JP: 次のうち、車を運転する時に必ず　携帯しなければならない物は？ | 運転免許証 / ポケベル / アメックス / 日本刀
+; C - joke answers adapted
+Q: Which of these must you always carry when driving?
+A: License | Pager | Amex card | Katana
+
+#2527
+; JP: 公共交通機関の乗合自動車。簡単にいうと何？ | バス / トラック / タクシー / ハイヤー
+; K
+Q: What is a public shared passenger vehicle, simply put?
+A: Bus | Truck | Taxi | Limousine
+
+#2528
+; JP: 通常タイヤの中に入っている気体はいったい何？ | 空気 / プロパンガス / フロンガス / サリン
+; K
+Q: What gas is normally inside a tire?
+A: Air | Propane | Freon | Sarin
+
+#2529
+; JP: フェアレディＺの名はある映画からとったものだが、その邦題は何？ | マイフェアレディ / シャレード / ベン・ハー / 怪傑ゾロ
+; K
+Q: The Fairlady Z is named after which film?
+A: My Fair Lady | Charade | Ben-Hur | Zorro
+
+#2530
+; JP: ’９４年現在、新車を買った場合の最初の車検は何年後にある？ | ３年後 / ２年後 / ８年後 / １年後
+; K - Japanese shaken
+Q: As of 1994, when is a new car's first inspection?
+A: After 3 years | After 2 years | After 8 years | After 1 year
+
+#2531
+; JP: 車を買うと強制的に加入させられる保険は[?][?]保険？ | 自賠責 / 任意 / 火災 / 生命
+; K
+Q: Which insurance must you buy with a car? ____ insurance.
+A: Liability | Voluntary | Fire | Life
+
+#2532
+; JP: 次のうち、エンジンの回転数を表す単位はどれ？ | ｒｐｍ / ｐｓ / ｃｃ / ｐｐｍ
+; K
+Q: Which unit measures engine speed?
+A: rpm | ps | cc | ppm
+
+#2533
+; JP: ヒトラーが緊急時に飛行機の離発着が可能な様に作った道路は？ | アウトバーン / ホッケンハイム / シルバーストーン / スパ
+; K
+Q: Which roads did Hitler build so planes could land on them?
+A: Autobahn | Hockenheim | Silverstone | Spa
+
+#2534
+; JP: 通常、日本のバイクでギアチェンジをするのは？ | 左足 / 右足 / 左手 / 右手
+; K
+Q: On a Japanese motorbike, how do you change gear?
+A: Left foot | Right foot | Left hand | Right hand
+
+#2535
+; JP: 次のうち、ミッドシップの車は？ | ＭＲ−２ / ＣＲ−Ｘ / ＭＸ−９ / ＧＴ−Ｒ
+; K
+Q: Which of these is a mid-engine car?
+A: MR2 | CR-X | MX-9 | GT-R
+
+#2536
+; JP: 次のうち、ＲＲ車はどれ？ | ワーゲンビートル / インテグラ / ロードスター / シビック
+; K
+Q: Which of these is a rear-engine, rear-drive car?
+A: VW Beetle | Integra | Roadster | Civic
+
+#2537
+; JP: “スプラッシュ・ボード”は何を　避ける為の道具？ | ドロハネ / 血しぶき / バッタの大群 / 雷
+; K
+Q: What does a "splash board" protect against?
+A: Mud | Blood | Locusts | Lightning
+
+#2538
+; JP: 愛知県にある世界有数の自動車会社はどれ？ | トヨタ / 日産 / 三菱 / ホンダ
+; K
+Q: Which world-class car maker is based in Aichi?
+A: Toyota | Nissan | Mitsubishi | Honda
+
+#2539
+; JP: エアバックの装着が義務づけられている国は？ | アメリカ / イギリス / エジプト / 日本
+; K
+Q: Which country requires cars to have airbags?
+A: USA | Britain | Egypt | Japan
+
+#2540
+; JP: 通常、バイクのアクセルは体のどの部分で操作する？ | 右手 / 左手 / 右足 / 左足
+; K
+Q: Which part of the body works a motorbike throttle?
+A: Right hand | Left hand | Right foot | Left foot
+
+#2541
+; JP: 燃料計で、燃料が空の時に、針が　指している所の文字は？ | Ｅ / Ｌ / Ｆ / Ｗ
+; K
+Q: On a fuel gauge, which letter does the needle hit when empty?
+A: E | L | F | W
+
+#2542
+; JP: ナンバープレートの表示で、レンタカーを表すひらがなは何？ | わ / れ / ね / あ
+; K
+Q: Which hiragana on a number plate marks a rental car?
+A: {jp:わ} | {jp:れ} | {jp:ね} | {jp:あ}
+
+#2543
+; JP: 次のうち、規制標識に多く使われている色はどれ？ | 赤 / 青 / 緑 / 黄
+; K
+Q: Which color is used most on prohibition signs?
+A: Red | Blue | Green | Yellow
+
+#2544
+; JP: 運転車の睡眠防止の為に高速道路に設置が義務付けられている物は？ | 緩いカーブ / テレビ / 急カーブ / 標識
+; K
+Q: What must expressways have to keep drivers from dozing?
+A: Gentle curves | TVs | Sharp curves | Signs
+
+#2545
+; JP: ツインカムエンジンをトヨタ系の　呼び方で呼ぶと？ | ＤＯＨＣ / ツインターボ / ４ＷＤ / ＳＯＨＣ
+; K - Toyota calls DOHC "twin cam"
+Q: What is a "twin cam" engine called in general?
+A: DOHC | Twin turbo | 4WD | SOHC
+
+#2546
+; JP: ディーゼルエンジンの燃料に使われているのは？ | 軽油 / シンナー / アルコール / 重油
+; K
+Q: What fuel do diesel engines use?
+A: Diesel oil | Thinner | Alcohol | Heavy oil
+
+#2547
+; JP: 雪面ですべりにくい様にビョウを　打ち込んだ物を[?][?]タイヤという？ | スパイク / スタッドレス / スノー / アイゼン
+; K
+Q: Tires with studs for grip on snow are ____ tires.
+A: spiked | studless | snow | crampon
+
+#2548
+; JP: アクセルを踏まずにエンジンが回転している状態を何という？ | アイドリング / ハンドリング / ローリング / ヨーイング
+; K
+Q: An engine running with no gas pedal is said to be?
+A: Idling | Handling | Rolling | Yawing
+
+#2549
+; JP: 次のうち、踏切を通過する時に、　必ずしなければならない事はどれ？ | 一時停止 / スピードＵＰ / ドリフト / 端による
+; K - Japanese law
+Q: What must you always do at a railroad crossing?
+A: Stop | Speed up | Drift | Pull aside
+
+#2550
+; JP: ギアがどのシフトにも入っていない状態を何という？ | ニュートラル / センタリング / ノーギアード / セントラル
+; K
+Q: What is it called when no gear is engaged?
+A: Neutral | Centering | No gear | Central
+
+#2551
+; JP: 次に挙げる中で、イタリアの自動車メーカーはどれ？ | フィアット / ボルボ / プジョー / ＢＭＷ
+; K
+Q: Which of these is an Italian car maker?
+A: Fiat | Volvo | Peugeot | BMW
+
+#2552
+; JP: “フューエルメーター”が計って　いる物は何？ | 燃料の残量 / 油温 / 水温 / 燃費
+; K
+Q: What does a fuel meter measure?
+A: Fuel left | Oil temp | Water temp | Mileage
+
+#2553
+; JP: 次のうち、教習所で教わる正しい　ハンドルの持ち方はどれ？ | １０時１０分 / ９時１５分 / １２時５５分 / ３時４０分
+; K
+Q: Which is the correct way to hold the wheel, as taught in Japan?
+A: 10:10 | 9:15 | 12:55 | 3:40
+
+#2554
+; JP: 高速道路を走れない車両は、１２５ｃｃ以下の自動二輪、原付と何？ | ミニカー / 観光バス / タクシー / トラック
+; K
+Q: Besides small bikes, which can't use an expressway?
+A: Minicars | Tour buses | Taxis | Trucks
+
+#2555
+; JP: マニュアル車で上り坂で駐車する時にギアの状態で正しいのはどれ？ | ロー / バック / ニュートラル / パーキング
+; K
+Q: Parking a manual uphill, which gear should you leave it in?
+A: Low | Reverse | Neutral | Park
+
+#2556
+; JP: “わかばマーク”の右側は緑色。　では、左側は何色？ | 黄色 / 赤色 / 紫色 / 茶色
+; K
+Q: The beginner driver mark is green on the right. The left is?
+A: Yellow | Red | Purple | Brown
+
+#2557
+; JP: 三菱自動車の略称は？ | ＭＭＣ / ＭＧＣ / ＭＭＭ / ＭＪＫ
+; K
+Q: What is Mitsubishi Motors' abbreviation?
+A: MMC | MGC | MMM | MJK
+
+#2558
+; JP: ランボルギーニのシンボルマークに使われている動物は？ | ウシ / ウマ / ラクダ / ヘビ
+; K
+Q: Which animal is on Lamborghini's badge?
+A: Bull | Horse | Camel | Snake
+
+#2559
+; JP: アウディのシンボルマークのリングの個数は？ | ４ / ３ / ５ / ２
+; K
+Q: How many rings are on Audi's badge?
+A: 4 | 3 | 5 | 2
+

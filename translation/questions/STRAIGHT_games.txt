@@ -6,6 +6,7 @@
 ; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
 ; Style: "In <game>, ...?" (not "<game>: ...?").
 ; Games never released outside Japan get a tag: "In Slapstick (JPN), ...?". Fill-in questions use a blank: "... and ____." (4 underscores).
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
 
 ; ---- Games, tier 1 (1696-1887) ----
 #1696
@@ -346,9 +347,9 @@ A: Bismarck | Odin | Bahamut | Phoenix
 
 #1752
 ; JP: 「スーパーマリオ」最初にできる　攻撃は踏みつけと何？ | パンチ / ビーム / ボンバー / シッペ
-; K - original answer kept (Punch)
+; K - FIXED: Mario can't punch; the original means hitting blocks from below
 Q: In Super Mario Bros., your first attacks are stomping and ____.
-A: Punch | Beam | Bomber | Finger flick
+A: Block bumps | Beam | Bomber | Finger flick
 
 #1753
 ; JP: マリオを乗せてくれる恐竜と言えばどれ？ | ヨッシー / ネッシー / レックス / フォックス
@@ -2204,8 +2205,8 @@ A: Hapalia | Rimuldar | Domdora | Garai
 
 #2093
 ; JP: 次のうち、コマンド入力による戦闘があるのはどれ？ | ＦＦ{VI} / ＦＦ{V} / ＦＦ{IV} / ＦＦ{III}
-; K - original answer kept
-Q: Which of these has battles fought by entering commands?
+; C - FIXED wording: every FF has command battles; the original means Sabin's fighting-game style Blitz inputs
+Q: Which FF has moves done with fighting-game inputs?
 A: FF VI | FF V | FF IV | FF III
 
 #2094

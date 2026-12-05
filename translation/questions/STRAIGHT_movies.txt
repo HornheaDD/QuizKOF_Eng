@@ -6,6 +6,7 @@
 ; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
 ; Style: "In <film>, ...?" (not "<game>: ...?").
 ; Fill-in questions use a blank: "... and ____." (4 underscores).
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
 
 ; ---- Movies, tier 1 (2160-2287) ----
 #2160
@@ -172,9 +173,9 @@ A: Radiation | Fire | Bad breath | Complaints
 
 #2187
 ; JP: 映画１作目の「ゴジラ」でゴジラに破壊される東京のシンボルは何？ | 東京タワー / 新都庁 / 東京ドーム / 亀屋万年堂
-; C - NB: Tokyo Tower was built 1958; the original answer is kept
+; C - FIXED: original answer Tokyo Tower was wrong (built 1958); the 1954 film wrecks the Diet Building
 Q: In the first Godzilla film, which Tokyo landmark is wrecked?
-A: Tokyo Tower | City Hall | Tokyo Dome | A sweet shop
+A: Diet Building | City Hall | Tokyo Dome | A sweet shop
 
 #2188
 ; JP: 映画「ダイハード」で主人公と敵対しているのは、次のうちのどれ？ | テロリスト / 警備員 / 別れた女房 / ワクチン
@@ -1248,8 +1249,8 @@ A: T. Capote | S. King | B. Edwards | I. Shapiro
 
 #2398
 ; JP: ハリウッドで、最も権威のある俳優養成スタジオは？ | アクターズ / クリエイティブ / ムービー / ハリウッド
-; K - the Actors Studio is in New York
-Q: Hollywood's most famous acting school is The ____ Studio.
+; K - FIXED: the Actors Studio is in New York, not Hollywood
+Q: America's most famous acting school is The ____ Studio.
 A: Actors | Creative | Movie | Hollywood
 
 #2399
@@ -1353,4 +1354,198 @@ A: Tarantino | Tamarantino | Tarintino | Tarentino
 ; K
 Q: In The Inugamis, the heirlooms are an axe, a mum and a ____.
 A: koto | sword | dog | candle
+
+
+; ---- Movies, tier 4 (2432-2463) ----
+#2432
+; JP: スーパーマンの本名はカルエル。　これはどんな意味？ | 星の子供 / 愛と勇気 / 強い意志 / 正義の味方
+; K
+Q: Superman's real name is Kal-El. What does it mean?
+A: Child of stars | Love & courage | Strong will | Justice hero
+
+#2433
+; JP: 世界で最初にジェームズ・ボンドを演じた俳優は？ | Ｂ・ネルスン / Ｂ・リー / Ｓ・コネリー / Ｃ・マッギー
+; K
+Q: Who was the first actor ever to play James Bond?
+A: B. Nelson | B. Lee | S. Connery | C. McGee
+
+#2434
+; JP: シャーロックホームズ初の映画化時の上映時間は？ | ３５秒 / ３５分 / ３５時間 / ３５日
+; K
+Q: How long was the first Sherlock Holmes film?
+A: 35 seconds | 35 minutes | 35 hours | 35 days
+
+#2435
+; JP: 次のうち、ジェームズ・ボンドを　演じた事のある役者は？ | Ｇ・レイゼンビ / Ｙ・コルグ / Ｂ・レイノルズ / ケン・ハヤシ
+; K
+Q: Which of these actors has played James Bond?
+A: G. Lazenby | Y. Korg | B. Reynolds | Ken Hayashi
+
+#2436
+; JP: 映画「ターザン」のタイトルにもなっているターザンの意味は？ | 白い肌 / 森の王者 / 野生の血 / 水と大地
+; K
+Q: What does the name "Tarzan" mean?
+A: White skin | Forest king | Wild blood | Water & earth
+
+#2437
+; JP: ジョン・ベルーシーがいた即興劇団の名前は？ | セカンドシティ / トゥモローランド / アイブス / サタデーナイト
+; K
+Q: Which improv troupe was John Belushi in?
+A: Second City | Tomorrowland | Ives | Saturday Night
+
+#2438
+; JP: 世界初の商業映画のタイトルは？ | 工場の出口 / 人類の創世 / 人民の為の政治 / ある男の一生
+; K - Lumiere brothers, 1895
+Q: What was the first film ever shown commercially?
+A: Leaving Factory | Dawn of Man | Govt for People | A Man's Life
+
+#2439
+; JP: 次のうち、映画「七人の侍」の翻訳権をもっているのは誰？ | Ｙ・ブリンナー / Ｏ・ストーン / Ｓ・コネリー / Ｍ・ダグラス
+; K
+Q: Who holds the remake rights to Seven Samurai?
+A: Y. Brynner | O. Stone | S. Connery | M. Douglas
+
+#2440
+; JP: 映画「チャンプ」に登場する、　　アメリカの競馬場は？ | ハイアリア / ベルモントパーク / アーリントン / サラトガ
+; K
+Q: Which American racetrack appears in the film The Champ?
+A: Hialeah | Belmont Park | Arlington | Saratoga
+
+#2441
+; JP: 映画「昼下がりの情事」の中で、　ジプシー楽団が演奏するのは？ | 魅惑のワルツ / 恋するふたり / 永遠に愛す / 今宵ふたりで
+; K
+Q: In Love in the Afternoon, what does the gypsy band play?
+A: Fascination | Two in Love | Love Forever | Tonight for Two
+
+#2442
+; JP: マリリン・モンローが生涯に引越　した回数は？ | ５７回 / ４４回 / ３６回 / １５回
+; K
+Q: How many times did Marilyn Monroe move house?
+A: 57 | 44 | 36 | 15
+
+#2443
+; JP: ミッキーマウスに最初に付けられた名前は？ | モーティマー / ラッティー / ジェラルド / ケネディー
+; K
+Q: What was Mickey Mouse first going to be called?
+A: Mortimer | Ratty | Gerald | Kennedy
+
+#2444
+; JP: 無名時代、Ｄ・ホフマンが転がり　込んでいたのは誰の家？ | Ｇ・ハックマン / Ｐ・フォンダ / Ｊ・ニコルソン / Ｐ・ニューマン
+; K
+Q: Whose home did a young, unknown Dustin Hoffman crash at?
+A: G. Hackman | P. Fonda | J. Nicholson | P. Newman
+
+#2445
+; JP: Ｍ・オブライエンと共演した事の　ある芸能人は、次のうちの誰？ | 美空ひばり / 高峰秀子 / 八千草薫 / 岩下志麻
+; K
+Q: Which star once acted with Margaret O'Brien?
+A: Hibari Misora | H. Takamine | Kaoru Yachigusa | Shima Iwashita
+
+#2446
+; JP: 次のうち、映画「ゴジラの逆襲」でゴジラが戦った怪獣はどれ？ | アンギラス / メガロ / モスラ / ガバラ
+; K
+Q: In Godzilla Raids Again, which monster does Godzilla fight?
+A: Anguirus | Megalon | Mothra | Gabara
+
+#2447
+; JP: 映画「仁義なき戦い」は誰の手記を元にしたノンフィクション？ | 美能幸三 / 飯干晃一 / 広能昌三 / 姉小路祐
+; K
+Q: Battles Without Honor is based on whose memoir?
+A: Kozo Mino | Koichi Iiboshi | Shozo Hirono | Yu Anekoji
+
+#2448
+; JP: ジョージ秋山原作の映画「銭ゲバ」で主演した俳優は次のうちの誰？ | 唐十郎 / 寺山修司 / 原田芳雄 / たこ八郎
+; K
+Q: Who starred in the film of George Akiyama's Zeni Geba?
+A: Juro Kara | Shuji Terayama | Yoshio Harada | Hachiro Tako
+
+#2449
+; JP: ムッソリーニが唯一、発売禁止に　しなかったアメリカの漫画は？ | ミッキーマウス / ポパイ / ターザン / スーパーマン
+; K
+Q: Which US comic was the only one Mussolini didn't ban?
+A: Mickey Mouse | Popeye | Tarzan | Superman
+
+#2450
+; JP: 映画「ゴッドファーザー」で、　　マイケルの母の名前は？ | イタリア / アメリカ / オリーブ / サセッティ
+; K - FIXED: original answer Italia was wrong (she is Carmela)
+Q: In The Godfather, what is Michael's mother's name?
+A: Carmela | Italia | Olive | Sassetti
+
+#2451
+; JP: 映画「エクソシスト」でリーガンを助ける牧師の名前は？ | カラス / パロット / クロー / ピジョン
+; C - karasu (crow) pun adapted
+Q: In The Exorcist, which priest helps Regan?
+A: Karras | Parrot | Crowe | Pigeon
+
+#2452
+; JP: 映画俳優、ロバート・デ・ニーロの子供の頃のあだ名は？ | ミルク / シュガー / ピエロ / ロボット
+; K
+Q: What was Robert De Niro's childhood nickname?
+A: Milk | Sugar | Pierrot | Robot
+
+#2453
+; JP: ジャッキーチェンの父親の仕事は？ | コック / 役者 / 用心棒 / タクシー運転手
+; K
+Q: What was Jackie Chan's father's job?
+A: Cook | Actor | Bodyguard | Taxi driver
+
+#2454
+; JP: ハリソン・フォードの父親の仕事は何？ | 声優 / 大学教授 / 警官 / 左官屋
+; K
+Q: What was Harrison Ford's father's job?
+A: Voice actor | Professor | Police officer | Plasterer
+
+#2455
+; JP: ハリソン・フォードが映画「地獄の黙示録」に出演した時の役名は？ | ルーカス大佐 / コッポラ大佐 / フォード大佐 / スピルバーグ大佐
+; K
+Q: What is Harrison Ford's role in Apocalypse Now?
+A: Col. Lucas | Col. Coppola | Col. Ford | Col. Spielberg
+
+#2456
+; JP: トム・クルーズの本名は、トーマス・クルーズ・[?][?]という？ | マパサー４世 / シャーマン / グレッチェン / ミルトン
+; K
+Q: Tom Cruise's real name is Thomas Cruise ____.
+A: Mapother IV | Sherman | Gretchen | Milton
+
+#2457
+; JP: Ａ・シュワルッツネッガーがボディビルを始めたのは[?][?]歳の時？ | １５ / ８ / １０ / １３
+; K
+Q: Arnold Schwarzenegger took up bodybuilding at age ____.
+A: 15 | 8 | 10 | 13
+
+#2458
+; JP: Ｍ・Ｊ・フォックスが俳優になる前に目指していたプロスポーツは？ | アイスホッケー / バスケットボール / ボクシング / 野球
+; K
+Q: Which pro sport did Michael J. Fox want to play?
+A: Ice hockey | Basketball | Boxing | Baseball
+
+#2459
+; JP: Ｍ・Ｊ・フォックスが出演した「ファミリー・タイズ」での役名は？ | アレックス / ロバート / フォックス / マイケル
+; K
+Q: What is Michael J. Fox's role in Family Ties?
+A: Alex | Robert | Fox | Michael
+
+#2460
+; JP: 「ミスター・グッドバーを探して」で、殺人者を演じたのは？ | Ｒ・ギア / Ａ・ガルシア / Ａ・パチーノ / Ｒ・デ・ニーロ
+; K - FIXED: original answer R. Gere was wrong (the killer was Tom Berenger)
+Q: In Looking for Mr. Goodbar, who played the killer?
+A: T. Berenger | A. Garcia | A. Pacino | R. Gere
+
+#2461
+; JP: 映画「スターウォーズ」でダース・ベイダーの声を演じたのは？ | Ｊ・ジョーンズ / Ａ・ホプキンス / Ｊ・ニコルソン / Ｍ・ハミル
+; K
+Q: Who voiced Darth Vader in Star Wars?
+A: J. E. Jones | A. Hopkins | J. Nicholson | M. Hamill
+
+#2462
+; JP: １６歳だったＳ・キューブリックが撮った写真を買い取ったのは？ | ルック / ル・モンド / ポスト / タイム
+; K
+Q: Which magazine bought a photo taken by Kubrick at 16?
+A: Look | Le Monde | Post | Time
+
+#2463
+; JP: マリリン・モンローの母親の名前は何？ | グラディス / ノーマ / デミー / メリー
+; K
+Q: What was Marilyn Monroe's mother's name?
+A: Gladys | Norma | Demi | Mary
 

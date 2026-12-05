@@ -3,6 +3,7 @@
 ; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
 ; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
 ; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
 
 ; ---- Anime & manga, tier 1 ----
 #0548
