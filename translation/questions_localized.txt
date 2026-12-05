@@ -1201,3 +1201,159 @@ Q: Who directed Psycho (1960)?
 A: A. Hitchcock | O. Welles | B. Wilder | J. Ford
 Src: https://en.wikipedia.org/wiki/Psycho_(1960_film)
 Status: ok
+
+; ---- Movies tiers 2-3 (#2304-#2351, #2368-#2415): Japanese films, actors and directors -> Western films;
+; ---- Star Trek (user, 2026-12-05) spread by difficulty: Khan/Picard/Vulcan in tier 2, Tiberius/Qo'noS/Spot/whales in tier 3
+#2304
+; WAS: In the Tora-san films, what does Uncle's shop sell? | Dumplings
+Q: In Star Trek II, Kirk famously screams whose name?
+A: Khan | Spock | Kruge | Sulu
+Src: https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan
+Status: ok
+
+#2305
+; WAS: In the film Kaito Ruby, who plays Ruby? | Kyoko Koizumi
+Q: Who captains the Enterprise in Star Trek: The Next Generation?
+A: Picard | Kirk | Nemo | Riker
+Src: https://en.wikipedia.org/wiki/Jean-Luc_Picard
+Status: ok
+
+#2308
+; WAS: Who is the lead actor in the film Gakko? | T. Nishida
+Q: In Star Trek, what is Mr. Spock's father's race?
+A: Vulcan | Romulan | Klingon | Betazoid
+Src: https://en.wikipedia.org/wiki/Spock
+Status: ok
+
+#2309
+; WAS: Which A Night in Nude star is Midori Kinouchi's husband? | Naoto Takenaka
+Q: On which day is detention held in The Breakfast Club?
+A: Saturday | Friday | Sunday | Monday
+Src: https://en.wikipedia.org/wiki/The_Breakfast_Club
+Status: ok
+
+#2310
+; WAS: In Nowhere Man, what does Takenaka's hero start doing? | Selling stones
+Q: In Ferris Bueller's Day Off, which car gets a joyride?
+A: Ferrari | Porsche | Corvette | Jaguar
+Src: https://en.wikipedia.org/wiki/Ferris_Bueller%27s_Day_Off
+Status: ok
+
+#2315
+; WAS: In the film Patriot Games, what does "patriot" mean? | Loyal citizen
+Q: In The Karate Kid, who is Daniel's karate teacher?
+A: Mr. Miyagi | John Kreese | Mr. Sulu | Mr. Moto
+Src: https://en.wikipedia.org/wiki/The_Karate_Kid
+Status: ok
+
+#2324
+; WAS: Who stars in the film Hello Harinezumi? | T. Karasawa
+Q: In E.T., which candy does Elliott use to lure E.T.?
+A: Reese's Pieces | M&M's | Skittles | Jelly beans
+Src: https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial
+Status: ok
+
+#2327
+; WAS: Who wrote the story of the film Koko Kyoshi? | Shinji Nojima
+Q: In The Shining, Jack smashes the door: "Here's ____!"
+A: Johnny | Jack | Danny | Stanley
+Src: https://en.wikipedia.org/wiki/The_Shining_(film)
+Status: ok
+
+#2329
+; WAS: Who first played Toru in Be-Bop High School? | Toru Nakamura
+Q: In Gremlins, you must never feed a mogwai after ____.
+A: midnight | dinner | noon | sunset
+Src: https://en.wikipedia.org/wiki/Gremlins
+Status: ok
+
+#2340
+; WAS: Who stars in Sotsugyo Ryoko: Nihon kara Kimashita? | Yuji Oda
+Q: In Jaws, Brody says, "You're gonna need a bigger ____."
+A: boat | gun | net | cage
+Src: https://en.wikipedia.org/wiki/Jaws_(film)
+Status: ok
+
+#2341
+; WAS: Who directed Ahiru no Uta ga Kikoete Kuru yo? | Makoto Shiina
+Q: In Return of the Jedi, which furry creatures live on Endor?
+A: Ewoks | Jawas | Wookiees | Tribbles
+Src: https://en.wikipedia.org/wiki/Ewok
+Status: ok
+
+#2346
+; WAS: Who wrote the story of the film Yaneura no Sanposha? | Edogawa Rampo
+Q: Who plays Indiana Jones's father in The Last Crusade?
+A: Sean Connery | Peter O'Toole | Gene Hackman | Michael Caine
+Src: https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade
+Status: ok
+
+#2347
+; WAS: Who directed Kowagaru Hitobito and Mahjong Horoki? | Makoto Wada
+Q: In Back to the Future, the DeLorean time-travels at?
+A: 88 mph | 55 mph | 100 mph | 77 mph
+Src: https://en.wikipedia.org/wiki/DeLorean_time_machine
+Status: ok
+
+#2348
+; WAS: Who stars in The Most Terrible Time in My Life? | M. Nagase
+Q: Who plays Catwoman in Batman Returns?
+A: M. Pfeiffer | K. Basinger | S. Stone | G. Davis
+Src: https://en.wikipedia.org/wiki/Batman_Returns
+Status: ok
+
+#2382
+; WAS: In Seven Samurai, which hiragana is on the villagers' flag? | {jp:た}
+Q: In Star Trek, what is Captain Kirk's middle name?
+A: Tiberius | Titus | Thaddeus | Theodore
+Src: https://en.wikipedia.org/wiki/James_T._Kirk
+Status: ok
+
+#2394
+; WAS: At the end of Japan Sinks, what do the Japanese do? | Emigrate
+Q: In Star Trek, what is the Klingon home world called?
+A: Qo'noS | Vulcan | Romulus | Bajor
+Src: https://en.wikipedia.org/wiki/Klingon
+Status: ok
+
+#2399
+; WAS: At the end of Graveyard of Honor, what happens to the hero? | Leaps to death
+Q: In Star Trek: TNG, what is the name of Data's cat?
+A: Spot | Rex | Jonesy | Bingo
+Src: https://en.wikipedia.org/wiki/Data_(Star_Trek)
+Status: ok
+
+#2409
+; WAS: Who directed Vengeance Is Mine? | Shohei Imamura
+Q: In Star Trek IV, what does the crew bring back from 1986?
+A: Humpback whales | Dolphins | Ahi Tuna | Orcas
+Src: https://en.wikipedia.org/wiki/Star_Trek_IV:_The_Voyage_Home
+Status: ok
+
+#2410
+; WAS: In BU-SU, what does Yasuko Tomita perform at the festival? | Yaoya Oshichi
+Q: Which film won the Best Picture Oscar for 1939?
+A: Gone w/the Wind | Wizard of Oz | Stagecoach | Casablanca
+Src: https://en.wikipedia.org/wiki/12th_Academy_Awards
+Status: ok
+
+#2411
+; WAS: Which heroine name is in all of Takashi Ishii's works? | {jp:名}{jp:美}
+Q: What was Disney's first full-length animated film?
+A: Snow White | Pinocchio | Fantasia | Bambi
+Src: https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)
+Status: ok
+
+#2412
+; WAS: In W's Tragedy, which theater troupe is Hiroko Yakushimaru in? | Umi (Sea)
+Q: In 2001: A Space Odyssey, what is the ship's computer called?
+A: HAL 9000 | MU-TH-UR | Skynet | Joshua
+Src: https://en.wikipedia.org/wiki/HAL_9000
+Status: ok
+
+#2415
+; WAS: In The Inugamis, the heirlooms are an axe, a mum and a ____. | koto
+Q: Who played the monster in the 1931 Frankenstein?
+A: Boris Karloff | Bela Lugosi | Lon Chaney | Vincent Price
+Src: https://en.wikipedia.org/wiki/Frankenstein_(1931_film)
+Status: ok

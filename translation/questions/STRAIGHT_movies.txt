@@ -776,3 +776,581 @@ A: Wall Street | Mall Street | Dumb Street | Sesame Street
 Q: Which David Lynch work was a big hit in Japan too?
 A: Twin Peaks | Twin Tails | Twin Parks | Twin Turbo
 
+
+; ---- Movies, tier 2 (2304-2351) and tier 3 (2368-2415) ----
+#2304
+; JP: 映画「男はつらいよ」のオイちゃんの店は[?][?]屋をやっている？ | 団子 / 風呂 / 床 / 桶
+; K
+Q: In the Tora-san films, what does Uncle's shop sell?
+A: Dumplings | Baths | Haircuts | Tubs
+
+#2305
+; JP: 映画「怪盗ルビー」で、ルビーを　演じた女性タレントは誰？ | 小泉今日子 / 中山美穂 / 南野陽子 / 宍戸留美
+; K
+Q: In the film Kaito Ruby, who plays Ruby?
+A: Kyoko Koizumi | Miho Nakayama | Yoko Minamino | Rumi Shishido
+
+#2306
+; JP: 映画「死霊伝説」にでてくる敵は？ | 吸血鬼 / 超能力者 / ゴースト / ゾンビ
+; K - Japanese title "Legend of the Dead Spirits"
+Q: In Salem's Lot, what is the enemy?
+A: Vampires | Psychics | Ghosts | Zombies
+
+#2307
+; JP: 映画「羊たちの沈黙」でレクターを演じたのはアンソニー・[?][?]？ | ホプキンス / パーキンス / パンプキンス / ホッチキンス
+; C - stapler pun adapted
+Q: In Silence of the Lambs, Lecter is played by Anthony ____.
+A: Hopkins | Perkins | Pumpkins | Hotchkiss
+
+#2308
+; JP: 次のうち、映画「学校」の主演男優は誰？ | 西田敏行 / 武田鉄矢 / 高倉健 / 田中邦衛
+; K
+Q: Who is the lead actor in the film Gakko?
+A: T. Nishida | Tetsuya Takeda | Ken Takakura | Kunie Tanaka
+
+#2309
+; JP: 映画「ヌードの夜」の主演男優で、木之内みどりの夫といえば誰？ | 竹中直人 / 宇津井健 / ビートたけし / 渥美清
+; K
+Q: Which A Night in Nude star is Midori Kinouchi's husband?
+A: Naoto Takenaka | Ken Utsui | Beat Takeshi | Kiyoshi Atsumi
+
+#2310
+; JP: 映画「無能の人」で竹中直人演じる主人公が始めた事は次のうちどれ？ | 石を売る / 詐欺師 / 犬の訓練師 / 八百屋
+; K
+Q: In Nowhere Man, what does Takenaka's hero start doing?
+A: Selling stones | Swindling | Training dogs | Selling veggies
+
+#2311
+; JP: 映画「ザ・ファーム」の主人公の　職業は何？ | 弁護士 / 警察官 / 農場経営 / スパイ
+; K
+Q: In The Firm, what is the hero's job?
+A: Lawyer | Police officer | Farmer | Spy
+
+#2312
+; JP: 映画「ザ・ファーム」の主演俳優はトム・[?][?]？ | クルーズ / クルーザー / クルゼーロ / ハンクス
+; K
+Q: The Firm stars Tom ____.
+A: Cruise | Cruiser | Cruzeiro | Hanks
+
+#2313
+; JP: 映画「ゾンビ」で、どうすれば　　ゾンビを倒せるか？ | 脳を破壊する / 血を抜く / 急所を蹴る / 説得する
+; K - Japanese title "Zombie" = Dawn of the Dead
+Q: In Dawn of the Dead, how do you stop a zombie?
+A: Wreck its brain | Drain its blood | Kick its shins | Talk it down
+
+#2314
+; JP: 映画「バタリアン」でバタリアンを生み出す原因となった物はどれ？ | 軍の秘密薬品 / 気温の変化 / 狂信者の祈り / 阪神の優勝
+; C - Japanese title "Batalian"; Hanshin joke adapted
+Q: In Return of the Living Dead, what raises the dead?
+A: Army chemical | Heat wave | Cult prayers | A Cubs title
+
+#2315
+; JP: 映画「パトリオット・ゲーム」にも使われたパトリオットの意味は？ | 愛国者 / 破壊者 / 芸能人 / テロリスト
+; C - meaning of an English word for Japanese players
+Q: In the film Patriot Games, what does "patriot" mean?
+A: Loyal citizen | Destroyer | Celebrity | Terrorist
+
+#2316
+; JP: 映画「マルコムＸ」の主演俳優は　デンゼル・[?][?]という？ | ワシントン / ニューヨーク / ロサンゼルス / テネシー
+; K
+Q: Malcolm X stars Denzel ____.
+A: Washington | New York | Los Angeles | Tennessee
+
+#2317
+; JP: 映画「トップガン」の舞台になる　軍隊は、次のうちのどれ？ | アメリカ海軍 / アメリカ陸軍 / アメリカ空軍 / 読売巨人軍
+; C - Yomiuri Giants joke adapted
+Q: In Top Gun, which service are the heroes in?
+A: US Navy | US Army | US Air Force | NY Yankees
+
+#2318
+; JP: 生まれる息子に対し、ビデオでメッセージを残す父を描いた映画は？ | マイ・ライフ / ユア・ライフ / ヒズ・ライフ / サン・ライフ
+; K
+Q: Which film has a dying dad taping messages for his son?
+A: My Life | Your Life | His Life | Sun Life
+
+#2319
+; JP: 映画「幸福の条件」で、金持ちが　若夫婦に要求した物は？ | 妻の身体 / メイドの身体 / 子供 / 夫の身体
+; K
+Q: In Indecent Proposal, what does the rich man want?
+A: The wife | The maid | Their child | The husband
+
+#2320
+; JP: 映画「ポルターガイスト」のポルターガイストの意味は？ | 騒がしい幽霊 / 騒がしい女 / 騒がしい屋敷 / 騒がしい馬
+; K
+Q: In Poltergeist, what does "poltergeist" mean?
+A: Noisy ghost | Noisy woman | Noisy house | Noisy horse
+
+#2321
+; JP: 映画「ベルリン天使の詩」の主演　俳優は、ピーター・[?][?]という？ | フォーク / ナックル / ナイフ / スプーン
+; C - cutlery joke (Falk/fork) kept
+Q: Wings of Desire stars Peter ____.
+A: Falk | Knuckle | Knife | Spoon
+
+#2322
+; JP: 映画「ミクロの決死圏」はどこに　行く話？ | 身体の中 / 宇宙の果て / ゲームセンター / 高度３０００ｍ
+; K
+Q: Where does the crew go in Fantastic Voyage?
+A: Inside a body | Edge of space | An arcade | 3,000 m up
+
+#2323
+; JP: 坂本龍一が、音楽を担当したのは　「ラスト・[?][?]」？ | エンペラー / ハルマゲドン / チンピラー / ショー
+; K
+Q: Ryuichi Sakamoto scored The Last ____.
+A: Emperor | Armageddon | Chinpira | Show
+
+#2324
+; JP: 映画「ハロー張りネズミ」の主演　男優は誰？ | 唐沢寿明 / 柳葉敏郎 / 織田裕二 / 唐沢寿司
+; C - sushi joke kept
+Q: Who stars in the film Hello Harinezumi?
+A: T. Karasawa | T. Yanagiba | Yuji Oda | Karasawa Sushi
+
+#2325
+; JP: 平凡な男が大統領の身代りとなって奮闘する様を描いた映画の題名は？ | デーブ / ホーマン / ガリー / マッチョ
+; K
+Q: Which film has an ordinary man standing in for the President?
+A: Dave | Homan | Gully | Macho
+
+#2326
+; JP: 映画「硝子の塔」の主演女優は、　シャロン・[?][?]？ | ストーン / サンド / グラス / スプーン
+; K - Japanese title "The Glass Tower"
+Q: Sliver stars Sharon ____.
+A: Stone | Sand | Glass | Spoon
+
+#2327
+; JP: 映画「高校教師」の原作者は？ | 野島伸司 / 唐沢寿明 / 森田童子 / 藤田伸二
+; K
+Q: Who wrote the story of the film Koko Kyoshi?
+A: Shinji Nojima | T. Karasawa | Doji Morita | Shinji Fujita
+
+#2328
+; JP: 映画「乱」はシェイクスピア作品を下地にしているが、その作品とは？ | リア王 / マクベス / から騒ぎ / 真夏の夜の夢
+; K
+Q: Kurosawa's Ran is based on which Shakespeare play?
+A: King Lear | Macbeth | Much Ado | Midsummer
+
+#2329
+; JP: 映画「ビー・バップ・ハイスクール」で初代トオル役といえば誰？ | 仲村トオル / 清水宏次郎 / 渡辺徹 / 大前均太郎
+; K
+Q: Who first played Toru in Be-Bop High School?
+A: Toru Nakamura | Kojiro Shimizu | Toru Watanabe | K. Omae
+
+#2330
+; JP: 次のうち、喜劇王チャップリンの　トレードマークといえばどれ？ | チョビヒゲ / チョビハゲ / チョビデブ / チョビミミ
+; K
+Q: Which is the trademark of the comedy king Chaplin?
+A: Small mustache | Small bald spot | Small belly | Small ears
+
+#2331
+; JP: ピーターパンを下地にして作った　スピルバーグの映画の題名はどれ？ | フック / ジャブ / モック / アッパー
+; K
+Q: Which Spielberg film is based on Peter Pan?
+A: Hook | Jab | Mock | Uppercut
+
+#2332
+; JP: 映画「ライジングサン」の主演俳優は、ショーン・[?][?]？ | コネリー / オマリー / トマリー / ベン
+; K
+Q: Rising Sun stars Sean ____.
+A: Connery | O'Malley | Tomalley | Penn
+
+#2333
+; JP: 映画「ポパイ」でポパイを演じたのは、[?][?]・ウイリアムズ？ | ロビン / テリー / ミート / ケビン
+; K
+Q: In the film Popeye, Popeye is played by ____ Williams.
+A: Robin | Terry | Meat | Kevin
+
+#2334
+; JP: 映画「メジャーリーグ」で、題材にしているスポーツは？ | 野球 / ダイビング / バスケット / 水球
+; K
+Q: Which sport is the film Major League about?
+A: Baseball | Diving | Basketball | Water polo
+
+#2335
+; JP: 映画「ハスラー」で題材にしている競技は？ | ビリヤード / ゴルフ / チェス / ボウリング
+; K
+Q: Which game is The Hustler about?
+A: Pool | Golf | Chess | Bowling
+
+#2336
+; JP: 次のうち、映画「レインマン」で、主人公達が大儲けした場所はどこ？ | ラスベガス / 競馬場 / 宝くじ屋 / 佐渡金山
+; C - Sado gold mine joke adapted
+Q: In Rain Man, where do the brothers win big?
+A: Las Vegas | A racetrack | A lottery shop | A gold mine
+
+#2337
+; JP: 映画「ブレードランナー」の視覚　デザインを手掛けたデザイナーは？ | シド・ミード / シード・ホール / 鳥山明 / シド・ヒクウテー
+; C - joke answer adapted
+Q: Who did the visual design for Blade Runner?
+A: Syd Mead | Seed Hall | A. Toriyama | Sid Vicious
+
+#2338
+; JP: 映画「心の旅」で主人公を襲った　病気は？ | 記憶喪失 / ガン / アルツハイマー / ハンセン氏病
+; K - Japanese title "Journey of the Heart"
+Q: In Regarding Henry, what happens to the hero?
+A: Memory loss | Cancer | Alzheimer's | Leprosy
+
+#2339
+; JP: 映画「スターリングラード」はどの戦争での出来事を映画化した物？ | 第二次大戦 / 日露戦争 / 第一次大戦 / 中東戦争
+; K
+Q: Which war is the 1993 film Stalingrad set in?
+A: World War II | Russo-Japanese | World War I | Mideast war
+
+#2340
+; JP: 映画「卒業旅行　ニホンから来ました」の主演俳優といえば誰？ | 織田裕二 / 哀川<d60> / 柳葉敏郎 / 的場浩司
+; K
+Q: Who stars in Sotsugyo Ryoko: Nihon kara Kimashita?
+A: Yuji Oda | Sho Aikawa | T. Yanagiba | Koji Matoba
+
+#2341
+; JP: 映画「あひるのうたがきこえてくるよ」の監督は誰？ | 椎名誠 / 筒井康隆 / 大薮春彦 / 北方謙三
+; K
+Q: Who directed Ahiru no Uta ga Kikoete Kuru yo?
+A: Makoto Shiina | Y. Tsutsui | Haruhiko Oyabu | Kenzo Kitakata
+
+#2342
+; JP: 映画「カリートへの道」の主演俳優は誰？ | アル・パチーノ / アル・カポネ / アル・アンサー / アル・バイト
+; C - arubaito pun adapted
+Q: Who stars in Carlito's Way?
+A: Al Pacino | Al Capone | Al Unser | Al Gore
+
+#2343
+; JP: 映画「沈黙の戦艦」の主演は、　　スティーブン・[?][?]？ | セガール / セザール / ホーキンス / バザール
+; K
+Q: Under Siege stars Steven ____.
+A: Seagal | Caesar | Hawkins | Bazaar
+
+#2344
+; JP: 映画「フリー・ウィリー」は少年と何との心の交流を描いた作品？ | シャチ / 犬 / ウマ / オラウータン
+; K
+Q: Free Willy is about a boy's bond with what?
+A: An orca | A dog | A horse | An orangutan
+
+#2345
+; JP: 映画「シンドラーのリスト」のシンドラーはどこの国の人？ | ドイツ人 / ロシア人 / ユダヤ人 / 日本人
+; K
+Q: In Schindler's List, what nationality is Schindler?
+A: German | Russian | Jewish | Japanese
+
+#2346
+; JP: 映画「屋根裏の散歩者」の原作者は誰？ | 江戸川乱歩 / 多摩川乱歩 / 隅田川乱歩 / 荒川乱歩
+; K - river-name puns kept
+Q: Who wrote the story of the film Yaneura no Sanposha?
+A: Edogawa Rampo | Tamagawa Rampo | Sumida Rampo | Arakawa Rampo
+
+#2347
+; JP: 映画「怖がる人々」「麻雀放浪記」等の監督で知られる人は誰？ | 和田誠 / 和田勉 / 和田アキ子 / 大和田漠
+; K
+Q: Who directed Kowagaru Hitobito and Mahjong Horoki?
+A: Makoto Wada | Ben Wada | Akiko Wada | Baku Owada
+
+#2348
+; JP: 映画「我が人生最悪の時」の主演　俳優は誰？ | 永瀬正敏 / 泉谷しげる / 桑田佳祐 / 谷隼人
+; K
+Q: Who stars in The Most Terrible Time in My Life?
+A: M. Nagase | S. Izumiya | Keisuke Kuwata | Hayato Tani
+
+#2349
+; JP: 映画「アサシン」は、ある映画の　リメイクだが、その映画の題名は？ | ニキータ / コンチータ / チキータ / ハンシン
+; C - Hanshin joke adapted
+Q: Point of No Return is a remake of which film?
+A: Nikita | Conchita | Chiquita | Margarita
+
+#2350
+; JP: 映画「ホッファ」の主演俳優は、　ジャック・[?][?]？ | ニコルソン / ダニエル / ニクラウス / ザ・リッパー
+; K
+Q: Hoffa stars Jack ____.
+A: Nicholson | Daniels | Nicklaus | the Ripper
+
+#2351
+; JP: 映画「デモリッションマン」の舞台は、次のうちどれ？ | 近未来 / 過去 / 現在 / 伊豆
+; C - Izu joke adapted
+Q: When is Demolition Man set?
+A: Near future | The past | The present | Ancient Rome
+
+#2368
+; JP: 映画「エイリアン」の造形をしたスイス出身の芸術家はＨ．Ｒ．[?][?]？ | ギーガー / シュミット / オメガ / ブランクス
+; K
+Q: Alien's creature was designed by Swiss artist H. R. ____.
+A: Giger | Schmidt | Omega | Blanks
+
+#2369
+; JP: 映画「ゴッドファーザー」でマイケルが父の復讐を果たした場所は？ | レストラン / 刑務所 / 劇場 / アパートの階段
+; K
+Q: In The Godfather, where does Michael avenge his father?
+A: A restaurant | A prison | A theater | A stairway
+
+#2370
+; JP: 映画「ブレードランナー」の原作者はＰ．Ｋ．[?][?]？ | ディック / ポール / ジョンソン / クランシー
+; K
+Q: Blade Runner is based on a story by Philip K. ____.
+A: Dick | Paul | Johnson | Clancy
+
+#2371
+; JP: 映画「レジェンド」で魔王を演じたのはティム・[?][?]？ | カーリー / クーリー / クーニー / ホーリー
+; K
+Q: In Legend, the Lord of Darkness is played by Tim ____.
+A: Curry | Cooley | Cooney | Hurry
+
+#2372
+; JP: 映画「サイコ」のモデルになった実在の人物の名前は？ | Ｅ・ゲイン / Ｇ・ルーカス / Ａ・ホプキンス / Ｎ・ベイツ
+; K
+Q: Which real person was the model for Psycho?
+A: Ed Gein | George Lucas | A. Hopkins | Norman Bates
+
+#2373
+; JP: 映画「ダイ・ハード」の特殊効果を担当したのはリチャード・[?][?]？ | エドランド / アッテンボロー / リチャードソン / ギア
+; K
+Q: Die Hard's special effects were by Richard ____.
+A: Edlund | Attenborough | Richardson | Gere
+
+#2374
+; JP: 映画「スターウォーズ」のミレニアム・ファルコン号の船長は誰？ | ハン・ソロ / チュー・バッカ / ベン・ケノービ / リプリー
+; K
+Q: In Star Wars, who captains the Millennium Falcon?
+A: Han Solo | Chewbacca | Ben Kenobi | Ripley
+
+#2375
+; JP: 次のうちジョン・ミリアスが作ったガンアクション映画は？ | デリンジャー / ピースメーカー / ウィンチェスター / ラストショー
+; K
+Q: Which of these gun films did John Milius make?
+A: Dillinger | Peacemaker | Winchester | Last Shot
+
+#2376
+; JP: 映画「マルコムＸ」で、マルコムが所属していた教団はブラック[?][?]？ | モスリム / パンサー / Ｘ / ホール
+; K
+Q: In Malcolm X, Malcolm belonged to the Black ____.
+A: Muslims | Panthers | X | Hole
+
+#2377
+; JP: 映画「スターウォーズ」の音楽を　作った作曲家はジョン・[?][?]？ | ウィリアムズ / ミリアス / ベルーシー / ルーカス
+; K
+Q: The Star Wars music was written by John ____.
+A: Williams | Milius | Belushi | Lucas
+
+#2378
+; JP: 映画「パトリオット・ゲーム」の　原作者は？ | Ｔ・クランシー / Ｆ・コッポラ / Ｊ・グリシャム / Ｓ・キング
+; K
+Q: Who wrote the novel Patriot Games?
+A: T. Clancy | F. Coppola | J. Grisham | S. King
+
+#2379
+; JP: 映画「ゴッド・ファーザー」の　　原作者は？ | Ｍ・ブーゾ / Ｆ・コッポラ / Ｊ・グリシャム / Ｓ・キング
+; K
+Q: Who wrote the novel The Godfather?
+A: M. Puzo | F. Coppola | J. Grisham | S. King
+
+#2380
+; JP: 映画「パットン大戦車軍団」でアカデミー脚本賞をとったのは？ | Ｆ・コッポラ / Ｇ・ルーカス / Ｓ・スピルバーグ / 黒沢明
+; K
+Q: Who won the screenplay Oscar for Patton?
+A: F. Coppola | G. Lucas | S. Spielberg | A. Kurosawa
+
+#2381
+; JP: 映画「夢」の中で噴火した山は、　次のうちのどれ？ | 富士山 / 浅間山 / ピナツボ火山 / 桜島
+; K
+Q: In Kurosawa's Dreams, which mountain erupts?
+A: Mt. Fuji | Mt. Asama | Pinatubo | Sakurajima
+
+#2382
+; JP: 映画「七人の侍」で、味方の旗に　かかれた“ひらがな”は？ | た / な / へ / さ
+; K
+Q: In Seven Samurai, which hiragana is on the villagers' flag?
+A: {jp:た} | {jp:な} | {jp:へ} | {jp:さ}
+
+#2383
+; JP: 映画「ライト・スタッフ」の監督はフィリップ・[?][?]？ | カウフマン / マーロー / ルノー / ノワレ
+; K
+Q: The Right Stuff was directed by Philip ____.
+A: Kaufman | Marlowe | Renault | Noiret
+
+#2384
+; JP: ＳＦＸで使われるラテックスを[?][?]ラテックスという？ | フォーム / レザー / ラバー / グリース
+; K
+Q: The latex used in special effects is called ____ latex.
+A: foam | leather | rubber | grease
+
+#2385
+; JP: 古典的傑作「メトロポリス」の監督は誰？ | Ｆ・ラング / Ｓ・ベン / Ａ・フィニー / Ａ・ヒトラー
+; K
+Q: Who directed the classic Metropolis?
+A: F. Lang | S. Penn | A. Finney | A. Hitler
+
+#2386
+; JP: 次のうちコッポラの映画のスタッフをしたことがあるのは？ | Ｇ・ルーカス / Ｓ・スピルバーグ / 山田洋次 / Ｋ・コスナー
+; K
+Q: Which of these once worked on a Coppola film crew?
+A: G. Lucas | S. Spielberg | Yoji Yamada | K. Costner
+
+#2387
+; JP: Ｓ・スピルバーグ監督の「スピルバーグ」という名が持つ意味は？ | 遊ぶ山 / 遊び心 / 監督魂 / 鬼監督
+; K
+Q: What does the name "Spielberg" mean?
+A: Play mountain | Playfulness | Director's soul | Tough boss
+
+#2388
+; JP: 映画「トワイライトゾーン」の撮影中の事故で、死んだのは誰？ | Ｂ・モロー / Ｊ・ランディス / Ｅ・マイク / Ｊ・ケラーマン
+; K - original lists "B. Morrow"
+Q: Who died in an accident filming Twilight Zone: The Movie?
+A: Vic Morrow | John Landis | E. Mike | J. Kellerman
+
+#2389
+; JP: 映画「ゴッドファーザー」でドン・コルレオーネが死んだのはどこ？ | 畑 / 海 / 山 / 家の中
+; K
+Q: In The Godfather, where does Don Corleone die?
+A: In his garden | At sea | In the hills | Indoors
+
+#2390
+; JP: 映画「ペットセメタリー」で、劇中死んで<d83>った者はどうなった？ | 凶暴になった / 血を求める / 死を語る / 説教をする
+; K
+Q: In Pet Sematary, what happens to the dead who return?
+A: Turn vicious | Crave blood | Talk of death | Preach
+
+#2391
+; JP: 映画「エクソシスト」に登場する　悪魔の名前は？ | パズズ / アスタロ / カーリー / ベルゼバブ
+; K
+Q: In The Exorcist, what is the demon called?
+A: Pazuzu | Astaroth | Kali | Beelzebub
+
+#2392
+; JP: 映画「スーパーマン」でスーパー　マンはどこからやってきた？ | クリプトン星 / Ｍ７８星雲 / ザルドス星 / 火星
+; K - M78 = Ultraman's home
+Q: In Superman, where does Superman come from?
+A: Krypton | M78 Nebula | Zardoz | Mars
+
+#2393
+; JP: 映画「時計じかけのオレンジ」のレイプシーンで主人公が歌った歌は？ | 雨に歌えば / ドレミの歌 / ほたるの光 / モニカ
+; K
+Q: In A Clockwork Orange, what does Alex sing in the attack?
+A: Singin' in Rain | Do-Re-Mi | Auld Lang Syne | Monica
+
+#2394
+; JP: 映画「日本沈没」では日本人達は　ラストでどうした？ | 海外移住 / いなくなる / 海底移住 / 北海道に逃げる
+; K
+Q: At the end of Japan Sinks, what do the Japanese do?
+A: Emigrate | Vanish | Live undersea | Flee north
+
+#2395
+; JP: 映画「エイリアン」で卵から飛び　出すエイリアンの幼虫の名前は？ | フェイスハガー / フライングキラー / スコーピオ / チョークスリーパ
+; K
+Q: In Alien, what is the larva that leaps from the egg?
+A: Facehugger | Flying Killer | Scorpio | Choke Sleeper
+
+#2396
+; JP: 映画の最終的な編集権を[?][?]カットという？ | ファイナル / ディレクト / コンプリート / 社長
+; K
+Q: The right to a film's final edit is called the ____ cut.
+A: final | direct | complete | president's
+
+#2397
+; JP: 映画「ティファニーで朝食を」の　原作者は誰？ | Ｔ・カポーティ / Ｓ・キング / Ｂ・エドワーズ / Ｉ・シャピロ
+; K
+Q: Who wrote Breakfast at Tiffany's?
+A: T. Capote | S. King | B. Edwards | I. Shapiro
+
+#2398
+; JP: ハリウッドで、最も権威のある俳優養成スタジオは？ | アクターズ / クリエイティブ / ムービー / ハリウッド
+; K - the Actors Studio is in New York
+Q: Hollywood's most famous acting school is The ____ Studio.
+A: Actors | Creative | Movie | Hollywood
+
+#2399
+; JP: 映画「仁義の墓場」で最後、主人公はどうなった？ | 飛び降り自殺 / 射殺 / 事故死 / 刺されて死ぬ
+; K
+Q: At the end of Graveyard of Honor, what happens to the hero?
+A: Leaps to death | Shot dead | Dies in a crash | Stabbed
+
+#2400
+; JP: 映画俳優のブルース・ウィルスの　奥さんで女優としても有名な人は？ | Ｄ・ムーア / Ｊ・ロバーツ / Ｈ・ハンター / Ｄ・ワシントン
+; K
+Q: Which famous actress is married to Bruce Willis?
+A: D. Moore | J. Roberts | H. Hunter | D. Washington
+
+#2401
+; JP: 映画「殺人魚フライングキラー」の監督は？ | Ｊ・キャメロン / Ｊ・ルーカス / Ｊ・シェパード / 石井隆
+; K - Japanese title "Killer Fish Flying Killer"
+Q: Who directed Piranha II: The Spawning?
+A: J. Cameron | G. Lucas | J. Shepard | Takashi Ishii
+
+#2402
+; JP: ヒトラーが敬愛したユダヤ人監督は誰？ | Ｆ・ラング / Ｆ・トリュホー / Ｆ・フェリーニ / Ｒ・チョウ
+; K
+Q: Which Jewish director did Hitler admire?
+A: F. Lang | F. Truffaut | F. Fellini | R. Chow
+
+#2403
+; JP: 映画「ローズマリーの赤ちゃん」の監督は？ | Ｒ・ボランスキ / Ｒ・ロラン / Ｒ・スタック / Ｒ・ベッソン
+; K
+Q: Who directed Rosemary's Baby?
+A: R. Polanski | R. Rolland | R. Stack | R. Besson
+
+#2404
+; JP: 映画「ベティ・ブルー」の原題は？ | ３７．２度 / ３８．５度 / 妊娠女 / ３９．８度
+; K
+Q: What is the original title of Betty Blue?
+A: 37.2 Degrees | 38.5 Degrees | Pregnant Woman | 39.8 Degrees
+
+#2405
+; JP: 映画「ロボコップ」の舞台になった都市は？ | デトロイト / ロサンゼルス / ニューヨーク / ワシントン
+; K
+Q: In which city is RoboCop set?
+A: Detroit | Los Angeles | New York | Washington
+
+#2406
+; JP: 香港のスピルバーグと異名をとる　監督は誰？ | ツイ・ハーク / ジョイ・ウォン / ジョン・ローン / 優林
+; K
+Q: Which director is called the Spielberg of Hong Kong?
+A: Tsui Hark | Joey Wong | John Lone | Yu Lin
+
+#2407
+; JP: 次のうち、ヒトラーの著作と同名の映画のタイトルは？ | 我が闘争 / アドルフに告ぐ / 極私的政治論 / 砂漠の狐
+; K
+Q: Which film shares its title with Hitler's book?
+A: Mein Kampf | Adolf | My Politics | The Desert Fox
+
+#2408
+; JP: 映画「逃亡者」の主人公の名前は？ | Ｒ・キンブル / Ｈ・フォード / Ｒ・ギブソン / ツイン・ターボ
+; K
+Q: In The Fugitive, what is the hero's name?
+A: R. Kimble | H. Ford | R. Gibson | Twin Turbo
+
+#2409
+; JP: 映画「復讐するは我にあり」の監督は誰？ | 今村昌平 / 深作欣二 / 市川昆 / 野村芳太郎
+; K
+Q: Who directed Vengeance Is Mine?
+A: Shohei Imamura | Kinji Fukasaku | Kon Ichikawa | Y. Nomura
+
+#2410
+; JP: 映画「ＢＵ・ＳＵ」で、富田靖子が文化祭で演じたのは？ | 八百屋お七 / 娘道成寺 / 四谷怪談 / 藤娘
+; K
+Q: In BU-SU, what does Yasuko Tomita perform at the festival?
+A: Yaoya Oshichi | Musume Dojoji | Yotsuya Kaidan | Fuji Musume
+
+#2411
+; JP: 石井隆の作品に共通する女性の名前は何？ | 名美 / 奈美 / 奈美枝 / 紗耶
+; K - same-sounding names; kanji kept
+Q: Which heroine name is in all of Takashi Ishii's works?
+A: {jp:名}{jp:美} | {jp:奈}{jp:美} | {jp:奈}{jp:美}{jp:枝} | {jp:紗}{jp:耶}
+
+#2412
+; JP: 映画「Ｗの悲劇」で薬師丸ひろ子が所属していた劇団の名前は？ | 海 / 空 / 珊瑚 / 心
+; K
+Q: In W's Tragedy, which theater troupe is Hiroko Yakushimaru in?
+A: Umi (Sea) | Sora (Sky) | Sango (Coral) | Kokoro (Heart)
+
+#2413
+; JP: 映画「ピアノ・レッスン」でアカデミー賞に輝いたのはホリー・[?][?]？ | ハンター / タッカー / ロッカー / クッカー
+; K
+Q: The Piano won an Oscar for Holly ____.
+A: Hunter | Tucker | Locker | Cooker
+
+#2414
+; JP: 映画「レザボア・ドックス」の監督はクェンティン・[?][?]という？ | タランティーノ / タマランティノ / タリンティーノ / タレンティーノ
+; K
+Q: Reservoir Dogs was directed by Quentin ____.
+A: Tarantino | Tamarantino | Tarintino | Tarentino
+
+#2415
+; JP: 映画「犬神家の一族」で、犬神家の家宝といえば斧と菊と後一つは？ | 琴 / 刀 / 犬 / ロウソク
+; K
+Q: In The Inugamis, the heirlooms are an axe, a mum and a ____.
+A: koto | sword | dog | candle
+
