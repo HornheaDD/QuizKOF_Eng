@@ -938,3 +938,75 @@ Q: In Asteroids, what flies across the screen and shoots at you?
 A: A saucer | A comet | A satellite | A rocket
 Src: https://en.wikipedia.org/wiki/Asteroids_(video_game)
 Status: ok
+
+; ---- Neo Geo (#3344-#3503): Japanese voice actors, TV ad, anime staff, Japan-only places/magazines and
+; ---- kanji puns -> Neo-Geo hardware, SNK and KOF '94 questions
+#3363
+; WAS: In Art of Fighting 2, how is Lee's hidden super written? | {jp:華}{jp:中}{jp:飛}{jp:猿}{jp:爪}
+Q: In Art of Fighting, who is the masked boss "Mr. Karate"?
+A: Takuma | Ryo | Robert | Geese
+Src: https://en.wikipedia.org/wiki/Takuma_Sakazaki
+Status: ok
+
+#3391
+; WAS: In the Fatal Fury anime, who voiced Terry? | Nikki
+Q: Which Fatal Fury hero is famous for shouting "OK!"?
+A: Terry Bogard | Andy Bogard | Joe Higashi | Geese Howard
+Src: https://en.wikipedia.org/wiki/Terry_Bogard
+Status: ok
+
+#3420
+; WAS: In Samurai Shodown, Kyoshiro's style is ____-Style Kabuki. | Dance-Fight
+Q: The Neo-Geo intro says "MAX 330 MEGA, ____ SPEC."
+A: PRO-GEAR | HYPER-GEAR | ULTRA-GEAR | MEGA-GEAR
+Src: https://en.wikipedia.org/wiki/Neo_Geo_(system)
+Status: ok
+
+#3458
+; WAS: Garou Densetsu Special's English title is Fatal ____ Special. | Fury
+Q: In which year was the Neo-Geo CD released in Japan?
+A: 1994 | 1992 | 1996 | 1990
+Src: https://en.wikipedia.org/wiki/Neo_Geo_CD
+Status: ok
+
+#3460
+; WAS: Which Samurai Shodown star was on a Mitaka City poster? | Nakoruru
+Q: In The King of Fighters '94, who leads the Ikari Team?
+A: Heidern | Ralf | Clark | Leona
+Src: https://en.wikipedia.org/wiki/The_King_of_Fighters_%2794
+Status: ok
+
+#3464
+; WAS: How many Neo Geo Land arcades are in Esaka, Osaka, SNK's home? | 3
+Q: SNK stands for Shin Nihon ____.
+A: Kikaku | Kogyo | Kaihatsu | K-Mart
+Src: https://en.wikipedia.org/wiki/SNK
+Status: ok
+
+#3465
+; WAS: Who directed the Fatal Fury anime? | Masami Obari
+Q: KOF '94's Ralf and Clark come from which SNK series?
+A: Ikari Warriors | Psycho Soldier | Athena | Guerrilla War
+Src: https://en.wikipedia.org/wiki/Ralf_Jones
+Status: ok
+
+#3470
+; WAS: Which magazine runs the Art of Fighting 2 manga? | Gamest
+Q: Who hosts the tournament in The King of Fighters '94?
+A: Rugal | Geese | Krauser | Mr. Big
+Src: https://en.wikipedia.org/wiki/Rugal_Bernstein
+Status: ok
+
+#3489
+; WAS: Who of the Sotoba Komachi troupe voiced Geese in FF Special? | K. Namase
+Q: In Fatal Fury, which crime boss rules South Town?
+A: Geese Howard | Rugal | Krauser | Mr. Big
+Src: https://en.wikipedia.org/wiki/Geese_Howard
+Status: ok
+
+#3491
+; WAS: Who voiced Ryo Sakazaki in Art of Fighting 2? | Masaki Usui
+Q: Which KOF was the first to let you pick your own teammates?
+A: KOF '95 | KOF '94 | KOF '96 | KOF '97
+Src: https://en.wikipedia.org/wiki/The_King_of_Fighters_%2795 (Team Edit)
+Status: ok

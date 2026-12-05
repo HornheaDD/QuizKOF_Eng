@@ -1,0 +1,682 @@
+; STRAIGHT EDITION - NEO GEO questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Each entry also shows the original Japanese (; JP:) and a review tag:
+;   K = translated as-is   C = translated with context or adapted wording   R = Japan-specific: the localized
+;   edition gets a replacement in questions_localized.txt
+; Answers: correct one first, max 15 characters each. Question: max 2 lines of 32 characters.
+; Style: "In <game>, ...?" (not "<game>: ...?").
+; Games never released outside Japan get a tag: "In Slapstick (JPN), ...?". Fill-in questions use a blank: "... and ____." (4 underscores).
+
+; ---- Neo Geo, tiers 1-4 (3344-3391, 3408-3439, 3456-3471, 3488-3503) ----
+#3344
+; JP: 「餓狼ＳＰ」の登場人物で、扇子をもった女の子の忍者といえば？ | 不知火　舞 / キング / ユリ / シャルロット
+; K
+Q: In Fatal Fury Special, who is the fan-wielding girl ninja?
+A: Mai Shiranui | King | Yuri | Charlotte
+
+#3345
+; JP: 「餓狼ＳＰ」の登場人物で、コアラ耳のプロレスラーといえば？ | ビッグベア / アースクェイク / テムジン / 前田明
+; K
+Q: In Fatal Fury Special, which wrestler has koala-ear hair?
+A: Big Bear | Earthquake | Temjin | Akira Maeda
+
+#3346
+; JP: 「餓狼ＳＰ」の登場人物で、「鬼の[?][?]」と呼ばれる助平な爺さんは？ | 山田十平衛 / タン・フー・ルー / リー・パイロン / 不知火幻庵
+; K
+Q: In Fatal Fury Special, who is the lecherous old man?
+A: Jubei Yamada | Tung Fu Rue | Lee Pai Long | Gen-an
+
+#3347
+; JP: 「餓狼ＳＰ」の登場人物で頭にバンダナを巻いた棒の使い手といえば？ | ビリー・カーン / Ｍｒ．ＢＩＧ / 服部半蔵 / ローレンス
+; K
+Q: In Fatal Fury Special, who is the staff fighter in a bandana?
+A: Billy Kane | Mr. Big | Hanzo | Lawrence
+
+#3348
+; JP: 「龍虎の拳」の登場人物で昔男になりすまして用心棒をしていたのは？ | キング / ユリ / シャルロット / ジャンヌ
+; K
+Q: In Art of Fighting, who was a bouncer disguised as a man?
+A: King | Yuri | Charlotte | Jeanne
+
+#3349
+; JP: 「龍虎の拳２」に新しく加わった登場人物で、モンゴル相撲の勇者は？ | テムジン / 如月影二 / タクマ / 王虎
+; K
+Q: In Art of Fighting 2, who is the new Mongolian wrestling champ?
+A: Temjin | Eiji Kisaragi | Takuma | Wan-Fu
+
+#3350
+; JP: 「龍虎の拳２」の登場人物で「蒼い疾風」と呼ばれる、元軍人は誰？ | ジョン / キング / ミッキー / リョウ
+; K
+Q: In Art of Fighting 2, who is the ex-soldier "Blue Whirlwind"?
+A: John | King | Mickey | Ryo
+
+#3351
+; JP: 「龍虎の拳２」の登場人物で中国　拳法を操る仮面を被った老人は？ | リー / ビリー / マックス / ジェイソン
+; K
+Q: In Art of Fighting 2, who is the masked old kung fu master?
+A: Lee | Billy | Max | Jason
+
+#3352
+; JP: 「サムライスピリッツ」の登場人物で蒼い目をした忍者といえば？ | ガルフォード / 服部半蔵 / 如月影二 / 不知火　舞
+; K
+Q: In Samurai Shodown, who is the blue-eyed ninja?
+A: Galford | Hanzo | Eiji Kisaragi | Mai Shiranui
+
+#3353
+; JP: 「サムライスピリッツ」の登場人物で鎌をもった巨体の盗賊といえば？ | アースクェイク / ガルフォード / ビッグベア / ジャック
+; K
+Q: In Samurai Shodown, who is the giant bandit with a sickle?
+A: Earthquake | Galford | Big Bear | Jack
+
+#3354
+; JP: 「サムライスピリッツ」の登場人物でグリーンヘル出身の長身剣士は？ | タムタム / 王虎 / アースクェイク / 覇王丸
+; K
+Q: In Samurai Shodown, who is the tall swordsman from Green Hell?
+A: Tam Tam | Wan-Fu | Earthquake | Haohmaru
+
+#3355
+; JP: 「サムライスピリッツ」、天草四郎時貞が仕える暗黒神の名前は？ | アンブロジァ / ハイデルン / パレンケ / ブッダ
+; K
+Q: In Samurai Shodown, which dark god does Amakusa serve?
+A: Ambrosia | Heidern | Palenke | Buddha
+
+#3356
+; JP: 「サムライスピリッツ」の中で、　魔界の血を継ぐ不気味な剣士は？ | 不知火幻庵 / タムタム / 不知火　舞 / 服部半蔵
+; K
+Q: In Samurai Shodown, who is the creepy fighter with demon blood?
+A: Gen-an | Tam Tam | Mai Shiranui | Hanzo
+
+#3357
+; JP: 「龍虎の拳２」、リー・パイロンの超必殺技の名前は？ | 真空空転爪 / 華中鷹爪激 / 華中猛腕脚 / 華中飛猿爪
+; K - move names romanized
+Q: In Art of Fighting 2, what is Lee Pai Long's super move?
+A: Shinku Kutenso | Kachu Yosogeki | Mowankyaku | Kachu Hienso
+
+#3358
+; JP: 「餓狼ＳＰ」のテリーの殺された　養父の名前は？ | ジェフ / ジョン / タン / ガクスウ
+; K
+Q: In Fatal Fury Special, who was Terry's murdered foster father?
+A: Jeff | John | Tung | Gakusu
+
+#3359
+; JP: 「餓狼ＳＰ」のアンディーの修行　時代の師匠の名前は？ | 不知火半蔵 / 山田十平衛 / ジェフ / ギース
+; K
+Q: In Fatal Fury Special, who trained Andy in his youth?
+A: Hanzo Shiranui | Jubei Yamada | Jeff | Geese
+
+#3360
+; JP: 「餓狼ＳＰ」の山田十平衛が懐に　忍ばせ必殺技として使うものは？ | せんべい / 扇子 / 手裏剣 / 団子
+; K
+Q: In Fatal Fury Special, what does Jubei hide in his robe to throw?
+A: Rice crackers | A fan | Shuriken | Dumplings
+
+#3361
+; JP: 「龍虎の拳２」で極限流空手道場を営むリョウの父親は誰？ | タクマ / ギース / ジェフ / ガクスウ
+; K
+Q: In Art of Fighting 2, who is Ryo's father, the dojo master?
+A: Takuma | Geese | Jeff | Gakusu
+
+#3362
+; JP: 「龍虎の拳２」でキングの隠し必殺技の名前は[?][?]ローズ？ | サプライズ / サンライズ / デッドリー / スパイラル
+; K
+Q: In Art of Fighting 2, King's hidden super is the ____ Rose.
+A: Surprise | Sunrise | Deadly | Spiral
+
+#3363
+; JP: 「龍虎の拳２」でリー・パイロンの隠し必殺技の名前は？ | 華中飛猿爪 / 華宙飛遠爪 / 華中飛猿斬 / 華中飛遠爪
+; C - same-sounding names; kanji kept
+Q: In Art of Fighting 2, how is Lee's hidden super written?
+A: {jp:華}{jp:中}{jp:飛}{jp:猿}{jp:爪} | {jp:華}{jp:宙}{jp:飛}{jp:遠}{jp:爪} | {jp:華}{jp:中}{jp:飛}{jp:猿}{jp:斬} | {jp:華}{jp:中}{jp:飛}{jp:遠}{jp:爪}
+
+#3364
+; JP: 「龍虎の拳２」でジャックの隠し　必殺技といえば？ | ヘルダイビング / 極ナックルパート / 超ドロップキック / 超ヒップアタック
+; K
+Q: In Art of Fighting 2, what is Jack's hidden super move?
+A: Hell Diving | Knuckle Arrow | Super Dropkick | Super Hip Drop
+
+#3365
+; JP: 「龍虎の拳２」でテムジンの隠し　必殺技の名前は？ | 蒙古天武人乱舞 / 蒙古膝落蹴 / 蒙古烈破砕弾 / 蒙古激脚
+; C - move names translated
+Q: In Art of Fighting 2, what is Temjin's hidden super move?
+A: Mongol Rampage | Mongol Kneedrop | Mongol Crusher | Mongol Kick
+
+#3366
+; JP: 「餓狼ＳＰ」でストレート勝ちして最後に出てくるのは誰？ | リョウ / ロバート / 天草 / タクマ
+; K
+Q: In Fatal Fury Special, who shows up if you win every round?
+A: Ryo | Robert | Amakusa | Takuma
+
+#3367
+; JP: 「龍虎の拳２」でストレート勝ち　して最後に出てくるのは誰？ | ギース / 天草 / テリー / 東
+; K
+Q: In Art of Fighting 2, who shows up if you win every round?
+A: Geese | Amakusa | Terry | Joe Higashi
+
+#3368
+; JP: 「龍虎の拳２」如月影二の超必殺技の名前は？ | 暫鉄破 / 骨破斬り / 如月流連拳脚 / 霞み斬り
+; K - move names romanized
+Q: In Art of Fighting 2, what is Eiji Kisaragi's super move?
+A: Zantetsuha | Koppagiri | Kisaragi Rush | Kasumigiri
+
+#3369
+; JP: 「龍虎の拳２」ギースの必殺技の　一つで[?][?]レイブという？ | デッドリー / ダイナミック / ドラゴン / ライジング
+; K
+Q: In Art of Fighting 2, one of Geese's moves is the ____ Rave.
+A: Deadly | Dynamic | Dragon | Rising
+
+#3370
+; JP: 「餓狼ＳＰ」クラウザーの超必殺技の名前は[?][?]ウェーブという？ | カイザー / ブラスター / フラッシュ / ブリッツ
+; K
+Q: In Fatal Fury Special, Krauser's super move is the ____ Wave.
+A: Kaiser | Blaster | Flash | Blitz
+
+#3371
+; JP: 「餓狼ＳＰ」ビリー・カーンの超必殺技の名前は？ | 超火炎旋風<d8e> / 旋風<d8e> / 強襲飛<d60><d8e> / 脳天打ち
+; C - move names translated
+Q: In Fatal Fury Special, what is Billy Kane's super move?
+A: Fire Whirlwind | Whirlwind Staff | Flying Staff | Skull Cracker
+
+#3372
+; JP: 「餓狼ＳＰ」のキム・カッファンの超必殺技の名前は？ | 鳳<da4>脚 / 半月斬 / 殺脚投げ / ヨプチャギ
+; K - move names romanized
+Q: In Fatal Fury Special, what is Kim Kaphwan's super move?
+A: Hououkyaku | Hangetsuzan | Kill Kick Toss | Yeop Chagi
+
+#3373
+; JP: 「餓狼ＳＰ」のダック・キングの　超必殺技を[?][?]スパイラルという？ | ブレイク / バックスピン / ビート / ダッキー
+; K
+Q: In Fatal Fury Special, Duck King's super is the ____ Spiral.
+A: Break | Backspin | Beat | Ducky
+
+#3374
+; JP: 「餓狼ＳＰ」ビッグベアの髪型は、何にたとえられる？ | コアラ耳 / ネコ耳 / ウサギ耳 / ゾウ耳
+; K
+Q: In Fatal Fury Special, Big Bear's hair looks like what?
+A: Koala ears | Cat ears | Rabbit ears | Elephant ears
+
+#3375
+; JP: ネオジオの「ガンガン行進曲」を　作ったメーカーは？ | ＡＤＫ / ＳＮＫ / データイースト / ザウルス
+; K - Gan Gan Koshinkyoku = Aggressors of Dark Kombat abroad; Japanese title kept (reviewed)
+Q: Which company made the Neo-Geo game Gan Gan Koshinkyoku?
+A: ADK | SNK | Data East | Saurus
+
+#3376
+; JP: 「ワーヒーＪＥＴ」で新登場したのはリョフと誰？ | ジャック / ジェイソン / フレディー / チャーリー
+; K
+Q: In World Heroes 2 Jet, who joined the cast with Ryofu?
+A: Jack | Jason | Freddy | Charlie
+
+#3377
+; JP: 「キングオブファイターズ’９４」の出場チーム数は？ | ８チーム / １２チーム / １０チーム / １６チーム
+; K
+Q: How many teams enter The King of Fighters '94?
+A: 8 | 12 | 10 | 16
+
+#3378
+; JP: 「キングオブファイターズ’９４」の出場プレイヤー数は？ | ２４人 / １８人 / ３２人 / ２１人
+; K
+Q: How many fighters are in The King of Fighters '94?
+A: 24 | 18 | 32 | 21
+
+#3379
+; JP: 「[?][?]幻庵」「[?][?]舞」といえば？ | 不知火 / 小山田 / 不二屋 / 山本山
+; K - joke answers kept
+Q: Gen-an ____ and Mai ____ share which family name?
+A: Shiranui | Oyamada | Fujiya | Yamamotoyama
+
+#3380
+; JP: 「龍虎の拳」の超必殺技といえば？ | 覇王<d60><d61>拳 / 虎<d62>拳 / 龍虎乱舞 / パワーゲイザー
+; C - wrong answer Ryuko Ranbu (also an AoF super) changed to Shinkuu Hadoken in review
+Q: In Art of Fighting, which of these is the super move?
+A: Haoh Shokoken | Ko-Ou Ken | Shinkuu Hadoken | Power Geyser
+
+#3381
+; JP: 「龍虎の拳」リョウ・サカザキの　空手の流儀は？ | 極限流 / 極悪流 / 志向流 / 極端流
+; C - pun answers adapted
+Q: In Art of Fighting, what is Ryo Sakazaki's karate style?
+A: Kyokugen | Kyokuaku | Kyokutan | Shikou
+
+#3382
+; JP: “よゆうッチ！”は「龍虎の拳２」のどのキャラの勝ち声？ | ユリ / 舞 / ナコルル / テムジン
+; C - win quote "Yoyuucchi!" translated
+Q: In Art of Fighting 2, who wins with "Easy-peasy!"?
+A: Yuri | Mai | Nakoruru | Temjin
+
+#3383
+; JP: “どないしたんや？”は「龍虎の拳２」のどのキャラの挑発の声？ | ロバート / 如月 / リー / ジャック
+; C - Kansai-dialect taunt translated
+Q: In Art of Fighting 2, whose taunt is "What's up wi' you?"
+A: Robert | Kisaragi | Lee | Jack
+
+#3384
+; JP: 次の必殺技のうち飛び道具でないのは？ | モズ落とし / 燕返し / メガスマッシュ / 花蝶扇
+; K
+Q: Which of these special moves is NOT a projectile?
+A: Mozu Otoshi | Tsubame Gaeshi | Mega Smash | Kachousen
+
+#3385
+; JP: 「サムライスピリッツ」ナコルルが持っている刀の名前は？ | チチウシ / ママハハ / ハハウシ / チチハハ
+; K
+Q: In Samurai Shodown, what is Nakoruru's blade called?
+A: Chichi-Ushi | Mamahaha | Haha-Ushi | Chichi-Haha
+
+#3386
+; JP: 「サムライスピリッツ」天草が持っている玉は[?][?]ストーンという？ | パレンケ / パランケ / ポランケ / パヤンケ
+; K
+Q: In Samurai Shodown, Amakusa's orb is the ____ Stone.
+A: Palenke | Paranke | Poranke | Payanke
+
+#3387
+; JP: 「ワーヒー２」でドラゴンが戦いの後に目指すものは？ | ロックシンガー / シェフ / 俳優 / お坊さん
+; K
+Q: In World Heroes 2, what does Dragon want to be after it all?
+A: Rock singer | Chef | Actor | Monk
+
+#3388
+; JP: 「ワーヒー２」マッドマンは戦いに勝って最後にどこにいった？ | 神の国 / 三途の川 / 伊勢神宮 / パルテノン宮殿
+; K
+Q: In World Heroes 2, where does Mudman go after winning?
+A: Land of gods | Sanzu River | Ise Shrine | The Parthenon
+
+#3389
+; JP: 「龍虎の拳」の主人公・日本人の　青年は[?][?]・サカザキ？ | リョウ / タクマ / テリー / 舞
+; K
+Q: The hero of Art of Fighting is ____ Sakazaki.
+A: Ryo | Takuma | Terry | Mai
+
+#3390
+; JP: 次のうち「龍虎の拳」リョウの虎<d62>拳と同じコマンドで出せる技は？ | パワーウェーブ / タイガーキック / 暫烈拳 / 弧月斬
+; K
+Q: Which move uses the same command as Ryo's Ko-Ou Ken?
+A: Power Wave | Tiger Kick | Zanretsuken | Kogetsuzan
+
+#3391
+; JP: アニメ「餓狼伝説」でテリーの声を演じたのは？ | ニッキ / ペッパー / ハッカ / メントール
+; C - Nishikiori's nickname; spice puns adapted
+Q: In the Fatal Fury anime, who voiced Terry?
+A: Nikki | Pepper | Mint | Menthol
+
+#3408
+; JP: 「龍虎の拳２」リョウのステージで馬は何頭いる？ | １ / ２ / ３ / なし
+; K
+Q: In Art of Fighting 2, how many horses are in Ryo's stage?
+A: 1 | 2 | 3 | None
+
+#3409
+; JP: 「龍虎の拳２」リョウの龍虎乱舞で最後にリョウが放つ技の名前は？ | 虎<da5> / 左正拳 / しゃがみアッパー / 右正拳突き
+; K
+Q: In AoF 2, how does Ryo end his Ryuko Ranbu?
+A: Kohou | Left punch | Low uppercut | Right punch
+
+#3410
+; JP: 「龍虎の拳２」タクマの龍虎乱舞で最後にタクマが放つ技の名前は？ | 覇王至高拳 / 覇王<d60><d61>拳 / 虎<da5> / しゃがみアッパー
+; K
+Q: In AoF 2, how does Takuma end his Ryuko Ranbu?
+A: Haoh Shikoken | Haoh Shokoken | Kohou | Low uppercut
+
+#3411
+; JP: 「餓狼ＳＰ」正月生まれの不知火舞らしい趣味は何を作ること？ | おせち / かがみもち / クリスマスケーキ / 甘酒
+; K
+Q: In Fatal Fury Special, Mai's New Year's hobby is making?
+A: New Year dishes | Rice cakes | Christmas cake | Sweet sake
+
+#3412
+; JP: 「餓狼ＳＰ」ダックが少年時代に破れ強いライバル意識を持つ男とは？ | テリー / アンディー / ジョー / タン老士
+; K
+Q: In Fatal Fury Special, who beat young Duck and became his rival?
+A: Terry | Andy | Joe | Tung
+
+#3413
+; JP: 「ワールドヒーローズ２ＪＥＴ」でシュラの技は次のうちどれ？ | ムエタイキック / ファイアーバード / スパイラルキック / アームパンチ
+; K
+Q: In World Heroes 2 Jet, which move belongs to Shura?
+A: Muay Thai Kick | Firebird | Spiral Kick | Arm Punch
+
+#3414
+; JP: 「餓狼ＳＰ」テリー面で４回戦まで進みタイム２０以下で現れるのは？ | 空飛ぶキム / ヒヨコの行列 / せんべい乱舞 / ヒヨコのダンス
+; K
+Q: In FF Special, Terry's stage, round 4 by 0:20, what appears?
+A: Flying Kim | Chick parade | Cracker dance | Chick dance
+
+#3415
+; JP: 「餓狼ＳＰ」のギースのステージで奥に飾られてるコレクションは？ | 甲<da6> / ランの花 / 菊人形 / 宝石
+; K
+Q: In Fatal Fury Special, what does Geese collect in his stage?
+A: Samurai armor | Orchids | Mum dolls | Jewels
+
+#3416
+; JP: 「サムライスピリッツ」柳生十兵衛は、さらわれた[?][?]の妹を救った？ | 飛脚 / 黒子 / お<d8a>し / 噺家
+; K - 3rd answer glyph unreadable; "Musician" kept (reviewed)
+Q: In Samurai Shodown, Jubei saved the kidnapped sister of a ____.
+A: Courier | Kuroko | Musician | Storyteller
+
+#3417
+; JP: 「餓狼ＳＰ」の登場人物で最も、　早生れなのは？ | 不知火　舞 / ジョー・東 / テリー / アンディー
+; K
+Q: In Fatal Fury Special, whose birthday is earliest in a year?
+A: Mai Shiranui | Joe Higashi | Terry | Andy
+
+#3418
+; JP: 「龍虎の拳２」リーは養父ガクスウから中国拳法と何を学んだ？ | 漢方医学 / 針 / 指圧 / 京劇
+; K
+Q: In AoF 2, Lee learned kung fu and what else from Gakusu?
+A: Herbal medicine | Acupuncture | Shiatsu | Peking opera
+
+#3419
+; JP: 「龍虎の拳２」キングが以前、用心棒をしていたレストランの名は？ | ラ・モール / ラ・パスタ / ラ・セゾン / ラ・プール
+; K
+Q: In Art of Fighting 2, where did King work as a bouncer?
+A: L'Amor | La Pasta | La Saison | La Poule
+
+#3420
+; JP: 「サムライスピリッツ」千両狂四郎が使う剣技の名前は？ | 舞闘流歌舞伎 / 武闘流歌舞伎 / 舞踏流歌舞伎 / 葡萄流歌舞伎
+; C - kanji homophones (butou/budou) adapted
+Q: In Samurai Shodown, Kyoshiro's style is ____-Style Kabuki.
+A: Dance-Fight | Battle-Fight | Ballroom | Grape-Fight
+
+#3421
+; JP: 「サムライスピリッツ」で王虎が使う、剣術の名前は[?][?]抜刀術？ | 少林寺 / 高野寺 / 延暦寺 / ポンポコ寺
+; K
+Q: In Samurai Shodown, Wan-Fu's sword art is ____ Battojutsu.
+A: Shaolin | Koya-ji | Enryaku-ji | Ponpoko-ji
+
+#3422
+; JP: 「サムライスピリッツ」で王虎のエンディングででてくる部下の数は？ | ２ / ３ / ４ / なし
+; K
+Q: In Samurai Shodown, how many of Wan-Fu's men are in his ending?
+A: 2 | 3 | 4 | None
+
+#3423
+; JP: 「サムライスピリッツ」不知火幻庵がその爪にも名付けた妻の名前は？ | あざみ / かすみ / ぼたん / ざくろ
+; K
+Q: In Samurai Shodown, Gen-an named his claw after his wife. Who?
+A: Azami | Kasumi | Botan | Zakuro
+
+#3424
+; JP: 「サムライスピリッツ」ガルフォード面の舞台設定となっている所は？ | サンフランシスコ / ロサンゼルス / シカゴ / 神戸
+; K
+Q: In Samurai Shodown, where is Galford's stage set?
+A: San Francisco | Los Angeles | Chicago | Kobe
+
+#3425
+; JP: 「餓狼ＳＰ」チンがジェフやギースと共に師事した恩師の名は？ | タン / ガクスウ / タクマ / マスタツ
+; K
+Q: In Fatal Fury Special, who taught Cheng, Jeff and Geese?
+A: Tung | Gakusu | Takuma | Masutatsu
+
+#3426
+; JP: 「サムライスピリッツ」ナコルルが持っている剣は誰の形見？ | 父 / 母 / 兄 / 村長
+; K
+Q: In Samurai Shodown, whose keepsake is Nakoruru's blade?
+A: Her father's | Her mother's | Her brother's | The chief's
+
+#3427
+; JP: 「餓狼ＳＰ」でビッグ・ベアが以前悪役時に名乗っていたのは？ | 雷電 / 大鵬 / 旭国 / ライガー
+; K
+Q: In Fatal Fury Special, what was Big Bear's old villain name?
+A: Raiden | Taiho | Asahikuni | Liger
+
+#3428
+; JP: 「餓狼ＳＰ」の山田十平衛面の舞台設定は日本のどこの都市？ | 熊本 / 鹿児島 / 金沢 / 水戸
+; K
+Q: In Fatal Fury Special, which Japanese city is Jubei's stage?
+A: Kumamoto | Kagoshima | Kanazawa | Mito
+
+#3429
+; JP: 「餓狼ＳＰ」のチン面の舞台設定は世界のどの都市？ | 香港 / マニラ / 上海 / ブタペスト
+; K
+Q: In Fatal Fury Special, which city is Cheng's stage?
+A: Hong Kong | Manila | Shanghai | Budapest
+
+#3430
+; JP: 「餓狼ＳＰ」のアクセル面の舞台　設定はアメリカのどの都市？ | ニューヨーク / サンフランシスコ / ロサンゼルス / ニュージャージー
+; K
+Q: In Fatal Fury Special, which city is Axel Hawk's stage?
+A: New York | San Francisco | Los Angeles | New Jersey
+
+#3431
+; JP: 「餓狼ＳＰ」のローレンス面で登場する、ある動物は？ | 闘牛 / 闘犬 / サラブレッド / ラクダ
+; K
+Q: In Fatal Fury Special, which animal is in Lawrence's stage?
+A: Bull | Fighting dog | Racehorse | Camel
+
+#3432
+; JP: 「サムライスピリッツ」の覇王丸面の舞台設定となっている所は？ | 骸流島 / 厳流島 / 佐渡ヶ島 / 鬼ヶ島
+; K
+Q: In Samurai Shodown, where is Haohmaru's stage set?
+A: Gairyu Isle | Ganryu Isle | Sado Island | Onigashima
+
+#3433
+; JP: 「サムライスピリッツ」で服部半蔵は天草によって[?][?]を奪われた？ | 息子 / 妻 / 愛犬 / 刀
+; K
+Q: In Samurai Shodown, Hanzo's ____ was taken by Amakusa.
+A: son | wife | dog | sword
+
+#3434
+; JP: 「サムライスピリッツ」で覇王丸が使う剣の名前は？ | 河豚毒 / 河童毒 / 海豚毒 / 服毒
+; C - poison puns adapted
+Q: In Samurai Shodown, what is Haohmaru's sword called?
+A: Fugu Poison | Kappa Poison | Dolphin Poison | Self-Poison
+
+#3435
+; JP: 「サムライスピリッツ」でガルフォードが使う剣は[?][?]ブレード？ | ジャスティス / ジョセフィーヌ / ランティス / プラクティス
+; K
+Q: In Samurai Shodown, Galford's sword is the ____ Blade.
+A: Justice | Josephine | Lantis | Practice
+
+#3436
+; JP: 「サムライスピリッツ」で、王虎が使う刀の名は？ | 斬肉大包刀 / 斬鉄大包刀 / 斬鉄大宝刀 / 斬肉大包丁
+; C - kanji homophones adapted
+Q: In Samurai Shodown, what is Wan-Fu's blade called?
+A: Meat Chopper | Iron Chopper | Iron Treasure | Meat Knife
+
+#3437
+; JP: 「サムライスピリッツ」シャルロットが使うレイピアの名前は？ | ラロッシュ / レリッシュ / パトラッシュ / チェリッシュ
+; K
+Q: In Samurai Shodown, what is Charlotte's rapier called?
+A: La Roche | Relish | Patrasche | Cherish
+
+#3438
+; JP: 「餓狼ＳＰ」の不知火舞は不知火　半蔵の何にあたる？ | 孫 / 娘 / 姪 / 従妹
+; K
+Q: In Fatal Fury Special, what is Mai to Hanzo Shiranui?
+A: Granddaughter | Daughter | Niece | Cousin
+
+#3439
+; JP: 「龍虎の拳２」ジャックが昔、組織していた不良グループは？ | ブラックキャッツ / ブラックタイガー / ブラックバード / ブラックドール
+; K
+Q: In Art of Fighting 2, which gang did Jack once lead?
+A: Black Cats | Black Tigers | Blackbirds | Black Dolls
+
+#3456
+; JP: ネオジオ、アメフトゲームのソフト名は「フットボール[?][?]」？ | フレンジー / フレンズ / エキサイト / ダイナマイト
+; K
+Q: The Neo-Geo's American football game is Football ____.
+A: Frenzy | Friends | Excite | Dynamite
+
+#3457
+; JP: ネオジオの未来派サッカーゲームのタイトル名は「サッカー[?][?]」？ | ブロール / バスターズ / アタック / マジック
+; K
+Q: The Neo-Geo's futuristic soccer game is Soccer ____.
+A: Brawl | Busters | Attack | Magic
+
+#3458
+; JP: 「餓狼ＳＰ」の海外版の題名は、　「ＦＡＴＡＬ[?][?]」？ | ＦＵＲＹ　ＳＰ / ＭＡＴＥ　ＳＰ / ＧＵＹ　ＳＰ / ＢＡＢＹ　ＳＰ
+; K
+Q: Garou Densetsu Special's English title is Fatal ____ Special.
+A: Fury | Mate | Guy | Baby
+
+#3459
+; JP: 「ジョイジョイキッド」はブロックを崩して[?][?]を救いだす？ | 気球 / こいぬ / こねこ / こうのとり
+; K
+Q: In Puzzled (Joy Joy Kid), you break blocks to free a ____.
+A: balloon | puppy | kitten | stork
+
+#3460
+; JP: 三鷹市役所のポスターにもなった、「サムスピ」のキャラは？ | ナコルル / 覇王丸 / ガルフォード / 不知火幻庵
+; K
+Q: Which Samurai Shodown star was on a Mitaka City poster?
+A: Nakoruru | Haohmaru | Galford | Gen-an
+
+#3461
+; JP: 「真サムライスピリッツ」の総容量はいくつ？ | ２０２Ｍ / ２２２Ｍ / ２００Ｍ / ２３２Ｍ
+; K
+Q: How big is Samurai Shodown II in total?
+A: 202 Mbit | 222 Mbit | 200 Mbit | 232 Mbit
+
+#3462
+; JP: 「真サムライスピリッツ」で新たに加わったキャラクターは何人？ | ４人 / ３人 / １人 / ２人
+; K
+Q: How many new fighters were added in Samurai Shodown II?
+A: 4 | 3 | 1 | 2
+
+#3463
+; JP: 「真サムライスピリッツ」で、登場しないプレイヤーは次のうち誰？ | タムタム / アースクェイク / 王虎 / 柳生十兵衛
+; K
+Q: Which fighter is NOT in Samurai Shodown II?
+A: Tam Tam | Earthquake | Wan-Fu | Jubei Yagyu
+
+#3464
+; JP: ＳＮＫのお膝元、大阪・江坂にあるネオジオランドは何店？ | ３ / ４ / １ / １０
+; K
+Q: How many Neo Geo Land arcades are in Esaka, Osaka, SNK's home?
+A: 3 | 4 | 1 | 10
+
+#3465
+; JP: アニメ「餓狼伝説」の監督は誰？ | 大張正巳 / 結城信輝 / 黄瀬和哉 / 菊池道隆
+; K
+Q: Who directed the Fatal Fury anime?
+A: Masami Obari | Nobuteru Yuki | Kazuchika Kise | M. Kikuchi
+
+#3466
+; JP: 「餓狼ＳＰ」ギースの誕生日は？ | １月２１日 / ２月３日 / ３月１１日 / ４月１５日
+; K
+Q: In Fatal Fury Special, when is Geese's birthday?
+A: January 21 | February 3 | March 11 | April 15
+
+#3467
+; JP: ネオジオの海外仕様で実際にある　のは？ | スペイン語版 / ポルトガル語版 / メキシコ語版 / アフリカ語版
+; K
+Q: Which overseas Neo-Geo version really exists?
+A: Spanish | Portuguese | Mexican | African
+
+#3468
+; JP: ＳＮＫの名作「サイコソルジャー」１Ｐ側はアテナ、２Ｐ側は？ | シー・ケンスウ / バー・コード / ニュー・ロン / フェー・ロモン
+; K
+Q: In SNK's Psycho Soldier, P1 is Athena. Who is P2?
+A: Sie Kensou | Bar Code | New Long | Fe Romon
+
+#3469
+; JP: ＳＮＫかつての名作「怒」の主人公ラルフ・クラークの上司の名前は？ | ハイデルン / ヒトラー / ゲバラ / アンブロジェア
+; K
+Q: In SNK's Ikari Warriors, who is hero Ralf's commander?
+A: Heidern | Hitler | Guevara | Ambrosia
+
+#3470
+; JP: 天獅子悦也作・漫画「龍虎の拳２」が連載されている雑誌は？ | ゲーメスト / ファミ通 / ファミマガ / 覇王
+; K
+Q: Which magazine runs the Art of Fighting 2 manga?
+A: Gamest | Famitsu | Famimaga | Haoh
+
+#3471
+; JP: 「餓狼ＳＰ」の登場人物の中で設定上、最も長身なのは？ | ビッグベア / クラウザー / ギース / ローレンス
+; K
+Q: In Fatal Fury Special, who is the tallest fighter?
+A: Big Bear | Krauser | Geese | Lawrence
+
+#3488
+; JP: 「龍虎の拳２」ギースのデッドリーレイブで最後に放つ技は？ | 気を込めた掌底 / 気を込めた裏拳 / 烈風拳 / 飛<d60>日輪斬
+; K
+Q: In Art of Fighting 2, how does Geese end his Deadly Rave?
+A: Ki palm strike | Ki backfist | Reppuken | Nichirinzan
+
+#3489
+; JP: 「餓狼ＳＰ」のギースの声を演じたのは劇団そとばこまちの？ | 生瀬勝久 / マイケル / 竹田団吾 / 橋本潤
+; K
+Q: Who of the Sotoba Komachi troupe voiced Geese in FF Special?
+A: K. Namase | Michael | Dango Takeda | Jun Hashimoto
+
+#3490
+; JP: 「龍虎の拳２」のＣＭでユリを演じたのは？ | 浜崎歩 / 清水香織 / 晴山ミキ / 坂井真紀
+; K
+Q: Who played Yuri in the Art of Fighting 2 TV ad?
+A: Ayumi Hamasaki | Kaori Shimizu | Miki Hareyama | Maki Sakai
+
+#3491
+; JP: 「龍虎の拳２」のリョウ・サカザキの声を演じたのは？ | 臼井雅基 / 稲毛一弘 / 島よしのり / 外人さん
+; K
+Q: Who voiced Ryo Sakazaki in Art of Fighting 2?
+A: Masaki Usui | Kazuhiro Inage | Y. Shima | Some foreigner
+
+#3492
+; JP: 「餓狼ＳＰ」の舞の面で掲げられている旗に書いてある文字は？ | 炎 / 殺 / 命 / 札
+; C - kanji meanings given
+Q: In Fatal Fury Special, what does the flag in Mai's stage say?
+A: Flame | Kill | Life | Ticket
+
+#3493
+; JP: 「龍虎の拳２」の登場人物の中で、最も早生れなのは？ | リー・パイロン / ギース / タクマ / リョウ
+; K
+Q: In Art of Fighting 2, whose birthday is earliest in a year?
+A: Lee Pai Long | Geese | Takuma | Ryo
+
+#3494
+; JP: 「サムライスピリッツ」柳生十兵衛の武器有りジャンプ大斬り攻撃は？ | 跳躍双月斬 / 柳生新陰斬 / 跳躍突き / 跳躍新陰斬
+; C - move names translated
+Q: In Samurai Shodown, what is Jubei's armed heavy jump slash?
+A: Twin Moon Leap | Yagyu Shinkage | Leaping Thrust | Shinkage Leap
+
+#3495
+; JP: 「龍虎の拳２」ジョンが教官を務めていた士官学校は？ | 海軍士官学校 / 陸軍士官学校 / 空軍士官学校 / 特殊士官学校
+; K
+Q: In Art of Fighting 2, at which academy did John teach?
+A: Naval | Army | Air Force | Special Forces
+
+#3496
+; JP: 「サムスピ」シャルロットのエンディングで登場する伝書鳩の名前は？ | ピエール / パピー / ママハハ / ジャン
+; K
+Q: In Samurai Shodown, what is the pigeon in Charlotte's ending?
+A: Pierre | Puppy | Mamahaha | Jean
+
+#3497
+; JP: 次の中で、シャルロットと同じ刺繍という趣味を持つのは？ | 橘右京 / 王虎 / ナコルル / 服部半蔵
+; K
+Q: Who shares Charlotte's hobby of embroidery?
+A: Ukyo | Wan-Fu | Nakoruru | Hanzo
+
+#3498
+; JP: 「サムライスピリッツ」右京のエンディングででてくる女の子の数は？ | ４人 / ３人 / １人 / ５人
+; K
+Q: In Samurai Shodown, how many girls are in Ukyo's ending?
+A: 4 | 3 | 1 | 5
+
+#3499
+; JP: 「サムライスピリッツ」ナコルル面で屋根の上に登っている動物は何？ | 猿 / うさぎ / トキ / キツネ
+; K
+Q: In Samurai Shodown, what is on a roof in Nakoruru's stage?
+A: Monkey | Rabbit | Crested ibis | Fox
+
+#3500
+; JP: 「龍虎２」タクマ面で飾っている「風林火山」の看板は誰から奪った？ | 藤堂竜白 / ガクスウ / タン老士 / ジェームス
+; K
+Q: In AoF 2, who did Takuma take his Furinkazan sign from?
+A: Ryuhaku Todo | Gakusu | Tung | James
+
+#3501
+; JP: 「龍虎の拳２」ジョン・クローリーの愛機のセスナ機の名前は？ | ＦＩＲＥ　ＢＯＹ / ＢＬＵＥ　ＢＯＹ / ＲＥＤ　ＢＯＹ / ＳＫＹ　ＢＯＹ
+; K
+Q: In Art of Fighting 2, what is John's Cessna called?
+A: FIRE BOY | BLUE BOY | RED BOY | SKY BOY
+
+#3502
+; JP: 「龍虎の拳２」ミッキーのステージでサンドバッグは何個吊してある？ | ２個 / ３個 / １個 / なし
+; K
+Q: In Art of Fighting 2, how many sandbags hang in Mickey's stage?
+A: 2 | 3 | 1 | None
+
+#3503
+; JP: 「龍虎の拳２」ミッキーのステージでリングに上がっているのは何人？ | ２人 / ３人 / １人 / なし
+; K
+Q: In Art of Fighting 2, how many people stand in Mickey's ring?
+A: 2 | 3 | 1 | None
+
