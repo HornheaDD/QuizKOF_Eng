@@ -1930,3 +1930,485 @@ A: Two-Handed | Block | Balloon | Popularity
 Q: In Final Fantasy V, which is a Monk ability?
 A: Chakra | Cross Counter | Motocross | Cross-legged
 
+
+; ---- Games, tier 3 (2048-2095) and tier 4 (2112-2143) ----
+#2048
+; JP: 「パックマン」の中で、実際には　いないキャラクターは？ | グズオ / アオスケ / ピンキー / アカベイ
+; C - Japanese ghost names (Akabei = Blinky, Aosuke = Inky)
+Q: In the Japanese Pac-Man, which ghost does NOT exist?
+A: Guzuo | Aosuke | Pinky | Akabei
+
+#2049
+; JP: マリオとルイージの本当の職業は？ | 配管工 / ペンキ屋 / 無職 / ドライバー
+; K
+Q: What is Mario and Luigi's real job?
+A: Plumbers | Painters | Unemployed | Drivers
+
+#2050
+; JP: 「ウィザードリィ{V}」のＮＰＣとは[?][?]キャラクターを略したもの？ | ノンプレイヤー / ノーポイント / ノンペイント / ノーパラメーター
+; K
+Q: In Wizardry V, NPC is short for ____ character.
+A: Non-player | No-point | Non-paint | No-parameter
+
+#2051
+; JP: 「ドラクエ{V}」で、ビアンカの初期装備にあるものは？ | おなべのふた / ぬののふく / たびびとのふく / かわのたて
+; K
+Q: In Dragon Quest V, what does Bianca start out equipped with?
+A: Pot Lid | Plain Clothes | Traveler's Garb | Leather Shield
+
+#2052
+; JP: 「ドラクエ{V}」で、仲間になった　スライムの最高レベルはいくつ？ | ９９ / ５５ / ７９ / ８９
+; K
+Q: In Dragon Quest V, how high can a recruited slime's level go?
+A: 99 | 55 | 79 | 89
+
+#2053
+; JP: 「ＦＦ{V}」、ステータスが暗闇に　なっても、ミスしない攻撃は？ | みだれうち / いあいぬき / ねらう / にとうりゅう
+; K - original answer kept
+Q: In Final Fantasy V, which attack never misses even when blind?
+A: Rapid Fire | Iainuki | Aim | Dual-Wield
+
+#2054
+; JP: 「ＦＦ{VI}」で、「機械」で戦うのは誰？ | エドガー / マッシュ / ロック / ティナ
+; K - Mash = Sabin, Tina = Terra in the US
+Q: In Final Fantasy VI, who fights with Tools?
+A: Edgar | Sabin | Locke | Terra
+
+#2055
+; JP: 「ＦＦ{VI}」で、「盗む」を使えるの誰？ | ロック / セリス / ガウ / リルム
+; K
+Q: In Final Fantasy VI, who can use Steal?
+A: Locke | Celes | Gau | Relm
+
+#2056
+; JP: 「真・女神転生{II}」でルナブレードを使える属性は？ | ロー / カオス / ニュートラル / 全部
+; K
+Q: In Shin Megami Tensei II (JPN), who can use the Luna Blade?
+A: Law | Chaos | Neutral | Everyone
+
+#2057
+; JP: 「真・女神転生{II}」で、次のうち　攻撃補助魔法は？ | デカジャ / マッパー / ポズムディ / パララディ
+; K
+Q: In Shin Megami Tensei II (JPN), which spell boosts attack?
+A: Dekaja | Mapper | Posumudi | Paraladi
+
+#2058
+; JP: マリオシリーズで、女の子のキャラクターは？ | ウェンディ / キャサリン / レミー / コットン
+; K - Catherine = Birdo
+Q: In the Mario series, which of these is a girl?
+A: Wendy | Birdo | Lemmy | Cotton
+
+#2059
+; JP: マリオシリーズ、ピーチ姫はどこの国のお姫様？ | キノコ / オレンジ / 夢 / バナナ
+; K
+Q: Which kingdom is Princess Peach the princess of?
+A: Mushroom | Orange | Dream | Banana
+
+#2060
+; JP: 「イース」の主人公の名前は、　　アドル・[?][?]？ | クリスティン / ディファン / ラトニアン / リールトン
+; K
+Q: The hero of Ys is called Adol ____.
+A: Christin | Difan | Ratonian | Reelton
+
+#2061
+; JP: 「ロマサガ２」の沈んだ塔で手に　はいる武器は？ | レディホーク / ロブオーメン / スプラッシャー / ラバーソウル
+; K
+Q: In Romancing SaGa 2, which weapon is in the Sunken Tower?
+A: Lady Hawk | Rob Omen | Splasher | Rubber Soul
+
+#2062
+; JP: 「ロマサガ２」には出てこない地名は何という？ | クレセント / サラマット / ノーマット / ヌオノ
+; K
+Q: Which place name does NOT appear in Romancing SaGa 2?
+A: Crescent | Salamat | Nomat | Nuono
+
+#2063
+; JP: 「ドラクエ{I}」の、スターキメラがつかう魔法はどれ？ | ベホイミ / ザキ / メラミ / ヒャド
+; K
+Q: In Dragon Quest, which spell does the Star Chimera cast?
+A: Behoimi | Zaki | Merami | Hyado
+
+#2064
+; JP: 「ドラクエ{II}」で、「{I}」には出てこないモンスターは次のうちどれ？ | おおねずみ / しのさそり / キラーリカント / メーダロード
+; K
+Q: Which Dragon Quest II monster is NOT in the first game?
+A: Giant Rat | Death Scorpion | Killer Lycant | Medalord
+
+#2065
+; JP: 「ＦＦ{VI}」では、セイレーンの魔法はどこで手にはいる？ | ゾゾ / ツェン / ナルシェ / モブリズ
+; K
+Q: In Final Fantasy VI, where do you get the Siren magicite?
+A: Zozo | Tzen | Narshe | Mobliz
+
+#2066
+; JP: 「ＰＯＰ’ｎツインビー」にコナミコマンドをいれるとどうなる？ | 自爆 / 無敵 / フルパワー / クレジットアップ
+; K
+Q: In Pop'n TwinBee, what does the Konami Code do?
+A: Self-destruct | Invincibility | Full power | Extra credits
+
+#2067
+; JP: 「ファイヤーエムブレム」で、敵にしか存在しないユニットは？ | ソルジャー / コマンド / 盗賊 / 戦士
+; K
+Q: In Fire Emblem, which unit exists only on the enemy side?
+A: Soldier | Commando | Thief | Fighter
+
+#2068
+; JP: 「がんばれゴエモン２」のゴエモン・インパクトに無いのは？ | トイレ / 居間 / エンジン / ダイナモ
+; K
+Q: In Ganbare Goemon 2 (JPN), what is NOT inside Goemon Impact?
+A: Toilet | Living room | Engine | Dynamo
+
+#2069
+; JP: 「ガイア幻想紀」のシナリオを担当したのは？ | おおはらまりこ / たにやまひろこ / おのふゆみ / あかほりさとる
+; K - Gaia Gensouki = Illusion of Gaia
+Q: Who wrote the scenario for Illusion of Gaia?
+A: Mariko Ohara | Hiroko Taniyama | Fuyumi Ono | Satoru Akahori
+
+#2070
+; JP: 「ロックマンＸ］で、地下廃坑の　大ボスは？ | アルマージ / クワンガー / カメリーオ / イーグリード
+; K - Rockman X = Mega Man X
+Q: In Mega Man X, who is the boss of the abandoned mine?
+A: Armor Armadillo | Boomer Kuwanger | Sting Chameleon | Storm Eagle
+
+#2071
+; JP: 「イース{III}」の裏技で、ＤＥＢＡＧと出ると？ | 無敵 / サウンドテスト / 難易度変更 / エンディング
+; K
+Q: In Ys III, what happens with the "DEBAG" cheat?
+A: Invincibility | Sound test | Difficulty | Ending
+
+#2072
+; JP: 「ＭＯＴＨＥＲ２」の、主人公の　野球帽は何色？ | 赤 / 黄色 / 緑 / 水色
+; K
+Q: In Mother 2 (EarthBound), what color is the hero's cap?
+A: Red | Yellow | Green | Light blue
+
+#2073
+; JP: 「ドラゴンナイト{II}」に出てこないモンスターは？ | バービー / ヘイジ / エンジェル / ピエロ
+; K
+Q: Which monster does NOT appear in Dragon Knight II (JPN)?
+A: Barbie | Heiji | Angel | Pierrot
+
+#2074
+; JP: 「ドラゴンナイト{II}」で、モナミが呪いによってなったモンスターは？ | コヨーテ / オーク / パンジー / フェアリー
+; K
+Q: In Dragon Knight II (JPN), what was Monami cursed into?
+A: Coyote | Orc | Pansy | Fairy
+
+#2075
+; JP: 「弟切草」で、グラフィックで出てこなかった部屋は？ | トイレ / 温室 / 台所 / 洗面所
+; K
+Q: In Otogirisou (JPN), which room never got a picture?
+A: Toilet | Greenhouse | Kitchen | Washroom
+
+#2076
+; JP: 次のうち「エルナード」で、エルフはどれ？ | ビジー / ペリン / リムル / ジェイス
+; K
+Q: In Elnard, which of these is the elf?
+A: Busy | Perin | Rimuru | Jace
+
+#2077
+; JP: 「エメラルドドラゴン」独特の、　特殊コマンドは？ | 相談 / 誘惑 / 交換 / 比較
+; K
+Q: In Emerald Dragon (JPN), what is the game's special command?
+A: Consult | Seduce | Trade | Compare
+
+#2078
+; JP: 「スナッチャー」の対スナッチャー特殊警察班の名前は？ | ジャンカー / ジンジャー / ジョーカー / マッシャー
+; K
+Q: In Snatcher, which police unit hunts down Snatchers?
+A: JUNKER | GINGER | JOKER | MASHER
+
+#2079
+; JP: 「女神転生」シリーズの元となったメディアは？ | 小説 / 漫画 / アニメ / イラスト
+; K
+Q: Which medium did the Megami Tensei series come from?
+A: Novel | Manga | Anime | Illustration
+
+#2080
+; JP: 「ボンバーマン」９９面をクリア　するとボンバーマンが何になる？ | ロードランナー / ディグダグ / ゼビウス / マリオ
+; K
+Q: In Bomberman, what does Bomberman become after stage 50?
+A: Lode Runner | Dig Dug | Xevious | Mario
+
+#2081
+; JP: 「ＦＦ{VI}」のゴゴの特技コマンドは何？ | ものまね / バーサク / スロット / パルプンテ
+; C - Parupunte = Dragon Quest spell
+Q: In Final Fantasy VI, what is Gogo's special command?
+A: Mimic | Berserk | Slot | Parupunte
+
+#2082
+; JP: 「ＦＦ{VI}」で常に、バーサク状態なのは？ | ウーマロ / ターマロ / マロール / ユーマン
+; K
+Q: In Final Fantasy VI, who is always berserk?
+A: Umaro | Tamaro | Malor | Yuman
+
+#2083
+; JP: ロックマンシリーズで、ロックマンを助ける犬の名前は？ | ラッシュ / パトラ / ブラッシュ / マッシュ
+; K
+Q: In Mega Man, what is the dog that helps Mega Man called?
+A: Rush | Patra | Brush | Mash
+
+#2084
+; JP: 「スト{II}」シリーズのサガット、彼の宿敵の名前は？ | リュウ / ガイル / ブランカ / ケン
+; K
+Q: In Street Fighter II, who is Sagat's archrival?
+A: Ryu | Guile | Blanka | Ken
+
+#2085
+; JP: 「ＳＵＰＥＲスト{II}」で、ブランカの技に入っていない言葉は？ | フラッシュ / ワイルド / スネーク / ビースト
+; K
+Q: In Super SF II, which word is NOT in any of Blanka's moves?
+A: Flash | Wild | Snake | Beast
+
+#2086
+; JP: 「ドラクエ{I}」と「{II}」、両方に　出ているモンスターは？ | ドラキー / ホイミスライム / ゴースト / キメラ
+; K
+Q: Which monster appears in both Dragon Quest I and II?
+A: Dracky | Healslime | Ghost | Chimaera
+
+#2087
+; JP: 「マリオペイント」のお絵書き　　スクリーンに、ない機能は？ | ふで / はけ / スプレー / コピー
+; K
+Q: Which tool is NOT on the Mario Paint drawing screen?
+A: Pen brush | Wide brush | Spray | Copy
+
+#2088
+; JP: 「マリオペイント」のアニメーションランドで、ないコマ数は？ | ８コマ / ４コマ / ９コマ / ６コマ
+; K
+Q: In Mario Paint's Animation Land, which frame count is NOT there?
+A: 8 frames | 4 frames | 9 frames | 6 frames
+
+#2089
+; JP: 「マリオペイント」で、別の画面に移るときに選ぶマークは？ | 爆弾 / 犬 / ロボット / ロケット
+; K
+Q: In Mario Paint, which icon do you pick to change screens?
+A: Bomb | Dog | Robot | Rocket
+
+#2090
+; JP: 次の中で、一つだけ違うメーカーのゲームはどれ？ | ドアドア / 弟切草 / かまいたちの夜 / トルネコの冒険
+; K
+Q: Which of these games is from a different maker?
+A: Door Door | Otogirisou | Kamaitachi | Torneko
+
+#2091
+; JP: ＮＴＴ出版「ＦＦ{VI}完全攻略編」の消費税込み価格は？ | ９００円 / ８００円 / ７００円 / ６００円
+; K
+Q: What did NTT's Final Fantasy VI complete guide cost, with tax?
+A: 900 yen | 800 yen | 700 yen | 600 yen
+
+#2092
+; JP: 次のうち、「ドラクエ{I}」で出て　こない地名は？ | ハバリア / リムルダール / ドムドーラ / ガライ
+; K
+Q: Which place name does NOT appear in Dragon Quest I?
+A: Hapalia | Rimuldar | Domdora | Garai
+
+#2093
+; JP: 次のうち、コマンド入力による戦闘があるのはどれ？ | ＦＦ{VI} / ＦＦ{V} / ＦＦ{IV} / ＦＦ{III}
+; K - original answer kept
+Q: Which of these has battles fought by entering commands?
+A: FF VI | FF V | FF IV | FF III
+
+#2094
+; JP: 次のうち、「スターフォックス」で出てこない惑星は？ | デイトナ / マクベス / ベノム / コーネリア
+; K
+Q: Which planet does NOT appear in Star Fox?
+A: Daytona | Macbeth | Venom | Corneria
+
+#2095
+; JP: 「スターフォックス」で、レーザー以外の武器を持っているのは？ | ベノムシャトル / ハイドガンナー / スピナー / スペースバーミン
+; K - enemy names romanized
+Q: In Star Fox, which enemy has a weapon other than lasers?
+A: Venom Shuttle | Hide Gunner | Spinner | Space Vermin
+
+#2112
+; JP: 「ＳＵＰＥＲスト{II}」のキャミィのバストサイズはいくつ？ | ８６ / ８７ / ８８ / ８５
+; K
+Q: In Super Street Fighter II, what is Cammy's bust size (cm)?
+A: 86 | 87 | 88 | 85
+
+#2113
+; JP: 「ＳＵＰＥＲスト{II}」のキャミィの誕生日は、１月[?][?]日？ | ６ / １１ / ２７ / ３
+; K
+Q: In Super SF II, Cammy's birthday is January ____.
+A: 6 | 11 | 27 | 3
+
+#2114
+; JP: 「ＳＵＰＥＲスト{II}」のバイソンが生まれた年は？ | １９６８ / １９６５ / １９６２ / １９６７
+; C - Japanese "Bison" = Balrog (the boxer) in the US
+Q: In Super Street Fighter II, when was Balrog the boxer born?
+A: 1968 | 1965 | 1962 | 1967
+
+#2115
+; JP: 「バーチャファイター」のパイ・　チェンの誕生日は５月[?][?]日？ | １７ / １８ / １９ / ２０
+; K
+Q: In Virtua Fighter, Pai Chan's birthday is May ____.
+A: 17 | 18 | 19 | 20
+
+#2116
+; JP: 「バーチャファイター」のウルフの出身地はどこ？ | カナダ / アメリカ / スイス / ドイツ
+; K
+Q: In Virtua Fighter, where is Wolf from?
+A: Canada | USA | Switzerland | Germany
+
+#2117
+; JP: 「バーチャファイター」のサラの　血液型は？ | ＡＢ / Ｏ / Ａ / Ｂ
+; K
+Q: In Virtua Fighter, what is Sarah's blood type?
+A: AB | O | A | B
+
+#2118
+; JP: 「バーチャファイター」のジェフリーの出身地はどこ？ | オーストラリア / オーストリア / ハンガリー / スペイン
+; K
+Q: In Virtua Fighter, where is Jeffry from?
+A: Australia | Austria | Hungary | Spain
+
+#2119
+; JP: 「ドラクエ{V}」の滝の洞窟では出現しないモンスターは？ | メッサーラ / マーマン / プチイール / マドルーパー
+; K - monster names romanized
+Q: In Dragon Quest V, which monster is NOT in the Waterfall Cave?
+A: Messala | Merman | Petit Eel | Mudroper
+
+#2120
+; JP: 「ＭＯＴＨＥＲ２」で糸井重里が、主人公に付けていた名前は？ | ネス / ジム / キム / ジン
+; K
+Q: In Mother 2, what name did Shigesato Itoi give the hero?
+A: Ness | Jim | Kim | Jin
+
+#2121
+; JP: 「ロマサガ２」のダンターグ、　　タイプ２の角は何本？ | ２ / ３ / ６ / １２
+; K
+Q: In Romancing SaGa 2, how many horns has Dantarg's 2nd form?
+A: 2 | 3 | 6 | 12
+
+#2122
+; JP: 「ドラクエ{V}」で、ビアンカがＬＶ１７で覚える呪文は？ | トラマナ / ベギラマ / マホカンタ / メラミ
+; K
+Q: In Dragon Quest V, which spell does Bianca learn at level 17?
+A: Toramana | Begirama | Mahokanta | Merami
+
+#2123
+; JP: 「ドラクエ{V}」で、フローラがＬＶ２３で覚える呪文は？ | ザラキ / ベギラゴン / マホカンタ / メラミ
+; K
+Q: In Dragon Quest V, which spell does Flora learn at level 23?
+A: Zaraki | Begiragon | Mahokanta | Merami
+
+#2124
+; JP: 「ドラクエ{V}」で買値が４７００Ｇなのはどれ？ | 炎の爪 / バトルアックス / まどろみの剣 / シルバーメイル
+; K
+Q: In Dragon Quest V, which costs 4,700 gold?
+A: Flame Claw | Battle Axe | Dozing Sword | Silver Mail
+
+#2125
+; JP: 「ドラクエ{V}」賢さの種を落とす事があるモンスターは？ | ドラゴンマット / オクトリーチ / ダックカイト / メッサーラ
+; K - monster names romanized
+Q: In Dragon Quest V, which monster can drop a Seed of Wisdom?
+A: Dragon Mat | Octoreach | Duck Kite | Messala
+
+#2126
+; JP: 「ＦＦ{VI}」のフィガロ城地下で手にはいる武器は？ | ソウルセイバー / ヒールロッド / ドラゴンクロー / パニッシャー
+; K
+Q: In Final Fantasy VI, which weapon is under Figaro Castle?
+A: Soul Sabre | Heal Rod | Dragon Claw | Punisher
+
+#2127
+; JP: 「ＦＦ{VI}」の「あやつる」で怪音波を使うモンスターは？ | チェイサー / ゼウェアク / デバウアー / ドロップ
+; K - monster names romanized
+Q: In Final Fantasy VI, which monster uses Sonic Wave?
+A: Chaser | Zeweak | Devourer | Drop
+
+#2128
+; JP: マリオシリーズ、大魔王クッパが　している腕輪はいくつ？ | ４ / ３ / ２ / １
+; K
+Q: In the Mario series, how many bracelets does Bowser wear?
+A: 4 | 3 | 2 | 1
+
+#2129
+; JP: マリオシリーズで、次のうち、靴を履いているのは？ | ウェンティ / キャサリン / イギー / レミー
+; K - Catherine = Birdo
+Q: In the Mario series, which of these wears shoes?
+A: Wendy | Birdo | Iggy | Lemmy
+
+#2130
+; JP: 「スナッチャー」の裏技、コナミのだれのプロフィールが見られる？ | はやさかたえこ / はやしみつこ / さかがみしのぶ / わたなべれいこ
+; K
+Q: In Snatcher, a secret shows which Konami staffer's profile?
+A: Taeko Hayasaka | Mitsuko Hayashi | S. Sakagami | Reiko Watanabe
+
+#2131
+; JP: 「マリオペイント」で「０」を、　クリックすると何が起きる？ | 爆発 / ヨッシーが出る / 文字が歩く / 文字が落ちる
+; K
+Q: In Mario Paint, what happens when you click the "0"?
+A: It explodes | Yoshi appears | Letters walk | Letters fall
+
+#2132
+; JP: マリオシリーズで、マリオの靴は　何色？ | 茶色 / 白 / 赤 / 黄色
+; K
+Q: In the Mario series, what color are Mario's shoes?
+A: Brown | White | Red | Yellow
+
+#2133
+; JP: 「マリオシリーズ」のルイージ、　帽子の「Ｌ」のマークは何色？ | 緑 / 白 / 赤 / 黄色
+; K
+Q: In the Mario series, what color is the "L" on Luigi's cap?
+A: Green | White | Red | Yellow
+
+#2134
+; JP: 「スーパーシュバルツシルト」の　オマケ画面を描いていたのは？ | ネコサンチーム / キャッツチーム / ヴァルハラチーム / オマケチーム
+; K
+Q: Who drew the bonus pictures in Super Schwarzschild (JPN)?
+A: Nekosan Team | Cats Team | Valhalla Team | Omake Team
+
+#2135
+; JP: 「ファイアーエムブレム」の第２部４章での、敵将の名前は？ | ガイル / リュッケ / トーラス / ラング
+; K
+Q: In Fire Emblem, who is the enemy general in Part 2, Ch. 4?
+A: Gail | Lukke | Taurus | Lang
+
+#2136
+; JP: 「ＳＵＰＥＲスト{II}」のフェイロンのカラー指定、Ｌボタンで何色？ | 緑 / 赤 / 紫 / 水色
+; K
+Q: In Super Street Fighter II, what color is Fei Long's L-button?
+A: Green | Red | Purple | Light blue
+
+#2137
+; JP: 「パックマン」このキャラクターは何から思い付いた？ | ピザパイ / スズ / 円グラフ / チーズケーキ
+; K
+Q: What gave the idea for Pac-Man's shape?
+A: A pizza | A bell | A pie chart | A cheesecake
+
+#2138
+; JP: 長岡秀星が、イメージイラストを　描いていたゲームは？ | ボスコニアン / ギャラガ / パックマン / ゼビウス
+; K
+Q: Which game did artist Shusei Nagaoka draw image art for?
+A: Bosconian | Galaga | Pac-Man | Xevious
+
+#2139
+; JP: 「ボスコニアン」のスタート時に、言っている英語は？ | ブラストオフ / レッツゴー / ブースターオン / パイルダーオン
+; C - Pilder On = Mazinger Z catchphrase
+Q: In Bosconian, what does the voice say at the start?
+A: Blast off! | Let's go! | Booster on! | Pilder on!
+
+#2140
+; JP: 「ゼビウス」コードネーム「スティングレイ」と呼ばれるのは？ | グロブダー / ドモグラム / デロータ / ダイザー
+; K - enemy names romanized
+Q: In Xevious, which enemy is code-named "Stingray"?
+A: Grobda | Domogram | Derota | Zaizer
+
+#2141
+; JP: 実写映画「ストリートファイター」で、ケン役を演じる人の名前は？ | ダミアンチャパ / ロバートマモン / カイリーミノーグ / ミゲールナネス
+; K
+Q: In the Street Fighter movie, who played Ken?
+A: Damian Chapa | Robert Mammone | Kylie Minogue | Miguel Nunez
+
+#2142
+; JP: 「ドラクエ{I}」でガライの墓では　出現しないモンスターは？ | スターキメラ / リカント / ドロルメイジ / ヘルゴースト
+; K - monster names romanized
+Q: In Dragon Quest, which monster is NOT in Garai's tomb?
+A: Star Chimera | Lycant | Drohl Mage | Hell Ghost
+
+#2143
+; JP: 「ドラクエ{II}」の風の塔でしか出現しないモンスターは？ | スモーク / タホドラキー / マンドリル / マンイーター
+; K - monster names romanized
+Q: In Dragon Quest II, which foe appears only in Wind Tower?
+A: Smoke | Tahodrakee | Mandrill | Man-eater
+

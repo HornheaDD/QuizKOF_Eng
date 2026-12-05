@@ -712,3 +712,229 @@ Q: In Ghosts 'n Goblins, what does Arthur lose when he's hit?
 A: His armor | His sword | His horse | His helmet
 Src: https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_(video_game)
 Status: ok
+
+; ---- Games tiers 3-4 (#2048-#2143): Dragon Quest V, Final Fantasy V, Romancing SaGa 2, Japan-only PC/console
+; ---- games and Japan-only trivia -> other consoles (PCE, Jaguar, Lynx, Saturn, Neo-Geo), arcade, Western games
+#2048
+; WAS: In the Japanese Pac-Man, which ghost does NOT exist? | Guzuo
+Q: Which caveman was the TurboGrafx-16's mascot?
+A: Bonk | Joe | Chuck Rock | Fred
+Src: https://en.wikipedia.org/wiki/Bonk_(character)
+Status: ok
+
+#2051
+; WAS: In Dragon Quest V, what does Bianca start out equipped with? | Pot Lid
+Q: NEC built the PC Engine together with which game company?
+A: Hudson Soft | Konami | Namco | Irem
+Src: https://en.wikipedia.org/wiki/PC_Engine
+Status: ok
+
+#2052
+; WAS: In Dragon Quest V, how high can a recruited slime's level go? | 99
+Q: The TurboExpress handheld plays games from which console?
+A: TG-16/PCEngine | Genesis | Super NES | Atari Lynx
+Src: https://en.wikipedia.org/wiki/TurboExpress
+Status: ok
+
+#2053
+; WAS: In Final Fantasy V, which attack never misses even when blind? | Rapid Fire
+Q: Atari sold the Jaguar as the first ____-bit console.
+A: 64 | 32 | 128 | 16
+Src: https://en.wikipedia.org/wiki/Atari_Jaguar
+Status: ok
+
+#2056
+; WAS: In Shin Megami Tensei II (JPN), who can use the Luna Blade? | Law
+Q: Which game came packed in with the Atari Jaguar?
+A: Cybermorph | Tempest 2000 | Doom | Raiden
+Src: https://en.wikipedia.org/wiki/Cybermorph
+Status: ok
+
+#2057
+; WAS: In Shin Megami Tensei II (JPN), which spell boosts attack? | Dekaja
+Q: What can the Atari Lynx do for left-handed players?
+A: Flip the screen | Swap colors | Fold in half | Mirror sound
+Src: https://en.wikipedia.org/wiki/Atari_Lynx
+Status: ok
+
+#2061
+; WAS: In Romancing SaGa 2, which weapon is in the Sunken Tower? | Lady Hawk
+Q: At E3 1995, Sega launched the Saturn in the US for how much?
+A: $399 | $299 | $499 | $199
+Src: https://en.wikipedia.org/wiki/Sega_Saturn
+Status: ok
+
+#2062
+; WAS: Which place name does NOT appear in Romancing SaGa 2? | Crescent
+Q: How many SH-2 processors are inside the Sega Saturn?
+A: 2 | 1 | 3 | 4
+Src: https://en.wikipedia.org/wiki/Sega_Saturn
+Status: ok
+
+#2064
+; WAS: Which Dragon Quest II monster is NOT in the first game? | Giant Rat
+Q: What color is every game on Nintendo's Virtual Boy?
+A: Red | Green | Blue | Amber
+Src: https://en.wikipedia.org/wiki/Virtual_Boy
+Status: ok
+
+#2067
+; WAS: In Fire Emblem, which unit exists only on the enemy side? | Soldier
+Q: Who founded the 3DO Company after leaving Electronic Arts?
+A: Trip Hawkins | Nolan Bushnell | Ralph Baer | Al Alcorn
+Src: https://en.wikipedia.org/wiki/Trip_Hawkins
+Status: ok
+
+#2068
+; WAS: In Ganbare Goemon 2 (JPN), what is NOT inside Goemon Impact? | Toilet
+Q: What is the most games one Neo-Geo MVS cabinet can hold?
+A: 6 | 4 | 12 | 1
+Src: https://en.wikipedia.org/wiki/Neo_Geo_(system)
+Status: ok
+
+#2069
+; WAS: Who wrote the scenario for Illusion of Gaia? | Mariko Ohara
+Q: Neo-Geo memory cards move saves between the AES and ____.
+A: MVS | Neo-Geo CD | Game Gear | Super NES
+Src: https://en.wikipedia.org/wiki/Neo_Geo_(system)
+Status: ok
+
+#2073
+; WAS: Which monster does NOT appear in Dragon Knight II (JPN)? | Barbie
+Q: Neo-Geo games boasted "MAX ____ MEGA" on the box.
+A: 330 | 100 | 256 | 512
+Src: https://en.wikipedia.org/wiki/Neo_Geo_(system)
+Status: ok
+
+#2074
+; WAS: In Dragon Knight II (JPN), what was Monami cursed into? | Coyote
+Q: Which Neo-Geo CD model was made to load games faster?
+A: Neo-Geo CDZ | Neo-Geo CDX | Top-loader | Front-loader
+Src: https://en.wikipedia.org/wiki/Neo_Geo_CD
+Status: ok
+
+#2075
+; WAS: In Otogirisou (JPN), which room never got a picture? | Toilet
+Q: About how much did the Neo-Geo AES Gold System cost in the US?
+A: $650 | $400 | $250 | $1,000
+Src: https://en.wikipedia.org/wiki/Neo_Geo_(system)
+Status: ok
+
+#2076
+; WAS: In Elnard, which of these is the elf? | Busy
+Q: In which year did the Sega CD come out in North America?
+A: 1992 | 1990 | 1994 | 1996
+Src: https://en.wikipedia.org/wiki/Sega_CD
+Status: ok
+
+#2077
+; WAS: In Emerald Dragon (JPN), what is the game's special command? | Consult
+Q: In Samurai Shodown, what is the name of Nakoruru's hawk?
+A: Mamahaha | Rimururu | Kamui | Poppy
+Src: https://en.wikipedia.org/wiki/Nakoruru
+Status: ok
+
+#2079
+; WAS: Which medium did the Megami Tensei series come from? | Novel
+Q: In Fatal Fury, who is Terry Bogard's younger brother?
+A: Andy | Joe | Billy | Ryo
+Src: https://en.wikipedia.org/wiki/Andy_Bogard
+Status: ok
+
+#2090
+; WAS: Which of these games is from a different maker? | Door Door
+Q: Which color handheld did Sega launch in 1990?
+A: Game Gear | Lynx | Nomad | TurboExpress
+Src: https://en.wikipedia.org/wiki/Game_Gear
+Status: ok
+
+#2091
+; WAS: What did NTT's Final Fantasy VI complete guide cost, with tax? | 900 yen
+Q: What was the TurboGrafx-16 called in Japan?
+A: PC Engine | Mega Drive | Super Famicom | FM Towns
+Src: https://en.wikipedia.org/wiki/TurboGrafx-16
+Status: ok
+
+#2119
+; WAS: In Dragon Quest V, which monster is NOT in the Waterfall Cave? | Messala
+Q: Who animated the arcade game Dragon's Lair?
+A: Don Bluth | Walt Disney | Chuck Jones | Ralph Bakshi
+Src: https://en.wikipedia.org/wiki/Dragon%27s_Lair
+Status: ok
+
+#2121
+; WAS: In Romancing SaGa 2, how many horns has Dantarg's 2nd form? | 2
+Q: In NBA Jam, what is yelled after 3 baskets in a row?
+A: He's on fire! | Slam dunk! | Ice cold! | Hot hands!
+Src: https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)
+Status: ok
+
+#2122
+; WAS: In Dragon Quest V, which spell does Bianca learn at level 17? | Toramana
+Q: Sega's CDX combines a Genesis with which add-on?
+A: Sega CD | 32X | Power Base | Game Gear
+Src: https://en.wikipedia.org/wiki/Sega_CD#Variations
+Status: ok
+
+#2123
+; WAS: In Dragon Quest V, which spell does Flora learn at level 23? | Zaraki
+Q: In the arcade game Joust, what does player 1 ride?
+A: An ostrich | A horse | An eagle | A dragon
+Src: https://en.wikipedia.org/wiki/Joust_(video_game)
+Status: ok
+
+#2124
+; WAS: In Dragon Quest V, which costs 4,700 gold? | Flame Claw
+Q: In Myst, what colors are the two brothers' books?
+A: Red and blue | Green and gold | Black and white | Pink and gray
+Src: https://en.wikipedia.org/wiki/Myst
+Status: ok
+
+#2125
+; WAS: In Dragon Quest V, which monster can drop a Seed of Wisdom? | Dragon Mat
+Q: Which company made the arcade racer Ridge Racer?
+A: Namco | Sega | Taito | Konami
+Src: https://en.wikipedia.org/wiki/Ridge_Racer_(video_game)
+Status: ok
+
+#2130
+; WAS: In Snatcher, a secret shows which Konami staffer's profile? | Taeko Hayasaka
+Q: In Prince of Persia, how long do you have to save the princess?
+A: 60 minutes | 30 minutes | 90 minutes | 24 hours
+Src: https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)
+Status: ok
+
+#2134
+; WAS: Who drew the bonus pictures in Super Schwarzschild (JPN)? | Nekosan Team
+Q: In Out Run, which make of car do you drive?
+A: Ferrari | Porsche | Lamborghini | Corvette
+Src: https://en.wikipedia.org/wiki/Out_Run
+Status: ok
+
+#2135
+; WAS: In Fire Emblem, who is the enemy general in Part 2, Ch. 4? | Gail
+Q: Who founded Atari?
+A: Nolan Bushnell | Steve Jobs | Ralph Baer | Al Alcorn
+Src: https://en.wikipedia.org/wiki/Nolan_Bushnell
+Status: ok
+
+#2138
+; WAS: Which game did artist Shusei Nagaoka draw image art for? | Bosconian
+Q: Which 1972 game was Atari's first big arcade hit?
+A: Pong | Space Invaders | Asteroids | Computer Space
+Src: https://en.wikipedia.org/wiki/Pong
+Status: ok
+
+#2142
+; WAS: In Dragon Quest, which monster is NOT in Garai's tomb? | Star Chimera
+Q: In Centipede, what fills the playfield?
+A: Mushrooms | Rocks | Trees | Flowers
+Src: https://en.wikipedia.org/wiki/Centipede_(video_game)
+Status: ok
+
+#2143
+; WAS: In Dragon Quest II, which foe appears only in Wind Tower? | Smoke
+Q: In Asteroids, what flies across the screen and shoots at you?
+A: A saucer | A comet | A satellite | A rocket
+Src: https://en.wikipedia.org/wiki/Asteroids_(video_game)
+Status: ok
