@@ -1868,3 +1868,89 @@ Q: Which of these has the biggest engine?
 A: Lexus LS400 | Cherokee Ltd | F1 car | Dakar Pajero
 Src: https://en.wikipedia.org/wiki/Toyota_UZ_engine
 Status: ok
+
+; ---- Cars/Bikes tier 4 (#2800-#2831): Japanese critics, F2/F3000, Suzuka 8 Hours, motor show, CMs and
+; ---- Toyota ambulances -> Western motoring and racing
+#2802
+; WAS: What was car critic Aritsune Tokudaiji's first career? | Racing driver
+Q: Before F1, Ken Tyrrell's family ran what kind of business?
+A: Timber | Wine | Shoes | Steel
+Src: https://en.wikipedia.org/wiki/Ken_Tyrrell
+Status: ok
+
+#2806
+; WAS: How many All-Japan F2 titles did Satoru Nakajima win? | 5
+Q: How many F1 world titles did Jackie Stewart win?
+A: 3 | 4 | 5 | 2
+Src: https://en.wikipedia.org/wiki/Jackie_Stewart
+Status: ok
+
+#2812
+; WAS: The Tokyo Motor Show is every two years. Which one is 1995's? | 31st
+Q: Which US city hosts the yearly North American auto show?
+A: Detroit | Chicago | New York | Los Angeles
+Src: https://en.wikipedia.org/wiki/North_American_International_Auto_Show
+Status: ok
+
+#2813
+; WAS: Which Japanese car did actor Alain Delon advertise? | Capella
+Q: In which film does Steve McQueen chase in a '68 Mustang?
+A: Bullitt | Le Mans | The Getaway | Papillon
+Src: https://en.wikipedia.org/wiki/Bullitt
+Status: ok
+
+#2814
+; WAS: How many 1992 Honda Africa Twins were built? | 150 (not verified)
+Q: What US City is dubbed "The Motor City?"
+A: Detroit MI | Houston TX | Minot ND | Preston OH
+Src: https://en.wikipedia.org/wiki/Honda_Africa_Twin
+Status: ok
+
+#2816
+; WAS: When did a Japanese pair first win the Suzuka 8 Hours? | 1982
+Q: In which year was the first Daytona 500 held?
+A: 1959 | 1964 | 1950 | 1979
+Src: https://en.wikipedia.org/wiki/Daytona_500
+Status: ok
+
+#2817
+; WAS: A typhoon cut the 1982 Suzuka 8 Hours to six hours. Which one? | No. 10
+Q: How many laps long is the Indianapolis 500?
+A: 200 | 500 | 250 | 100
+Src: https://en.wikipedia.org/wiki/Indianapolis_500
+Status: ok
+
+#2818
+; WAS: What is Toyota's advanced ambulance called? | High-Medic
+Q: In The A-Team, which make is the team's van?
+A: GMC | Ford | Dodge | Chevrolet
+Src: https://en.wikipedia.org/wiki/The_A-Team
+Status: ok
+
+#2819
+; WAS: Which car has the same engine as Toyota's High-Medic? | Celsior
+Q: What type of engine does the Lexus LS400 have?
+A: V8 | V6 | V12 | Inline-6
+Src: https://en.wikipedia.org/wiki/Lexus_LS_(XF10)
+Status: ok
+
+#2820
+; WAS: Which ex-Benetton chief mechanic is now a TV commentator? | Tsugawa
+Q: Who designed Benetton's 1994 F1 car?
+A: Rory Byrne | Adrian Newey | John Barnard | Gordon Murray
+Src: https://en.wikipedia.org/wiki/Benetton_B194
+Status: ok
+
+#2826
+; WAS: What chassis does Kazuyoshi Hoshino race in F3000 in 1994? | Lola (not verified)
+Q: Who won the 1994 CART IndyCar title?
+A: Al Unser Jr. | E. Fittipaldi | Paul Tracy | Nigel Mansell
+Src: https://en.wikipedia.org/wiki/1994_PPG_Indy_Car_World_Series
+Status: ok
+
+#2827
+; WAS: In which year was Aguri Suzuki All-Japan F3000 champion? | 1988
+Q: In which year did Nigel Mansell win the F1 world title?
+A: 1992 | 1988 | 1989 | 1990
+Src: https://en.wikipedia.org/wiki/Nigel_Mansell
+Status: ok

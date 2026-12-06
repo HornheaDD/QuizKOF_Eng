@@ -1644,3 +1644,197 @@ A: Celsior | Cherokee Ltd | F1 car | Dakar Pajero
 Q: How many cylinders does the Honda NS400R have?
 A: 3 | 4 | 2 | 6
 
+
+; ---- Cars/Bikes, tier 4 (2800-2831) ----
+#2800
+; JP: カウンタック、ストラトスを担当　したベルトーネのデザイナーは？ | ガンディーニ / ジアコーサ / イシゴニス / ザガート
+; K
+Q: Which Bertone designer drew the Countach and the Stratos?
+A: Gandini | Giacosa | Issigonis | Zagato
+
+#2801
+; JP: Ｆ１でチャンピオンドライバーを　最も多く生んでいる国は？ | イギリス / イタリア / フランス / ブラジル
+; K - as of 1994
+Q: Which country has produced the most F1 champions?
+A: Britain | Italy | France | Brazil
+
+#2802
+; JP: 自動車評論家、徳大寺有恒の元の　職業は何？ | レーサー / 俳優 / ジャーナリスト / 作家
+; K
+Q: What was car critic Aritsune Tokudaiji's first career?
+A: Racing driver | Actor | Journalist | Author
+
+#2803
+; JP: １９３０年代のグランプリで活躍　したイタリアの英雄ドライバーは？ | ヌヴォラーリ / カラツィオラ / ローゼンマイアー / ニキ・ラウダ
+; K
+Q: Who was the Italian hero driver of 1930s Grand Prix racing?
+A: Nuvolari | Caracciola | Rosemeyer | Niki Lauda
+
+#2804
+; JP: 現在の世界中のＦＦ車の駆動系　　レイアウトの基本となった車は？ | ミニ / ビートル / ２ＣＶ / フィアット５００
+; K - transverse engine + FWD
+Q: Which car set the layout of today's front-wheel drive cars?
+A: Mini | Beetle | 2CV | Fiat 500
+
+#2805
+; JP: 次の国産メーカーの中で戦後、外国の技術提供を受けなかったのは？ | トヨタ / ニッサン / ヒノ / イスズ
+; K - Nissan-Austin, Hino-Renault, Isuzu-Hillman
+Q: Which Japanese maker took no foreign tech help after the war?
+A: Toyota | Nissan | Hino | Isuzu
+
+#2806
+; JP: 中嶋悟が全日本Ｆ２選手権のタイトルを獲得したのは何回？ | ５ / ４ / ３ / ２
+; K - 1981, 82, 84, 85, 86
+Q: How many All-Japan F2 titles did Satoru Nakajima win?
+A: 5 | 4 | 3 | 2
+
+#2807
+; JP: 次の現行形車の中で最も排気量の　大きいのは？ | インフィニティ / センチュリー / ポルシェ９１１ / セルシオ
+; K - Q45 4.5 L; Century 4.0, 911 3.6, Celsior 4.0
+Q: Which of these current cars has the biggest engine?
+A: Infiniti | Century | Porsche 911 | Celsior
+
+#2808
+; JP: ９４年ル・マンに初挑戦したホンダＮＳＸ３台のうち最高位は？ | ２１ / １６ / ８ / ５
+; K - FIXED: best NSX was 14th (#48 Hahne/Bouchut/Gachot); others 16th, 18th (racingsportscars.com)
+Q: What was the best finish of Honda's 3 NSXs at Le Mans 1994?
+A: 14th | 21st | 8th | 5th
+
+#2809
+; JP: 次の中で、名前が英語から来ている車はどれ？ | レガシィ / ギャラン / プリメーラ / セリカ
+; K - Galant French, Primera Spanish, Celica Spanish
+Q: Which of these car names comes from English?
+A: Legacy | Galant | Primera | Celica
+
+#2810
+; JP: フェラーリのエンジンを搭載した　モデルを持つランチャの車は？ | テーマ / ラリー / デドラ / デルタ
+; K - Thema 8.32
+Q: Which Lancia had a version with a Ferrari engine?
+A: Thema | Rally | Dedra | Delta
+
+#2811
+; JP: ’９４年のル・マン優勝を果たしたポルシェ。通算何勝目？ | １３ / １０ / １７ / ２２
+; K
+Q: Porsche won Le Mans in 1994. Which of its wins was this?
+A: 13th | 10th | 17th | 22nd
+
+#2812
+; JP: ２年に１度の東京モーターショー。１９９５年は第何回になる？ | ３１ / ２９ / ３０ / ３２
+; K - biennial since 1975
+Q: The Tokyo Motor Show is every two years. Which one is 1995's?
+A: 31st | 29th | 30th | 32nd
+
+#2813
+; JP: 映画俳優アラン・ドロンがＣＭ出演した日本の車は？ | カペラ / ローレル / シグマ / マーク{II}
+; K - 4th-gen Capella, 1982
+Q: Which Japanese car did actor Alain Delon advertise?
+A: Capella | Laurel | Sigma | Mark II
+
+#2814
+; JP: ９２年ホンダから発売されたバイクアフリカツインの生産数は？ | １５０台 / １８０台 / １３０台 / １００台
+; K - not verified
+Q: How many 1992 Honda Africa Twins were built?
+A: 150 | 180 | 130 | 100
+
+#2815
+; JP: Ｅ・ローソンは世界ＧＰ５００ｃｃチャンピオンを何回経験している？ | ４回 / ３回 / ５回 / ６回
+; K - 1984, 86, 88, 89
+Q: How many 500cc world titles did Eddie Lawson win?
+A: 4 | 3 | 5 | 6
+
+#2816
+; JP: 鈴鹿８耐で日本人ペアが優勝したのは何年の大会？ | １９８２ / １９８４ / １９８０ / １９７９
+; K - Iijima/Hagiwara, 1982
+Q: When did a Japanese pair first win the Suzuka 8 Hours?
+A: 1982 | 1984 | 1980 | 1979
+
+#2817
+; JP: １９８２年、鈴鹿８耐第５回大会を６時間に変更させた台風は何号？ | １０号 / １１号 / ９号 / １２号
+; K
+Q: A typhoon cut the 1982 Suzuka 8 Hours to six hours. Which one?
+A: No. 10 | No. 11 | No. 9 | No. 12
+
+#2818
+; JP: トヨタが販売している高規格救急車の名前は？ | ハイメディック / トヨテック / ライフセーバー / オートドクター
+; K
+Q: What is Toyota's advanced ambulance called?
+A: High-Medic | Toyotec | Lifesaver | Auto Doctor
+
+#2819
+; JP: トヨタのハイメディックと同じ形式のエンジンを搭載しているのは？ | セルシオ / マーク{II} / セリカＧＴ−Ｒ / ランクル
+; K - 1UZ-FE V8
+Q: Which car has the same engine as Toyota's High-Medic?
+A: Celsior | Mark II | Celica GT-R | Land Cruiser
+
+#2820
+; JP: ベネトンのチーフメカニックとして活躍し現在解説者という日本人は？ | 津川 / 吉村 / 川井 / 森脇
+; K - Tetsuo Tsugawa
+Q: Which ex-Benetton chief mechanic is now a TV commentator?
+A: Tsugawa | Yoshimura | Kawai | Moriwaki
+
+#2821
+; JP: 鈴鹿８耐でヨシムラが初優勝した時のマシンは？ | ＧＳ１０００Ｒ / ＧＳＸ７５０Ｒ / ＴＺ５００ / ＴＺ７５０
+; K - 1978, Cooley/Baldwin
+Q: What bike gave Yoshimura its first Suzuka 8 Hours win?
+A: GS1000R | GSX750R | TZ500 | TZ750
+
+#2822
+; JP: Ｆ１チームオーナーでＡ・サセッティ、Ｇ・リジェに共通する罪状は？ | 詐欺 / 婦女暴行 / 殺人 / 偽証
+; K - FIXED: Sassetti's 1992 fraud arrest is documented; no fraud conviction found for Guy Ligier, so he is dropped
+Q: Which crime was F1 team owner Andrea Sassetti arrested for?
+A: Fraud | Assault | Murder | Perjury
+
+#2823
+; JP: Ｆ１パイロットの中でイタリア人でないのは次のうち誰？ | Ｊ・アレジ / Ｉ・カペリ / Ａ・チェザリス / Ｒ・パトレーゼ
+; K - Alesi is French (Sicilian parents)
+Q: Which of these F1 drivers is not Italian?
+A: J. Alesi | I. Capelli | A. de Cesaris | R. Patrese
+
+#2824
+; JP: ベルガー、ラッツェンバーガー、　ベンドリンガーに共通する国籍は？ | オーストリア / ドイツ / オランダ / ベルギー
+; K
+Q: What nationality are Berger, Ratzenberger and Wendlinger?
+A: Austrian | German | Dutch | Belgian
+
+#2825
+; JP: 次のＦ１ドライバーの中で、カナダ出身は誰？ | Ｊ・ビルヌーブ / Ｙ・ダルマス / Ｄ・ブラバム / Ｐ・アリオー
+; C - initial dropped: Gilles (Joseph Gilles) or his brother Jacques, both Canadian
+Q: Which of these F1 drivers is from Canada?
+A: Villeneuve | Y. Dalmas | D. Brabham | P. Alliot
+
+#2826
+; JP: ’９４年全日本Ｆ３０００で星野　一義が乗るマシンのシャシーは？ | ローラ / レイナード / ドーム / マーチ
+; K - not verified
+Q: What chassis does Kazuyoshi Hoshino race in F3000 in 1994?
+A: Lola | Reynard | Dome | March
+
+#2827
+; JP: 鈴木亜久里が全日本Ｆ３０００の　チャンピオンになったのは何年？ | １９８８年 / １９８７年 / １９８９年 / １９９０年
+; K
+Q: In which year was Aguri Suzuki All-Japan F3000 champion?
+A: 1988 | 1987 | 1989 | 1990
+
+#2828
+; JP: ＢＴＣＣで活躍するトヨタ・カリーナ、そのベース車の日本名は？ | コロナ / セリカ / カローラ / スープラ
+; K - Carina E = Corona T190
+Q: In Japan, what is the BTCC Toyota Carina's base car called?
+A: Corona | Celica | Corolla | Supra
+
+#2829
+; JP: タイヤメーカー「ミシュラン」の　ペットマークの名前は？ | ビバンダム / ウィンダム / バンビダム / バンダム
+; K
+Q: What is the name of the Michelin mascot?
+A: Bibendum | Windom | Bambidum | Bandam
+
+#2830
+; JP: ＷＲＣで４度王座を獲得したカンクネンが初めて獲得した時のチーム？ | プジョー / ランチア / フォード / トヨタ
+; K - 1986
+Q: Kankkunen has four WRC titles. Which team won him his first?
+A: Peugeot | Lancia | Ford | Toyota
+
+#2831
+; JP: Ｆ１で最初にミッドシップエンジン車を作ったチームは？ | クーパー / ロータス / フェラーリ / ＢＲＭ
+; K - Cooper T43/T51
+Q: Which team built the first mid-engined F1 car?
+A: Cooper | Lotus | Ferrari | BRM
+
