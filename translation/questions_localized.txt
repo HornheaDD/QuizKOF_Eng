@@ -2203,3 +2203,137 @@ Q: Which Seattle Mariners star is nicknamed "The Kid"?
 A: Ken Griffey Jr. | Randy Johnson | Edgar Martinez | Jay Buhner
 Src: https://en.wikipedia.org/wiki/Ken_Griffey_Jr.
 Status: ok
+
+; ---- Sports tier 1 (#0080-#0119): puroresu, NPB, J.League, TV-star marriages -> Western sport
+#0082
+; WAS: What is pro golfer Tateo Ozaki's nickname? | Jet
+Q: Which golfer is nicknamed "the Great White Shark"?
+A: Greg Norman | Nick Faldo | Nick Price | Fred Couples
+Src: https://en.wikipedia.org/wiki/Greg_Norman
+Status: ok
+
+#0085
+; WAS: Who leads FMW, the extreme death-match wrestling group? | Atsushi Onita
+Q: Which wrestling company stages WrestleMania?
+A: WWF | WCW | ECW | AWA
+Src: https://en.wikipedia.org/wiki/WrestleMania
+Status: ok
+
+#0086
+; WAS: Which TV star married wrestler Nobuhiko Takada? | Aki Mukai
+Q: Which actress married baseball star Joe DiMaggio?
+A: Marilyn Monroe | Grace Kelly | A. Hepburn | Liz Taylor
+Src: https://en.wikipedia.org/wiki/Joe_DiMaggio
+Status: ok
+
+#0087
+; WAS: Which wrestling group does Akira Maeda lead? | RINGS
+Q: Which wrestler is known as "the Nature Boy"?
+A: Ric Flair | Hulk Hogan | Randy Savage | Bret Hart
+Src: https://en.wikipedia.org/wiki/Ric_Flair
+Status: ok
+
+#0088
+; WAS: What is the name of the Hanshin Tigers' mascot? | To-Lucky
+Q: What is the Philadelphia Phillies' green mascot called?
+A: The Phanatic | Mr. Met | The Chicken | Youppi
+Src: https://en.wikipedia.org/wiki/Phillie_Phanatic
+Status: ok
+
+#0089
+; WAS: Which ex-baseball pro became a top pro golfer? | Masashi Ozaki
+Q: Which NBA star left basketball to play baseball in 1994?
+A: Michael Jordan | Larry Bird | Magic Johnson | Charles Barkley
+Src: https://en.wikipedia.org/wiki/Michael_Jordan
+Status: ok
+
+#0090
+; WAS: Which baseball player is nicknamed "Bunbun-maru"? | T. Ikeyama
+Q: Which slugger is nicknamed "the Big Hurt"?
+A: Frank Thomas | Cecil Fielder | Jose Canseco | Mark McGwire
+Src: https://en.wikipedia.org/wiki/Frank_Thomas_(designated_hitter)
+Status: ok
+
+#0098
+; WAS: Which J-Leaguer appeared in ads for Milo, Itoham and JR? | Littbarski
+Q: Which NBA center starred in the 1994 film Blue Chips?
+A: S. O'Neal | H. Olajuwon | Patrick Ewing | David Robinson
+Src: https://en.wikipedia.org/wiki/Blue_Chips
+Status: ok
+
+#0099
+; WAS: Muhammad Ali compared Antonio Inoki's chin to which animal? | Pelican
+Q: What was Muhammad Ali's name at birth?
+A: Cassius Clay | Joe Louis | Sonny Liston | F. Patterson
+Src: https://en.wikipedia.org/wiki/Muhammad_Ali
+Status: ok
+
+#0100
+; WAS: What do Yakult Swallows fans always bring to cheer? | Vinyl umbrella
+Q: Which ballpark has the "Green Monster" wall?
+A: Fenway Park | Wrigley Field | Yankee Stadium | Tiger Stadium
+Src: https://en.wikipedia.org/wiki/Green_Monster
+Status: ok
+
+#0101
+; WAS: What is Yakult manager Nomura's data-driven baseball called? | ID baseball
+Q: Which baseball stat counts runs a pitcher allows per 9 innings?
+A: ERA | RBI | OBP | AVG
+Src: https://en.wikipedia.org/wiki/Earned_run_average
+Status: ok
+
+#0106
+; WAS: Relay runners pass a baton. What do ekiden runners pass? | Sash
+Q: What color jersey does the Tour de France leader wear?
+A: Yellow | Green | Polka dot | White
+Src: https://en.wikipedia.org/wiki/General_classification_in_the_Tour_de_France
+Status: ok
+
+#0108
+; WAS: How many medals did Japan win at Lillehammer 1994? | 5
+Q: Which country hosted the 1994 Winter Olympics?
+A: Norway | Sweden | Finland | Austria
+Src: https://en.wikipedia.org/wiki/1994_Winter_Olympics
+Status: ok
+
+#0110
+; WAS: Who became the J.League's first loan player, from Verdy to Reds? | Shiro Kikuhara
+Q: Which club did Diego Maradona join from Barcelona in 1984?
+A: Napoli | Sevilla | Boca Juniors | Inter Milan
+Src: https://en.wikipedia.org/wiki/Diego_Maradona
+Status: ok
+
+#0111
+; WAS: Which TV star married Verdy Kawasaki striker Kazu Miura? | Risako Shitara
+Q: Which tennis star married actress Tatum O'Neal?
+A: John McEnroe | Bjorn Borg | Jimmy Connors | Ivan Lendl
+Src: https://en.wikipedia.org/wiki/Tatum_O%27Neal
+Status: ok
+
+#0112
+; WAS: Who is "Carioca" at Verdy Kawasaki? | Ruy Ramos
+Q: Which Brazilian is known as "the Black Pearl"?
+A: Pele | Garrincha | Zico | Romario
+Src: https://en.wikipedia.org/wiki/Pel%C3%A9
+Status: ok
+
+#0113
+; WAS: Which team won the J.League's glorious first season? | Verdy Kawasaki
+Q: Who did AC Milan beat 4-0 in the 1994 Champions League final?
+A: Barcelona | Real Madrid | Ajax | Juventus
+Src: https://en.wikipedia.org/wiki/1994_UEFA_Champions_League_final
+Status: ok
+
+#0116
+; WAS: Which wrestling group is led by submission master Fujiwara? | Fujiwara Gumi
+Q: Which wrestler is known as "the Hitman"?
+A: Bret Hart | Shawn Michaels | Ric Flair | Randy Savage
+Src: https://en.wikipedia.org/wiki/Bret_Hart
+Status: ok
+
+#0118
+; WAS: Which school did Kuwata, Tatsunami and Kobayakawa attend? | PL Gakuen
+Q: Which college did Michael Jordan play for?
+A: North Carolina | Duke | Kentucky | UCLA
+Src: https://en.wikipedia.org/wiki/Michael_Jordan
+Status: ok

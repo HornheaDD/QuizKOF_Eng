@@ -486,6 +486,246 @@ A: Kazuhiro Sato | Hironori Ishige | Koji Akiyama | Akinobu Okada
 Q: In billiards, what is the stick called?
 A: Cue | Bat | Push | Cut
 
+#0080
+; JP: フリット、バッジオ、バレージ。　どこの国のサッカーリーグ所属？ | イタリア / オランダ / スペイン / ブラジル
+; K
+Q: Gullit, Baggio and Baresi play in which country's league?
+A: Italy | Netherlands | Spain | Brazil
+
+#0081
+; JP: ブロッキング、ダッキング等の用語が使われるスポーツは？ | ボクシング / アメフト / バスケットボール / バレー
+; K
+Q: Which sport uses terms like blocking and ducking?
+A: Boxing | Am. football | Basketball | Volleyball
+
+#0082
+; JP: プロゴルファー尾崎健夫の愛称は？ | ジェット / ドッグ / タイガー / イーグル
+; K
+Q: What is pro golfer Tateo Ozaki's nickname?
+A: Jet | Dog | Tiger | Eagle
+
+#0083
+; JP: プロサッカーリーグでドイツは、　ブンデスリーガー、イタリアは何？ | セリエ / ペリエ / Ｊリーグ / セロリ
+; K
+Q: Germany has the Bundesliga. What is Italy's top league?
+A: Serie A | Perrier | J.League | Celery
+
+#0084
+; JP: ボクシングで、選手が使用する　　グローブの重さの単位は？ | オンス / キロ / グラム / グラブ
+; K
+Q: In boxing, what unit is used for the weight of gloves?
+A: Ounces | Kilograms | Grams | Gloves
+
+#0085
+; JP: プロレスで過激なデスマッチを　　追求し続ける「ＦＭＷ」といえば？ | 大仁田厚 / 前田日明 / サスケ / ブル中野
+; K
+Q: Who leads FMW, the extreme death-match wrestling group?
+A: Atsushi Onita | Akira Maeda | Sasuke | Bull Nakano
+
+#0086
+; JP: プロレスラー高田延彦と結婚した　タレントは？ | 向井亜紀 / ダンプ松本 / 松本典子 / 佐野量子
+; K - 1994
+Q: Which TV star married wrestler Nobuhiko Takada?
+A: Aki Mukai | Dump Matsumoto | N. Matsumoto | Ryoko Sano
+
+#0087
+; JP: プロレス戦国時代の幕を開いた　　前田日明が率いる団体は？ | リングス / みちのくプロレス / あきら軍団 / 極悪同盟
+; K
+Q: Which wrestling group does Akira Maeda lead?
+A: RINGS | Michinoku Pro | Team Akira | Gokuaku Domei
+
+#0088
+; JP: 阪神タイガースのマスコットキャラの名前は？ | トラッキー / ウッキー / トラキチ / タイガー
+; K
+Q: What is the name of the Hanshin Tigers' mascot?
+A: To-Lucky | Ukky | Torakichi | Tiger
+
+#0089
+; JP: プロ野球からプロゴルフに転向し、トップに君臨している選手は？ | 尾崎将司 / 岡本綾子 / 中島常幸 / 倉本昌弘
+; K
+Q: Which ex-baseball pro became a top pro golfer?
+A: Masashi Ozaki | Ayako Okamoto | T. Nakajima | M. Kuramoto
+
+#0090
+; JP: プロ野球で、「ブンブン丸」というニックネームを持つ選手は？ | 池山隆寛 / ブライアント / 松井秀喜 / 秋山幸二
+; K
+Q: Which baseball player is nicknamed "Bunbun-maru"?
+A: T. Ikeyama | Bryant | Hideki Matsui | Koji Akiyama
+
+#0091
+; JP: ボウリングで、ストライクもスペアも取れなかったフレームは？ | オープンフレーム / カメラフレーム / バッドフレーム / ミスフレーム
+; K
+Q: In bowling, what is a frame with no strike or spare called?
+A: Open frame | Camera frame | Bad frame | Miss frame
+
+#0092
+; JP: ボウリングで、１・３ピンの間の　ストライクが出やすい部分は？ | ポケット / バスケット / ピンポイント / ブラックホール
+; K
+Q: In bowling, what is the strike spot between pins 1 and 3?
+A: Pocket | Basket | Pinpoint | Black hole
+
+#0093
+; JP: ボクシングで、グローブと防具を　付けて、実戦的に打ち合う練習は？ | スパーリング / エキシビジョン / テストマッチ / タイトルマッチ
+; K
+Q: What is practice boxing in gloves and headgear called?
+A: Sparring | Exhibition | Test match | Title match
+
+#0094
+; JP: ボクシングで、パンチを小刻みに　連打する攻撃は？ | ジャブ / フック / アッパー / ストレート
+; K
+Q: In boxing, what is a quick, short punch called?
+A: Jab | Hook | Uppercut | Straight
+
+#0095
+; JP: ボクシングの１ラウンドは３分。　では、インターバルは？ | １分 / ３分 / ５分 / ３０秒
+; K
+Q: A boxing round lasts 3 minutes. How long is the break?
+A: 1 minute | 3 minutes | 5 minutes | 30 seconds
+
+#0096
+; JP: ボクシングの試合で、引き分けの　ことを何という？ | ドロー / アゲイン / ブレーク / デュース
+; K
+Q: What is a tied boxing match called?
+A: Draw | Again | Break | Deuce
+
+#0097
+; JP: ポロシャツを考案した、フランスのテニス選手は？ | ラコステ / コナーズ / ボルグ / パーマー
+; K
+Q: Which French tennis player created the polo shirt?
+A: Lacoste | Connors | Borg | Palmer
+
+#0098
+; JP: ミロ、伊藤ハム、ＪＲなどのＣＭに出演していたＪリーガーは？ | リトバルスキー / カズ / ジーコ / ゴン
+; K - not verified
+Q: Which J-Leaguer appeared in ads for Milo, Itoham and JR?
+A: Littbarski | Kazu | Zico | Gon
+
+#0099
+; JP: モハメッド・アリは、アントニオ　猪木のアゴを何の動物に例えた？ | ペリカン / ウマ / オオカミ / ワニ
+; K - 1976 bout
+Q: Muhammad Ali compared Antonio Inoki's chin to which animal?
+A: Pelican | Horse | Wolf | Crocodile
+
+#0100
+; JP: ヤクルト・スワローズの応援に、　欠かせないものは？ | ビニール傘 / しゃもじ / そろばん / 風船
+; K
+Q: What do Yakult Swallows fans always bring to cheer?
+A: Vinyl umbrella | Rice paddle | Abacus | Balloon
+
+#0101
+; JP: ヤクルトの野村監督が、モットーとするデーター重視の野球を？ | ＩＤ野球 / ＣＤ野球 / ＩＣ野球 / ＡＩ野球
+; K
+Q: What is Yakult manager Nomura's data-driven baseball called?
+A: ID baseball | CD baseball | IC baseball | AI baseball
+
+#0102
+; JP: ラグビーで、ボールを前に落とす　反則を？ | ノックオン / ポロリ / ミスボール / キックオン
+; K
+Q: In rugby, what is the foul of dropping the ball forward?
+A: Knock-on | Fumble-drop | Miss ball | Kick-on
+
+#0103
+; JP: ラグビーで、　　　　　　　　　　日本代表経験を表すのは？ | キャップ数 / ゼッケン数 / ユニホーム数 / パンツ数
+; K
+Q: In rugby, what counts a player's games for Japan?
+A: Caps | Bib numbers | Jerseys | Shorts
+
+#0104
+; JP: ラグビーのポジションで、　　　　「ＦＢ」は、どこを指す？ | フルバック / フリーバック / ファインバック / フォースバック
+; K
+Q: In rugby, what position is "FB"?
+A: Fullback | Free back | Fine back | Force back
+
+#0105
+; JP: ラグビーは、試合中　　　　　　　１チーム[?][?]人で行う？ | １５ / ９ / １１ / １３
+; K
+Q: Rugby is played with ____ players per team.
+A: 15 | 9 | 11 | 13
+
+#0106
+; JP: リレーでは、次の走者にバトンを渡しますが、駅伝では？ | たすき / はちまき / ゼッケン / キャップ
+; K
+Q: Relay runners pass a baton. What do ekiden runners pass?
+A: Sash | Headband | Bib | Cap
+
+#0107
+; JP: リレハンメル冬季五輪でジャマイカチームが参加した競技は？ | ボブスレー / アイスホッケー / ジャンプ / スピードスケート
+; K
+Q: In which event did Jamaica compete at Lillehammer 1994?
+A: Bobsleigh | Ice hockey | Ski jumping | Speed skating
+
+#0108
+; JP: リレハンメル冬季五輪で日本チームが獲得したメダルの数は？ | ５個 / ４個 / １０個 / ７個
+; K - 1 gold, 2 silver, 2 bronze
+Q: How many medals did Japan win at Lillehammer 1994?
+A: 5 | 4 | 10 | 7
+
+#0109
+; JP: ボルグ、マック、レンドル、アガシ彼らの職業は？ | プロテニス選手 / プロ野球選手 / プロゴルファー / プロスキーヤー
+; K
+Q: Borg, McEnroe, Lendl and Agassi: what is their job?
+A: Tennis player | Baseball player | Golfer | Skier
+
+#0110
+; JP: ヴェルディからレッズへのＪリーグ初のレンタル選手となったのは？ | 菊原志郎 / 福田正博 / 柱谷浩一 / ウーベ・ラーン
+; K
+Q: Who became the J.League's first loan player, from Verdy to Reds?
+A: Shiro Kikuhara | M. Fukuda | K. Hashiratani | Uwe Rahn
+
+#0111
+; JP: ヴェルディ川崎のストライカー　　三浦和良と結婚したタレントは？ | 設楽りさ子 / 松本典子 / 田中律子 / マルシア
+; K
+Q: Which TV star married Verdy Kawasaki striker Kazu Miura?
+A: Risako Shitara | N. Matsumoto | Ritsuko Tanaka | Marcia
+
+#0112
+; JP: ヴェルディ川崎の　　　　　　　　「カリオカ」といえば？ | ラモス瑠偉 / モスラ瑠偉 / ビスマルク / ペレイラ
+; K - Carioca = from Rio; not verified as Ramos's nickname
+Q: Who is "Carioca" at Verdy Kawasaki?
+A: Ruy Ramos | Mothra Ramos | Bismarck | Pereira
+
+#0113
+; JP: 栄光のＪリーグ元年の　　　　　　優勝チームは？ | ヴェルディ川崎 / 鹿島アントラーズ / 横浜マリノス / 浦和レッズ
+; K
+Q: Which team won the J.League's glorious first season?
+A: Verdy Kawasaki | Kashima | Y. Marinos | Urawa Reds
+
+#0114
+; JP: イギリスのサッカーファンで、興奮して暴動を起こす熱狂的な人達を？ | フーリガン / ザ・サポーター / ケリガン / クレイジー
+; K
+Q: What are rioting, fanatical English soccer fans called?
+A: Hooligans | The Supporters | Kerrigans | Crazies
+
+#0115
+; JP: 学生のオリンピックとも言われる、国際学生競技大会を何という？ | ユニバーシアード / ミスユニバース / ワールドカップ / アジア大会
+; K
+Q: What is the "students' Olympics" called?
+A: Universiade | Miss Universe | World Cup | Asian Games
+
+#0116
+; JP: 間接技師・藤原喜明率いるプロレス団体名は？ | 藤原組 / ＵＷＦ / ＦＭＷ / リングス
+; K
+Q: Which wrestling group is led by submission master Fujiwara?
+A: Fujiwara Gumi | UWF | FMW | RINGS
+
+#0117
+; JP: 「逆海老固め」といえばプロレス。では、「袈裟固め」といえば？ | 柔道 / 合気道 / レスリング / 空手
+; K
+Q: The Boston crab is wrestling. Where is the scarf hold from?
+A: Judo | Aikido | Wrestling | Karate
+
+#0118
+; JP: 巨人の桑田・中日の立浪・広島の　小早川の出身校は？ | ＰＬ学園 / 帝京高校 / ＯＬ学園 / 池田高校
+; K
+Q: Which school did Kuwata, Tatsunami and Kobayakawa attend?
+A: PL Gakuen | Teikyo | OL Gakuen | Ikeda
+
+#0119
+; JP: 競馬で、出走する馬を引き回して　観客に見せる場所は？ | パドック / ターフ / 馬体いいでショー / オッズ
+; K - joke answer is a pun
+Q: In horse racing, where are horses paraded before a race?
+A: Paddock | Turf | Fine Horse Show | Odds
+
 ; ---- Sports, tier 2 ----
 #0336
 Q: In which country is Albertville, host of the 1992 Winter Games?
