@@ -2125,3 +2125,81 @@ A: Jack Nicklaus | Arnold Palmer | Greg Norman | Tom Watson
 Src: https://en.wikipedia.org/wiki/Jack_Nicklaus
 Status: ok
 
+
+; ---- Sports tier 1 (#0040-#0079): sumo, J.League, gateball and Japanese Olympians -> Western sport
+#0042
+; WAS: Which great 58th yokozuna was nicknamed "the Wolf"? | Chiyonofuji
+Q: Which boxer was nicknamed "Iron Mike"?
+A: Mike Tyson | Larry Holmes | Joe Frazier | Sonny Liston
+Src: https://en.wikipedia.org/wiki/Mike_Tyson
+Status: ok
+
+#0045
+; WAS: Which handsome J-Leaguer moved from Gamba to S-Pulse? | A. Nagashima
+Q: Which English club did Jurgen Klinsmann join in 1994?
+A: Tottenham | Arsenal | Chelsea | Liverpool
+Src: https://en.wikipedia.org/wiki/J%C3%BCrgen_Klinsmann
+Status: ok
+
+#0049
+; WAS: Gateball balls are white and what other color? | Red
+Q: In croquet, what do you hit the balls through?
+A: Hoops | Rings | Holes | Pins
+Src: https://en.wikipedia.org/wiki/Croquet
+Status: ok
+
+#0065
+; WAS: Which offbeat marathoner placed at both Seoul and Barcelona? | T. Nakayama
+Q: Barefoot 1960 marathon champ Abebe Bikila was from where?
+A: Ethiopia | Kenya | Morocco | Tanzania
+Src: https://en.wikipedia.org/wiki/Abebe_Bikila
+Status: ok
+
+#0069
+; WAS: Who first won 2 Nordic combined World Cups in a row? | Kenji Ogiwara
+Q: Which Italian skier is nicknamed "La Bomba"?
+A: Alberto Tomba | Girardelli | Stenmark | Kjetil Aamodt
+Src: https://en.wikipedia.org/wiki/Alberto_Tomba
+Status: ok
+
+#0070
+; WAS: Who won Barcelona judo gold at 71 kg despite an injured leg? | Toshihiko Koga
+Q: Which gymnast won six golds at Barcelona 1992?
+A: Vitaly Scherbo | Li Xiaoshuang | Ivan Ivankov | Grigori Misutin
+Src: https://en.wikipedia.org/wiki/Vitaly_Scherbo
+Status: ok
+
+#0071
+; WAS: Barcelona judo champ Koga is "the ____ of the Heisei era." | Sanshiro
+Q: Which runner was known as "the Flying Finn"?
+A: Paavo Nurmi | Lasse Viren | Emil Zatopek | Jesse Owens
+Src: https://en.wikipedia.org/wiki/Paavo_Nurmi
+Status: ok
+
+#0072
+; WAS: What happened to Taniguchi in the Barcelona Olympic marathon? | Lost a shoe
+Q: At LA 1984, which runner collided with Mary Decker?
+A: Zola Budd | Maricica Puica | Wendy Sly | Grete Waitz
+Src: https://en.wikipedia.org/wiki/Zola_Budd
+Status: ok
+
+#0073
+; WAS: Who became Japan's youngest gold medalist at Barcelona? | Kyoko Iwasaki
+Q: Who scored gymnastics' first Olympic perfect 10, at 14?
+A: Nadia Comaneci | Olga Korbut | M.L. Retton | Nellie Kim
+Src: https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci
+Status: ok
+
+#0074
+; WAS: How old was Kyoko Iwasaki when she won gold at Barcelona? | 14
+Q: What was the US basketball team at Barcelona 1992 nicknamed?
+A: Dream Team | Super Team | Magic Team | Air Force
+Src: https://en.wikipedia.org/wiki/1992_United_States_men%27s_Olympic_basketball_team
+Status: ok
+
+#0078
+; WAS: Which Orix BlueWave player is called "Punch-kun"? | Kazuhiro Sato
+Q: Which Seattle Mariners star is nicknamed "The Kid"?
+A: Ken Griffey Jr. | Randy Johnson | Edgar Martinez | Jay Buhner
+Src: https://en.wikipedia.org/wiki/Ken_Griffey_Jr.
+Status: ok

@@ -246,6 +246,246 @@ A: Puck | Pad | Pick | Cube
 Q: Which Japanese golfer is called "Little Mama" in America?
 A: Ayako Okamoto | Michiko Hattori | B. King | Harding
 
+#0040
+; JP: アメリカンフットボールの　　　　ポジションで「ＱＢ」とは何の略？ | クオーターバック / フルバック / ガード / クイズバック
+; K
+Q: In American football, what does "QB" stand for?
+A: Quarterback | Fullback | Guard | Quizback
+
+#0041
+; JP: アルベールビル冬季五輪、　　　　女子フィギュアスケートの銀は誰？ | 伊藤みどり / 橋本聖子 / 渡部絵美 / ハーディング
+; K
+Q: Who won women's skating silver at Albertville 1992?
+A: Midori Ito | Seiko Hashimoto | Emi Watanabe | Harding
+
+#0042
+; JP: 「ウルフ」と呼ばれた、　　　　　第５８代目の名横綱は？ | 千代の富士 / 北の湖 / 千代の山 / 曙
+; K
+Q: Which great 58th yokozuna was nicknamed "the Wolf"?
+A: Chiyonofuji | Kitanoumi | Chiyonoyama | Akebono
+
+#0043
+; JP: オリンピックの金メダルに使われる「金」は何グラム以上？ | ６グラム / ２０グラム / １３グラムロ / ０．５グラム
+; K - IOC rule: at least 6 g of gold
+Q: An Olympic gold medal must contain at least how much gold?
+A: 6 g | 20 g | 13 g | 0.5 g
+
+#0044
+; JP: カヌー競技で行われるのは、　　　カヌーと何？ | カヤック / ヨット / ボート / いかだ
+; K
+Q: Canoe racing has two kinds of boat: the canoe and what?
+A: Kayak | Yacht | Rowboat | Raft
+
+#0045
+; JP: ガンバからエスパルスに移籍した、甘いマスクのＪリーガーは？ | 永島昭浩 / ラモス瑠偉 / カズ / アルシンド
+; K
+Q: Which handsome J-Leaguer moved from Gamba to S-Pulse?
+A: A. Nagashima | Ruy Ramos | Kazu | Alcindo
+
+#0046
+; JP: キックボクシングを、現地タイでは何と呼んでいる？ | ムエタイ / ソムリエ / タイキック / マイタイ
+; K
+Q: What do Thai people call kickboxing?
+A: Muay Thai | Sommelier | Thai kick | Mai Tai
+
+#0047
+; JP: グッデン、ルース、ゲーリック、　ローズ、アーロン。彼らの職業は？ | プロ野球選手 / プロテニス選手 / Ｆ−１パイロット / 政治家
+; K
+Q: Gooden, Ruth, Gehrig, Rose and Aaron: what is their job?
+A: Baseball player | Tennis player | F1 driver | Politician
+
+#0048
+; JP: グレコローマンスタイルのある　　スポーツといえば？ | レスリング / 空手 / 柔道 / ビリヤード
+; K
+Q: Which sport has a Greco-Roman style?
+A: Wrestling | Karate | Judo | Billiards
+
+#0049
+; JP: ゲートボールに使われるボールの　色は、白と何？ | 赤 / トリコロール / 金 / 黒
+; K
+Q: Gateball balls are white and what other color?
+A: Red | Tricolor | Gold | Black
+
+#0050
+; JP: ゴルフで、バンカーや池などの　　障害物のことを何という？ | ハザード / ジャマダー / ブロック / ガード
+; K - Jamadar = pun on jama, "in the way"
+Q: In golf, what are bunkers and ponds called?
+A: Hazards | Jamadars | Blocks | Guards
+
+#0051
+; JP: ゴルフのラウンド中に、プレイヤーにアドバイスできる唯一の人は？ | キャディ / ＴＶの解説者 / ギャラリー / 会員権所得者
+; K
+Q: Who is the only person who may advise a golfer during a round?
+A: Caddie | TV analyst | Gallery | Club member
+
+#0052
+; JP: サーフィンで、ボードに腹ばいに　なって水をかいて進むことを？ | パドリング / ローリング / ペンギング / クロール
+; K
+Q: In surfing, what is lying on the board and stroking?
+A: Paddling | Rolling | Penguining | Crawling
+
+#0053
+; JP: サッカー８６年Ｗ杯イギリス戦で、５人抜きゴールを決めたのは？ | マラドーナ / ペレ / ジーコ / カズ
+; K
+Q: Who beat 5 players to score against England in 1986?
+A: Maradona | Pele | Zico | Kazu
+
+#0054
+; JP: サッカーで、最前線の両端にいる　フォワードの選手のことを？ | ウイング / サイドバック / リベロ / ディフェンダー
+; K
+Q: In soccer, what are the forwards out on each flank?
+A: Wingers | Fullbacks | Liberos | Defenders
+
+#0055
+; JP: サッカーで同じ地域のチームが対戦することを[?][?]マッチという？ | ダービー / デス / ホール / ステークス
+; K
+Q: When two local soccer teams meet, it is called a ____ match.
+A: Derby | Death | Hole | Stakes
+
+#0056
+; JP: サッカーなどで、自分のゴールに　ボールを入れてしまうことを？ | 自殺点 / Ｖゴール / アシスト / オフサイド
+; C - Japanese term is "suicide goal"; English own goal
+Q: In soccer, what is it called to score in your own goal?
+A: Own goal | V-goal | Assist | Offside
+
+#0057
+; JP: サッカーのゴールを形成している　上部の横枠のことを？ | クロスバー / ゴールバー / ポイントバー / ボンバー
+; K
+Q: What is the bar across the top of a soccer goal called?
+A: Crossbar | Goal bar | Point bar | Bomber
+
+#0058
+; JP: サッカーのゴールキーパーが、　　飛びついてボールを止めることを？ | セービング / 防御 / ヘディング / キック
+; K
+Q: What is it called when a keeper dives to stop a shot?
+A: Save | Defense | Header | Kick
+
+#0059
+; JP: サッカーやアイスホッケーで１人で[?][?]得点するとハットトリック？ | ３ / ７ / ５ / ２
+; K
+Q: In soccer or hockey, ____ goals by one player is a hat trick.
+A: 3 | 7 | 5 | 2
+
+#0060
+; JP: シャトルコックを打ち合う　　　　スポーツは？ | バドミントン / クリケット / 卓球 / テニス
+; K
+Q: Which sport is played by hitting a shuttlecock?
+A: Badminton | Cricket | Table tennis | Tennis
+
+#0061
+; JP: シンクロで、水面に浮いて行う動作を何という？ | フローティング / プカプカ / ツイスト / ダイビング
+; K - "Puka-puka" = bobbing
+Q: In synchronized swimming, what is lying on the surface called?
+A: Floating | Bobbing | Twist | Diving
+
+#0062
+; JP: スーパーボウル優勝４回、　　　　ＭＶＰ３回に輝くスーパーＱＢは？ | ジョー・モンタナ / ジョン・ローン / カール・ルイス / Ｍ・ジョーダン
+; K - joke answers John Lone (actor), Carl Lewis
+Q: Which QB has 4 Super Bowl wins and 3 Super Bowl MVPs?
+A: Joe Montana | John Lone | Carl Lewis | M. Jordan
+
+#0063
+; JP: スキーで、回転競技にあって　　　ジャンプ競技に使われない用具は？ | ストック / ビンディング / ヘルメット / スキーウェア
+; K
+Q: Which ski gear is used in slalom but not in ski jumping?
+A: Poles | Bindings | Helmet | Ski suit
+
+#0064
+; JP: スポーツ選手が薬物を不正使用して体力増強をはかることは？ | ドーピング / ドランカー / ドンピー / ダンピング
+; K
+Q: What is it called when athletes use drugs to boost their body?
+A: Doping | Drunker | Dompy | Dumping
+
+#0065
+; JP: ソウル五輪、バルセロナ五輪に連続入賞した個性派マラソン選手は？ | 中山竹通 / 谷口浩美 / アベベ / 上松丈浩
+; K - 4th in both
+Q: Which offbeat marathoner placed at both Seoul and Barcelona?
+A: T. Nakayama | H. Taniguchi | Abebe | T. Uematsu
+
+#0066
+; JP: テニスで、前に出てきた相手の逆をつき、脇を抜くショットは？ | パッシング / ロブ / スルー / スライス
+; K
+Q: In tennis, what shot goes past a player who has come to the net?
+A: Passing shot | Lob | Through | Slice
+
+#0067
+; JP: テニスのグランドスラムといえば、全英、全米、全仏ともう一つは？ | 全豪 / 全加 / 全独 / 全日
+; K
+Q: Which Slam joins Wimbledon and the US and French Opens?
+A: Australian Open | Canadian Open | German Open | Japan Open
+
+#0068
+; JP: トンバ、ジラルデリ、ステンマルク、マーダー。彼らの職業は？ | プロスキーヤー / プロ野球選手 / Ｆ−１パイロット / プロテニス選手
+; K
+Q: Tomba, Girardelli, Stenmark and Mader: what is their job?
+A: Skier | Baseball player | F1 driver | Tennis player
+
+#0069
+; JP: ノルディック複合Ｗ杯シリーズで、史上初２年連続優勝したのは？ | 荻原健司 / 荻原健一 / ステンマルク / トンバ
+; K - 1992 and 1993 (and 1994)
+Q: Who first won 2 Nordic combined World Cups in a row?
+A: Kenji Ogiwara | Kenichi Ogiwara | Stenmark | Tomba
+
+#0070
+; JP: バルセロナ五輪柔道７１ｋｇ以下級で足を故障しながら優勝したのは？ | 古賀稔彦 / 山下泰裕 / 橋本聖子 / 姿三四郎
+; K
+Q: Who won Barcelona judo gold at 71 kg despite an injured leg?
+A: Toshihiko Koga | Y. Yamashita | Seiko Hashimoto | Sanshiro Sugata
+
+#0071
+; JP: バルセロナ五輪で、柔道金メダルの古賀稔彦は「平成の[?][?]」？ | 三四郎 / 虎 / 狼 / 治五郎
+; K - Sanshiro Sugata, judo novel/film hero
+Q: Barcelona judo champ Koga is "the ____ of the Heisei era."
+A: Sanshiro | Tiger | Wolf | Jigoro
+
+#0072
+; JP: バルセロナ五輪男子マラソンで、　谷口選手に起きたアクシデンドは？ | 靴が脱げた / 服が破れた / トイレに入った / 鼻血が出た
+; K
+Q: What happened to Taniguchi in the Barcelona Olympic marathon?
+A: Lost a shoe | Ripped his top | Went to the loo | Nosebleed
+
+#0073
+; JP: バルセロナ五輪で、日本史上最年少の金メダリストは？ | 岩崎恭子 / 安達祐美 / 橋本聖子 / 有森裕子
+; K
+Q: Who became Japan's youngest gold medalist at Barcelona?
+A: Kyoko Iwasaki | Yumi Adachi | Seiko Hashimoto | Yuko Arimori
+
+#0074
+; JP: バルセロナ五輪で金メダルに輝いた岩崎恭子は当時何歳だった？ | １４歳 / １３歳 / １８歳 / １２歳
+; K
+Q: How old was Kyoko Iwasaki when she won gold at Barcelona?
+A: 14 | 13 | 18 | 12
+
+#0075
+; JP: バレーボールで、サーブ権が移動　することを？ | サイドアウト / アタック / サーブチェンジ / タイムアップ
+; K
+Q: In volleyball, what is it called when the serve changes sides?
+A: Side out | Attack | Serve change | Time up
+
+#0076
+; JP: バレーでスパイクのためのトスを　上げる役目の選手のことを？ | セッター / アタッカー / レシーバー / サーバー
+; K
+Q: In volleyball, which player sets up the ball for a spike?
+A: Setter | Attacker | Receiver | Server
+
+#0077
+; JP: バレーで第５セットにサーブ権に　関係なく点が入るルールは？ | ラリーポイント / サドンデス / マラソンポイント / サービスエース
+; K
+Q: In volleyball, which rule scores every rally in the 5th set?
+A: Rally point | Sudden death | Marathon point | Service ace
+
+#0078
+; JP: パンチ君といわれる、オリックス・ブルーウェイブの選手は？ | 佐藤和弘 / 石毛宏典 / 秋山幸二 / 岡田彰布
+; K - "Punch" Sato
+Q: Which Orix BlueWave player is called "Punch-kun"?
+A: Kazuhiro Sato | Hironori Ishige | Koji Akiyama | Akinobu Okada
+
+#0079
+; JP: ビリヤードで、玉を突く棒のことを何という？ | キュー / バット / プッシュ / カット
+; K
+Q: In billiards, what is the stick called?
+A: Cue | Bat | Push | Cut
+
 ; ---- Sports, tier 2 ----
 #0336
 Q: In which country is Albertville, host of the 1992 Winter Games?
