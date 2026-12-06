@@ -1954,3 +1954,174 @@ Q: In which year did Nigel Mansell win the F1 world title?
 A: 1992 | 1988 | 1989 | 1990
 Src: https://en.wikipedia.org/wiki/Nigel_Mansell
 Status: ok
+
+; ---- Sports tier 1 (#0000-#0039): NPB, J.League, Japanese horse racing, sumo, judo and golf -> Western
+; ---- sports, mostly 1993-94 (World Cup USA '94, NFL, NBA, MLB, Indy, boxing, racing)
+#0000
+; WAS: Which woman pro won the 1994 Daikin Orchid golf tournament? | A. Fukushima
+Q: Who won the US Women's Open golf title in 1994?
+A: Patty Sheehan | Laura Davies | Nancy Lopez | Beth Daniel
+Src: https://en.wikipedia.org/wiki/1994_U.S._Women%27s_Open
+Status: ok
+
+#0001
+; WAS: Who hit 100 home runs at the fastest pace? | Bryant
+Q: Who set the MLB season home run record with 61 in 1961?
+A: Roger Maris | Mickey Mantle | Babe Ruth | Hank Aaron
+Src: https://en.wikipedia.org/wiki/Roger_Maris
+Status: ok
+
+#0003
+; WAS: Which horse ran Oguri Cap close in the 1989 Mainichi Okan? | Inari One
+Q: Which horse won the US Triple Crown in 1973?
+A: Secretariat | Seattle Slew | Affirmed | Man o' War
+Src: https://en.wikipedia.org/wiki/Secretariat_(horse)
+Status: ok
+
+#0004
+; WAS: Which star won the 1990 Arima Kinen in a "miracle last run"? | Oguri Cap
+Q: Which horse race is called "the Run for the Roses"?
+A: Kentucky Derby | Preakness | Belmont Stakes | Epsom Derby
+Src: https://en.wikipedia.org/wiki/Kentucky_Derby
+Status: ok
+
+#0005
+; WAS: Who first won 3 straight world judo open titles, in 1991? | Naoya Ogawa
+Q: Which Dutchman won the open judo gold at Tokyo 1964?
+A: Anton Geesink | Willem Ruska | Akio Kaminaga | Angelo Parisi
+Src: https://en.wikipedia.org/wiki/Anton_Geesink
+Status: ok
+
+#0006
+; WAS: In 1991, who became the first Japanese driver in the Indy 500? | Hiro Matsushita
+Q: Who won the 1994 Indianapolis 500?
+A: Al Unser Jr. | J. Villeneuve | M. Andretti | Nigel Mansell
+Src: https://en.wikipedia.org/wiki/1994_Indianapolis_500
+Status: ok
+
+#0007
+; WAS: In 1992, who became the first Russian world boxing champion? | Yuri
+Q: In 1994, who regained the heavyweight title at age 45?
+A: George Foreman | E. Holyfield | Michael Moorer | Larry Holmes
+Src: https://en.wikipedia.org/wiki/George_Foreman
+Status: ok
+
+#0008
+; WAS: Which horse beat unbeaten Mihono Bourbon in the '92 Kikuka Sho? | Rice Shower
+Q: Which famous horse race is run at Epsom?
+A: The Derby | Grand National | St Leger | Ascot Gold Cup
+Src: https://en.wikipedia.org/wiki/Epsom_Derby
+Status: ok
+
+#0009
+; WAS: At Koshien in 1992, which school walked Matsui 5 times? | Meitoku Gijuku
+Q: What is the NCAA basketball tournament nicknamed?
+A: March Madness | Bowl Season | World Series | Super Bowl
+Src: https://en.wikipedia.org/wiki/NCAA_Division_I_men%27s_basketball_tournament
+Status: ok
+
+#0011
+; WAS: Which sister of Oguri Cap won the 1994 Oka Sho? | Oguri Roman
+Q: Which horse won the Grand National a record three times?
+A: Red Rum | Arkle | Desert Orchid | Shergar
+Src: https://en.wikipedia.org/wiki/Red_Rum
+Status: ok
+
+#0012
+; WAS: Who quit teaching at 27 to become a sumo wrestler? | Tomonohana
+Q: Which Hawaiian became sumo's first foreign yokozuna in 1993?
+A: Akebono | Konishiki | Musashimaru | Takanohana
+Src: https://en.wikipedia.org/wiki/Akebono_Tar%C5%8D
+Status: ok
+
+#0015
+; WAS: Who was the Central League MVP in 1994? | Masumi Kuwata
+Q: Who was the MVP of the 1994 NBA Finals?
+A: H. Olajuwon | Patrick Ewing | S. O'Neal | Michael Jordan
+Src: https://en.wikipedia.org/wiki/1994_NBA_Finals
+Status: ok
+
+#0019
+; WAS: Who did Japan play in the last Asian qualifiers for USA '94? | Iraq
+Q: Which country won the 1994 World Cup?
+A: Brazil | Italy | Germany | Sweden
+Src: https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final
+Status: ok
+
+#0020
+; WAS: Who was the J.League's first top scorer, in 1993? | Diaz
+Q: Who scored 5 goals in one game at the 1994 World Cup?
+A: Oleg Salenko | Stoichkov | Al Bundy | Roberto Baggio
+Src: https://en.wikipedia.org/wiki/Oleg_Salenko
+Status: ok
+
+#0021
+; WAS: Which country hosted the last Asian qualifiers for USA '94? | Qatar
+Q: In which city was the 1994 World Cup final played?
+A: Pasadena | New York | Chicago | Dallas
+Src: https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final
+Status: ok
+
+#0022
+; WAS: What is the nickname of Hideki Matsui, the Giants' '93 pick? | Godzilla
+Q: What was baseball legend Babe Ruth's real first name?
+A: George | Herman | Babe | Lou
+Src: https://en.wikipedia.org/wiki/Babe_Ruth
+Status: ok
+
+#0026
+; WAS: Which J.League rookie scored in the first 4 games of 1994? | Shoji Jo
+Q: Who missed Italy's last penalty in the 1994 World Cup final?
+A: Roberto Baggio | Franco Baresi | Daniele Massaro | Paolo Maldini
+Src: https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final
+Status: ok
+
+#0027
+; WAS: What is the nickname of Jubilo Iwata's Masashi Nakayama? | Gon
+Q: Which footballer is nicknamed "Der Kaiser"?
+A: Beckenbauer | Gerd Muller | Rummenigge | Matthaus
+Src: https://en.wikipedia.org/wiki/Franz_Beckenbauer
+Status: ok
+
+#0028
+; WAS: In the J.League, the Antlers are Kashima. What city are Verdy? | Kawasaki
+Q: Which city are the NFL's Packers from?
+A: Green Bay | Milwaukee | Chicago | Detroit
+Src: https://en.wikipedia.org/wiki/Green_Bay_Packers
+Status: ok
+
+#0029
+; WAS: Which city is home to both the Flugels and the Marinos? | Yokohama
+Q: Which city is home to both the Cubs and the White Sox?
+A: Chicago | New York | Boston | Los Angeles
+Src: https://en.wikipedia.org/wiki/Chicago_Cubs
+Status: ok
+
+#0031
+; WAS: J.League brothers Koichi and Tetsuji share which surname? | Hashiratani
+Q: Which brothers won the 1966 World Cup for England?
+A: Charlton | Moore | Hurst | Greaves
+Src: https://en.wikipedia.org/wiki/Jack_Charlton
+Status: ok
+
+#0032
+; WAS: Who won the first stage of the J.League's first season? | Kashima
+Q: Which team won Super Bowl XXVIII in January 1994?
+A: Dallas Cowboys | Buffalo Bills | SF 49ers | Miami Dolphins
+Src: https://en.wikipedia.org/wiki/Super_Bowl_XXVIII
+Status: ok
+
+#0033
+; WAS: Who won the second stage of the J.League's first season? | Verdy Kawasaki
+Q: Which team won the 1993 World Series?
+A: Blue Jays | Phillies | Braves | White Sox
+Src: https://en.wikipedia.org/wiki/1993_World_Series
+Status: ok
+
+#0039
+; WAS: Which Japanese golfer is called "Little Mama" in America? | Ayako Okamoto
+Q: Which golfer is nicknamed "the Golden Bear"?
+A: Jack Nicklaus | Arnold Palmer | Greg Norman | Tom Watson
+Src: https://en.wikipedia.org/wiki/Jack_Nicklaus
+Status: ok
+

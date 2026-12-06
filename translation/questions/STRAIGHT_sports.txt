@@ -5,26 +5,246 @@
 ; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
 ; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
 
-; ---- Sports, tier 1 ----
+; ---- Sports, tier 1 (0000-0319) ----
+#0000
+; JP: １９９４年ダイキンオーキッドで、優勝した女子プロゴルファーは？ | 福嶋晃子 / 有藤智香 / 東尾理子 / ブーマー道子
+; K - not verified
+Q: Which woman pro won the 1994 Daikin Orchid golf tournament?
+A: A. Fukushima | C. Arito | Riko Higashio | Boomer Michiko
+
+#0001
+; JP: １００号ホームランを、　　　　　最も早いペースで打ったのは？ | ブライアント / バース / 清原和博 / 王貞治
+; K - Ralph Bryant (Kintetsu)
+Q: Who hit 100 home runs at the fastest pace?
+A: Bryant | Bass | K. Kiyohara | Sadaharu Oh
+
 #0002
+; JP: ロサンゼルス五輪、柔道で山下泰裕と決勝で対戦したのは？ | ラシュワン / 田村亮子 / 小川直也 / 斉藤仁
+; K
 Q: Who faced Yasuhiro Yamashita in the 1984 Olympic judo final?
 A: Rashwan | Ryoko Tamura | Naoya Ogawa | Hitoshi Saito
 
+#0003
+; JP: ８９年の毎日王冠でオグリキャップと、史上に残る接戦を演じたのは？ | イナリワン / ミホノブルボン / スーパークリーク / マルゼンスキー
+; K
+Q: Which horse ran Oguri Cap close in the 1989 Mainichi Okan?
+A: Inari One | Mihono Bourbon | Super Creek | Maruzensky
+
+#0004
+; JP: ９０年の有馬記念で「奇跡のラストラン」を決めた人気馬は？ | オグリキャップ / トウカイテイオー / ビワハヤヒデ / メジロアルダン
+; K
+Q: Which star won the 1990 Arima Kinen in a "miracle last run"?
+A: Oguri Cap | Tokai Teio | Biwa Hayahide | Mejiro Ardan
+
 #0005
+; JP: ９１年に世界柔道選手権・無差別級史上初の３連覇を達成したのは？ | 小川直也 / 斉藤仁 / 山下康裕 / 成松伸哉
+; K - Open class 1987, 89, 91
 Q: Who first won 3 straight world judo open titles, in 1991?
 A: Naoya Ogawa | Hitoshi Saito | Y. Yamashita | S. Narimatsu
 
 #0006
+; JP: １９９１年、日本人ドライバー初の「インディ５００」出場者は？ | ヒロ松下 / 鈴木亜久里 / 中嶋悟 / 片山右京
+; K
 Q: In 1991, who became the first Japanese driver in the Indy 500?
 A: Hiro Matsushita | Aguri Suzuki | Satoru Nakajima | Ukyo Katayama
 
 #0007
+; JP: ９２年にプロボクシング世界王者にロシア人で初めてなったのは？ | ユーリ / アリ / ガッツ / 東京三太
+; K - Yuri Arbachakov; joke answers Guts (Ishimatsu), Tokyo Santa (comedian)
 Q: In 1992, who became the first Russian world boxing champion?
 A: Yuri | Ali | Guts | Tokyo Santa
 
+#0008
+; JP: ９２年の菊花賞で、無敗の　　　　ミホノブルボンに勝った馬は？ | ライスシャワー / ビワハヤヒデ / レガシーワールド / メジロパーマー
+; K
+Q: Which horse beat unbeaten Mihono Bourbon in the '92 Kikuka Sho?
+A: Rice Shower | Biwa Hayahide | Legacy World | Mejiro Palmer
+
+#0009
+; JP: ９２年夏の甲子園で、現巨人の松井を五打席連続で敬遠した高校は？ | 明徳学院 / ＰＬ学園 / 慶応義塾 / 帝京高校
+; K - FIXED: the school is Meitoku Gijuku, not "Meitoku Gakuin"
+Q: At Koshien in 1992, which school walked Matsui 5 times?
+A: Meitoku Gijuku | PL Gakuen | Keio | Teikyo
+
 #0010
+; JP: １９９４年Ｆ−１シリーズの第１戦ブラジルＧＰの優勝者は？ | シューマッハ / 片山右京 / セナ / ヒル
+; K
 Q: Who won the 1994 Brazilian GP, that year's first F1 race?
 A: Schumacher | Ukyo Katayama | Senna | Hill
+
+#0011
+; JP: ９４年の桜花賞を勝った、　　　　オグリキャップの妹の名前は？ | オグリローマン / オグリトウショウ / オグリワン / アグネスパレード
+; K - half-sister
+Q: Which sister of Oguri Cap won the 1994 Oka Sho?
+A: Oguri Roman | Oguri Tosho | Oguri One | Agnes Parade
+
+#0012
+; JP: ２７歳で教職をなげうって、　　　角界入りしたのは？ | 智ノ花 / 智ノ山 / 智ノ海 / 智ノ島
+; K
+Q: Who quit teaching at 27 to become a sumo wrestler?
+A: Tomonohana | Tomonoyama | Tomonoumi | Tomonoshima
+
+#0013
+; JP: ５０歳以上のプロゴルファーで　　構成されるトーナメントは？ | シニアツアー / おとうさんツアー / オールドツアー / シルバーツアー
+; K
+Q: What is the golf tour for pros aged 50 and over?
+A: Senior Tour | Dads' Tour | Old Tour | Silver Tour
+
+#0014
+; JP: ６４・７４・７８年と３度、世界　ヘビー級王座についたボクサーは？ | モハメド・アリ / 西島洋介山 / マイク・タイソン / スタン・ハンセン
+; K - joke answers Yosuke Nishijima, Stan Hansen
+Q: Who won the world heavyweight title in 1964, 1974 and 1978?
+A: Muhammad Ali | Y. Nishijima | Mike Tyson | Stan Hansen
+
+#0015
+; JP: １９９４年、プロ野球セ・リーグのＭＶＰは誰？ | 桑田真澄 / 原　辰徳 / 落合博満 / 松井秀喜
+; K
+Q: Who was the Central League MVP in 1994?
+A: Masumi Kuwata | Tatsunori Hara | H. Ochiai | Hideki Matsui
+
+#0016
+; JP: ８６年に２０歳５カ月で史上最年少のヘビー級世界王者になったのは？ | マイク・タイソン / ホリフィールド / モハメド・アリ / 佐竹雅昭
+; K - FIXED wording: Tyson was 20 years 4 months, not 5
+Q: In 1986, who became the youngest heavyweight champ, at 20?
+A: Mike Tyson | Holyfield | Muhammad Ali | Masaaki Satake
+
+#0017
+; JP: ９０年代前半、棒高飛びで跳ぶ毎に世界記録を塗りかえた男は？ | ブブカ / ババカ / ビビカ / ベベカ
+; K
+Q: Who kept breaking the pole vault record in the early '90s?
+A: Bubka | Babaka | Bibika | Bebeka
+
+#0018
+; JP: １９９２年のＦ−１チャンピオンになった英国人は？ | Ｎ・マンセル / Ｄ・ヒル / カール・ルイス / トム・クルーズ
+; K
+Q: Which Briton won the 1992 F1 world title?
+A: N. Mansell | D. Hill | Carl Lewis | Tom Cruise
+
+#0019
+; JP: １９９３年Ｗ杯サッカーアジア地区最終予選で日本が対戦した国は？ | イラク / ネパール / カザフスタン / カタール
+; K
+Q: Who did Japan play in the last Asian qualifiers for USA '94?
+A: Iraq | Nepal | Kazakhstan | Qatar
+
+#0020
+; JP: ９３年、Ｊリーグの初代得点王は？ | ディアス / アルシンド / カズ / ラモス
+; K - Ramon Diaz, 28 goals
+Q: Who was the J.League's first top scorer, in 1993?
+A: Diaz | Alcindo | Kazu | Ramos
+
+#0021
+; JP: ９３年、Ｗ杯サッカーアジア地区　最終予選が行われた国は？ | カタール / 日本 / イラク / サウジアラビア
+; K - Doha
+Q: Which country hosted the last Asian qualifiers for USA '94?
+A: Qatar | Japan | Iraq | Saudi Arabia
+
+#0022
+; JP: ９３年ドラフト１位で、巨人入団の松井秀喜のあだ名は？ | ゴジラ / ギドラ / モスラ / 松ちゃん
+; K
+Q: What is the nickname of Hideki Matsui, the Giants' '93 pick?
+A: Godzilla | Ghidorah | Mothra | Matchan
+
+#0023
+; JP: ９４年春に、イタリア・セリエＡで３連覇を達成したチームは？ | ＡＣミラン / ユベントス / ジェノア / バイエルンＭ
+; K - 1992-94
+Q: In spring 1994, which team won a third straight Serie A title?
+A: AC Milan | Juventus | Genoa | Bayern Munich
+
+#0024
+; JP: 四大投てき競技とは、ヤリ投げ、　円盤投げ、砲丸投げと何？ | ハンマー投げ / バーベル投げ / ハンガー投げ / ボール投げ
+; K
+Q: Javelin, discus, shot put and what make the 4 throws?
+A: Hammer | Barbell | Coat hanger | Ball
+
+#0025
+; JP: Ｆ−１ＧＰで、レース前サーキットを１周し安全を確認する車は？ | マーシャルカー / サービスカー / ウッドペッカー / パトロールカー
+; K
+Q: In F1, which car laps the track before a race to check safety?
+A: Marshal car | Service car | Woodpecker | Patrol car
+
+#0026
+; JP: Ｊリーグ９４年前期、開幕から　　４試合連続ゴールしたルーキーは？ | 城彰二 / ジーコ / 武田修宏 / 山田隆裕
+; K
+Q: Which J.League rookie scored in the first 4 games of 1994?
+A: Shoji Jo | Zico | N. Takeda | T. Yamada
+
+#0027
+; JP: Ｊリーグ・ジュビロ盤田の中山雅史のあだ名は？ | ゴン / ゴジラ / マササン / チュンタロウ
+; K
+Q: What is the nickname of Jubilo Iwata's Masashi Nakayama?
+A: Gon | Godzilla | Masa-san | Chuntaro
+
+#0028
+; JP: Ｊリーグで、アントラーズといえば鹿島、ではヴェルディといえば？ | 川崎 / 調布 / 読売 / 横浜
+; K - 1994
+Q: In the J.League, the Antlers are Kashima. What city are Verdy?
+A: Kawasaki | Chofu | Yomiuri | Yokohama
+
+#0029
+; JP: Ｊリーグで、フリューゲルス・　　マリノスに共通する都市は？ | 横浜 / 名古屋 / 広島 / 市原
+; K
+Q: Which city is home to both the Flugels and the Marinos?
+A: Yokohama | Nagoya | Hiroshima | Ichihara
+
+#0030
+; JP: Ｊリーグで活躍した、ジーコ選手のニックネームは？ | 白いペレ / ジャンボ / カリオカ / ドン
+; K
+Q: What is the nickname of Zico, a J.League star?
+A: White Pele | Jumbo | Carioca | Don
+
+#0031
+; JP: Ｊリーグで活躍中の兄弟プレイヤー幸一、哲二といえば名字は？ | 柱谷 / 三浦 / エドゥー / 尾崎
+; K
+Q: J.League brothers Koichi and Tetsuji share which surname?
+A: Hashiratani | Miura | Edu | Ozaki
+
+#0032
+; JP: Ｊリーグ元年の前期優勝チームは？ | 鹿島アントラーズ / グランパスエイト / 横浜マリノス / ガンバ大阪
+; K
+Q: Who won the first stage of the J.League's first season?
+A: Kashima | Grampus Eight | Y. Marinos | Gamba Osaka
+
+#0033
+; JP: Ｊリーグ元年の後期優勝チームは？ | ヴェルディ川崎 / 鹿島アントラーズ / 横浜マリノス / ガンバ大阪
+; K
+Q: Who won the second stage of the J.League's first season?
+A: Verdy Kawasaki | Kashima | Y. Marinos | Gamba Osaka
+
+#0034
+; JP: Ｗ杯通算８６勝、大回転１４連勝等の記録を持つスキー界の神様は？ | ステンマルク / トンバ / スッテンマルク / マイヤー
+; K
+Q: Which skier has 86 World Cup wins and 14 straight GS wins?
+A: Stenmark | Tomba | Stenmarch | Maier
+
+#0035
+; JP: 次のうち、もともとはインディアンが行っていたゲームは？ | ラクロス / モトクロス / テニス / ドッジボール
+; K
+Q: Which of these games was first played by Native Americans?
+A: Lacrosse | Motocross | Tennis | Dodgeball
+
+#0036
+; JP: アーチェリーで、　　　　　　　　矢のことを何という？ | アロー / チェリーボウ / ヤッホー / 弓ボウ
+; C - JP asks for the katakana word for 矢; joke answers keep the puns
+Q: In archery, what do you shoot from the bow?
+A: Arrow | Cherry bow | Yahoo | Yumi bow
+
+#0037
+; JP: アイアンマンレースとも呼ばれる　競技は？ | トライアスロン / ３０００ｍ障害 / マラソン / 砲丸投げ
+; K
+Q: Which sport is also called the Ironman race?
+A: Triathlon | Steeplechase | Marathon | Shot put
+
+#0038
+; JP: アイスホッケーに使われるゴム製の円盤の名前は？ | パック / パッド / ピック / キューブ
+; K
+Q: What is the rubber disc used in ice hockey called?
+A: Puck | Pad | Pick | Cube
+
+#0039
+; JP: アメリカで、リトルママと呼ばれる女子プロゴルファーは？ | 岡本綾子 / 服部道子 / Ｂ・キング / ハーディング
+; K - not verified
+Q: Which Japanese golfer is called "Little Mama" in America?
+A: Ayako Okamoto | Michiko Hattori | B. King | Harding
 
 ; ---- Sports, tier 2 ----
 #0336
