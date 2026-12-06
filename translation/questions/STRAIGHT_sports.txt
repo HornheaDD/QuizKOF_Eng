@@ -726,6 +726,246 @@ A: PL Gakuen | Teikyo | OL Gakuen | Ikeda
 Q: In horse racing, where are horses paraded before a race?
 A: Paddock | Turf | Fine Horse Show | Odds
 
+#0120
+; JP: 競馬界で史上最年少で５００勝した人気ジョッキーは誰？ | 武豊 / 木梨ノリゾー / 武田修宏 / 竹豊
+; K - joke answers: comedian Norizo Kinashi, footballer Takeda, pun "Take Yutaka" in other kanji
+Q: Which popular jockey was the youngest ever to win 500 races?
+A: Yutaka Take | Norizo Kinashi | N. Takeda | Take Yutaka
+
+#0121
+; JP: 橋本聖子は、夏冬合わせて　　　　何回オリンピックに出場した？ | ６回 / ５回 / ８回 / １２回
+; K - winter 1984-94 (4) + summer 1988, 1992 (2), as of 1994
+Q: How many Olympics (summer + winter) has Seiko Hashimoto had?
+A: 6 | 5 | 8 | 12
+
+#0122
+; JP: 空手を基本に過激なチャレンジを　続ける、佐竹雅昭が所属するのは？ | 正道会館 / 空手会館 / リングス / 新日プロ
+; K
+Q: Which dojo is daring karate fighter Masaaki Satake from?
+A: Seidokaikan | Karate Kaikan | RINGS | New Japan Pro
+
+#0123
+; JP: 剣道や相撲で、立ち会う前に　　　腰をおろし、構える姿勢のことを？ | そんきょ / しこ / まったなし / にらみあい
+; K
+Q: In kendo and sumo, what is the crouch taken before the bout?
+A: Sonkyo | Shiko | Mattanashi | Niramiai
+
+#0124
+; JP: 元イングランド代表のリネカーが　退団した、Ｊリーグのチームは？ | 名古屋グランパス / ヴェルディ川崎 / ガンバ大阪 / 横浜マリノス
+; K - retired 1994
+Q: Which J.League team did ex-England star Lineker leave?
+A: Nagoya | Verdy Kawasaki | Gamba Osaka | Y. Marinos
+
+#0125
+; JP: 元プロボクシング世界チャンピオン輪島功一のフットワークは？ | かえる跳び / ダチョウ跳び / カンガルー跳び / バッタ跳び
+; K
+Q: What footwork did ex-champion boxer Koichi Wajima use?
+A: Frog hop | Ostrich hop | Kangaroo hop | Grasshopper hop
+
+#0126
+; JP: 元巨人軍のクロマティの著書は、　「さらば[?][?]野球」？ | サムライ / ニッポン / ハラキリ / カミカゼ
+; K - "Slugging It Out in Japan"; Japanese title "Sayonara Samurai Baseball"
+Q: Ex-Giant Cromartie's book is "Farewell, ____ Baseball."
+A: Samurai | Nippon | Harakiri | Kamikaze
+
+#0127
+; JP: 元日本代表監督のオフト氏が　　　監督しているＪリーグのチームは？ | ジュピロ磐田 / ベルマーレ平塚 / 柏レイソル / ガンバ大阪
+; K - 1994-96
+Q: Which J.League team does ex-Japan coach Hans Ooft manage?
+A: Jubilo Iwata | Bellmare | Reysol | Gamba Osaka
+
+#0128
+; JP: 現役の外国人力士で、　　　　　　最も多い出身国は？ | アメリカ / ブラジル / ロシア / ソマリア
+; K - not verified (Hawaiians most visible; Brazilians also numerous)
+Q: Most foreign sumo wrestlers today come from where?
+A: USA | Brazil | Russia | Somalia
+
+#0129
+; JP: 高校ラグビーの全国大会で有名な　花園ラグビー場はどこにある？ | 大阪府 / 沖縄県 / 京都府 / 東京都
+; K
+Q: Where is Hanazono, home of the high school rugby finals?
+A: Osaka | Okinawa | Kyoto | Tokyo
+
+#0130
+; JP: 高校時代に、ノーヒットノーランを１２回達成したのは？ | 江川卓 / 北別府学 / 野茂英雄 / 桑田真澄
+; K - count not verified
+Q: Who threw 12 no-hitters in high school?
+A: Suguru Egawa | M. Kitabeppu | Hideo Nomo | Masumi Kuwata
+
+#0131
+; JP: 高校野球の始球式に出席するのが　恒例となっているのは、[?][?]大臣？ | 文部 / 総理 / 大蔵 / 法務
+; K
+Q: The ____ minister throws the first pitch at Koshien.
+A: Education | Prime | Finance | Justice
+
+#0132
+; JP: 今は亡き、大杉勝男は打撃コーチに何に向かって打てと言われた？ | 月 / 空 / 太陽 / バックスクリーン
+; K
+Q: The late Katsuo Osugi was told by his coach to hit toward what?
+A: The moon | The sky | The sun | Backscreen
+
+#0133
+; JP: 昆虫の名が付いている、グランドの土をならす為の道具は？ | とんぼ / ちょう / せみ / かぶとむし
+; K - tonbo = dragonfly
+Q: Which tool for leveling the ground is named after an insect?
+A: Dragonfly | Butterfly | Cicada | Beetle
+
+#0134
+; JP: 三浦和良がサッカー留学した国は？ | ブラジル / イタリア / 韓国 / ドイツ
+; K
+Q: In which country did Kazu Miura study soccer?
+A: Brazil | Italy | Korea | Germany
+
+#0135
+; JP: 四次元殺法で大人気の獣神サンダーライガーの得意技は？ | ライガー・ボム / １６文キック / ヒップアタック / 延髄斬り
+; K
+Q: What is Jushin Thunder Liger's special move?
+A: Liger Bomb | 16-mon Kick | Hip Attack | Enzui-giri
+
+#0136
+; JP: 四方を壁に囲まれたコートでボールを交互に打ち合うスポーツは？ | スカッシュ / 壁打ち / テニポン / スマッシュ
+; K
+Q: Which sport has players hit a ball in turns in a walled court?
+A: Squash | Wall ball | Tenipon | Smash
+
+#0137
+; JP: 次のうち、試合中１チームの人数が最も多いのは？ | ラグビー / サッカー / 野球 / アメフト
+; K
+Q: Which of these has the most players per team?
+A: Rugby | Soccer | Baseball | Am. football
+
+#0138
+; JP: 次のうち、ＦＭＷ所属の　　　　　プロレスラーは？ | 大仁田厚 / ジャンボ鶴田 / グレートサスケ / 佐山聡
+; K
+Q: Which of these wrestlers is in FMW?
+A: Atsushi Onita | Jumbo Tsuruta | Great Sasuke | Satoru Sayama
+
+#0139
+; JP: 次のうち、身長が最も高い力士は？ | 曙 / 舞ノ海 / 水戸泉 / 貴乃花
+; K
+Q: Which of these sumo wrestlers is the tallest?
+A: Akebono | Mainoumi | Mitoizumi | Takanohana
+
+#0140
+; JP: 次のうち、身長が最も低い力士は？ | 舞の海 / 曙 / 武蔵丸 / 若乃花
+; K
+Q: Which of these sumo wrestlers is the shortest?
+A: Mainoumi | Akebono | Musashimaru | Wakanohana
+
+#0141
+; JP: ９４年Ｊリーグ・後期を制したチームは？ | ヴェルディ / ベルマーレ / アントラーズ / レイソル
+; K
+Q: Which team won the second stage of the 1994 J.League?
+A: Verdy | Bellmare | Antlers | Reysol
+
+#0142
+; JP: 射撃で、皿を空中に飛ばして打つ　競技を、[?][?]射撃という？ | クレー / ハンチング / バード / フリスビー
+; K
+Q: The shooting event where you hit flying discs is ____ shooting.
+A: Clay | Hunting | Bird | Frisbee
+
+#0143
+; JP: 柔道で、自由に技を出し合って　　練習することを？ | 乱取り / 自由取り / ちり取り / 組み取り
+; K - chiritori = dustpan (joke)
+Q: In judo, what is free sparring practice called?
+A: Randori | Jiyudori | Chiritori | Kumitori
+
+#0144
+; JP: 柔道の試合で使われるのは日本語。では、フェンシングでは何語？ | フランス語 / 韓国語 / スペイン語 / スワヒリ語
+; K
+Q: Judo bouts use Japanese terms. What language does fencing use?
+A: French | Korean | Spanish | Swahili
+
+#0145
+; JP: 女子の体操競技のうち、音楽の伴奏にのって行う種目は？ | 床運動 / 平均台 / 段違い平行棒 / 跳場
+; K
+Q: Which women's gymnastics event is done to music?
+A: Floor | Beam | Uneven bars | Vault
+
+#0146
+; JP: 松ヶ根親方（元大関若島津）と　　結婚した歌手は？ | 高田みずえ / 河合奈保子 / 桜田淳子 / 榊原郁恵
+; K
+Q: Which singer married ex-ozeki Wakashimazu?
+A: Mizue Takada | Naoko Kawai | Junko Sakurada | Ikue Sakakibara
+
+#0147
+; JP: 新体操の演技で使うのは、帯状布、ボール、縄、<d8e>棒と[?][?]？ | 輪 / 旗 / タンバリン / 棒
+; K
+Q: Rhythmic gymnastics uses ribbon, ball, rope, clubs and ____.
+A: Hoop | Flag | Tambourine | Stick
+
+#0148
+; JP: 世界的に有名なアスコット競馬場がある国は？ | イギリス / アメリカ / ザンビア / フランス
+; K
+Q: Which country has the world-famous Ascot racecourse?
+A: Britain | USA | Zambia | France
+
+#0149
+; JP: 昔は女性だけが行っていた武道で、「すねあて」を使うスポーツは？ | なぎなた / 合気道 / テコンドー / 羽子板
+; K
+Q: Which martial art, once only for women, uses shin guards?
+A: Naginata | Aikido | Taekwondo | Hagoita
+
+#0150
+; JP: 元プロ野球広島の衣笠祥雄は、　　何と呼ばれていた？ | 鉄人 / 原始人 / 宇宙人 / 超人
+; K
+Q: What was ex-Hiroshima Carp star Sachio Kinugasa called?
+A: Iron Man | Caveman | Spaceman | Superman
+
+#0151
+; JP: 相撲で、勝負に負けることを指して「[?][?]がつく」？ | 土 / 塩 / けち / 足
+; K
+Q: In sumo, losing a bout is called "getting ____ on you."
+A: Dirt | Salt | Stingy | Feet
+
+#0152
+; JP: 相撲で、相手を土俵際に追いつめ　ながら、先に足が出て負ける事を？ | 勇み足 / 擦り足 / 急ぎ足 / 負け足
+; K
+Q: In sumo, what is stepping out while driving your foe out?
+A: Isamiashi | Suriashi | Isogiashi | Makeashi
+
+#0153
+; JP: 相撲で横綱・大関の取り組みを裁く立行事。式守伊之助と誰？ | 木村庄之助 / 市川猿之助 / 中村橋之助 / 上田馬之助
+; K - joke answers: kabuki actors Ennosuke, Hashinosuke; wrestler Umanosuke Ueda
+Q: The top sumo referees are Shikimori Inosuke and who?
+A: K. Shonosuke | I. Ennosuke | N. Hashinosuke | U. Umanosuke
+
+#0154
+; JP: 相撲で、平幕の力士が横綱を倒す　ことを[?][?]星という？ | 金 / 黒 / 白 / 一番
+; K
+Q: A rank-and-file win over a yokozuna is a ____ star.
+A: Gold | Black | White | Number one
+
+#0155
+; JP: 相撲の興業で余興にする、おもしろおかしい相撲の取り組みは？ | しょっきり / しょっつる / まんざい / おわらい
+; K - shottsuru = fish sauce (joke)
+Q: What are the comic sumo bouts at exhibitions called?
+A: Shokkiri | Shottsuru | Manzai | Owarai
+
+#0156
+; JP: 相撲の力士が、まわしの前に　　　垂らしている飾り紐のことを？ | さがり / すだれ / のれん / かざりひも
+; K
+Q: What are the cords hanging from the front of a sumo belt?
+A: Sagari | Sudare | Noren | Kazari-himo
+
+#0157
+; JP: 大リーグで活躍しているフィルダーが所属していた日本の球団は？ | 阪神 / 西武 / 巨人 / 近鉄
+; K - 1989
+Q: Which Japanese team did Cecil Fielder play for?
+A: Hanshin | Seibu | Giants | Kintetsu
+
+#0158
+; JP: 大相撲で、外国人力士として　　　初めて入幕した力士は？ | 高見山 / 小錦 / 曙 / 武蔵丸
+; K - 1968
+Q: Who was the first foreigner in sumo's top division?
+A: Takamiyama | Konishiki | Akebono | Musashimaru
+
+#0159
+; JP: 大相撲では横綱が土俵入りの時に　しめる綱は、主に何を使って作る？ | 麻 / 髪の毛 / 毛糸 / わら
+; K
+Q: The yokozuna's rope for the ring ceremony is mainly made of what?
+A: Hemp | Hair | Wool | Straw
+
 ; ---- Sports, tier 2 ----
 #0336
 Q: In which country is Albertville, host of the 1992 Winter Games?

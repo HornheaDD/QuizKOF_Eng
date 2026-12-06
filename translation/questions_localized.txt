@@ -2337,3 +2337,186 @@ Q: Which college did Michael Jordan play for?
 A: North Carolina | Duke | Kentucky | UCLA
 Src: https://en.wikipedia.org/wiki/Michael_Jordan
 Status: ok
+
+; ---- Sports tier 1 (#0120-#0159): sumo, puroresu, NPB and high school sport -> Western sport
+#0120
+; WAS: Which popular jockey was the youngest ever to win 500 races? | Yutaka Take
+Q: Which jockey rode Secretariat to the Triple Crown?
+A: Ron Turcotte | W. Shoemaker | Eddie Arcaro | Steve Cauthen
+Src: https://en.wikipedia.org/wiki/Ron_Turcotte
+Status: ok
+
+#0121
+; WAS: How many Olympics (summer + winter) has Seiko Hashimoto had? | 6
+Q: Which speed skater won all five men's golds at Lake Placid 1980?
+A: Eric Heiden | Dan Jansen | Bonnie Blair | J.O. Koss
+Src: https://en.wikipedia.org/wiki/Eric_Heiden
+Status: ok
+
+#0122
+; WAS: Which dojo is daring karate fighter Masaaki Satake from? | Seidokaikan
+Q: Which martial art did Bruce Lee create?
+A: Jeet Kune Do | Wing Chun | Krav Maga | Hapkido
+Src: https://en.wikipedia.org/wiki/Jeet_Kune_Do
+Status: ok
+
+#0123
+; WAS: In kendo and sumo, what is the crouch taken before the bout? | Sonkyo
+Q: In golf, what is one under par on a hole called?
+A: Birdie | Eagle | Bogey | Albatross
+Src: https://en.wikipedia.org/wiki/Par_(score)
+Status: ok
+
+#0125
+; WAS: What footwork did ex-champion boxer Koichi Wajima use? | Frog hop
+Q: Who said he would "float like a butterfly, sting like a bee"?
+A: Muhammad Ali | Joe Frazier | S.R. Leonard | George Foreman
+Src: https://en.wikipedia.org/wiki/Muhammad_Ali
+Status: ok
+
+#0126
+; WAS: Ex-Giant Cromartie's book is "Farewell, ____ Baseball." | Samurai
+Q: Which baseball film has the line "If you build it, he will come"?
+A: Field of Dreams | Major League | The Natural | Bull Durham
+Src: https://en.wikipedia.org/wiki/Field_of_Dreams
+Status: ok
+
+#0128
+; WAS: Most foreign sumo wrestlers today come from where? | USA
+Q: Which Hawaiian sumo star is nicknamed "the Dump Truck"?
+A: Konishiki | Akebono | Musashimaru | Takamiyama
+Src: https://en.wikipedia.org/wiki/Konishiki_Yasokichi
+Status: ok
+
+#0129
+; WAS: Where is Hanazono, home of the high school rugby finals? | Osaka
+Q: What is the name of England's national rugby stadium?
+A: Twickenham | Wembley | Arms Park | Murrayfield
+Src: https://en.wikipedia.org/wiki/Twickenham_Stadium
+Status: ok
+
+#0130
+; WAS: Who threw 12 no-hitters in high school? | Suguru Egawa
+Q: Which pitcher holds the record of seven no-hitters?
+A: Nolan Ryan | Sandy Koufax | Tom Seaver | Roger Clemens
+Src: https://en.wikipedia.org/wiki/Nolan_Ryan
+Status: ok
+
+#0131
+; WAS: The ____ minister throws the first pitch at Koshien. | Education
+Q: Which US president started the Opening Day first pitch in 1910?
+A: Taft | Lincoln | Roosevelt | Wilson
+Src: https://en.wikipedia.org/wiki/Ceremonial_first_pitch
+Status: ok
+
+#0132
+; WAS: The late Katsuo Osugi was told by his coach to hit toward what? | The moon
+Q: Who "called his shot" in the 1932 World Series?
+A: Babe Ruth | Lou Gehrig | Ty Cobb | Joe DiMaggio
+Src: https://en.wikipedia.org/wiki/Babe_Ruth%27s_called_shot
+Status: ok
+
+#0133
+; WAS: Which tool for leveling the ground is named after an insect? | Dragonfly
+Q: In cricket, what are the three stumps and two bails called?
+A: Wicket | Crease | Pitch | Over
+Src: https://en.wikipedia.org/wiki/Wicket
+Status: ok
+
+#0134
+; WAS: In which country did Kazu Miura study soccer? | Brazil
+Q: Which national soccer team is nicknamed "Oranje"?
+A: Netherlands | Belgium | Ireland | Ivory Coast
+Src: https://en.wikipedia.org/wiki/Netherlands_national_football_team
+Status: ok
+
+#0135
+; WAS: What is Jushin Thunder Liger's special move? | Liger Bomb
+Q: What is Hulk Hogan's finishing move?
+A: Leg drop | Piledriver | Sharpshooter | Figure four
+Src: https://en.wikipedia.org/wiki/Hulk_Hogan
+Status: ok
+
+#0138
+; WAS: Which of these wrestlers is in FMW? | Atsushi Onita
+Q: Which wrestler is known as "the Macho Man"?
+A: Randy Savage | Hulk Hogan | Warrior | Ted DiBiase
+Src: https://en.wikipedia.org/wiki/Randy_Savage
+Status: ok
+
+#0139
+; WAS: Which of these sumo wrestlers is the tallest? | Akebono
+Q: As of 1994, who is the NBA's all-time leading scorer?
+A: K. Abdul-Jabbar | W. Chamberlain | Michael Jordan | Moses Malone
+Src: https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar
+Status: ok
+
+#0140
+; WAS: Which of these sumo wrestlers is the shortest? | Mainoumi
+Q: Who is the shortest player in NBA history, at 5 ft 3 in?
+A: Muggsy Bogues | Spud Webb | Calvin Murphy | Mark Price
+Src: https://en.wikipedia.org/wiki/Muggsy_Bogues
+Status: ok
+
+#0141
+; WAS: Which team won the second stage of the 1994 J.League? | Verdy
+Q: Who won the NHL's Stanley Cup in 1994?
+A: NY Rangers | Vancouver | Montreal | Detroit
+Src: https://en.wikipedia.org/wiki/1994_Stanley_Cup_Finals
+Status: ok
+
+#0146
+; WAS: Which singer married ex-ozeki Wakashimazu? | Mizue Takada
+Q: Which tennis player did Chris Evert marry in 1979?
+A: John Lloyd | Jimmy Connors | Bjorn Borg | Ilie Nastase
+Src: https://en.wikipedia.org/wiki/Chris_Evert
+Status: ok
+
+#0150
+; WAS: What was ex-Hiroshima Carp star Sachio Kinugasa called? | Iron Man
+Q: Which Baltimore Oriole is known as "the Iron Man"?
+A: Cal Ripken Jr. | Eddie Murray | Brady Anderson | Mike Mussina
+Src: https://en.wikipedia.org/wiki/Cal_Ripken_Jr.
+Status: ok
+
+#0151
+; WAS: In sumo, losing a bout is called "getting ____ on you." | Dirt
+Q: In tennis, what is a score of zero called?
+A: Love | Nil | Duck | Zip
+Src: https://en.wikipedia.org/wiki/Tennis_scoring_system
+Status: ok
+
+#0152
+; WAS: In sumo, what is stepping out while driving your foe out? | Isamiashi
+Q: In soccer, what is it to be past the last defender?
+A: Offside | Handball | Foul throw | Obstruction
+Src: https://en.wikipedia.org/wiki/Offside_(association_football)
+Status: ok
+
+#0153
+; WAS: The top sumo referees are Shikimori Inosuke and who? | K. Shonosuke
+Q: In cricket, what does an umpire's raised finger mean?
+A: Out | Six | Four | No ball
+Src: https://en.wikipedia.org/wiki/Umpire_(cricket)
+Status: ok
+
+#0154
+; WAS: A rank-and-file win over a yokozuna is a ____ star. | Gold
+Q: In bowling, what are three strikes in a row called?
+A: Turkey | Hat trick | Triple | Eagle
+Src: https://en.wikipedia.org/wiki/Glossary_of_bowling
+Status: ok
+
+#0155
+; WAS: What are the comic sumo bouts at exhibitions called? | Shokkiri
+Q: Which comedy basketball team tours the world?
+A: Globetrotters | Generals | Celtics | Magicians
+Src: https://en.wikipedia.org/wiki/Harlem_Globetrotters
+Status: ok
+
+#0156
+; WAS: What are the cords hanging from the front of a sumo belt? | Sagari
+Q: In American football, what does an official throw for a foul?
+A: Flag | Towel | Card | Cone
+Src: https://en.wikipedia.org/wiki/Penalty_flag
+Status: ok
