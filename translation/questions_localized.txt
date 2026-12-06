@@ -1541,3 +1541,159 @@ Q: Which Chrysler brand makes the Viper?
 A: Dodge | Plymouth | Jeep | Eagle
 Src: https://en.wikipedia.org/wiki/Dodge_Viper
 Status: ok
+
+; ---- Cars/Bikes tier 1-2 (#2560-#2639, #2656-#2679): Japanese models, CMs, idols, announcers, roads and
+; ---- licenses -> Western cars, bikes and racing (F1, Le Mans, NASCAR, Indy)
+#2560
+; WAS: Which maker sells the Dio scooter? | Honda
+Q: Which motorbike maker builds the Fat Boy?
+A: Harley-Davidson | Indian | Triumph | BMW
+Src: https://en.wikipedia.org/wiki/Harley-Davidson_Fat_Boy
+Status: ok
+
+#2561
+; WAS: Which car maker's sales channel is Efini? | Mazda
+Q: Lexus is the luxury brand of which car maker?
+A: Toyota | Nissan | Honda | Mazda
+Src: https://en.wikipedia.org/wiki/Lexus
+Status: ok
+
+#2563
+; WAS: A mid-size motorbike license covers bikes up to how many cc? | 400
+Q: Which Italian company makes the Vespa scooter?
+A: Piaggio | Lambretta | Ducati | Fiat
+Src: https://en.wikipedia.org/wiki/Vespa
+Status: ok
+
+#2565
+; WAS: What was the Subaru 360's nickname? | Ladybug
+Q: Which vehicle is featured in the 1969 film The Italian Job?
+A: Mini | VW Beetle | Fiat 500 | Citroen 2CV
+Src: https://en.wikipedia.org/wiki/The_Italian_Job
+Status: ok
+
+#2576
+; WAS: Which of these is a Toyota? | Crown
+Q: Which country is the car maker Peugeot from?
+A: France | Italy | Belgium | Spain
+Src: https://en.wikipedia.org/wiki/Peugeot
+Status: ok
+
+#2581
+; WAS: Which expressway does NOT connect to the Shuto Expressway? | Kan-etsu
+Q: In which country is the Nurburgring circuit?
+A: Germany | Austria | Belgium | Italy
+Src: https://en.wikipedia.org/wiki/N%C3%BCrburgring
+Status: ok
+
+#2583
+; WAS: Which Japanese car maker has a gallery at Ginza 4-chome? | Nissan
+Q: Which car maker's badge is a group of 6 stars?
+A: Subaru | BMW | Opel | Audi
+Src: https://en.wikipedia.org/wiki/Mercedes-Benz
+Status: ok
+
+#2590
+; WAS: What is the two-door coupe Corolla called? | Levin
+Q: Under what name was the first VW Golf sold in the US?
+A: Rabbit | GT-i | Passat | Beetle
+Src: https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1
+Status: ok
+
+#2592
+; WAS: Which Honda did Michael J. Fox advertise? | Integra
+Q: Which car maker calls itself "The Ultimate Driving Machine"?
+A: BMW | Audi | Saab | Volvo
+Src: https://en.wikipedia.org/wiki/BMW
+Status: ok
+
+#2596
+; WAS: Which of these idols owns a racing team? | Noriko Sakai
+Q: Which US racing family includes Mario, Michael and John?
+A: Andretti | Unser | Petty | Foyt
+Src: https://en.wikipedia.org/wiki/Andretti_family
+Status: ok
+
+#2597
+; WAS: Which was the first Japanese car with a 6-speed gearbox? | Supra
+Q: In the US, what does "mpg" measure?
+A: Fuel economy | Top speed | Engine size | Tire wear
+Src: https://en.wikipedia.org/wiki/Fuel_economy_in_automobiles
+Status: ok
+
+#2603
+; WAS: Who made a one-off F1 start at the 1993 Japanese GP? | Toshio Suzuki
+Q: With which team did Ayrton Senna win all 3 of his F1 titles?
+A: McLaren | Williams | Lotus | Ferrari
+Src: https://en.wikipedia.org/wiki/Ayrton_Senna
+Status: ok
+
+#2604
+; WAS: Which Daihatsu does Yumi Adachi advertise? | Atrai
+Q: SUV stands for Sport Utility ____.
+A: Vehicle | Van | Venture | Vector
+Src: https://en.wikipedia.org/wiki/Sport_utility_vehicle
+Status: ok
+
+#2610
+; WAS: Driver Kazuyoshi Hoshino is "the ____ fastest man." | Japan's
+Q: Which F1 champion is nicknamed "The Professor"?
+A: Alain Prost | Ayrton Senna | Niki Lauda | Nelson Piquet
+Src: https://en.wikipedia.org/wiki/Alain_Prost
+Status: ok
+
+#2615
+; WAS: What is K. Shinozuka's best Paris-Dakar finish? | 2nd
+Q: Who is "Mr. Le Mans," with 6 wins by 1995?
+A: Jacky Ickx | Derek Bell | Jochen Mass | Jim Clark
+Src: https://en.wikipedia.org/wiki/Jacky_Ickx
+Status: ok
+
+#2617
+; WAS: Which entertainer drove at Le Mans in 1994? | Masahiko Kondo
+Q: Who jumped the Caesars Palace fountains in 1967?
+A: Evel Knievel | Evil Knievel | Super Dave | The Fonz
+Src: https://en.wikipedia.org/wiki/Evel_Knievel
+Status: ok
+
+#2619
+; WAS: What did announcer Furutachi call Nakajima's driving style? | Natto
+Q: In which US state is the Daytona 500 held?
+A: Florida | Texas | California | Georgia
+Src: https://en.wikipedia.org/wiki/Daytona_500
+Status: ok
+
+#2622
+; WAS: Which F1 driver appears in the Formula Shell ads? | Hakkinen
+Q: Which car maker built the Firebird?
+A: Pontiac | Ford | Dodge | Buick
+Src: https://en.wikipedia.org/wiki/Pontiac_Firebird
+Status: ok
+
+#2626
+; WAS: Announcer Furutachi called Senna "The Prince of ____." | Sound Speed
+Q: Which car maker's badge is a blue oval?
+A: Ford | GM | Chrysler | AMC
+Src: https://en.wikipedia.org/wiki/Ford_Motor_Company
+Status: ok
+
+#2659
+; WAS: Which expressway opened between Tokyo and Nagoya in 1969? | Tomei
+Q: NASCAR is a series for ____ car racing.
+A: stock | sports | formula | touring
+Src: https://en.wikipedia.org/wiki/NASCAR
+Status: ok
+
+#2661
+; WAS: Which Nissan's name means "one of Plan B"? | Be-1
+Q: Which British maker builds the DB series of sports cars?
+A: Aston Martin | Jaguar | Lotus | MG
+Src: https://en.wikipedia.org/wiki/Aston_Martin
+Status: ok
+
+#2669
+; WAS: Which car was nicknamed "N-korro"? | Honda N360
+Q: Which British maker built the Bonneville motorbike?
+A: Triumph | Norton | BSA | Vincent
+Src: https://en.wikipedia.org/wiki/Triumph_Bonneville
+Status: ok

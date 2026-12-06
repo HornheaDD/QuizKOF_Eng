@@ -489,3 +489,628 @@ A: Bull | Horse | Camel | Snake
 Q: How many rings are on Audi's badge?
 A: 4 | 3 | 5 | 2
 
+#2560
+; JP: 原付の“Ｄｉｏ”を発売している　メーカーは？ | ホンダ / カワサキ / ヤマハ / ダイハツ
+; K
+Q: Which maker sells the Dio scooter?
+A: Honda | Kawasaki | Yamaha | Daihatsu
+
+#2561
+; JP: アンフィニはどこのメーカーの系列の会社？ | マツダ / ホンダ / トヨタ / シトロエン
+; K
+Q: Which car maker's sales channel is Efini?
+A: Mazda | Honda | Toyota | Citroen
+
+#2562
+; JP: 次のうち、ランボルギーニ社の製品でないのは？ | テスタロッサ / ディアブロ / カウンタック / イオタ
+; K
+Q: Which of these is NOT a Lamborghini?
+A: Testarossa | Diablo | Countach | Jota
+
+#2563
+; JP: 中型自動二輪免許で乗れるのは、　何ｃｃ未満のバイク？ | ４００ / ７５０ / １２５ / ５０
+; K - FIXED wording: the limit is 400 cc and under, not "less than 400"
+Q: A mid-size motorbike license covers bikes up to how many cc?
+A: 400 | 750 | 125 | 50
+
+#2564
+; JP: フランス語でオートバイの事を、　何という？ | モト / タンシャ / ジョグ / モーターサイクル
+; K
+Q: What is the French word for a motorbike?
+A: Moto | Tansha | Jog | Motorcycle
+
+#2565
+; JP: スバル３６０のニックネームは？ | テントウムシ / ゴキブリ / カブトムシ / フンコロガシ
+; K
+Q: What was the Subaru 360's nickname?
+A: Ladybug | Cockroach | Beetle | Dung beetle
+
+#2566
+; JP: “ＧＴ”は何を省略したもの？ | グランツーリスモ / グランドタイガー / グレートツアラー / 巨人・阪神
+; C - Giants-Hanshin joke adapted
+Q: What does "GT" stand for?
+A: Gran Turismo | Grand Tiger | Great Tourer | Giants-Tigers
+
+#2567
+; JP: “Ｆ１”のＦは何を省略したもの？ | フォーミュラー / フリーダム / フロント / フラビオ抹殺
+; C - joke answer adapted
+Q: What does the F in "F1" stand for?
+A: Formula | Freedom | Front | Flavio
+
+#2568
+; JP: ディーゼルエンジンの発明者の名前は何という？ | ディーゼル / エジソン / ダイムラー / 平賀源内
+; K
+Q: Who invented the diesel engine?
+A: Diesel | Edison | Daimler | Gennai Hiraga
+
+#2569
+; JP: アルピーヌ・ルノーのアルピーヌの意味は？ | アルプス / 速い / 数字の２０ / 人の名前
+; K
+Q: What does "Alpine" in Alpine-Renault mean?
+A: The Alps | Fast | Twenty | A person's name
+
+#2570
+; JP: フェラーリのシンボルマークになっている動物は？ | ウマ / イヌ / ヘビ / ウシ
+; K
+Q: Which animal is Ferrari's emblem?
+A: Horse | Dog | Snake | Bull
+
+#2571
+; JP: 世界で唯一、ロータリーエンジン　搭載車を製造販売しているのは？ | マツダ / トヨタ / ホンダ / ベンツ
+; K
+Q: Which is the only maker to sell rotary-engine cars?
+A: Mazda | Toyota | Honda | Benz
+
+#2572
+; JP: 次のうち、日本と同じく車が左側　通行の国はどこ？ | イギリス / アメリカ / フランス / ドイツ
+; K
+Q: Which country drives on the left, like Japan?
+A: Britain | USA | France | Germany
+
+#2573
+; JP: 下り坂が続く時に、危険防止の為に使うブレーキは[?][?]ブレーキ？ | エンジン / サイド / フット / ノー
+; K
+Q: On long downhills, which brake should you use for safety?
+A: Engine brake | Hand brake | Foot brake | No brake
+
+#2574
+; JP: ’９１年に引退した日本人初のＦ１ドライバーは？ | 中嶋悟 / 鈴木亜久里 / 片山右京 / 近藤真彦
+; K
+Q: Who was Japan's first F1 driver, retiring in 1991?
+A: S. Nakajima | Aguri Suzuki | Ukyo Katayama | M. Kondo
+
+#2575
+; JP: アメリカのＢＩＧ３と言えばＧＭ、フォードともう一つは？ | クライスラー / シボレー / キャディラック / ケンタッキー
+; C - joke answer adapted
+Q: America's Big Three are GM, Ford and ____.
+A: Chrysler | Chevrolet | Cadillac | Kentucky Fried
+
+#2576
+; JP: 次の中でトヨタの車はどれ？ | クラウン / シビック / スカイライン / ウォークマン
+; C - joke answer adapted
+Q: Which of these is a Toyota?
+A: Crown | Civic | Skyline | Walkman
+
+#2577
+; JP: 熱狂的なファンをもつ、イタリアの名門スポーツカーメーカーは？ | フェラーリ / ポルシェ / ロータス / バッジョ
+; C - Baggio joke kept
+Q: Which Italian sports car maker has fanatical fans?
+A: Ferrari | Porsche | Lotus | Baggio
+
+#2578
+; JP: Ｆ１日本グランプリが開催される　サーキットはどこ？ | 鈴鹿 / 富士 / 筑波 / 中山
+; K
+Q: At which circuit is the F1 Japanese Grand Prix held?
+A: Suzuka | Fuji | Tsukuba | Nakayama
+
+#2579
+; JP: メルセデス・ベンツのスポーツカーの名前は？ | ＳＬ / ＧＴ / ＳＲ / ＳＭ
+; K
+Q: What is the name of Mercedes-Benz's sports car?
+A: SL | GT | SR | SM
+
+#2580
+; JP: Ｆ１界のスーパースターだった、故アイルトン・セナの母国は？ | ブラジル / フランス / モンゴル / ドイツ
+; K
+Q: What was the late Ayrton Senna's home country?
+A: Brazil | France | Mongolia | Germany
+
+#2581
+; JP: 次の高速道路のうち、首都高速と　つながっていないのは？ | 関越道 / 東北道 / 中央高速 / 東名高速
+; K
+Q: Which expressway does NOT connect to the Shuto Expressway?
+A: Kan-etsu | Tohoku | Chuo | Tomei
+
+#2582
+; JP: 次の自動車メーカーで、ドイツの　メーカーは？ | オペル / フィアット / ルノー / イスズ
+; K
+Q: Which of these car makers is German?
+A: Opel | Fiat | Renault | Isuzu
+
+#2583
+; JP: 銀座４丁目交差点にギャラリーを　持つ国産自動車メーカーは？ | ニッサン / ホンダ / トヨタ / ワコー
+; C - Wako (watch shop) joke kept
+Q: Which Japanese car maker has a gallery at Ginza 4-chome?
+A: Nissan | Honda | Toyota | Wako
+
+#2584
+; JP: ’９２年Ｆ１’９３年インディ、両タイトル獲得の人気レーサーは誰？ | Ｎ・マンセル / Ｈ・マツシタ / Ｊ・アレジ / Ｎ・ピケ
+; K
+Q: Which star won F1 in 1992 and IndyCar in 1993?
+A: N. Mansell | H. Matsushita | J. Alesi | N. Piquet
+
+#2585
+; JP: パリ・ダカールラリーで活躍する　三菱の４ＷＤ車は？ | パジェロ / ハイラックス / テラノ / エスクード
+; K
+Q: Which Mitsubishi 4WD shines in the Paris-Dakar Rally?
+A: Pajero | Hilux | Terrano | Escudo
+
+#2586
+; JP: 世界初の量産車はフォードの何型？ | Ｔ / Ｃ / Ａ / Ｂ
+; K
+Q: The world's first mass-produced car was the Ford Model ____.
+A: T | C | A | B
+
+#2587
+; JP: ホンダの車の名前は音楽用語が多いが、前奏曲を意味するのは？ | プレリュード / シティ / アコード / シビック
+; K
+Q: Many Honda names are music words. Which means "overture"?
+A: Prelude | City | Accord | Civic
+
+#2588
+; JP: 車の運転でコーナーを曲がる時、　タイヤを滑らせながら走る事を？ | ドリフト / スピンターン / ドラフト / ドリフターズ
+; C - Drifters (comedy group) joke kept
+Q: What is sliding the tires around a corner called?
+A: Drifting | Spin turn | Drafting | The Drifters
+
+#2589
+; JP: 前輪駆動車はＦＦ、では後輪駆動車は何？ | ＦＲ / ＭＲ / ＦＭＤ / ４ＷＤ
+; K
+Q: Front-engine front-drive is FF. Front-engine rear-drive is?
+A: FR | MR | FMD | 4WD
+
+#2590
+; JP: カローラの２ドアクーペモデルの　名称は？ | レビン / トレノ / セリカ / カリオカ
+; K
+Q: What is the two-door coupe Corolla called?
+A: Levin | Trueno | Celica | Carioca
+
+#2591
+; JP: 高性能エンジンの代名詞ツインカム正式名称は？ | ＤＯＨＣ / ＯＨＶ / ＳＯＨＣ / ＵＳＯ
+; K
+Q: What is the proper name for a "twin cam" engine?
+A: DOHC | OHV | SOHC | USO
+
+#2592
+; JP: マイケル・Ｊ・フォックスがＣＭ　出演していたホンダの車は？ | インテグラ / レジェンド / インスパイア / デロリアン
+; K
+Q: Which Honda did Michael J. Fox advertise?
+A: Integra | Legend | Inspire | DeLorean
+
+#2593
+; JP: 次の中で、最も古い自動車メーカーはどこ？ | ベンツ / ワーゲン / ジャガー / ダットサン
+; K
+Q: Which of these car makers is the oldest?
+A: Benz | Volkswagen | Jaguar | Datsun
+
+#2594
+; JP: 人気モデル、ワーゲン・ゴルフの　デザイナーといえば？ | ジウジアーロ / アルマーニ / キクチタケオ / ピニンファリーナ
+; K
+Q: Who designed the popular VW Golf?
+A: Giugiaro | Armani | Takeo Kikuchi | Pininfarina
+
+#2595
+; JP: 国内でホンダ以外に車とバイクの両方を生産しているのは？ | スズキ / ヤマハ / ミツビシ / ニッサン
+; K
+Q: Besides Honda, which Japanese maker builds cars and bikes?
+A: Suzuki | Yamaha | Mitsubishi | Nissan
+
+#2596
+; JP: 次のうち、レーシングチームをもつアイドルは？ | 酒井法子 / 裕木奈江 / 中山美穂 / 西村知美
+; K
+Q: Which of these idols owns a racing team?
+A: Noriko Sakai | Nae Yuki | Miho Nakayama | T. Nishimura
+
+#2597
+; JP: 国産車初の６速ミッションを搭載　した車は？ | スープラ / ＲＸ７ / ＧＴＯ / アリスト
+; K
+Q: Which was the first Japanese car with a 6-speed gearbox?
+A: Supra | RX-7 | GTO | Aristo
+
+#2598
+; JP: 水平方向エンジンの別名は、[?][?]　エンジン？ | ボクサー / ノッカー / フライヤー / ラリー
+; K
+Q: A horizontally opposed engine is also called a ____ engine.
+A: boxer | knocker | flyer | rally
+
+#2599
+; JP: ’９２年にヨーロッパ・カー・オブ・ザ・イヤーを受賞した車はどれ？ | マーチ / ＲＡＶ４ / ワゴンＲ / ミラ
+; K
+Q: Which car was European Car of the Year for 1993?
+A: March | RAV4 | Wagon R | Mira
+
+#2600
+; JP: 日産のモータースポーツ開発会社の俗称は？ | ニスモ / トムス / ＨＫＳ / パナソニック
+; K
+Q: What is Nissan's motorsport company called?
+A: Nismo | TOM'S | HKS | Panasonic
+
+#2601
+; JP: Ｆ１マシンの排気量は何ｃｃ？ | ３５００ｃｃ / ３０００ｃｃ / ２７５０ｃｃ / １６００ｃｃ
+; K
+Q: As of 1994, what is an F1 engine's displacement?
+A: 3500 cc | 3000 cc | 2750 cc | 1600 cc
+
+#2602
+; JP: １９９４年ベネトンのスポンサーとなった日本の企業は？ | 日本たばこ / 日本銀行 / 日本鋼管 / 日本マクドナルド
+; C - Bank of Japan etc. jokes kept
+Q: Which Japanese company sponsored Benetton in 1994?
+A: Japan Tobacco | Bank of Japan | Nippon Kokan | McDonald's
+
+#2603
+; JP: ’９３年Ｆ１日本ＧＰからスポット参戦した日本人ドライバーは？ | 鈴木利男 / 鈴木亜久里 / 黒沢琢弥 / 中谷明彦
+; K
+Q: Who made a one-off F1 start at the 1993 Japanese GP?
+A: Toshio Suzuki | Aguri Suzuki | T. Kurosawa | A. Nakaya
+
+#2604
+; JP: 安達祐美がＣＭに出ているダイハツの車は何？ | アトレー / ミラ / シャレード / アプローズ
+; K
+Q: Which Daihatsu does Yumi Adachi advertise?
+A: Atrai | Mira | Charade | Applause
+
+#2605
+; JP: ’９３年Ｆ１ＧＰが７年ぶりに開催された南アフリカのサーキットは？ | キャラミ / インデルラゴマ / マニクール / エストリル
+; K
+Q: Which South African circuit hosted F1 in 1993 after 7 years?
+A: Kyalami | Interlagos | Magny-Cours | Estoril
+
+#2606
+; JP: １９９４年マクラーレンチームが　契約したエンジンメーカーは？ | プジョー / ルノー / フォード / ハート
+; K
+Q: Which engine maker did McLaren sign with for 1994?
+A: Peugeot | Renault | Ford | Hart
+
+#2607
+; JP: 規定ガソリン量での走行距離を競うレースは[?][?]マラソン？ | マイレッジ / マイムマイム / マイルーラ / 青梅国際
+; C - joke answers adapted
+Q: A race to go farthest on set fuel is a ____ marathon.
+A: mileage | Mime-mime | Mild | Ome Intl.
+
+#2608
+; JP: ドイツの自動車部品メーカーで、　“レカロ”といえば、何で有名？ | シート / ステアリング / アルミホイール / ブッシュ
+; K
+Q: What is the German parts maker Recaro famous for?
+A: Seats | Steering wheels | Alloy wheels | Bushes
+
+#2609
+; JP: Ｆ１のＦとは何の意味？ | フォーミュラ / フリー / フェアー / ファミリーマート
+; C - FamilyMart joke kept
+Q: What does the F in F1 mean?
+A: Formula | Free | Fair | FamilyMart
+
+#2610
+; JP: ドライバー星野一義と言えば、　　「[?][?]速い男」？ | 日本一 / 世界一 / 鈴鹿一 / いまいち
+; C - ichi/imaichi pun adapted
+Q: Driver Kazuyoshi Hoshino is "the ____ fastest man."
+A: Japan's | World's | Suzuka's | kinda
+
+#2611
+; JP: レースで、タイヤ交換や燃料補給を行うクルーのいる場所を何と言う？ | ピット / エスケープゾーン / コース / ドライブイン
+; K
+Q: Where is the crew that changes tires and refuels in a race?
+A: The pit | Escape zone | The course | Drive-in
+
+#2612
+; JP: レースで資金を援助してくれる企業などの事を何と呼ぶ？ | スポンサー / マーシャル / サポーター / ミスタースポック
+; K
+Q: What is a company that funds a race team called?
+A: Sponsor | Marshal | Supporter | Mr. Spock
+
+#2613
+; JP: レース用タイヤでまったく溝のないタイヤの事を何と呼ぶ？ | スリック / ウエット / ラジアル / ボーダーレス
+; K
+Q: What is a racing tire with no tread at all called?
+A: Slick | Wet | Radial | Borderless
+
+#2614
+; JP: サーキットで直線をストレートと　言い、鋭角敵に曲がる部分は？ | ヘアピンカーブ / スペシャルカーブ / クラックカーブ / シンカー
+; C - joke answer adapted
+Q: Straights are straights. What is a very tight bend called?
+A: Hairpin | Special curve | Crack curve | Sinker
+
+#2615
+; JP: 日本を代表するラリースト、篠塚　建次郎のパリ・ダカの最高順位は？ | ２ / １ / ４ / ６
+; K
+Q: What is K. Shinozuka's best Paris-Dakar finish?
+A: 2nd | 1st | 4th | 6th
+
+#2616
+; JP: Ｆ１で伝統の市街地を利用した、　コースと言えば？ | モナコ / マカオ / サルテ / モロッコ
+; K
+Q: Which traditional F1 race uses city streets?
+A: Monaco | Macau | Sarthe | Morocco
+
+#2617
+; JP: １９９４年ル・マンに挑戦した、　芸能人は誰？ | 近藤真彦 / 立松和平 / 館ひろし / 間寛平
+; K
+Q: Which entertainer drove at Le Mans in 1994?
+A: Masahiko Kondo | Wahei Tatematsu | Hiroshi Tachi | Kanpei Hazama
+
+#2618
+; JP: ＷＲＣラリーで、かってセリカが　３連勝した伝統のレースとは？ | サファリ / パリ・ダカール / モンテカルロ / テンノウショウ
+; K
+Q: Which classic WRC rally did the Celica win 3 times in a row?
+A: Safari | Paris-Dakar | Monte Carlo | Tennosho
+
+#2619
+; JP: Ｆ１実況で古舘伊知郎は中嶋悟の　走りを何走法と名付けた？ | ナットウ / トルネード / バサロ / ヤキザカナ
+; K
+Q: What did announcer Furutachi call Nakajima's driving style?
+A: Natto | Tornado | Vassallo | Grilled fish
+
+#2620
+; JP: Ｆ３０００の３０００とは、何の　大きさを意味するのか？ | エンジン / タイヤ / ホールベース / ドライバー
+; K
+Q: In F3000, what does the 3000 measure?
+A: Engine | Tires | Wheelbase | Driver
+
+#2621
+; JP: 今Ｆ１で、最も速いと言われる、　ドイツ人ドライバーと言えば？ | シューマッハ / シューマック / シューバッハ / チューバッカ
+; C - Chewbacca joke kept
+Q: Who is the German said to be fastest in F1 now?
+A: Schumacher | Schumack | Schubach | Chewbacca
+
+#2622
+; JP: フォーミュラシェルのＣＭに出演　しているＦ１ドライバーは誰？ | ハッキネン / バタネン / カンクネン / チンネン
+; K - joke answer kept
+Q: Which F1 driver appears in the Formula Shell ads?
+A: Hakkinen | Vatanen | Kankkunen | Chinnen
+
+#2623
+; JP: レース中継でよく見る車戴カメラの事を何カメラと言う？ | オンボード / サイドボード / インボード / ビルボード
+; C - billboard joke kept
+Q: What is the in-car camera seen in race coverage called?
+A: Onboard | Sideboard | Inboard | Billboard
+
+#2624
+; JP: レースの予選で１番だった選手が　着くスタート位置を何と言う？ | ポールポジション / スーパーグリッド / ポールグリッド / ポールモーリア
+; C - Paul Mauriat joke kept
+Q: What is the start spot of the fastest qualifier called?
+A: Pole position | Super grid | Pole grid | Paul Mauriat
+
+#2625
+; JP: レースでよく見る赤と白のタバコのスポンサーは？ | マルボロ / マイルドセブン / キャメル / イコイ
+; K
+Q: Which red-and-white tobacco brand is often seen in racing?
+A: Marlboro | Mild Seven | Camel | Ikoi
+
+#2626
+; JP: アイルトン・セナを古舘伊知郎は　「[?][?]の貴公子」と呼んだ？ | 音速 / ブラジル / ホンダ / フジテレビ
+; K
+Q: Announcer Furutachi called Senna "The Prince of ____."
+A: Sound Speed | Brazil | Honda | Fuji TV
+
+#2627
+; JP: 日産スカイライン伝統の、レース　仕様車につける名称は？ | ＧＴ−Ｒ / Ｓｉ / ＸＸ / ２ＬＤＫ
+; K
+Q: What is the name of the Nissan Skyline's racing model?
+A: GT-R | Si | XX | 2LDK
+
+#2628
+; JP: トヨタがＷＲＣラリーに出場させているクルマは？ | セリカ / スープラ / ＭＲ２ / トヨタレンタカー
+; C - joke answer kept
+Q: Which car does Toyota run in the WRC?
+A: Celica | Supra | MR2 | Rent-a-Car
+
+#2629
+; JP: ル・マン２４時間レースが、開催　される国は？ | フランス / イギリス / ドイツ / ニューカレドニア
+; K
+Q: In which country is the 24 Hours of Le Mans held?
+A: France | Britain | Germany | New Caledonia
+
+#2630
+; JP: アイルトン・セナが最後のレースで乗っていたマシンは？ | ウイリアムズ / マクラーレン / ロータス / プレリュード
+; K
+Q: Which team's car was Senna driving in his last race?
+A: Williams | McLaren | Lotus | Prelude
+
+#2631
+; JP: 現在、Ｆ１のレギュレーションで　マシンに装備してはいけないのは？ | ターボ / オートマチック / フロントウイング / エンジン
+; K
+Q: As of 1994, what is banned on an F1 car?
+A: Turbo | Automatic | Front wing | Engine
+
+#2632
+; JP: 次の４人の中で、ヒゲを生やして　いないのは？ | Ｇ・ベルガー / Ｎ・マンセル / Ｊ・カンクネン / ラモス・ルイ
+; K
+Q: Which of these four has no mustache or beard?
+A: G. Berger | N. Mansell | J. Kankkunen | Ruy Ramos
+
+#2633
+; JP: 次の中で、父親もＦ１ドライバー　だったのは？ | Ｄ・ヒル / Ａ・セナ / Ｍ・ハッキネン / Ｎ・カズシゲ
+; C - Kazushige Nagashima joke kept
+Q: Which of these had a father who was an F1 driver?
+A: D. Hill | A. Senna | M. Hakkinen | K. Nagashima
+
+#2634
+; JP: レース終了を意味する旗はチェッカーフラッグ、では中断は？ | レッドフラッグ / イエローフラッグ / ブラックフラッグ / レッドカード
+; K
+Q: The checkered flag ends a race. Which flag stops it?
+A: Red flag | Yellow flag | Black flag | Red card
+
+#2635
+; JP: 現在フェラーリのアドバイザーの　元世界チャンピオンは？ | ニキ・ラウダ / ジャン・トッド / Ｊ・ハント / オサム・ゴトー
+; K
+Q: Which ex-world champion is now Ferrari's adviser?
+A: Niki Lauda | Jean Todt | James Hunt | Osamu Goto
+
+#2636
+; JP: イタリアのナショナルカラーでありフェラーリのシンボルカラーは？ | レッド / ブルー / イエロー / ヤマブキイロ
+; K
+Q: Which color, Italy's racing color, is Ferrari's symbol?
+A: Red | Blue | Yellow | Gold
+
+#2637
+; JP: １９９４年現在Ｆ１でウイリアムズが使用しているエンジンは？ | ルノー / プジョー / フォード / ディーゼル
+; K
+Q: As of 1994, which engine does Williams use in F1?
+A: Renault | Peugeot | Ford | Diesel
+
+#2638
+; JP: 片山右京はＦ１にフル参戦した、　何人目の日本人ドライバー？ | ３ / ２ / ４ / １０１
+; K
+Q: Ukyo Katayama was the ____ Japanese full-time F1 driver.
+A: 3rd | 2nd | 4th | 101st
+
+#2639
+; JP: インディシリーズにエンジンを供給している唯一の日本メーカーは？ | ホンダ / トヨタ / ニッサン / ヤンマー
+; K
+Q: Which is the only Japanese maker supplying engines to Indy?
+A: Honda | Toyota | Nissan | Yanmar
+
+; ---- Cars/Bikes, tier 2 (2656-2719) ----
+#2656
+; JP: ’９４Ｆ１ＧＰにフル参戦している唯一の日本人は？ | 片山右京 / 中島悟 / 鈴木亜久里 / 土屋圭市
+; K
+Q: Who is the only Japanese full-time F1 driver in 1994?
+A: Ukyo Katayama | S. Nakajima | Aguri Suzuki | K. Tsuchiya
+
+#2657
+; JP: ’９４Ｆ１第１戦、ブラジルＧＰで片山右京の順位は何位？ | ５位 / ８位 / ３位 / リタイア
+; K
+Q: Where did Ukyo Katayama finish in the 1994 Brazilian GP?
+A: 5th | 8th | 3rd | Retired
+
+#2658
+; JP: 高速道路につける傾斜の事を、　　何という？ | カント / デタント / デカルト / カンショ
+; K
+Q: What is the slope built into an expressway curve called?
+A: Cant | Detente | Descartes | Kansho
+
+#2659
+; JP: １９６９年に東京〜名古屋間に開通した高速道路はどれ？ | 東名高速 / 名神高速 / 首都高速 / 東愛高速
+; K
+Q: Which expressway opened between Tokyo and Nagoya in 1969?
+A: Tomei | Meishin | Shuto | Toai
+
+#2660
+; JP: 世界初のディーゼル乗用車を作ったメーカーはどこ？ | ベンツ / ジャガー / 日野自動車 / オースチン
+; K
+Q: Which maker built the world's first diesel passenger car?
+A: Benz | Jaguar | Hino | Austin
+
+#2661
+; JP: “Ｂ案の中の一つ”という意味の　名前を持つ日産の車は？ | Ｂｅ−１ / ビート / ビガー / ビートル
+; K
+Q: Which Nissan's name means "one of Plan B"?
+A: Be-1 | Beat | Bigger | Beetle
+
+#2662
+; JP: 本田技研が初めて量産した車の種類は何？ | 軽トラック / スポーツカー / 大型トラック / 乗合バス
+; K
+Q: What kind of vehicle was Honda's first mass-produced car?
+A: Light truck | Sports car | Big truck | Bus
+
+#2663
+; JP: 童話の主人公の名前がついた日産の自動車は？ | セドリック / シーマ / パルサー / スカイライン
+; K
+Q: Which Nissan is named after a storybook hero?
+A: Cedric | Cima | Pulsar | Skyline
+
+#2664
+; JP: 世界で初めて空気入りのタイヤが　作られたのはどこの国？ | イギリス / フランス / アメリカ / 日本
+; K
+Q: In which country was the first pneumatic tire made?
+A: Britain | France | USA | Japan
+
+#2665
+; JP: バッテリーにブースターケーブルをつなぐ時、−極につなぐ色は？ | 黒 / 赤 / 青 / 緑
+; K
+Q: Jump-starting, which color cable goes on the negative pole?
+A: Black | Red | Blue | Green
+
+#2666
+; JP: 次のうち、４サイクルエンジンで　２番目に行われる行程はどれ？ | 圧縮 / 吸入 / 爆発 / 排気
+; K
+Q: In a four-stroke engine, which stroke comes second?
+A: Compression | Intake | Power | Exhaust
+
+#2667
+; JP: ’９３ＷＲＣの総合優勝車は？ | セリカ / ギャラン / ランチャ / インプレッサ
+; K
+Q: Which car won the 1993 WRC overall?
+A: Celica | Galant | Lancia | Impreza
+
+#2668
+; JP: フォルクスワーゲンを日本語に訳すと、次のうちのどれになる？ | 国民車 / 高性能 / 低価格 / 不良品
+; K
+Q: What does "Volkswagen" mean in English?
+A: People's car | High power | Low price | Lemon
+
+#2669
+; JP: “エヌッコロ”の愛称で呼ばれて　いる車は？ | ホンダＮ３６０ / キャロル / いすずＮ３６０ / スバルＮ３６０
+; K
+Q: Which car was nicknamed "N-korro"?
+A: Honda N360 | Carol | Isuzu N360 | Subaru N360
+
+#2670
+; JP: 通称“ノンスリ”と呼ばれるパーツの別の呼び方は？ | ＬＳＤ / ＣＤＩ / インタークーラー / スリックタイヤ
+; K
+Q: What is the part nicknamed "non-slip" also called?
+A: LSD | CDI | Intercooler | Slick tire
+
+#2671
+; JP: 浮力係数の事を、アルファベット　２文字で何という？ | ＣＬ / ＣＲ / ＳＰ / ＣＤ
+; K
+Q: What two letters stand for lift coefficient?
+A: CL | CR | SP | CD
+
+#2672
+; JP: ＢＭＷ純正の、モータースポーツ　ブランドが車名につけるのは何？ | Ｍ / Ｓ / Ｌ / ＸＬ
+; K
+Q: Which letter marks BMW's motorsport models?
+A: M | S | L | XL
+
+#2673
+; JP: 次のうち、世界初の高速道路と　　いわれているのはどれ？ | アウトバーン / フリーウェイ / 東名高速 / ハイウェイ
+; K
+Q: Which is said to be the world's first expressway?
+A: Autobahn | Freeway | Tomei | Highway
+
+#2674
+; JP: １８６８年にロンドンに、世界で　初めて設置されたものは？ | 信号機 / タクシー乗り場 / ガソリンスタンド / 道路標識
+; K
+Q: What did London install in 1868, a world first?
+A: Traffic light | Taxi stand | Gas station | Road sign
+
+#2675
+; JP: タクシーがバックした時、メーターはどうなる？ | 変わらない / 上がる / 下がる / 壊れる
+; K
+Q: What happens to a taxi meter when the taxi backs up?
+A: No change | Goes up | Goes down | Breaks
+
+#2676
+; JP: 世界で初めて制限速度制度を設けた国は？ | イギリス / 日本 / ドイツ / フランス
+; K
+Q: Which country was the first to set speed limits?
+A: Britain | Japan | Germany | France
+
+#2677
+; JP: スズキのバイク、カタナがデビューした時の排気量は？ | １１００ / ５０ / ７５０ / ４００
+; K
+Q: What was the engine size of the Suzuki Katana at its debut?
+A: 1100 cc | 50 cc | 750 cc | 400 cc
+
+#2678
+; JP: 自動車に初めてナンバープレートをつけた国は？ | フランス / 日本 / イギリス / ドイツ
+; K
+Q: Which country first put number plates on cars?
+A: France | Japan | Britain | Germany
+
+#2679
+; JP: ターボの吸入気を冷却する装置を　何という？ | インタークーラー / オイルクーラー / ラジエータ / エアコン
+; K
+Q: What cools the intake air of a turbo?
+A: Intercooler | Oil cooler | Radiator | Air conditioner
+
