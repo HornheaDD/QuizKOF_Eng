@@ -1114,3 +1114,243 @@ A: France | Japan | Britain | Germany
 Q: What cools the intake air of a turbo?
 A: Intercooler | Oil cooler | Radiator | Air conditioner
 
+#2680
+; JP: ９４年からＦ１に参戦したフランスの自動車メーカーは？ | プジョー / ルノー / シトロエン / スバル
+; K
+Q: Which French car maker entered F1 in 1994?
+A: Peugeot | Renault | Citroen | Subaru
+
+#2681
+; JP: ９４年からベネトンをサポートするＪＴ。その銘柄は何？ | マイルドセブン / セブンスター / チェリー / ハイライト
+; C - JT = Japan Tobacco, named in full
+Q: From 1994, which Japan Tobacco brand backed Benetton?
+A: Mild Seven | Seven Stars | Cherry | Hi-Lite
+
+#2682
+; JP: ’９４年からＦ１のウィリアムズをサポートするタバコメーカーは？ | ロスマンズ / キャメル / ＪＰＳ / ジタン
+; K
+Q: From 1994, which tobacco maker backed Williams in F1?
+A: Rothmans | Camel | JPS | Gitanes
+
+#2683
+; JP: パワーウェイトレシオの計算方法は[?][?]÷馬力で求められる？ | 車両重量 / 排気量 / 燃費 / 待ち時間
+; C - Japanese "power-weight ratio" is kg per hp, so named weight-to-power to be correct in English
+Q: A car's weight-to-power ratio is ____ divided by horsepower.
+A: Car weight | Displacement | Fuel economy | Waiting time
+
+#2684
+; JP: ポルシェ車の多くは、フラット６　エンジンだが、フラットの意味は？ | 水平対向 / 直列 / 並列 / 星型
+; K
+Q: In a Porsche flat-six, what does "flat" mean?
+A: Horiz. opposed | Inline | Parallel | Radial
+
+#2685
+; JP: 天皇の車のナンバープレートは銀地に何色？ | 金色 / 赤色 / 白色 / 銅色
+; K - checked: silver plate, gold "皇" (car-me.jp)
+Q: The Emperor's car has a silver plate with what color text?
+A: Gold | Red | White | Copper
+
+#2686
+; JP: 量産車で初めて、プラスチック製のボディを採用した車は？ | コルベット / カマス / コルセット / カマロ
+; K - 1953 Corvette, fiberglass
+Q: What was the first mass-produced car with a plastic body?
+A: Corvette | Camas | Corset | Camaro
+
+#2687
+; JP: 世界で初めて、ラジアルタイヤを　作ったメーカーはどこ？ | ミシュラン / グッドイヤー / ダンロップ / 横浜ゴム
+; K
+Q: Which company made the world's first radial tire?
+A: Michelin | Goodyear | Dunlop | Yokohama
+
+#2688
+; JP: ユーノス・ロードスターの海外での名前は何？ | ミアータ / ロジータ / ベジータ / スジャータ
+; K
+Q: What is the Eunos Roadster called outside Japan?
+A: Miata | Rosita | Vegeta | Sujata
+
+#2689
+; JP: ’９４パリ・ダカールラリーの総合優勝車は？ | ＺＸ / ＲＸ / Ｘ / アマゾン
+; K - Citroen ZX Rallye Raid
+Q: Which car won the 1994 Paris-Dakar Rally overall?
+A: ZX | RX | X | Amazon
+
+#2690
+; JP: ジェームス・ディーンが事故死した時に乗っていた車は？ | ポルシェ５５０ / フェラーリ２５０ / カローラ / トラクター
+; K
+Q: What car was James Dean driving when he was killed?
+A: Porsche 550 | Ferrari 250 | Corolla | Tractor
+
+#2691
+; JP: 停止表示板の形は、次のうちのどれでしょう？ | 三角形 / 丸 / 正方形 / 長方形
+; K
+Q: What shape is a breakdown warning sign?
+A: Triangle | Circle | Square | Rectangle
+
+#2692
+; JP: 故障車を牽引する時の間隔は、何ｍ以内と決められている？ | ５ｍ / ３ｍ / １５ｍ / ２０ｍ
+; K - Japanese rule
+Q: When towing a broken-down car, the gap may be at most how far?
+A: 5 m | 3 m | 15 m | 20 m
+
+#2693
+; JP: 時速１００ｋｍで時速８０ｋｍの車を追い抜く時に必要な距離は？ | ８５０ｍ / ６５００ｍ / ８５００ｍ / ６５０ｍ
+; K - Japanese driving-manual figure, not verified
+Q: At 100 km/h, how far do you need to pass a car doing 80 km/h?
+A: 850 m | 6500 m | 8500 m | 650 m
+
+#2694
+; JP: ＲＸ−７を販売しているアンフィニ。このアンフィニの意味は？ | 無限 / 無能 / トムス / 無駄
+; K - anfini = French "infini"; 無限/無能/無駄 pun answers
+Q: Mazda's Efini channel sells the RX-7. What does "Efini" mean?
+A: Infinity | Incompetence | TOM'S | Waste
+
+#2695
+; JP: Ｆ１でお馴染みのオイルメーカー　“ＢＰ”はどこの国のメーカー？ | イギリス / アメリカ / イスラエル / ウガンダ
+; K
+Q: BP, a familiar oil company in F1, is from which country?
+A: Britain | USA | Israel | Uganda
+
+#2696
+; JP: ’９３に発表になったクライスラーの１万ドルカーの名前は？ | ネオン / イオン / ノルマ / ディオン
+; K
+Q: What was Chrysler's $10,000 car, unveiled in 1993?
+A: Neon | Ion | Norma | Dion
+
+#2697
+; JP: エンジンの中にゴミが入らない様にするものを何という？ | エア・クリーナー / エア・フレッシュ / エア・バスター / エア・ホッケー
+; K
+Q: What stops dirt from getting into an engine?
+A: Air cleaner | Air freshener | Air buster | Air hockey
+
+#2698
+; JP: ポルシェのマークの中に描かれている馬は、どこの街のシンボル？ | シュツットガルト / ベルリン / ライプチッヒ / ボン
+; K
+Q: The horse in the Porsche badge is the symbol of which city?
+A: Stuttgart | Berlin | Leipzig | Bonn
+
+#2699
+; JP: フェラーリ４０周年を記念して、　作られた車はどれ？ | Ｆ−４０ / ＦＥ−４０ / ディノ / Ｆ−４
+; K
+Q: Which car was built for Ferrari's 40th anniversary?
+A: F40 | FE40 | Dino | F4
+
+#2700
+; JP: 松田優作が、ドラマ「探偵物語」で乗っていたバイクは？ | ベスパ / パッソル / トライアンフ / スーパーカブ
+; K
+Q: In Tantei Monogatari, what bike does Yusaku Matsuda ride?
+A: Vespa | Passol | Triumph | Super Cub
+
+#2701
+; JP: Ｆ１でフェラーリのエースナンバーとなっているゼッケンは？ | ２７ / １ / １２ / ９
+; K
+Q: What is Ferrari's lead car number in F1?
+A: 27 | 1 | 12 | 9
+
+#2702
+; JP: 日本車で唯一、ル・マン優勝を果たしたメーカーは？ | マツダ / ミツビシ / スバル / フィアット
+; C - "as of 1994" added: Toyota won in 2018
+Q: As of 1994, which is the only Japanese maker to win Le Mans?
+A: Mazda | Mitsubishi | Subaru | Fiat
+
+#2703
+; JP: 次のホンダ車の中で、一番排気量が大きいのはどれ？ | レジェンド / ＮＳＸ / ＮＳＸ−Ｒ / インスパイア
+; K - Legend 3.2 L, NSX/NSX-R 3.0 L, Inspire 2.5 L
+Q: Which of these Honda cars has the biggest engine?
+A: Legend | NSX | NSX-R | Inspire
+
+#2704
+; JP: その昔、シルビアの兄弟車として　実在したのはどれ？ | ガゼール / ガゼッタ / ミゼット / レオーネ
+; K
+Q: Which car was once the Nissan Silvia's sister model?
+A: Gazelle | Gazetta | Midget | Leone
+
+#2705
+; JP: 音速の貴公子・セナが事故死した　コーナーは？ | タンブレロ / ソンブレロ / トサ / アンブレラ
+; K
+Q: At which corner did Ayrton Senna have his fatal crash?
+A: Tamburello | Sombrero | Tosa | Umbrella
+
+#2706
+; JP: Ｆ１でラッツェンバーガーが事故死したコーナーの名は？ | トサ / エド / ヒダ / サツマ
+; K - FIXED: Ratzenberger crashed at Villeneuve, not Tosa (kept joke answers Tosa/Edo/Satsuma)
+Q: Ratzenberger's fatal crash was at which Imola corner?
+A: Villeneuve | Tosa | Edo | Satsuma
+
+#2707
+; JP: ’９４年現在Ｆ１で通算最多ポールポジションの記録をもつのは誰？ | セナ / プロスト / マンセル / シューマッハ
+; K - Senna, 65 poles
+Q: As of 1994, who holds the record for most F1 pole positions?
+A: Senna | Prost | Mansell | Schumacher
+
+#2708
+; JP: トヨタのエンジン形式で４Ａ−Ｇといえば排気量は何ｃｃ？ | １６００ｃｃ / １３００ｃｃ / １８００ｃｃ / ２０００ｃｃ
+; K - 4A-GE, 1587 cc
+Q: What is the displacement of Toyota's 4A-G engine?
+A: 1600 cc | 1300 cc | 1800 cc | 2000 cc
+
+#2709
+; JP: ナイジェルマンセルがコマーシャルするサスペンションメーカーは？ | オーリンズ / ビルシュタイン / トキコ / カヤバ
+; K - Japanese TV ad, not verified
+Q: Nigel Mansell appears in ads for which suspension maker?
+A: Ohlins | Bilstein | Tokico | Kayaba
+
+#2710
+; JP: 初代ＣＢＲ４００Ｆに搭載されて　いた装置は、次のうちのどれ？ | ＲＥＶ / ＡＮＤＦ / ＡＴＡＣ / ＯＨＶ
+; K - REV = variable valve control
+Q: What feature did the first CBR400F have?
+A: REV | ANDF | ATAC | OHV
+
+#2711
+; JP: ホンダのアコードクーペはどこの国が生産した車？ | アメリカ / 日本 / イギリス / インドネシア
+; K - built in Marysville, Ohio
+Q: In which country is the Honda Accord Coupe built?
+A: USA | Japan | Britain | Indonesia
+
+#2712
+; JP: Ｊ・ビルヌーヴ、Ａ・セナ、小河等この３人の共通点は？ | レース中に死亡 / コーナーの名前 / 血液型が一緒 / 趣味がラジコン
+; C - FIXED wording: Gilles (Joseph Gilles) Villeneuve died in qualifying, so "died racing" not "in a race"
+Q: What do G. Villeneuve, A. Senna and H. Ogawa have in common?
+A: Died racing | Corner names | Same blood type | RC car hobby
+
+#2713
+; JP: 熱狂的にフェラーリの応援をする　人達を何と呼ぶ？ | ティフォシ / カパリーノ / ランパンテ / エンツォ
+; K
+Q: What are Ferrari's passionate fans called?
+A: Tifosi | Cavallino | Rampante | Enzo
+
+#2714
+; JP: マクラーレン初の市販車、乗車定員は何人？ | ３人 / ４人 / ５人 / １人
+; K - McLaren F1, center seat
+Q: How many people does McLaren's first road car seat?
+A: 3 | 4 | 5 | 1
+
+#2715
+; JP: 次のうち、５バルブエンジンを搭載している車はどれ？ | ミニカダンガン / カムリ / カルタス / ＢＭＷＭ３
+; K - Minica Dangan ZZ, 5 valves/cylinder
+Q: Which of these cars has a five-valve engine?
+A: Minica Dangan | Camry | Cultus | BMW M3
+
+#2716
+; JP: ベンツ社のトラックで世界最大の　登坂角度を誇るのは？ | ウニモグ / ベントラ / クラウド / ブレベスト
+; K - invented names kept
+Q: Which Mercedes truck can climb the steepest slope in the world?
+A: Unimog | Bentra | Cloud | Brevest
+
+#2717
+; JP: ヘリコプター事故で片腕切断した　元Ｆ１ドライバーといえば？ | ナニーニ / ラリーニ / バルバッツァ / カペリ
+; K - Nannini 1990, forearm severed and reattached
+Q: Which ex-F1 driver had his arm severed in a helicopter crash?
+A: Nannini | Larini | Barbazza | Capelli
+
+#2718
+; JP: スズキエスクードの４ドアタイプ　“ノマド”の意味は？ | 遊牧民 / 大陸 / 民族舞踊 / 平原
+; C - Escudo 4-door = "Nomade"
+Q: Suzuki's four-door Escudo is the Nomade. What is a nomad?
+A: A wanderer | A continent | A folk dance | A plain
+
+#2719
+; JP: ９４年現在日本のメーカーが製造している乗用車で最大排気量は何ｃｃ | ４５００ｃｃ / ４０００ｃｃ / ５０００ｃｃ / ４８００ｃｃ
+; K - Nissan President / Infiniti Q45, 4.5 L
+Q: As of 1994, what is the biggest engine in a Japanese car?
+A: 4500 cc | 4000 cc | 5000 cc | 4800 cc
+

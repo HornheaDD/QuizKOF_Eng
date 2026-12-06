@@ -1697,3 +1697,75 @@ Q: Which British maker built the Bonneville motorbike?
 A: Triumph | Norton | BSA | Vincent
 Src: https://en.wikipedia.org/wiki/Triumph_Bonneville
 Status: ok
+
+; ---- Cars/Bikes tier 2 (#2680-#2719): Imperial plates, Japanese sales channels, TV, CMs and kei/JDM
+; ---- models -> Western cars, bikes and racing
+#2683
+; WAS: Power-weight ratio is ____ divided by horsepower. | Car weight (Japanese kg-per-hp convention)
+Q: A car's power-to-weight ratio is horsepower divided by ____.
+A: Weight | Displacement | Fuel economy | Waiting time
+Src: https://en.wikipedia.org/wiki/Power-to-weight_ratio
+Status: ok
+
+#2685
+; WAS: The Emperor's car has a silver plate with what color text? | Gold
+Q: In 1994, which brand built the US President's limo?
+A: Cadillac | Lincoln | Chrysler | Buick
+Src: https://en.wikipedia.org/wiki/Presidential_state_car_(United_States)
+Status: ok
+
+#2693
+; WAS: At 100 km/h, how far do you need to pass a car doing 80 km/h? | 850 m (Japanese manual figure)
+Q: What is the speed limit on British motorways?
+A: 70 mph | 60 mph | 80 mph | 65 mph
+Src: https://en.wikipedia.org/wiki/Speed_limits_in_the_United_Kingdom
+Status: ok
+
+#2694
+; WAS: Mazda's Efini channel sells the RX-7. What does "Efini" mean? | Infinity
+Q: What type of engine powers the Mazda RX-7?
+A: Rotary | V8 | Boxer | Diesel
+Src: https://en.wikipedia.org/wiki/Mazda_RX-7
+Status: ok
+
+#2700
+; WAS: In Tantei Monogatari, what bike does Yusaku Matsuda ride? | Vespa
+Q: In Magnum, P.I., what make of car does Magnum drive?
+A: Ferrari | Porsche | Pantera | Corvette
+Src: https://en.wikipedia.org/wiki/Magnum,_P.I.
+Status: ok
+
+#2704
+; WAS: Which car was once the Nissan Silvia's sister model? | Gazelle
+Q: The Plymouth Laser was a twin of which Mitsubishi car?
+A: Eclipse | Galant | Starion | 3000GT
+Src: https://en.wikipedia.org/wiki/Plymouth_Laser
+Status: ok
+
+#2709
+; WAS: Nigel Mansell appears in ads for which suspension maker? | Ohlins (Japanese TV ad)
+Q: The name "Jeep" is often said to come from what?
+A: General Purpose | A horse | Its inventor | A Navy code
+Src: https://en.wikipedia.org/wiki/Jeep#Origin_of_the_name
+Status: ok
+
+#2710
+; WAS: What feature did the first CBR400F have? | REV (Japan-only bike)
+Q: Honda's CBR900RR is better known by what name?
+A: Fireblade | Blackbird | Hurricane | Gold Wing
+Src: https://en.wikipedia.org/wiki/Honda_CBR900RR
+Status: ok
+
+#2715
+; WAS: Which of these cars has a five-valve engine? | Minica Dangan (kei car)
+Q: How many valves per cylinder does the Ferrari F355 have?
+A: 5 | 4 | 3 | 6
+Src: https://en.wikipedia.org/wiki/Ferrari_F355
+Status: ok
+
+#2718
+; WAS: Suzuki's four-door Escudo is the Nomade. What is a nomad? | A wanderer
+Q: Chevrolet's 1957 two-door station wagon was the ____.
+A: Nomad | Bel Air | Swift | Jeep
+Src: https://en.wikipedia.org/wiki/Chevrolet_Nomad
+Status: ok
