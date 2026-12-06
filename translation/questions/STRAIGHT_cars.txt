@@ -1354,3 +1354,293 @@ A: A wanderer | A continent | A folk dance | A plain
 Q: As of 1994, what is the biggest engine in a Japanese car?
 A: 4500 cc | 4000 cc | 5000 cc | 4800 cc
 
+
+; ---- Cars/Bikes, tier 3 (2736-2783) ----
+#2736
+; JP: ガソリンを使った国産乗用車第一号は何年に作られた？ | １９０７ / １９００ / １９２０ / １８８０
+; K - Takuri, 1907
+Q: When was Japan's first gasoline passenger car built?
+A: 1907 | 1900 | 1920 | 1880
+
+#2737
+; JP: フランスの名車、シトロエン２ＣＶの“２ＣＶ”の意味は？ | ２馬力 / 二人乗り / ツインカム / 二輪車
+; K - deux chevaux = 2 fiscal horsepower
+Q: What does the "2CV" in Citroen 2CV mean?
+A: 2 horsepower | Two-seater | Twin cam | Two-wheeler
+
+#2738
+; JP: アルファロメオ・スパイダーの　　ニックネームは？ | デュエット / デュオ / デュアル / デューク
+; C - Duet -> the actual Italian name Duetto
+Q: What is the nickname of the Alfa Romeo Spider?
+A: Duetto | Duo | Dual | Duke
+
+#2739
+; JP: ８６年から９２年までＷＲＣを６年連続で総合優勝したメーカーは？ | ランチャ / トヨタ / フォード / アウディ
+; K - FIXED: Lancia's six straight titles were 1987-1992 (Peugeot won 1986)
+Q: Which maker won six WRC titles in a row, from 1987 to 1992?
+A: Lancia | Toyota | Ford | Audi
+
+#2740
+; JP: １９９３年、ＷＲＣのチャンピオンドライバーは？ | Ｊ・カンクネン / Ｔ・サロネン / Ｈ・ミッコラ / Ｃ・サインツ
+; K
+Q: Who was the 1993 WRC champion driver?
+A: J. Kankkunen | T. Salonen | H. Mikkola | C. Sainz
+
+#2741
+; JP: ランチャＨＦのマークの中にいる　動物は？ | ゾウ / クマ / ラクダ / ウマ
+; K
+Q: What animal is in the Lancia HF badge?
+A: Elephant | Bear | Camel | Horse
+
+#2742
+; JP: Ｂ・マクラーレンが、史上最年少でＦ１チャンプになった時の年齢は？ | ２２歳 / ２６歳 / ２４歳 / ２０歳
+; K - FIXED: McLaren was never champion; he was the youngest GP winner (1959 US GP, age 22)
+Q: Bruce McLaren became the youngest F1 winner at what age?
+A: 22 | 26 | 24 | 20
+
+#2743
+; JP: 日本で初めて、二輪のレースが開催された年は？ | １９１３年 / １８８９年 / １９３３年 / １９５８年
+; K - 1913 Osaka (Cycle World); not firmly verified
+Q: In which year was Japan's first motorbike race held?
+A: 1913 | 1889 | 1933 | 1958
+
+#2744
+; JP: 国産バイク第一号が誕生した年は？ | １９０９年 / １８８３年 / １９１９年 / １９５２年
+; K - Shimazu NS, 1909
+Q: In which year was the first Japanese motorbike made?
+A: 1909 | 1883 | 1919 | 1952
+
+#2745
+; JP: 日本初の自動車専用高速道路が開通した区間は京都からどこまで？ | 尼崎 / 神戸 / 名古屋 / 川崎
+; K - Meishin, Amagasaki-Ritto 1963
+Q: Japan's first expressway ran from Kyoto to where?
+A: Amagasaki | Kobe | Nagoya | Kawasaki
+
+#2746
+; JP: １９９４年からＦ１ＧＰに参戦するチームはシムテックと後一つは？ | パシフィック / アンドレアモーダ / ライフ / コローニ
+; K
+Q: Simtek joined F1 in 1994. Which other team did too?
+A: Pacific | Andrea Moda | Life | Coloni
+
+#2747
+; JP: Ｆ１にスポンサー制を導入した、　チームはどこ？ | ロータス / マクラーレン / ベネトン / フェラーリ
+; K - Gold Leaf, 1968
+Q: Which team brought sponsorship into F1?
+A: Lotus | McLaren | Benetton | Ferrari
+
+#2748
+; JP: ルノールテシアのフランス本国での名前は？ | クリオ / ベルノ / チェリー / トヨペット
+; K
+Q: What is the Renault Lutecia called in France?
+A: Clio | Berno | Cherry | Toyopet
+
+#2749
+; JP: ランチャ・ストラトスの“ストラトス”の意味は何？ | 成層圏 / 雪山 / 地平線 / 砂漠
+; K
+Q: What does "Stratos" in Lancia Stratos mean?
+A: Stratosphere | Snowy peak | Horizon | Desert
+
+#2750
+; JP: ランボルギーニカウンタックが市販されたのは何年？ | １９７３ / １９６４ / １９６９ / １９７５
+; C - production LP400 shown at Geneva 1973, deliveries 1974; wording pinned to the debut
+Q: In which year did the production Countach debut?
+A: 1973 | 1964 | 1969 | 1975
+
+#2751
+; JP: フィアットパンダをデザインしたのは誰？ | ジウジアーロ / ピニンファリーナ / ベルトーネ / サセッティ
+; K
+Q: Who designed the Fiat Panda?
+A: Giugiaro | Pininfarina | Bertone | Sacchetti
+
+#2752
+; JP: スズキジムニーのアメリカでの名前は何？ | サムライ / ニンジャ / ショーグン / ゲイシャ
+; K
+Q: What is the Suzuki Jimny called in America?
+A: Samurai | Ninja | Shogun | Geisha
+
+#2753
+; JP: 日本に初めて、自動車が輸入されたのは何年でしょう？ | 明治３３年 / 昭和２年 / 大正５年 / 慶応１５年
+; C - FIXED: first import now dated 1898 (Panhard, found 1988), not 1900; Japanese era years -> AD, "Keio 15" (no such year) kept as joke
+Q: In which year was a car first imported to Japan?
+A: 1898 | 1927 | 1916 | Keio 15
+
+#2754
+; JP: フォルクスワーゲンが発売された年は西暦[?][?]年？ | １９４５ / １９４２ / １９６７ / １９５０
+; K - civilian Beetle production began late 1945
+Q: Volkswagen first sold its car in the year 19__.
+A: 1945 | 1942 | 1967 | 1950
+
+#2755
+; JP: ミニ・クーパーの発売された年は？ | １９５９ / １９６３ / １９４７ / １９６９
+; K - FIXED: the Mini launched in 1959, the Mini Cooper in 1961
+Q: In which year was the original Mini launched?
+A: 1959 | 1963 | 1947 | 1969
+
+#2756
+; JP: ’９４年ＷＲＣ第１戦モンテカルロラリーで優勝した車は？ | エスコート / インプレッサ / セリカ / インテグラーレ
+; K - Delecour, Escort RS Cosworth
+Q: Which car won the 1994 Monte Carlo Rally, round 1 of the WRC?
+A: Escort | Impreza | Celica | Integrale
+
+#2757
+; JP: 英国車モーガンのシャシーは特殊な材質だが、一体何を使っている？ | ウッド / チタン / 大理石 / ジュラルミン
+; K - FIXED: Morgan's chassis is steel; the body frame is ash wood
+Q: What is the frame of a British Morgan car's body made of?
+A: Wood | Titanium | Marble | Duralumin
+
+#2758
+; JP: 車の駆動部に使われている内外の　車輪の回転差を打ち消す装置は？ | デファレンシャル / クロスミッション / プロペラシャフト / スプラインヨーク
+; K
+Q: What lets the left and right wheels turn at different speeds?
+A: Differential | Cross mission | Prop shaft | Spline yoke
+
+#2759
+; JP: マセラティ・ビトゥルボの“ビトゥルボ”とはどういう意味？ | ツインターボ / 四輪駆動 / ツインカム / ミッドシップ
+; K
+Q: What does "Biturbo" in Maserati Biturbo mean?
+A: Twin turbo | 4WD | Twin cam | Mid-engine
+
+#2760
+; JP: イタリア語で“ビアルベーロ”の　意味は？ | ツインカム / ミッドシップ / 四輪駆動 / レース用
+; K
+Q: What does the Italian word "bialbero" mean?
+A: Twin cam | Mid-engine | 4WD | Racing
+
+#2761
+; JP: レースのスポンサーで有名な、　　マルティニとは何の会社？ | アルコール / 石油 / タバコ / ピエロ類似
+; K
+Q: Martini is a famous racing sponsor. What does it make?
+A: Alcohol | Oil | Tobacco | Clown props
+
+#2762
+; JP: フランス自動車メーカープジョーのシンボルマークの動物は？ | ライオン / サソリ / ゾウ / トラ
+; K
+Q: What animal is in the Peugeot badge?
+A: Lion | Scorpion | Elephant | Tiger
+
+#2763
+; JP: 有名なＦ１チーム・ロータスの　　創始者の名前は？ | Ｃ・チャップマン / Ａ・アスカーリ / Ｊ・リント / Ｆ・ウィリアムス
+; K
+Q: Who founded the famous F1 team Lotus?
+A: C. Chapman | A. Ascari | J. Rindt | F. Williams
+
+#2764
+; JP: ９４年に英国の自動車メーカーローバーを買収したドイツメーカーは？ | ＢＭＷ / メルセデス / ポルシェ / オペル
+; K
+Q: Which German maker bought Britain's Rover in 1994?
+A: BMW | Mercedes | Porsche | Opel
+
+#2765
+; JP: ユーノス８００に搭載されている　低燃費エンジンは？ | ミラーサイクル / ＭＩＶＥＣ / ＣＶＣＣ / ロータリー
+; K
+Q: What fuel-saving engine does the Eunos 800 use?
+A: Miller cycle | MIVEC | CVCC | Rotary
+
+#2766
+; JP: 次のうち、フロントライトが３つ　あるアメリカ車はどれ？ | タッカー / インパラ / ムスタング / ベルエア
+; K - Tucker 48 "Cyclops" light
+Q: Which of these American cars has three headlights?
+A: Tucker | Impala | Mustang | Bel Air
+
+#2767
+; JP: Ｆ１史上最多記録を持つアラン・　プロストの勝利数は？ | ５１ / ２７ / ５２ / ４１
+; K
+Q: Alain Prost holds the F1 record for wins. How many?
+A: 51 | 27 | 52 | 41
+
+#2768
+; JP: メルセデスのスポーツカー、ＳＬの意味は？ | スーパーライト / スペシャルライト / スーパーライン / セブンレフト
+; K - Super-Leicht
+Q: What does SL mean on a Mercedes sports car?
+A: Super Light | Special Light | Super Line | Seven Left
+
+#2769
+; JP: ２代目ホンダ・プレリュードの人気の一因ともいわれたＣＭの曲は？ | ボレロ / ジュピター / ワルキューレ / カルメン
+; K
+Q: What ad music helped make the 2nd Honda Prelude a hit?
+A: Bolero | Jupiter | Valkyrie | Carmen
+
+#2770
+; JP: カーグラＴＶのオープニングに映るフランスの幻の名車は？ | ブガッティ / メルセデス / マセラッティ / シトロエン
+; K - Car Graphic TV (Japanese show)
+Q: Which classic French car is in the Car Graphic TV opening?
+A: Bugatti | Mercedes | Maserati | Citroen
+
+#2771
+; JP: レース界で世界ＧＰとＦ１の両　　タイトルを持つ男は？ | サーティース / ニキ・ラウダ / ガードナー / ケニー・ロバーツ
+; K
+Q: Who won world titles in both motorbike GPs and F1?
+A: Surtees | Niki Lauda | Gardner | Kenny Roberts
+
+#2772
+; JP: ホンダがＦ１で初優勝したのはメキシコＧＰ。それは何年のこと？ | １９６５ / １９５５ / １９７５ / １９８５
+; K
+Q: Honda's first F1 win was in Mexico. In which year?
+A: 1965 | 1955 | 1975 | 1985
+
+#2773
+; JP: 元アメリカの映画女優でＦ１で有名なモナコ公国の王妃になったのは？ | グレース・ケリー / ヘップバーン / モンロー / ビビアン・リー
+; K
+Q: Which US actress became princess of Monaco, home of an F1 GP?
+A: Grace Kelly | Hepburn | Monroe | Vivien Leigh
+
+#2774
+; JP: ’９０年、東西ドイツの統合で話題になった東ドイツの国民車は？ | トラバント / チゼタ / ヒュンダイ / ジル
+; K
+Q: Which East German car was in the news at reunification in 1990?
+A: Trabant | Cizeta | Hyundai | ZIL
+
+#2775
+; JP: 日産の人気モデル、スカイライン。現行型（’９４）は何台目？ | ９ / １０ / ８ / ７
+; K - R33 = 9th generation
+Q: Nissan's Skyline: which generation is the 1994 model?
+A: 9th | 10th | 8th | 7th
+
+#2776
+; JP: Ｆ１史上最多の５回世界王者に、　輝いたドライバーは？ | ファンジオ / モス / アラン・プロスト / ジム・クラーク
+; K - as of 1994
+Q: Who won a record five F1 world titles?
+A: Fangio | Moss | Alain Prost | Jim Clark
+
+#2777
+; JP: 次の国産車の中で初代モデルが最も古く１９５５年に発売されたのは？ | クラウン / グロリア / カローラ / サニー
+; K - Crown 1955, Gloria 1959, Corolla/Sunny 1966
+Q: Which of these Japanese cars came first, launched in 1955?
+A: Crown | Gloria | Corolla | Sunny
+
+#2778
+; JP: 中島悟はＦ１でファステストラップを何回記録した？ | １ / ０ / ４ / １０
+; K - 1989 Australian GP
+Q: How many fastest laps did Satoru Nakajima set in F1?
+A: 1 | 0 | 4 | 10
+
+#2779
+; JP: Ｆ１の連続未勝利記録を継続中の　イタリア人ドライバーは？ | チェザリス / アレジ / カペリ / アルボレート
+; K
+Q: Which Italian driver is on F1's longest winless run?
+A: de Cesaris | Alesi | Capelli | Alboreto
+
+#2780
+; JP: トヨタ・レビンがＦＦ車になったのは次のどの形式から？ | ＡＥ９２ / ＡＥ８６ / ＴＥ２７ / ＡＥ１０１
+; K
+Q: Which Toyota Levin model was the first with FWD?
+A: AE92 | AE86 | TE27 | AE101
+
+#2781
+; JP: 次のうち、現在ＤＯＨＣエンジンを搭載したグレードのない車種は？ | シャレード / パジェロ / ランクル / カルタス
+; K - as of 1994
+Q: Which of these has no DOHC version on sale now?
+A: Charade | Pajero | Land Cruiser | Cultus
+
+#2782
+; JP: 次の車のうち、一番排気量の大きい車はどれ？ | チェロキーＬＴＤ / Ｆ１マシン / セルシオ / パリダカパジェロ
+; K - FIXED: Celsior 1UZ-FE 3968 cc beats the Cherokee's 4.0 (3964 cc); F1 3.5 L, Dakar Pajero 3.5 L
+Q: Which of these has the biggest engine?
+A: Celsior | Cherokee Ltd | F1 car | Dakar Pajero
+
+#2783
+; JP: ホンダＮＳ４００Ｒは何気筒？ | ３ / ４ / ２ / ６
+; K - V3 two-stroke
+Q: How many cylinders does the Honda NS400R have?
+A: 3 | 4 | 2 | 6
+

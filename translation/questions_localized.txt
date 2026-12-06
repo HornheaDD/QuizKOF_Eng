@@ -1769,3 +1769,102 @@ Q: Chevrolet's 1957 two-door station wagon was the ____.
 A: Nomad | Bel Air | Swift | Jeep
 Src: https://en.wikipedia.org/wiki/Chevrolet_Nomad
 Status: ok
+
+; ---- Cars/Bikes tier 3 (#2736-#2783): Japanese firsts, roads, JDM models, CMs and TV -> Western motoring
+#2736
+; WAS: When was Japan's first gasoline passenger car built? | 1907
+Q: In which year did Karl Benz patent his Motorwagen?
+A: 1886 | 1866 | 1906 | 1846
+Src: https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen
+Status: ok
+
+#2743
+; WAS: In which year was Japan's first motorbike race held? | 1913
+Q: In which year was the first Isle of Man TT held?
+A: 1907 | 1889 | 1933 | 1958
+Src: https://en.wikipedia.org/wiki/Isle_of_Man_TT
+Status: ok
+
+#2744
+; WAS: In which year was the first Japanese motorbike made? | 1909
+Q: When did Harley-Davidson build its first motorbike?
+A: 1903 | 1883 | 1919 | 1952
+Src: https://en.wikipedia.org/wiki/Harley-Davidson
+Status: ok
+
+#2745
+; WAS: Japan's first expressway ran from Kyoto to where? | Amagasaki
+Q: What are Germany's motorways called?
+A: Autobahn | Autostrada | Autoroute | Das Roadway
+Src: https://en.wikipedia.org/wiki/Autobahn
+Status: ok
+
+#2748
+; WAS: What is the Renault Lutecia called in France? | Clio
+Q: The Renault 5 was sold in America as what?
+A: Le Car | Alliance | Encore | Dauphine
+Src: https://en.wikipedia.org/wiki/Renault_5
+Status: ok
+
+#2753
+; WAS: In which year was a car first imported to Japan? | 1898
+Q: In which year did the Ford Model T go on sale?
+A: 1908 | 1927 | 1916 | 1898
+Src: https://en.wikipedia.org/wiki/Ford_Model_T
+Status: ok
+
+#2765
+; WAS: What fuel-saving engine does the Eunos 800 use? | Miller cycle (Eunos = Japan-only name)
+Q: What fuel-saving engine does the Mazda Millenia S use?
+A: Miller cycle | MIVEC | CVCC | Rotary
+Src: https://en.wikipedia.org/wiki/Mazda_Millenia
+Status: ok
+
+#2769
+; WAS: What ad music helped make the 2nd Honda Prelude a hit? | Bolero
+Q: Which band sang the 1963 hit "Little Deuce Coupe"?
+A: Beach Boys | Jan & Dean | The Byrds | The Monkees
+Src: https://en.wikipedia.org/wiki/Little_Deuce_Coupe_(song)
+Status: ok
+
+#2770
+; WAS: Which classic French car is in the Car Graphic TV opening? | Bugatti
+Q: Which BBC car show began in 1977?
+A: Top Gear | Motor World | Wheelbase | Autosport
+Src: https://en.wikipedia.org/wiki/Top_Gear_(1977_TV_series)
+Status: ok
+
+#2775
+; WAS: Nissan's Skyline: which generation is the 1994 model? | 9th
+Q: In 1994, which generation was the current Corvette?
+A: C4 | C3 | C5 | C2
+Src: https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C4)
+Status: ok
+
+#2777
+; WAS: Which of these Japanese cars came first, launched in 1955? | Crown
+Q: Which Ford two-seater was launched for 1955?
+A: Thunderbird | Mustang | Falcon | Galaxie
+Src: https://en.wikipedia.org/wiki/Ford_Thunderbird
+Status: ok
+
+#2780
+; WAS: Which Toyota Levin model was the first with FWD? | AE92
+Q: The first VW Golf was ____ wheel drive.
+A: Front | Rear | All four | None
+Src: https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1
+Status: ok
+
+#2781
+; WAS: Which of these has no DOHC version on sale now? | Charade
+Q: In "DOHC", what does the O stand for?
+A: Overhead | Oil | Opposed | Octane
+Src: https://en.wikipedia.org/wiki/Overhead_camshaft_engine
+Status: ok
+
+#2782
+; WAS: Which of these has the biggest engine? | Celsior (Japan-only name)
+Q: Which of these has the biggest engine?
+A: Lexus LS400 | Cherokee Ltd | F1 car | Dakar Pajero
+Src: https://en.wikipedia.org/wiki/Toyota_UZ_engine
+Status: ok
