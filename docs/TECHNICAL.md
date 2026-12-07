@@ -103,6 +103,11 @@ the option labels are read from the ROM each time.
 - P2 boxes (`tools/joingfx.py`, palette 209, 64x80, 4 cols x 5 tiles): join box 0x858C-0x859F (P2 / PRESS / START!)
   and the please-wait box しばらくお待ち下さい 0x85A0-0x85B3 (P2 / PLEASE / WAIT), both redrawn in place, static
   (an alternating-blink version against CRT burn-in was tried and dropped).
+- P2 joining mid-story (`tools/p2modegfx.py`): mode choice ストーリー / 対戦 = two 48x16 words placed by `DF pp <3 lo> FF`
+  records at 0x76062 / 0x76068 (+ 0x76076 / 0x7607C for the other highlight state), palettes 215 dim / 216 lit;
+  repointed to new tiles 0xFF00-0xFF05 as STORY / VS QUIZ. Picking VS shows a 208x64 card 挑戦者現る! /
+  対戦クイズ画面に移ります (packed map at 0x38256, tiles 0x5651-0x5682, palette 32): rebuilt in new tiles 0xFE12-0xFE45
+  as NEW CHALLENGER! / GET READY FOR A QUIZ BATTLE!, map rewritten in place.
 - VS screen (`tools/vsgfx.py`): fighter names テリー VS 舞 etc. (96x48, ten records: 覇王丸 `B3 01` at 0x67272, リョウ as 18
   tile words at 0x67288, the other eight `B4 01` at 0x672AC + 20n) get 18 new tiles each (0xFF88.., 0xFEA0..) in brush
   lettering (joingfx stroke alphabet), red-yellow bands; bout banners 一本目 / 二本目 / 最終戦 (`B8 00` at 0x6A1D2 + 20n)

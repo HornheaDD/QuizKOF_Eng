@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -165,6 +165,8 @@ def main():
     joingfx.apply_wait(c3, c4)
     attackgfx.apply(d, c3, c4)
     vsgfx.apply(d, c3, c4)
+    p2modegfx.apply(d, c3, c4)
+    p2modegfx.apply_card(d, c3, c4)
     attractgfx.apply(d, s1)
 
     if errors:

@@ -112,14 +112,14 @@ def width(t, start, end):
     if end == 'flick' and t > .85: w *= max(.2, 1 - (t-.85)/.15*.8)
     return w
 
-def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1, holes=None, cw_over=None):
+def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1, holes=None, cw_over=None, glyphs=None):
     rnd = random.Random(seed); x = x0
     widths = {**CW, **(cw_over or {})}
     for ch in word:
         cw = lw * widths.get(ch, 1.0)
         if ch == ' ':
             x += cw + gap; continue
-        for pts, s, e in L[ch]:
+        for pts, s, e in {**L, **(glyphs or {})}[ch]:
             path = catmull(pts)
             for i, (u, v) in enumerate(path):
                 t = i / (len(path) - 1)
@@ -133,16 +133,18 @@ def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1, holes=None
             dr.polygon([(x + u*cw + (1-v)*lh*slant, y0 + v*lh) for u, v in poly], fill=0)
         x += cw + gap
 
-def brush_mask(text, maxw, hmax, aspect=.52, slant=.12, seed=1, S=4, thresh=110):
+def brush_mask(text, maxw, hmax, aspect=.52, slant=.12, seed=1, S=4, thresh=110, holes=None, cw_over=None,
+               glyphs=None):
     """Brush lettering of text, as large as fits maxw x hmax: rows of '#'/'.', cropped to the ink."""
     h = hmax
     while True:
         stroke = min(5.0, max(2.4, h * .14))
         lw, gap = h * aspect, max(1.2, h * .07)
         pad = int(stroke + 3)
-        w = sum(lw * CW.get(c, 1.0) for c in text) + gap * (len(text) - 1) + h * slant
+        w = sum(lw * {**CW, **(cw_over or {})}.get(c, 1.0) for c in text) + gap * (len(text) - 1) + h * slant
         big = Image.new('L', (int(w + 2 * pad) * S, int(h + 2 * pad) * S), 0)
-        draw_word(ImageDraw.Draw(big), text, pad * S, pad * S, lw * S, h * S, gap * S, stroke * S, slant=slant, seed=seed)
+        draw_word(ImageDraw.Draw(big), text, pad * S, pad * S, lw * S, h * S, gap * S, stroke * S, slant=slant, seed=seed,
+                  holes=holes, cw_over=cw_over, glyphs=glyphs)
         small = big.resize((big.width // S, big.height // S), Image.BOX)
         ink = [[small.getpixel((x, y)) >= thresh for x in range(small.width)] for y in range(small.height)]
         ys = [y for y in range(len(ink)) if any(ink[y])]

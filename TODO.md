@@ -37,7 +37,6 @@
 - [ ] Genre name plates 0-9 in the shopgfx.py frame table (genre select after buying it, slot reels?); the slot
       machine (CHANCE) reels show genre / difficulty / choices in Japanese
 - [ ] Slot-machine reels (スポーツ, 難易度...), shop menu labels
-- [ ] P2 join: mode choice box ストーリー / 対戦 (STORY / VS) and the 挑戦者現る! card (P2 picks VS)
 - [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
 
 ## Release
@@ -53,7 +52,8 @@
       (softdip.py); continue fighter select (contgfx.py); item shop plates, banner, GOLD (shopgfx.py) — 2026-12-06
 - [x] Story choice labels (choicegfx.py), YOU WIN banner (wingfx.py), MASH! card (mashgfx.py), tighter two-digit
       round numbers (hudgfx.py), P2 PRESS START! join box in brush lettering (joingfx.py),
-      attack-bar labels incl. Player 2 side (attackgfx.py), VS names / BOUT banners / READY GO! (vsgfx.py)
+      attack-bar labels incl. Player 2 side (attackgfx.py), VS names / BOUT banners / READY GO! (vsgfx.py),
+      P2 PLEASE WAIT box, P2 STORY / VS QUIZ choice and NEW CHALLENGER! card (p2modegfx.py)
       — 2026-12-07
 - [x] Text format decoded, full Japanese dump (script/questions_jp.txt, script/dialogue_jp.txt)
 - [x] Lossless round-trip of both text banks (tools/textbank.py), relocatable combined text pool
