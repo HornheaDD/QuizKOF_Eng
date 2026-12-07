@@ -60,6 +60,28 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
   ended the hold on any newly pressed A-D (-$3B90(a5) = OR of BIOS P1/P2 CHANGE bytes; chapter 3: any input).
   Patched: hold 240 frames, input ignored for the first 120, via `jmp $25F00` to a shared routine.
 
+## MVS soft dip menu (`tools/softdip.py`)
+
+The header pointers at 0x116/0x11A/0x11E (Japan/USA/Europe) all point to one table at 0x202: 16-byte game name,
+unused time/count fields, 10 option bytes (high nibble default, low nibble choice count), then 12-byte strings in the
+BIOS fix font (option name, then its choices). Renamed to English in place: LIVES, CONTINUE, DIFFICULTY, DEMO SOUND,
+SHOW LEVEL, SHOW CREDITS, HOW TO PLAY, ▼NEXT PAGE (BIOS page break), BONUS LIFE, BONUS SCORE. The game reads the
+values at 0x10FD8A-0x10FD93; for the OFF/ON settings choice 0 is OFF (factory default ON). SHOW LEVEL / SHOW CREDITS
+are read every frame at 0x1148 / 0x119C (MVS only). The BIOS caches the game name in backup RAM the first time a game
+boots, so a board that already ran the Japanese ROM keeps showing the Japanese title until its backup RAM is cleared;
+the option labels are read from the ROM each time.
+
+## Continue fighter select and item shop (`tools/contgfx.py`, `tools/shopgfx.py`)
+
+- Continue select: レバー左右で/選んで下さい = 64x48 sprite block (tiles 0x83D9-0x83E5), now USE STICK / TO CHOOSE;
+  fighter names in the arrow bar: frames at 0x57DD2 (`83 2D` + 4 tile low bytes each), tiles 0x832A-0x833F.
+- Shop item plates: 30 frames of 64x32 at 0x6A01E (10 bytes: tile high byte, palette, 4 columns x top/bottom
+  low bytes). 0-9 genre names (still Japanese), 10-29 items. Shared tiles stay shared (2/3 CHOICES share the
+  right half, KICKS/PUNCHES share one tile; QUOTA -1/-2 columns reordered so the shared half comes first).
+  Tile 0xB72B = shared blank plate. Shop reached in MAME by freezing the life counter (0x10150A) and auto-playing
+  story mode.
+- Shop banner (backdrop sprites, C1/C2 0x39B9...) now GO FOR THE HIGH SCORE!!; 所持金 -> GOLD (0x39C0...).
+
 ## Space budget (measured 2026-12-04)
 
 Pool 0x89CEA-0xFFFFF = 484,118 bytes for both banks + tables. Original Japanese repacked: 18,333 bytes free.

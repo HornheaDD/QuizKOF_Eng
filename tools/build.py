@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -143,6 +143,7 @@ def main():
         tu[k] = lines[0] if lines else ''
     errors += uistr.apply(d, tu, alloc)
     codepatch.apply(d)
+    softdip.apply(d)
     # graphics in C3/C4 (title logo also rewrites its tile map in the P ROM, so do it before the P ROM is saved)
     c3 = bytearray(open(os.path.join(ORIG, '080-c3.bin'), 'rb').read())
     c4 = bytearray(open(os.path.join(ORIG, '080-c4.bin'), 'rb').read())
@@ -155,6 +156,8 @@ def main():
     hudgfx.apply(s1)
     hudgfx.apply_continue(s1)
     hudgfx.apply_banner(d, c3, c4)
+    contgfx.check(d); contgfx.apply(c3, c4)
+    shopgfx.apply_plates(d, c3, c4)
     attractgfx.apply(d, s1)
 
     if errors:
@@ -195,6 +198,7 @@ def main():
     for pair, code in alloc.map.items():
         if code: pairfont.put_tile(c1, c2, code, pairfont.pair_pixels(pair))
     howtogfx.apply(c1, c2)
+    shopgfx.apply_banner(c1, c2)
     open(os.path.join(OUT, mame_name('080-c1.bin')), 'wb').write(c1)
     open(os.path.join(OUT, mame_name('080-c2.bin')), 'wb').write(c2)
     open(os.path.join(OUT, mame_name('080-c3.bin')), 'wb').write(c3)
