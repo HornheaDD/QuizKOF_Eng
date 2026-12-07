@@ -206,15 +206,15 @@ def apply_wait(c3, c4):
                               [row[c * 16:c * 16 + 16] for row in can[r * 16:r * 16 + 16]])
 
 
-def brush_fit(words, W=64, H=64, blanks=(), shadow=3, hmax=46, maxw=60):
+def brush_fit(words, W=64, H=64, blanks=(), shadow=3, hmax=46, maxw=60, **kw):
     """Largest common letter height for several words, each in its own W x H block of 16x16 cells, keeping the ink and
     its diagonal shadow (1..shadow px down-right) off the block's blank cells. words: list of (text, set of blank
-    (col, row) cells). Returns [(mask, x0, y0)] per word, each placed as near the block centre as it fits."""
-    h = min(len(brush_mask(t, maxw, hmax)) for t, _ in words)     # widest word sets the common height
+    (col, row) cells); kw goes to brush_mask. Returns [(mask, x0, y0)] per word, each placed as near the block centre as it fits."""
+    h = min(len(brush_mask(t, maxw, hmax, **kw)) for t, _ in words)     # widest word sets the common height
     while h >= 12:
         out = []
         for text, blank in words:
-            m = brush_mask(text, maxw, h)
+            m = brush_mask(text, maxw, h, **kw)
             mh, mw = len(m), len(m[0])
             if mh > H - shadow or mw > W - shadow: break
             ink = [(x, y) for y in range(mh) for x in range(mw) if m[y][x] == '#']

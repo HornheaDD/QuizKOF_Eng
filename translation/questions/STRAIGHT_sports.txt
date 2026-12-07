@@ -997,7 +997,7 @@ Q: The term "dead heat" comes from which sport?
 A: Horse racing | Marathon | Auto racing | Weightlifting
 
 #0438
-Q: How many players does a football team have on the field?
+Q: In football (USA), how many players are on each team?
 A: 11 | 12 | 14 | 15
 
 #0440

@@ -1,4 +1,4 @@
-"""Fight-quiz win banner 勝ち (the dinosaur mascot stands between the two glyphs): now YOU [dino] WIN.
+"""Fight-quiz win banner 勝ち (the dinosaur mascot stands between the two glyphs): now YOU [dino] WIN!.
 
 勝 = 64x64 sprite block, columns (0xB4DB-0xB4DE) (0xB4DF-0xB4E2) (0xB4E3-0xB4E6) (0xB4E7-0xB4EA);
 ち = (0xB4EB 0xB4EC 0xB4ED -) (0xB4EE-0xB4F1) (0xB4F2-0xB4F5) (- 0xB4F6 0xB4F7 0xB4F8), '-' = 0xB411, a shared
@@ -56,7 +56,7 @@ def blanks(cols):
 
 def apply(c3, c4):
     # brush lettering (joingfx), the largest common size that keeps off the blank cells of ち's block
-    you, win = joingfx.brush_fit([('YOU', blanks(LEFT)), ('WIN', blanks(RIGHT))])
+    you, win = joingfx.brush_fit([('YOU', blanks(LEFT)), ('WIN!', blanks(RIGHT))], cw_over={'!': .7})   # ! clear of N
     put(c3, c4, LEFT, joingfx.stripe_block(you))
     put(c3, c4, RIGHT, joingfx.stripe_block(win))
 

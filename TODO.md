@@ -34,9 +34,8 @@
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 
 ## Graphics (pre-drawn text)
-- [ ] Genre name plates 0-9 in the shopgfx.py frame table (genre select after buying it, slot reels?); the slot
-      machine (CHANCE) reels show genre / difficulty / choices in Japanese
-- [ ] Slot-machine reels (スポーツ, 難易度...), shop menu labels
+- [ ] Slot-machine reels (スポーツ, 難易度...): not found in play yet (board counter is digits only); need a
+      screenshot or the trigger. Genre plates are done (shopgfx.py)
 - [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
 
 ## Release

@@ -1,16 +1,18 @@
 """Attack-bar labels on the fight screen (left column under the score): 必殺技 / ジャンプ攻撃 / 大キック / 大パンチ /
-小キック / 小パンチ, now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH.
+小キック / 小パンチ, now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH; sword fighters have 大斬り / 中斬り /
+小斬り instead of the punches and kicks, now H SLASH / M SLASH / L SLASH (tiles 0x51-0x56, also used by the
+ALL BIG PUNCHES item's all-大斬り layout).
 
 Original: one 62x14 bevelled blue bar per 16-px row, 4 tiles per bar in the 0xB5xx page (C3/C4, palette 125), with
 tiles shared between bars (大 / 小 / キック / パンチ):
   SPECIAL 3E 42 48 4D   JUMP 3F 43 49 4E   HVY KICK 40 44 4A 4F   HVY PUNCH 40 45 4B 50
   LT KICK 41 46 4C 4F   LT PUNCH 41 47 4B 50
-The bars are placed by 130 layout records (0x67488-...; Player 1 and Player 2 sides): `B5 pp` (tile page, palette) + 24 tile low bytes,
+The bars are placed by 211 layout records (0x67488-...; Player 1 and Player 2 sides): `B5 pp` (tile page, palette) + 24 tile low bytes,
 column by column, 6 rows per column; or 48 bytes of (tile low byte, attribute) pairs. Ten row orders occur (meter
 animation, each fighter's move set, both sides), but a row's second-column tile always identifies its label.
 
 Shared tiles would pin HVY / LT / KICK / PUNCH to the same x in several bars, so every bar gets its own 4 new tiles in
-the empty C3/C4 padding (0xFE80 + 4 * label + column) and every record is repointed (page byte B5 -> FE, low bytes
+the empty C3/C4 padding (0xFE80-0xFE97 for the first six labels, 0xFE60-0xFE6B for the slashes) and every record is repointed (page byte B5 -> FE, low bytes
 remapped). The original tiles are left as they are. Lettering: the shop/HUD 13-row font (2-px strokes), fill
 coloured by row like the original (9 orange at the top .. E white at the bottom), F shadow right of / below the
 strokes, each label (with its shadow) centred on the whole bar. The clean bar is rebuilt from the six originals (per pixel, the majority
@@ -24,10 +26,12 @@ from shopgfx import G13
 
 OLD_HI = 0xB5
 OLD = [(0x3E, 0x42, 0x48, 0x4D), (0x3F, 0x43, 0x49, 0x4E), (0x40, 0x44, 0x4A, 0x4F), (0x40, 0x45, 0x4B, 0x50),
-       (0x41, 0x46, 0x4C, 0x4F), (0x41, 0x47, 0x4B, 0x50)]
-LABELS = ['SPECIAL', 'JUMP ATK', 'H KICK', 'H PUNCH', 'L KICK', 'L PUNCH']
-NEW_HI, NEW_LO = 0xFE, 0x80          # new tiles 0xFE80-0xFE97 (padding; crawlgfx uses 0xFE00-0xFE11)
-RECORDS = 130                        # 10 row orders (5 per player side) x 13
+       (0x41, 0x46, 0x4C, 0x4F), (0x41, 0x47, 0x4B, 0x50),
+       (0x40, 0x52, 0x55, 0x56), (0x51, 0x53, 0x55, 0x56), (0x41, 0x54, 0x55, 0x56)]    # 大斬り 中斬り 小斬り
+LABELS = ['SPECIAL', 'JUMP ATK', 'H KICK', 'H PUNCH', 'L KICK', 'L PUNCH', 'H SLASH', 'M SLASH', 'L SLASH']
+NEW_HI = 0xFE                        # padding; crawlgfx uses 0xFE00-0xFE11, p2modegfx 0xFE12-0xFE45, vsgfx 0xFEA0+
+NEW_LO = [0x80, 0x84, 0x88, 0x8C, 0x90, 0x94, 0x60, 0x64, 0x68]   # first of each label's 4 new tiles
+RECORDS = 211                        # 130 for the punch / kick fighters, 81 with the sword fighters' slash bars
 LETTER = set(range(9, 15))           # 9-E letter fill; F = shadow inside the bar, frame at x 63 / y 14
 
 G = dict(G13)
@@ -113,10 +117,10 @@ def apply(d, c3, c4):
             for r in range(6):
                 k = c * 6 + r
                 assert tiles[k] == OLD[labs[r]][c], 'attack-bar record %X' % a
-                d[a + 2 + k * st] = NEW_LO + labs[r] * 4 + c
+                d[a + 2 + k * st] = NEW_LO[labs[r]] + c
         d[a] = NEW_HI
     for k, px in enumerate(bars(c3, c4)):
         for c in range(4):
-            t = ((NEW_HI << 8) | (NEW_LO + k * 4 + c)) - 0x8000
+            t = ((NEW_HI << 8) | (NEW_LO[k] + c)) - 0x8000
             assert not any(any(r) for r in titlegfx.tile_px(c3, c4, t)), 'tile %X not free' % (t + 0x8000)
             pairfont.put_tile(c3, c4, t, [row[c * 16:c * 16 + 16] for row in px])

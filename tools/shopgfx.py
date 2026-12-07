@@ -4,7 +4,8 @@ Item plates: 64x32 frames, table at 0x6A01E, 10 bytes each: tile high byte (0xB7
 8 tile low bytes = 4 columns x (top, bottom). 30 frames: 0-9 genre names (genre select / slot reels), 10 1UP,
 11 2UP, 12 全回復, 13 倍消し, 14 ?, 15 スピードUP, 16 2択, 17 3択, 18 タイムスロー, 19 ジャンルセレクト, 20 ノルマ1減,
 21 ノルマ2減, 22 買わない, 23 blank plate, 24 全部必殺技, 25 全部大キック, 26 全部大パンチ, 27 パワー倍増, 28 敵ライフ減,
-29 捨てない. Plate colour F; each frame has its own gradient fill (by row) and shadow colour, which are read
+29 捨てない. Genre plates 0, 5, 7 and 9 use the shared blank tile where the English needs ink, so those
+frames move to new tiles 0xFF06-0xFF25 (C3/C4 padding; GENRE_NEW). Plate colour F; each frame has its own gradient fill (by row) and shadow colour, which are read
 from the original art and reused. Tiles shared between frames are kept shared (the renders are checked to
 agree on them); tile 0x2B is the shared blank plate and stays blank.
 
@@ -53,6 +54,11 @@ G13 = {
           '11111', '.111.'],
     '-': ['....'] * 5 + ['1111'] * 2 + ['....'] * 6,
     "'": ['11', '11', '1.'] + ['..'] * 10,
+    'V': ['11.11'] * 9 + ['.111.', '.111.', '.111.', '..1..'],
+    'Z': ['111111'] * 2 + ['....11', '...11.', '...11.', '..11..', '..11..', '.11...', '.11...', '11....', '11....'] +
+         ['111111'] * 2,
+    '&': ['.111..', '11111.', '11.11.', '11.11.', '11111.', '.111..', '1111.1', '11.111', '11..11', '11..11',
+          '11.111', '111111', '.111.1'],
 }
 SPACE = 3
 
@@ -90,7 +96,21 @@ PLATES = {
     27: (['POWER X2'], ONE),
     28: (['FOE LIFE', 'DOWN'], TWO),
     29: (["DON'T", 'DISCARD'], TWO),
+    # genre names (GENRE SELECT): same wording as the dialogue's genre list
+    0: (['GENERAL'], ONE),
+    1: (['MOVIES'], ONE),
+    2: (['SHOWBIZ', '& MUSIC'], TWO),
+    3: (['SPORTS'], ONE),
+    4: (['CARS', '& BIKES'], TWO),
+    5: (['ANIME', '& MANGA'], TWO),
+    6: (['LITERATURE', '& HISTORY'], TWO),
+    7: (['GAMES'], ONE),
+    8: (['POLITICS', '& ECONOMY'], TWO),
+    9: (['NEO GEO', 'TRIVIA'], TWO),
 }
+# genre frames that use the shared blank plate tile (0x2B) where the English needs ink: whole frame moves to new
+# tiles in C3/C4 padding (0xFF06 + 8 * n, column order top/bottom); the frame's tile high byte becomes 0xFF
+GENRE_NEW = {0: 0xFF06, 5: 0xFF0E, 7: 0xFF16, 9: 0xFF1E}
 # Per-plate colours (gradient top to bottom, per line; shadow), picked from each original's palette:
 # the bright colours of its lettering for the fill, its darkest for the shadow (style() reads them
 # automatically, but several originals mix outline colours into the lettering, which turns into stripes).
@@ -107,6 +127,8 @@ STYLES = {
     27: ([[8, 9, 0xA, 0xB, 0xC]], 0xD),
     28: ([[0xE, 5, 4, 3, 2]], 1),
     29: ([[0xB, 0xA, 9, 8, 7, 6]], 0xE),
+    # genres: pink edges -> white middle, black shadow (as the originals; style() trips on their mixed outlines)
+    **{k: ([[4, 5, 6, 0xE, 0xE, 0xE, 0xE, 0xE, 0xE, 6, 5, 4, 3]], 1) for k in range(10)},
 }
 # QUOTA -1/-2: tiles b9-bc (unique) and bd-c0 (shared) -> shared half first (QUOTA), number second
 QUOTA_ORDER = {20: 'bdbebfc0b9babbbc', 21: 'bdbebfc0c1c2c3c4'}
@@ -190,6 +212,8 @@ def render_plates(d, c3, c4):
     for k, spec in PLATES.items():
         tiles = frame_tiles(d, k)
         fill, shadow = STYLES[k] if k in STYLES else style(read_frame(c3, c4, tiles))
+        if k in GENRE_NEW:
+            tiles = [[GENRE_NEW[k] + c * 2 + h for h in range(2)] for c in range(4)]
         if k in (16, 17):
             can = paint(['%d CHOICES' % (k - 14)], ONE, fill, shadow)
         elif k in (20, 21):
@@ -210,7 +234,14 @@ def apply_plates(d, c3, c4):
     for k in (20, 21):
         a = TABLE + k * 10 + 2
         d[a:a + 8] = bytes.fromhex(QUOTA_ORDER[k])
+    for k, t0 in GENRE_NEW.items():
+        a = TABLE + k * 10
+        assert d[a] == 0xB7, 'genre frame %d moved' % k
+        d[a] = t0 >> 8
+        d[a + 2:a + 10] = bytes((t0 + i) & 0xFF for i in range(8))
     for t, px in tiles.items():
+        if t >> 8 == 0xFF:
+            assert not any(any(r) for r in tile_px(c3, c4, t - 0x8000)), 'tile %X not free' % t
         pairfont.put_tile(c3, c4, t - 0x8000, px)
 
 
