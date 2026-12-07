@@ -15,7 +15,7 @@ Q: Which Pink Lady song won the 1978 Japan Record Award?
 A: UFO | Wanted | Pepper Keibu | Southpaw
 
 #0980
-Q: Freddie Mercury died of AIDS in 1991. Which band was he in?
+Q: Freddie Mercury was the lead singer of the band ____.
 A: Queen | Kiss | Eagles | The Police
 
 #0983
