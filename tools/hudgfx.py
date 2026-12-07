@@ -65,9 +65,9 @@ WORD = 'ROUND'
 # (digit art starts ~9 px into its box: ~6 px gap). One digit: centred on 160; two digits: the word moves 16 px
 # left by a stub (question number, BCD word at -$43D0(A5), >= 10), tens/ones at word+58 / +90.
 POS = [(0x57FC, 0x60, 0x76),     # 第 -> ROU (left half)   two digits: 0x66
-       (0x5826, 0x90, 0xB0),     # one digit
-       (0x583C, 0x80, 0xA0),     # tens (two digits)
-       (0x5872, 0xA0, 0xC0),     # ones (two digits)
+       (0x5826, 0x90, 0xB4),     # one digit
+       (0x583C, 0x80, 0xA4),     # tens (two digits; boxes 24 apart, a tens 1 another +5 via TENS_STUB)
+       (0x5872, 0xA0, 0xBC),     # ones (two digits)
        (0x58BA, 0xC0, 0x96)]     # 問 -> ND (right half)   two digits: 0x86
 JSR_SITES = [0x5808, 0x58C6]     # the 第 and 問 spawns: jsr $120C2.l -> jsr STUB.l
 SPAWN = 0x120C2
@@ -76,6 +76,10 @@ SPAWN = 0x120C2
 # handler, which loads it on entry at 0x5788).
 DELAY_AT, DELAY_OLD, DELAY_NEW = 0x58DC, '0607001511470005', '117c001500054e71'
 STUB = 0x20BE0                   # unread 0xFF run (titletext.py uses 0x20B40-0x20BDF)
+# Tens digit: the digit art is centred in its 32-px box and the 1 is narrow, so "1x" read as "1 x". The tens
+# spawn (jsr at 0x5848) goes through TENS_STUB, which moves a tens 1 five more pixels right.
+TENS_JSR = 0x5848
+TENS_STUB = 0x3BF00              # 0xFF run after attractgfx.py's code/data
 
 
 def load_word():
@@ -116,8 +120,22 @@ def render_word():
 
 def stub():
     return bytes.fromhex('0c6d0010bc30'      # cmpi.w #$10,-$43d0(a5)   question number >= 10 (BCD)?
-                         '6504'              # bcs.s +4
+                         '650e'              # bcs.s done
                          '04410010'          # subi.w #$10,d1           yes: 16 px left
+                         '0c6d0020bc30'      # cmpi.w #$20,-$43d0(a5)   tens digit 2+ (wider than a 1)?
+                         '6502'              # bcs.s done
+                         '5941'              # subq.w #4,d1             4 px more
+                         '4ef9') + SPAWN.to_bytes(4, 'big')   # done: jmp $120C2.l
+
+
+def tens_stub():
+    return bytes.fromhex('3f00'            # move.w d0,-(sp)
+                         '302dbc30'        # move.w -$43d0(a5),d0   question number (BCD)
+                         '024000f0'        # andi.w #$f0,d0
+                         '0c400010'        # cmpi.w #$10,d0         tens digit 1?
+                         '6602'            # bne.s +2
+                         '5a41'            # addq.w #5,d1
+                         '301f'            # move.w (sp)+,d0
                          '4ef9') + SPAWN.to_bytes(4, 'big')   # jmp $120C2.l
 
 
@@ -137,6 +155,11 @@ def apply_banner(d, c3, c4):
     for at in JSR_SITES:
         assert d[at:at + 6] == bytes.fromhex('4eb9') + SPAWN.to_bytes(4, 'big'), hex(at)
         d[at + 2:at + 6] = STUB.to_bytes(4, 'big')
+    code = tens_stub()
+    assert d[TENS_STUB:TENS_STUB + len(code)] == b'\xff' * len(code), 'tens stub space not free'
+    d[TENS_STUB:TENS_STUB + len(code)] = code
+    assert d[TENS_JSR:TENS_JSR + 6] == bytes.fromhex('4eb9') + SPAWN.to_bytes(4, 'big')
+    d[TENS_JSR + 2:TENS_JSR + 6] = TENS_STUB.to_bytes(4, 'big')
     assert d[DELAY_AT:DELAY_AT + 8].hex() == DELAY_OLD
     d[DELAY_AT:DELAY_AT + 8] = bytes.fromhex(DELAY_NEW)
 

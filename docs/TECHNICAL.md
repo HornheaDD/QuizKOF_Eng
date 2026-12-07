@@ -82,6 +82,19 @@ the option labels are read from the ROM each time.
   story mode.
 - Shop banner (backdrop sprites, C1/C2 0x39B9...) now GO FOR THE HIGH SCORE!!; 所持金 -> GOLD (0x39C0...).
 
+## Story choices, fight banners (`tools/choicegfx.py`, `tools/wingfx.py`, `tools/mashgfx.py`)
+
+- Pick-who-to-talk-to labels (Ⓐ左側の人物 / Ⓑ右側の人物, Ⓐ木陰 Ⓑ手すり Ⓒベンチ, Ⓐ/Ⓑ ...の研究室): one row of 16x16
+  tiles in the 0xDFxx page each; lists at 0x7608A (`DF pp` + tile low bytes, three palette variants per label,
+  0xFF = no tile). Badges 0xDFB7/BD/C4 kept; text tiles redrawn as word strips (LEFT, RIGHT, PERSON, LAB, TREE,
+  RAILING, BENCH) and the lists repointed.
+- Fight win banner 勝ち (two 64x64 blocks either side of the dinosaur, 0xB4DB-0xB4F8, 0xB411 = shared blank) now
+  YOU [dino] WIN.
+- Button Mash quiz card 連打 (starburst 64x48, 0xB6AF-0xB6BA, star colours 9-D, letters F/E) now MASH!.
+  Reached via dialogue #0174 (hunt for pointer 175).
+- Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
+  nudges a tens "1" right so 11 doesn't read as "1 1".
+
 ## Space budget (measured 2026-12-04)
 
 Pool 0x89CEA-0xFFFFF = 484,118 bytes for both banks + tables. Original Japanese repacked: 18,333 bytes free.

@@ -19,6 +19,9 @@ and a straight translation that keeps every original question.
 
 ![Title screen](docs/screenshots/title.png)
 ![Quiz screen](docs/screenshots/quiz.png)
+![Story choice](docs/screenshots/choices.png)
+![Button Mash quiz](docs/screenshots/mash.png)
+![Fight won](docs/screenshots/win.png)
 
 ## Build and run (MAME)
 
