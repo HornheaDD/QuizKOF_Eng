@@ -34,13 +34,10 @@
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 
 ## Graphics (pre-drawn text)
-- [ ] NEXT (user request 2026-12-06): the blue attack-bar labels on both sides of the fight screen (see
-      images/SPECIALS.png; a meter/timer that fills up to the special move). Six labels per side, top to bottom:
-      必殺技 Special Move, ジャンプ攻撃 Jump Attack, 大キック Heavy Kick, 大パンチ Heavy Punch, 小キック Light Kick,
-      小パンチ Light Punch. Find whether they're sprites or fix tiles (VRAM dump on that screen), then redraw.
 - [ ] Genre name plates 0-9 in the shopgfx.py frame table (genre select after buying it, slot reels?); the slot
       machine (CHANCE) reels show genre / difficulty / choices in Japanese
-- [ ] NEXT (user request 2026-12-06): the Player 2 join box. OK / 途中参加 labels (decided: the 2-player OK/途中参加 box becomes "P2 START!" or "P2 JOIN IN!"), slot-machine reels (スポーツ, 難易度...), shop menu labels
+- [ ] Slot-machine reels (スポーツ, 難易度...), shop menu labels
+- [ ] Check the attack bars on Player 2's side in a 2-player game (same tiles assumed)
 
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
@@ -54,7 +51,8 @@
       with a dark outline (crawlgfx.py); attract-mode text page (attractgfx.py); MVS soft dip menu in English
       (softdip.py); continue fighter select (contgfx.py); item shop plates, banner, GOLD (shopgfx.py) — 2026-12-06
 - [x] Story choice labels (choicegfx.py), YOU WIN banner (wingfx.py), MASH! card (mashgfx.py), tighter two-digit
-      round numbers (hudgfx.py) — 2026-12-07
+      round numbers (hudgfx.py), P2 PRESS START! join box in brush lettering (joingfx.py),
+      attack-bar labels (attackgfx.py) — 2026-12-07
 - [x] Text format decoded, full Japanese dump (script/questions_jp.txt, script/dialogue_jp.txt)
 - [x] Lossless round-trip of both text banks (tools/textbank.py), relocatable combined text pool
 - [x] Pair-tile English rendering, build pipeline, proof of concept in MAME

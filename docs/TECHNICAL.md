@@ -92,6 +92,14 @@ the option labels are read from the ROM each time.
   YOU [dino] WIN.
 - Button Mash quiz card 連打 (starburst 64x48, 0xB6AF-0xB6BA, star colours 9-D, letters F/E) now MASH!.
   Reached via dialogue #0174 (hunt for pointer 175).
+- Player 2 join box OK/途中参加 (64x80, tiles 0x858C-0x859F, palette 209) now P2 / PRESS / START! in brush strokes
+  (`tools/joingfx.py`: stroke paths stamped with an oval nib at 4x, reduced and shaded; the navy texture repeats
+  every 9 rows, so the clean background is rebuilt from it).
+- Attack-bar labels 必殺技/ジャンプ攻撃/大キック/大パンチ/小キック/小パンチ (62x14 bars, 4 tiles each in the 0xB5xx page,
+  palette 125, 大/小/キック/パンチ tiles shared) now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH
+  (`tools/attackgfx.py`). Every bar gets its own new tiles (0xFE80 + 4 * label + column) and all 65 layout records
+  (0x67488-0x6934E, `B5 pp` + 24 tile bytes or 24 tile/attribute pairs, five row orders) are repointed, so each label
+  is centred on the bar independently. Original tiles untouched.
 - Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
   nudges a tens "1" right so 11 doesn't read as "1 1".
 

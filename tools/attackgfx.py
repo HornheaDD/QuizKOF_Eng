@@ -1,0 +1,117 @@
+"""Attack-bar labels on the fight screen (left column under the score): 必殺技 / ジャンプ攻撃 / 大キック / 大パンチ /
+小キック / 小パンチ, now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH.
+
+Original: one 62x14 bevelled blue bar per 16-px row, 4 tiles per bar in the 0xB5xx page (C3/C4, palette 125), with
+tiles shared between bars (大 / 小 / キック / パンチ):
+  SPECIAL 3E 42 48 4D   JUMP 3F 43 49 4E   HVY KICK 40 44 4A 4F   HVY PUNCH 40 45 4B 50
+  LT KICK 41 46 4C 4F   LT PUNCH 41 47 4B 50
+The bars are placed by 65 layout records (0x67488-0x6934E): `B5 pp` (tile page, palette) + 24 tile low bytes,
+column by column, 6 rows per column; or 48 bytes of (tile low byte, attribute) pairs. Five row orders occur (meter
+animation, move sets with two SPECIAL rows...), but a row's second-column tile always identifies its label.
+
+Shared tiles would pin HVY / LT / KICK / PUNCH to the same x in several bars, so every bar gets its own 4 new tiles in
+the empty C3/C4 padding (0xFE80 + 4 * label + column) and every record is repointed (page byte B5 -> FE, low bytes
+remapped). The original tiles are left as they are. Lettering: the shop/HUD 13-row font (2-px strokes), fill
+coloured by row like the original (9 orange at the top .. E white at the bottom), F shadow right of / below the
+strokes, each label (with its shadow) centred on the whole bar. The clean bar is rebuilt from the six originals (per pixel, the majority
+non-letter colour).
+"""
+import os, sys, re
+from collections import Counter
+sys.path.insert(0, os.path.dirname(__file__))
+import pairfont, titlegfx
+from shopgfx import G13
+
+OLD_HI = 0xB5
+OLD = [(0x3E, 0x42, 0x48, 0x4D), (0x3F, 0x43, 0x49, 0x4E), (0x40, 0x44, 0x4A, 0x4F), (0x40, 0x45, 0x4B, 0x50),
+       (0x41, 0x46, 0x4C, 0x4F), (0x41, 0x47, 0x4B, 0x50)]
+LABELS = ['SPECIAL', 'JUMP ATK', 'H KICK', 'H PUNCH', 'L KICK', 'L PUNCH']
+NEW_HI, NEW_LO = 0xFE, 0x80          # new tiles 0xFE80-0xFE97 (padding; crawlgfx uses 0xFE00-0xFE11)
+RECORDS = 65
+LETTER = set(range(9, 15))           # 9-E letter fill; F = shadow inside the bar, frame at x 63 / y 14
+
+G = dict(G13)
+G['J'] = ['..111', '..111'] + ['...11'] * 8 + ['11.11', '11111', '.111.']
+G['V'] = ['11.11'] * 9 + ['.111.', '.111.', '.111.', '..1..']
+FILL = [9, 9, 0xA, 0xA, 0xA, 0xB, 0xB, 0xC, 0xC, 0xD, 0xD, 0xD, 0xE]   # rows 1-13
+SPACE = 3
+CENTRE2 = 63                         # twice the bar's centre x (frame spans x 1-62)
+LEFT, RIGHT = 3, 56                  # letters + shadow must stay inside the bevels
+
+
+def width(text):
+    return sum(SPACE if c == ' ' else len(G[c][0]) for c in text) + len(text) - 1
+
+
+def read(c3, c4):
+    """The six original bars as 64x16 pixel rows."""
+    return [[sum((titlegfx.tile_px(c3, c4, ((OLD_HI << 8) | OLD[k][c]) - 0x8000)[y] for c in range(4)), [])
+             for y in range(16)] for k in range(6)]
+
+
+def clean(bars):
+    out = [[0] * 64 for _ in range(16)]
+    for y in range(16):
+        inner = Counter(b[y][x] for b in bars for x in range(20, 50) if b[y][x] not in LETTER and b[y][x] != 0xF)
+        for x in range(64):
+            frame = x == 63 or y == 14
+            vals = [b[y][x] for b in bars if b[y][x] not in LETTER and (frame or b[y][x] != 0xF)]
+            out[y][x] = Counter(vals).most_common(1)[0][0] if vals else inner.most_common(1)[0][0]
+    return out
+
+
+def render(bg, text):
+    body = [[0] * 64 for _ in range(16)]
+    w = width(text)
+    x = (CENTRE2 - w + 1) // 2        # letters plus their 1-px shadow (w + 1 px) centred on the bar
+    assert x >= LEFT and x + w <= RIGHT, text
+    for ch in text:
+        if ch == ' ': x += SPACE + 1; continue
+        for r, row in enumerate(G[ch]):
+            for c, v in enumerate(row):
+                if v == '1': body[1 + r][x + c] = FILL[r]
+        x += len(G[ch][0]) + 1
+    px = [r[:] for r in bg]
+    for y in range(16):
+        for x in range(64):
+            if body[y][x]: px[y][x] = body[y][x]
+            elif (x and body[y][x - 1]) or (y and body[y - 1][x]) or (x and y and body[y - 1][x - 1]): px[y][x] = 0xF
+    return px
+
+
+def bars(c3, c4):
+    bg = clean(read(c3, c4))
+    return [render(bg, t) for t in LABELS]
+
+
+def records(d):
+    """(address, stride) of every bar layout record; stride 1 = tile bytes, 2 = (tile, attribute) pairs."""
+    col1 = {o[1]: k for k, o in enumerate(OLD)}
+    out = []
+    for m in re.finditer(bytes([OLD_HI]) + b'[\x00-\x0f]', bytes(d)):
+        i = m.start() + 2
+        if d[i] == 0x3E and all(b in col1 for b in d[i + 6:i + 12]):
+            out.append((m.start(), 1))
+        elif d[i] == 0x3E and all(b in col1 for b in d[i + 12:i + 24:2]) and all(a <= 3 for a in d[i + 1:i + 48:2]):
+            out.append((m.start(), 2))
+    return out
+
+
+def apply(d, c3, c4):
+    col1 = {o[1]: k for k, o in enumerate(OLD)}
+    recs = records(d)
+    assert len(recs) == RECORDS, 'attack-bar records: found %d' % len(recs)
+    for a, st in recs:
+        tiles = [d[a + 2 + k * st] for k in range(24)]
+        labs = [col1[tiles[6 + r]] for r in range(6)]
+        for c in range(4):
+            for r in range(6):
+                k = c * 6 + r
+                assert tiles[k] == OLD[labs[r]][c], 'attack-bar record %X' % a
+                d[a + 2 + k * st] = NEW_LO + labs[r] * 4 + c
+        d[a] = NEW_HI
+    for k, px in enumerate(bars(c3, c4)):
+        for c in range(4):
+            t = ((NEW_HI << 8) | (NEW_LO + k * 4 + c)) - 0x8000
+            assert not any(any(r) for r in titlegfx.tile_px(c3, c4, t)), 'tile %X not free' % (t + 0x8000)
+            pairfont.put_tile(c3, c4, t, [row[c * 16:c * 16 + 16] for row in px])
