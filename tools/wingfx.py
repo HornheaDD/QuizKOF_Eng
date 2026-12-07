@@ -3,11 +3,12 @@
 勝 = 64x64 sprite block, columns (0xB4DB-0xB4DE) (0xB4DF-0xB4E2) (0xB4E3-0xB4E6) (0xB4E7-0xB4EA);
 ち = (0xB4EB 0xB4EC 0xB4ED -) (0xB4EE-0xB4F1) (0xB4F2-0xB4F5) (- 0xB4F6 0xB4F7 0xB4F8), '-' = 0xB411, a shared
 blank tile (kept blank: the letters stay in rows 16-47). C3/C4. Style: strokes filled with diagonal stripes
-(colours 1-A repeating along x+y), colour F shadow down-right.
+(colours 1-A repeating along x+y), colour F shadow down-right. YOU / WIN are brush lettering (joingfx.brush_fit / stripe_block); render() is the
+older block-letter version.
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import pairfont
+import pairfont, joingfx
 from shopgfx import G13
 
 LEFT = [[0xB4DB, 0xB4DC, 0xB4DD, 0xB4DE], [0xB4DF, 0xB4E0, 0xB4E1, 0xB4E2],
@@ -49,9 +50,15 @@ def put(c3, c4, cols, can):
             pairfont.put_tile(c3, c4, t - 0x8000, px)
 
 
+def blanks(cols):
+    return {(c, r) for c, col in enumerate(cols) for r, t in enumerate(col) if t is None}
+
+
 def apply(c3, c4):
-    put(c3, c4, LEFT, render('YOU'))
-    put(c3, c4, RIGHT, render('WIN'))
+    # brush lettering (joingfx), the largest common size that keeps off the blank cells of ち's block
+    you, win = joingfx.brush_fit([('YOU', blanks(LEFT)), ('WIN', blanks(RIGHT))])
+    put(c3, c4, LEFT, joingfx.stripe_block(you))
+    put(c3, c4, RIGHT, joingfx.stripe_block(win))
 
 
 if __name__ == '__main__':

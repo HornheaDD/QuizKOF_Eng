@@ -97,9 +97,15 @@ the option labels are read from the ROM each time.
   every 9 rows, so the clean background is rebuilt from it).
 - Attack-bar labels 必殺技/ジャンプ攻撃/大キック/大パンチ/小キック/小パンチ (62x14 bars, 4 tiles each in the 0xB5xx page,
   palette 125, 大/小/キック/パンチ tiles shared) now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH
-  (`tools/attackgfx.py`). Every bar gets its own new tiles (0xFE80 + 4 * label + column) and all 65 layout records
-  (0x67488-0x6934E, `B5 pp` + 24 tile bytes or 24 tile/attribute pairs, five row orders) are repointed, so each label
+  (`tools/attackgfx.py`). Every bar gets its own new tiles (0xFE80 + 4 * label + column) and all 130 layout records (both player sides)
+  (`B5 pp` + 24 tile bytes or 24 tile/attribute pairs, ten row orders) are repointed, so each label
   is centred on the bar independently. Original tiles untouched.
+- VS screen (`tools/vsgfx.py`): fighter names テリー VS 舞 etc. (96x48, ten records: 覇王丸 `B3 01` at 0x67272, リョウ as 18
+  tile words at 0x67288, the other eight `B4 01` at 0x672AC + 20n) get 18 new tiles each (0xFF88.., 0xFEA0..) in brush
+  lettering (joingfx stroke alphabet), red-yellow bands; bout banners 一本目 / 二本目 / 最終戦 (`B8 00` at 0x6A1D2 + 20n)
+  -> BOUT 1 / BOUT 2 / FINAL BOUT in brush (new tiles 0xFD60..); fight-start 始め (`B4 02` at 0x6734C / 0x6735E) -> READY / GO!
+  in place, brush lettering sized by joingfx.brush_fit to keep off GO!'s blank cell (same for YOU / WIN, wingfx.py).
+  VS mode reached in MAME: 3 coins, 2 Players Start, one Down on MODE SELECT, then A on both sides.
 - Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
   nudges a tens "1" right so 11 doesn't read as "1 1".
 
@@ -145,7 +151,8 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
 - Quota-clear banner ノルマクリア + 万歳: sprite def at 0x673DE (`0600`, then 12 columns x 4 tile words), tiles
   0xB4F9-0xB512, palette 22; 0xB411 = shared blank cell (also filler elsewhere — keep empty). Fill colours run in
   2-row bands 7,6,5,4,3,2,1,8, outline F, drop shadow D; 万歳 is A with outline 9. Redrawn by `menugfx.py` from
-  `font/banner_glyphs.txt` (QUOTA CLEAR! / BANZAI!, pre-rendered from Roboto Black Italic).
+  `font/banner_glyphs.txt` (BANZAI!, pre-rendered from Roboto Black Italic); QUOTA CLEAR! is brush lettering
+  (joingfx stroke alphabet), sized to keep off the blank cells (usable rows 16-47; row 3 and col 0 row 1 are blank).
 - Title logo: one 18x10-cell block from a packed map at 0x383B3 (pointers 0x3E02, 0x26778; format in
   `tools/titlegfx.py`), original tiles 0x56F5-0x5761 (72 cells on blank 0x56F5), palettes 64 chrome / 65 red / 66 blue
   by cell. Rebuilt in English by `titlegfx.py`: every cell gets its own tile 0xFC00+col*10+row (C3/C4 padding) and

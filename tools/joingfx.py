@@ -58,13 +58,40 @@ L = {
        ([(.52,.02),(.75,.5),(.97,1.0)], 'thin', 'stop'),
        ([(.2,.76),(.5,.74),(.82,.73)], 'thin', 'taper')],
  '!': [([(.5,.0),(.5,.4),(.5,.72)], 'press', 'taper'), ([(.5,.9),(.5,.97)], 'press', 'stop')],
+ 'Y': [([(.08,.04),(.3,.3),(.52,.54)], 'press', 'stop'),
+       ([(.94,.04),(.72,.3),(.52,.54),(.5,.78),(.48,1.0)], 'press', 'taper')],
+ 'M': [([(.12,.05),(.1,.5),(.08,1.0)], 'press', 'taper'), ([(.14,.06),(.32,.35),(.5,.62)], 'thin', 'stop'),
+       ([(.5,.62),(.68,.35),(.86,.06)], 'thin', 'stop'), ([(.88,.05),(.9,.5),(.92,1.0)], 'press', 'taper')],
+ 'I': [([(.5,.04),(.5,.5),(.48,1.0)], 'press', 'taper')],
+ 'O': [([(.5,.04),(.2,.18),(.1,.52),(.26,.9),(.6,.97),(.88,.72),(.9,.3),(.68,.06),(.42,.06)], 'press', 'stop')],
+ 'B': [([(.18,.05),(.18,.5),(.18,.96)], 'press', 'stop'),
+       ([(.15,.06),(.6,.03),(.82,.2),(.72,.4),(.26,.48)], 'thin', 'stop'),
+       ([(.26,.48),(.74,.52),(.9,.72),(.76,.93),(.18,.97)], 'thin', 'taper')],
+ 'N': [([(.14,.06),(.13,.5),(.12,1.0)], 'press', 'taper'), ([(.16,.05),(.5,.5),(.86,.97)], 'thin', 'stop'),
+       ([(.86,.04),(.87,.5),(.86,.97)], 'press', 'stop')],
+ 'K': [([(.16,.05),(.16,.5),(.15,1.0)], 'press', 'taper'), ([(.88,.05),(.52,.36),(.2,.56)], 'press', 'taper'),
+       ([(.36,.46),(.64,.72),(.94,1.0)], 'thin', 'taper')],
+ 'G': [([(.88,.18),(.62,.03),(.28,.08),(.1,.45),(.22,.86),(.55,.98),(.86,.86),(.88,.6),(.56,.57)], 'press', 'stop')],
+ 'Q': [([(.5,.04),(.2,.18),(.1,.52),(.26,.9),(.6,.97),(.88,.72),(.9,.3),(.68,.06),(.42,.06)], 'press', 'stop'),
+       ([(.52,.66),(.74,.84),(.98,1.02)], 'thin', 'taper')],
+ 'C': [([(.88,.2),(.65,.04),(.3,.08),(.1,.45),(.22,.86),(.55,.98),(.9,.82)], 'press', 'taper')],
+ 'L': [([(.18,.04),(.17,.5),(.16,.93)], 'press', 'stop'), ([(.16,.93),(.55,.93),(.94,.92)], 'thin', 'taper')],
+ 'W': [([(.04,.05),(.18,.55),(.28,.97)], 'press', 'stop'), ([(.28,.97),(.5,.38)], 'thin', 'stop'),
+       ([(.5,.38),(.72,.97)], 'thin', 'stop'), ([(.72,.97),(.84,.5),(.97,.04)], 'thin', 'taper')],
+ 'Z': [([(.08,.07),(.5,.05),(.9,.06)], 'press', 'stop'), ([(.88,.08),(.5,.5),(.1,.92)], 'thin', 'stop'),
+       ([(.1,.93),(.5,.92),(.94,.91)], 'thin', 'taper')],
+ 'D': [([(.18,.05),(.18,.5),(.18,.95)], 'press', 'stop'),
+       ([(.15,.06),(.6,.05),(.88,.3),(.88,.7),(.6,.94),(.18,.96)], 'thin', 'stop')],
+ '1': [([(.25,.22),(.45,.12),(.6,.03)], 'thin', 'stop'), ([(.6,.03),(.6,.5),(.58,1.0)], 'press', 'taper')],
+ 'F': [([(.18,.07),(.18,.5),(.17,1.0)], 'press', 'taper'), ([(.14,.07),(.5,.05),(.9,.06)], 'thin', 'taper'),
+       ([(.18,.5),(.45,.48),(.72,.48)], 'thin', 'taper')],
  'U': [([(.15,.05),(.13,.6),(.3,.95),(.6,.98),(.85,.75),(.87,.05)], 'press', 'flick')],
  'H': [([(.15,.05),(.15,1.0)], 'press', 'taper'), ([(.85,.05),(.85,1.0)], 'press', 'taper'),
        ([(.15,.5),(.5,.48),(.85,.48)], 'thin', 'stop')],
 }
 
 HOLES = {'A': [(.33,.62), (.71,.62), (.52,.14)]}   # counter carved out after the strokes
-CW = {'I': .75, '1': .75, '!': .3}
+CW = {'I': .45, '1': .75, '!': .3, 'M': 1.2, 'W': 1.3, ' ': .45}
 
 def catmull(pts, n=24):
     if len(pts) == 2: return [(pts[0][0] + (pts[1][0]-pts[0][0])*t/n, pts[0][1] + (pts[1][1]-pts[0][1])*t/n) for t in range(n+1)]
@@ -89,6 +116,8 @@ def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1):
     rnd = random.Random(seed); x = x0
     for ch in word:
         cw = lw * CW.get(ch, 1.0)
+        if ch == ' ':
+            x += cw + gap; continue
         for pts, s, e in L[ch]:
             path = catmull(pts)
             for i, (u, v) in enumerate(path):
@@ -101,6 +130,25 @@ def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1):
         if ch in HOLES:
             dr.polygon([(x + u*cw + (1-v)*lh*slant, y0 + v*lh) for u, v in HOLES[ch]], fill=0)
         x += cw + gap
+
+def brush_mask(text, maxw, hmax, aspect=.52, slant=.12, seed=1, S=4, thresh=110):
+    """Brush lettering of text, as large as fits maxw x hmax: rows of '#'/'.', cropped to the ink."""
+    h = hmax
+    while True:
+        stroke = min(5.0, max(2.4, h * .14))
+        lw, gap = h * aspect, max(1.2, h * .07)
+        pad = int(stroke + 3)
+        w = sum(lw * CW.get(c, 1.0) for c in text) + gap * (len(text) - 1) + h * slant
+        big = Image.new('L', (int(w + 2 * pad) * S, int(h + 2 * pad) * S), 0)
+        draw_word(ImageDraw.Draw(big), text, pad * S, pad * S, lw * S, h * S, gap * S, stroke * S, slant=slant, seed=seed)
+        small = big.resize((big.width // S, big.height // S), Image.BOX)
+        ink = [[small.getpixel((x, y)) >= thresh for x in range(small.width)] for y in range(small.height)]
+        ys = [y for y in range(len(ink)) if any(ink[y])]
+        xs = [x for x in range(small.width) if any(ink[y][x] for y in ys)]
+        if (xs[-1] - xs[0] + 1 <= maxw and ys[-1] - ys[0] + 1 <= hmax) or h < 8:
+            return [''.join('#' if ink[y][x] else '.' for x in range(xs[0], xs[-1] + 1)) for y in range(ys[0], ys[-1] + 1)]
+        h -= .5
+
 
 def render(base, lines, S=4):
     big = Image.new('L', (64*S, 80*S), 0); dr = ImageDraw.Draw(big)
@@ -133,3 +181,47 @@ def apply(c3, c4):
     for c in range(4):
         for r in range(5):
             pairfont.put_tile(c3, c4, FIRST + c * 5 + r - 0x8000, [row[c * 16:c * 16 + 16] for row in can[r * 16:r * 16 + 16]])
+
+
+def brush_fit(words, W=64, H=64, blanks=(), shadow=3, hmax=46, maxw=60):
+    """Largest common letter height for several words, each in its own W x H block of 16x16 cells, keeping the ink and
+    its diagonal shadow (1..shadow px down-right) off the block's blank cells. words: list of (text, set of blank
+    (col, row) cells). Returns [(mask, x0, y0)] per word, each placed as near the block centre as it fits."""
+    h = min(len(brush_mask(t, maxw, hmax)) for t, _ in words)     # widest word sets the common height
+    while h >= 12:
+        out = []
+        for text, blank in words:
+            m = brush_mask(text, maxw, h)
+            mh, mw = len(m), len(m[0])
+            if mh > H - shadow or mw > W - shadow: break
+            ink = [(x, y) for y in range(mh) for x in range(mw) if m[y][x] == '#']
+            cx, cy = (W - shadow - mw) // 2, (H - shadow - mh) // 2
+            spots = sorted(((x0, y0) for x0 in range(0, W - shadow - mw + 1) for y0 in range(0, H - shadow - mh + 1)),
+                           key=lambda p: (p[0] - cx) ** 2 + (p[1] - cy) ** 2)
+            for x0, y0 in spots:
+                if all(((x0 + x + d) // 16, (y0 + y + d) // 16) not in blank
+                       for x, y in ink for d in range(shadow + 1)):
+                    out.append((m, x0, y0)); break
+            else:
+                break
+        if len(out) == len(words):
+            return out
+        h -= 1
+    raise ValueError('brush_fit: no fit for %r' % (words,))
+
+
+def stripe_block(placed, W=64, H=64, shadow=3):
+    """Brush mask placed in a block: diagonal stripe fill 1..A along x+y, F shadow down-right (勝ち / 始め style)."""
+    m, x0, y0 = placed
+    body = [[False] * W for _ in range(H)]
+    for y, row in enumerate(m):
+        for x, v in enumerate(row):
+            if v == '#': body[y0 + y][x0 + x] = True
+    can = [[0] * W for _ in range(H)]
+    for y in range(H):
+        for x in range(W):
+            if body[y][x]:
+                can[y][x] = 1 + (-(x + y)) % 10
+            elif any(0 <= y - d and 0 <= x - d and body[y - d][x - d] for d in range(1, shadow + 1)):
+                can[y][x] = 0xF
+    return can

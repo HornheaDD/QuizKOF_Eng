@@ -5,9 +5,9 @@ Original: one 62x14 bevelled blue bar per 16-px row, 4 tiles per bar in the 0xB5
 tiles shared between bars (大 / 小 / キック / パンチ):
   SPECIAL 3E 42 48 4D   JUMP 3F 43 49 4E   HVY KICK 40 44 4A 4F   HVY PUNCH 40 45 4B 50
   LT KICK 41 46 4C 4F   LT PUNCH 41 47 4B 50
-The bars are placed by 65 layout records (0x67488-0x6934E): `B5 pp` (tile page, palette) + 24 tile low bytes,
-column by column, 6 rows per column; or 48 bytes of (tile low byte, attribute) pairs. Five row orders occur (meter
-animation, move sets with two SPECIAL rows...), but a row's second-column tile always identifies its label.
+The bars are placed by 130 layout records (0x67488-...; Player 1 and Player 2 sides): `B5 pp` (tile page, palette) + 24 tile low bytes,
+column by column, 6 rows per column; or 48 bytes of (tile low byte, attribute) pairs. Ten row orders occur (meter
+animation, each fighter's move set, both sides), but a row's second-column tile always identifies its label.
 
 Shared tiles would pin HVY / LT / KICK / PUNCH to the same x in several bars, so every bar gets its own 4 new tiles in
 the empty C3/C4 padding (0xFE80 + 4 * label + column) and every record is repointed (page byte B5 -> FE, low bytes
@@ -27,7 +27,7 @@ OLD = [(0x3E, 0x42, 0x48, 0x4D), (0x3F, 0x43, 0x49, 0x4E), (0x40, 0x44, 0x4A, 0x
        (0x41, 0x46, 0x4C, 0x4F), (0x41, 0x47, 0x4B, 0x50)]
 LABELS = ['SPECIAL', 'JUMP ATK', 'H KICK', 'H PUNCH', 'L KICK', 'L PUNCH']
 NEW_HI, NEW_LO = 0xFE, 0x80          # new tiles 0xFE80-0xFE97 (padding; crawlgfx uses 0xFE00-0xFE11)
-RECORDS = 65
+RECORDS = 130                        # 10 row orders (5 per player side) x 13
 LETTER = set(range(9, 15))           # 9-E letter fill; F = shadow inside the bar, frame at x 63 / y 14
 
 G = dict(G13)
@@ -85,15 +85,20 @@ def bars(c3, c4):
 
 
 def records(d):
-    """(address, stride) of every bar layout record; stride 1 = tile bytes, 2 = (tile, attribute) pairs."""
+    """(address, stride) of every bar layout record; stride 1 = tile bytes, 2 = (tile, attribute) pairs.
+    A record matches when all 24 tiles are bar tiles consistent with the labels its second column names."""
     col1 = {o[1]: k for k, o in enumerate(OLD)}
     out = []
     for m in re.finditer(bytes([OLD_HI]) + b'[\x00-\x0f]', bytes(d)):
         i = m.start() + 2
-        if d[i] == 0x3E and all(b in col1 for b in d[i + 6:i + 12]):
-            out.append((m.start(), 1))
-        elif d[i] == 0x3E and all(b in col1 for b in d[i + 12:i + 24:2]) and all(a <= 3 for a in d[i + 1:i + 48:2]):
-            out.append((m.start(), 2))
+        for st in (1, 2):
+            tiles = list(d[i:i + 24 * st:st])
+            if len(tiles) < 24 or not all(t in col1 for t in tiles[6:12]): continue
+            if st == 2 and not all(a <= 3 for a in d[i + 1:i + 48:2]): continue
+            labs = [col1[t] for t in tiles[6:12]]
+            if all(tiles[c * 6 + r] == OLD[labs[r]][c] for c in range(4) for r in range(6)):
+                out.append((m.start(), st))
+                break
     return out
 
 

@@ -11,7 +11,7 @@ Glyphs: font/menu_glyphs.txt. usage (preview): menugfx.py out.png
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import pairfont
+import pairfont, joingfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAP = 3                  # columns between letters (1 is taken by the shadow)
@@ -99,8 +99,10 @@ def render_banner():
         for (x, y) in sh: img[y][x] = 0xD
         for (x, y) in ring: img[y][x] = outline
         for (x, y) in ink: img[y][x] = fill(y - y0)
-    q = m['QUOTA CLEAR!']
-    layer(q, (192 - len(q[0]) - 4) // 2, 18, lambda r: BAND[(r // 2) % len(BAND)], 0xF, (3, 2))
+    # brush lettering (BANZAI! stays block: too small to brush). Largest size whose ink + outline + shadow keeps
+    # off the shared blank cells (usable: rows 16-31 x>=16, rows 32-47 x<=175), found by search.
+    q = joingfx.brush_mask('QUOTA CLEAR!', 182, 28.5)
+    layer(q, 17, 17, lambda r: BAND[(r // 2) % len(BAND)], 0xF, (3, 2))
     b = m['BANZAI!']
     layer(b, 64 + (64 - len(b[0]) - 3) // 2, 2, lambda r: 0xA, 0x9, (1, 1))
     return img

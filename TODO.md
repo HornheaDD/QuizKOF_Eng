@@ -37,7 +37,8 @@
 - [ ] Genre name plates 0-9 in the shopgfx.py frame table (genre select after buying it, slot reels?); the slot
       machine (CHANCE) reels show genre / difficulty / choices in Japanese
 - [ ] Slot-machine reels (スポーツ, 難易度...), shop menu labels
-- [ ] Check the attack bars on Player 2's side in a 2-player game (same tiles assumed)
+- [ ] P2 'please wait' box しばらくお待ちください (shown when P2 joins mid-story, before PLAYER SELECT)
+- [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
 
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
@@ -52,7 +53,8 @@
       (softdip.py); continue fighter select (contgfx.py); item shop plates, banner, GOLD (shopgfx.py) — 2026-12-06
 - [x] Story choice labels (choicegfx.py), YOU WIN banner (wingfx.py), MASH! card (mashgfx.py), tighter two-digit
       round numbers (hudgfx.py), P2 PRESS START! join box in brush lettering (joingfx.py),
-      attack-bar labels (attackgfx.py) — 2026-12-07
+      attack-bar labels incl. Player 2 side (attackgfx.py), VS names / BOUT banners / READY GO! (vsgfx.py)
+      — 2026-12-07
 - [x] Text format decoded, full Japanese dump (script/questions_jp.txt, script/dialogue_jp.txt)
 - [x] Lossless round-trip of both text banks (tools/textbank.py), relocatable combined text pool
 - [x] Pair-tile English rendering, build pipeline, proof of concept in MAME
