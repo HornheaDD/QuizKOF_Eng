@@ -73,6 +73,15 @@ def width(text, gap=1):
     return sum(SPACE if c == ' ' else len(G13[c][0]) + gap for c in text) - gap
 
 
+# 6-wide C / H / O with 2-px counters (CHOICES: the 5-wide ones close up under the shadow)
+WIDE = {
+    'C': ['.11111', '111111', '11....', '11....', '11....', '11....', '11....', '11....', '11....', '11....',
+          '11....', '111111', '.11111'],
+    'H': ['11..11'] * 5 + ['111111'] * 2 + ['11..11'] * 6,
+    'O': ['.1111.', '111111'] + ['11..11'] * 9 + ['111111', '.1111.'],
+}
+
+
 # ---------------------------------------------------------------- item plates
 TABLE = 0x6A01E
 PLATE = 0xF
@@ -173,20 +182,20 @@ def style(can):
     return rows[start:end], shadow
 
 
-def paint(lines, layout, fill, shadow):
+def paint(lines, layout, fill, shadow, gap=1, font=None):
     body = [[0] * 64 for _ in range(32)]
     if isinstance(fill[0], int): fill = [fill]
     for i, (ln, (top, h)) in enumerate(zip(lines, layout)):
         grad = fill[min(i, len(fill) - 1)]
         if isinstance(ln, tuple): ln, x = ln
-        else: x = (64 - width(ln)) // 2
+        else: x = (64 - sum(SPACE if c == ' ' else len((font or G13).get(c, G13.get(c))[0]) + gap for c in ln) + gap) // 2
         for ch in ln:
             if ch == ' ': x += SPACE; continue
-            g = glyph(ch, h)
+            g = [font[ch][min(12, int(r * 13 / h))] for r in range(h)] if font and ch in font else glyph(ch, h)
             for r, row in enumerate(g):
                 for c, v in enumerate(row):
                     if v == '1': body[top + r][x + c] = grad[r * len(grad) // h]
-            x += len(g[0]) + 1
+            x += len(g[0]) + gap
     can = [[PLATE] * 64 for _ in range(32)]
     for y in range(32):
         for x in range(64):
@@ -215,7 +224,7 @@ def render_plates(d, c3, c4):
         if k in GENRE_NEW:
             tiles = [[GENRE_NEW[k] + c * 2 + h for h in range(2)] for c in range(4)]
         if k in (16, 17):
-            can = paint(['%d CHOICES' % (k - 14)], ONE, fill, shadow)
+            can = paint(['%d CHOICES' % (k - 14)], ONE, fill, shadow, gap=2, font=WIDE)   # 2 px: shadows stay apart
         elif k in (20, 21):
             tiles = [[0xB700 | int(QUOTA_ORDER[k][i:i + 2], 16) for i in (c * 4, c * 4 + 2)] for c in range(4)]
             can = paint([('QUOTA -%d' % (k - 19), (64 - width('QUOTA -2')) // 2)], ONE, fill, shadow)

@@ -29,15 +29,19 @@ COL0, COLS = 1, 38               # visible fix columns 1-38
 ROW0, ROWS = 2, 28               # visible fix rows 2-29
 
 TITLE = 'WARNING'
-BODY = ['THIS GAME IS FOR USE ANYWHERE',
-        'THE HELL YOU WANT TO. SALES,',
-        'EXPORTS OR OPERATION ANYWHERE',
-        'ELSE MAY VIOLATE THE LAWS OF',
-        'PHYSICS AND THE VIOLATOR IS',
-        'SUBJECT TO ABSOLUTELY NOTHING',
-        'AT ALL. JUST PLAY THE DAMN GAME.']
-SIGN = '-HORNHEADD'
-TITLE_ROW, BODY_ROW, SIGN_ROW = 7, 10, 25      # body lines every 2nd row
+BODY = ['THIS GAME IS AUTHORIZED FOR USE',
+        'IN ALL TERRITORIES, ON MVS, AES',
+        'OR THE TOILET.',
+        '',
+        'THIS AI-ASSISTED TRANSLATION IS',
+        'DISTRIBUTED FREE OF CHARGE. ANY',
+        'PERSON PAYING FOR IT WILL BE',
+        'CONSTRUED AS A JABRONI AND WILL',
+        'BE MOCKED ON THE NEO FORUMS.',
+        '',
+        'JUST PLAY THE DAMN GAME.']       # '' = paragraph break
+SIGN = '- HORNHEADD'
+TITLE_ROW, BODY_ROW, SIGN_ROW = 3, 6, 26       # body lines every 2nd row, a break adds 1 more (row 28 = LEVEL/CREDIT)
 
 PUNCT = {'-': 0x6B, '.': 0xEE, ',': 0xEF}       # byte in the record (tile = 0x300 + byte)
 PUNCT_GLYPHS = {0x3EE: ['........'] * 5 + ['...77e..', '...77e..', '...eee..'],
@@ -57,7 +61,11 @@ def screen_rows(blank):
     def put(r, x, s):
         rows[r] = rows[r][:x] + s + rows[r][x + len(s):]
     put(TITLE_ROW, (COLS - len(TITLE)) // 2, TITLE)
-    for i, s in enumerate(BODY): put(BODY_ROW + 2 * i, left, s)
+    r = BODY_ROW
+    for s in BODY:
+        if s: put(r, left, s)
+        r += 2 if s else 1
+    assert r - 2 < SIGN_ROW < 28, 'warning text runs into the signature'
     put(SIGN_ROW, left + width - len(SIGN), SIGN)
     return rows
 
