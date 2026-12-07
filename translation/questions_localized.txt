@@ -2520,3 +2520,12 @@ Q: In American football, what does an official throw for a foul?
 A: Flag | Towel | Card | Cone
 Src: https://en.wikipedia.org/wiki/Penalty_flag
 Status: ok
+
+; ---- Showbiz & music
+#0980
+; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police
+; (user, 2026-12-07: the straight edition keeps the original question; this one asks his birth name)
+Q: What was Freddie Mercury's name at birth?
+A: Farrokh Bulsara | Reginald Dwight | Gordon Sumner | David Jones
+Src: https://en.wikipedia.org/wiki/Freddie_Mercury
+Status: ok
