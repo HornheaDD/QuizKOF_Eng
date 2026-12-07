@@ -100,6 +100,9 @@ the option labels are read from the ROM each time.
   (`tools/attackgfx.py`). Every bar gets its own new tiles (0xFE80 + 4 * label + column) and all 130 layout records (both player sides)
   (`B5 pp` + 24 tile bytes or 24 tile/attribute pairs, ten row orders) are repointed, so each label
   is centred on the bar independently. Original tiles untouched.
+- P2 boxes (`tools/joingfx.py`, palette 209, 64x80, 4 cols x 5 tiles): join box 0x858C-0x859F (P2 / PRESS / START!)
+  and the please-wait box しばらくお待ち下さい 0x85A0-0x85B3 (P2 / PLEASE / WAIT), both redrawn in place, static
+  (an alternating-blink version against CRT burn-in was tried and dropped).
 - VS screen (`tools/vsgfx.py`): fighter names テリー VS 舞 etc. (96x48, ten records: 覇王丸 `B3 01` at 0x67272, リョウ as 18
   tile words at 0x67288, the other eight `B4 01` at 0x672AC + 20n) get 18 new tiles each (0xFF88.., 0xFEA0..) in brush
   lettering (joingfx stroke alphabet), red-yellow bands; bout banners 一本目 / 二本目 / 最終戦 (`B8 00` at 0x6A1D2 + 20n)

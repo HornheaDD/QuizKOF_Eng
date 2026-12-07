@@ -37,7 +37,7 @@
 - [ ] Genre name plates 0-9 in the shopgfx.py frame table (genre select after buying it, slot reels?); the slot
       machine (CHANCE) reels show genre / difficulty / choices in Japanese
 - [ ] Slot-machine reels (スポーツ, 難易度...), shop menu labels
-- [ ] P2 'please wait' box しばらくお待ちください (shown when P2 joins mid-story, before PLAYER SELECT)
+- [ ] P2 join: mode choice box ストーリー / 対戦 (STORY / VS) and the 挑戦者現る! card (P2 picks VS)
 - [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
 
 ## Release

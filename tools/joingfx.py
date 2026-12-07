@@ -18,11 +18,11 @@ FIRST = 0x858C
 LINES = [('P2', 4, 30, 6.0, 3), ('PRESS', 42, 14, 2.6, 5), ('START!', 60, 14, 2.6, 7)]   # word, top, height, stroke, seed
 
 
-def read(c3, c4):
+def read(c3, c4, first=FIRST):
     can = [[0] * 64 for _ in range(80)]
     for c in range(4):
         for r in range(5):
-            px = titlegfx.tile_px(c3, c4, FIRST + c * 5 + r - 0x8000)
+            px = titlegfx.tile_px(c3, c4, first + c * 5 + r - 0x8000)
             for y in range(16):
                 for x in range(16): can[r * 16 + y][c * 16 + x] = px[y][x]
     return can
@@ -112,10 +112,11 @@ def width(t, start, end):
     if end == 'flick' and t > .85: w *= max(.2, 1 - (t-.85)/.15*.8)
     return w
 
-def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1):
+def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1, holes=None, cw_over=None):
     rnd = random.Random(seed); x = x0
+    widths = {**CW, **(cw_over or {})}
     for ch in word:
-        cw = lw * CW.get(ch, 1.0)
+        cw = lw * widths.get(ch, 1.0)
         if ch == ' ':
             x += cw + gap; continue
         for pts, s, e in L[ch]:
@@ -127,8 +128,9 @@ def draw_word(dr, word, x0, y0, lw, lh, gap, base, slant=.12, seed=1):
                 # oblique nib: ellipse a bit wider than tall, plus a little jitter for a dry-brush edge
                 rx, ry = r * 1.1 + rnd.uniform(-.3, .3), r * .9
                 dr.ellipse((px-rx, py-ry, px+rx, py+ry), fill=255)
-        if ch in HOLES:
-            dr.polygon([(x + u*cw + (1-v)*lh*slant, y0 + v*lh) for u, v in HOLES[ch]], fill=0)
+        for poly in (holes or HOLES).get(ch, []) if isinstance((holes or HOLES).get(ch, [None])[0], list) else \
+                ([(holes or HOLES)[ch]] if ch in (holes or HOLES) else []):
+            dr.polygon([(x + u*cw + (1-v)*lh*slant, y0 + v*lh) for u, v in poly], fill=0)
         x += cw + gap
 
 def brush_mask(text, maxw, hmax, aspect=.52, slant=.12, seed=1, S=4, thresh=110):
@@ -150,13 +152,13 @@ def brush_mask(text, maxw, hmax, aspect=.52, slant=.12, seed=1, S=4, thresh=110)
         h -= .5
 
 
-def render(base, lines, S=4):
+def render(base, lines, S=4, holes=None, cw_over=None):
     big = Image.new('L', (64*S, 80*S), 0); dr = ImageDraw.Draw(big)
     for word, y, h, stroke, seed in lines:
         n = len(word); lw = h * (.62 if h > 20 else .54); gap = h * (.1 if h > 20 else .15)
         lwS, hS, gS = lw*S, h*S, gap*S
-        wS = sum(lwS*CW.get(c, 1.0) for c in word) + (n-1)*gS + hS*.12
-        draw_word(dr, word, (64*S - wS)/2, y*S, lwS, hS, gS, stroke*S, seed=seed)
+        wS = sum(lwS*{**CW, **(cw_over or {})}.get(c, 1.0) for c in word) + (n-1)*gS + hS*.12
+        draw_word(dr, word, (64*S - wS)/2, y*S, lwS, hS, gS, stroke*S, seed=seed, holes=holes, cw_over=cw_over)
     small = big.resize((64, 80), Image.BOX)
     body = [[small.getpixel((x, y)) >= 110 for x in range(64)] for y in range(80)]
     for y in range(80):
@@ -181,6 +183,25 @@ def apply(c3, c4):
     for c in range(4):
         for r in range(5):
             pairfont.put_tile(c3, c4, FIRST + c * 5 + r - 0x8000, [row[c * 16:c * 16 + 16] for row in can[r * 16:r * 16 + 16]])
+
+
+# ---- P2 "please wait" box しばらくお待ち下さい (shown on P2's side for a moment when P2 joins during a story fight, before
+# PLAYER SELECT): same 64x80 frame and palette 209, tiles 0x85A0-0x85B3, redrawn in place as P2 / PLEASE / WAIT.
+# The small W gets extra width, thinner strokes for its line and carved valleys so it doesn't fill in.
+WAIT_FIRST = 0x85A0
+WAIT_LINES = [('P2', 4, 30, 6.0, 3), ('PLEASE', 42, 14, 2.6, 5), ('WAIT', 60, 14, 2.0, 7)]
+WAIT_HOLES = {**HOLES, 'W': [[(.13, -.1), (.43, -.1), (.29, .62)], [(.57, -.1), (.87, -.1), (.71, .62)],
+                             [(.38, 1.1), (.62, 1.1), (.5, .72)]]}
+
+
+def apply_wait(c3, c4):
+    base = read(c3, c4, WAIT_FIRST)
+    assert base[0][0] == 0xF and base[79][0] == 0xE and base[40][1] in (1, 6, 8, 9), 'wait box tiles moved'
+    can = render(base, WAIT_LINES, holes=WAIT_HOLES, cw_over={'W': 2.0})
+    for c in range(4):
+        for r in range(5):
+            pairfont.put_tile(c3, c4, WAIT_FIRST + c * 5 + r - 0x8000,
+                              [row[c * 16:c * 16 + 16] for row in can[r * 16:r * 16 + 16]])
 
 
 def brush_fit(words, W=64, H=64, blanks=(), shadow=3, hmax=46, maxw=60):

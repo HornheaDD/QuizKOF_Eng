@@ -162,6 +162,7 @@ def main():
     wingfx.apply(c3, c4)
     mashgfx.apply(c3, c4)
     joingfx.apply(c3, c4)
+    joingfx.apply_wait(c3, c4)
     attackgfx.apply(d, c3, c4)
     vsgfx.apply(d, c3, c4)
     attractgfx.apply(d, s1)
