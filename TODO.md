@@ -34,8 +34,6 @@
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 
 ## Graphics (pre-drawn text)
-- [ ] Slot-machine reels (スポーツ, 難易度...): not found in play yet (board counter is digits only); need a
-      screenshot or the trigger. Genre plates are done (shopgfx.py)
 - [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
 
 ## Release
@@ -54,6 +52,7 @@
       attack-bar labels incl. Player 2 side (attackgfx.py), VS names / BOUT banners / READY GO! (vsgfx.py),
       P2 PLEASE WAIT box, P2 STORY / VS QUIZ choice and NEW CHALLENGER! card (p2modegfx.py)
       — 2026-12-07
+- [x] Shop genre plates, sword fighters' SLASH bars, second MASH! frame, Slot Quiz reels (slotgfx.py) — 2026-12-07
 - [x] Text format decoded, full Japanese dump (script/questions_jp.txt, script/dialogue_jp.txt)
 - [x] Lossless round-trip of both text banks (tools/textbank.py), relocatable combined text pool
 - [x] Pair-tile English rendering, build pipeline, proof of concept in MAME

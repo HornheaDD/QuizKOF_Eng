@@ -83,6 +83,19 @@ the option labels are read from the ROM each time.
   story mode.
 - Shop banner (backdrop sprites, C1/C2 0x39B9...) now GO FOR THE HIGH SCORE!!; 所持金 -> GOLD (0x39C0...).
 
+## Slot Quiz reels (`tools/slotgfx.py`)
+
+- Reached in story mode when a boss says "Let's settle this with a Slot quiz!": three reels (genre / difficulty /
+  number of choices) stopped with A-C. Each reel strip is a sprite map in the P ROM: `63 00` (tile page, palette)
+  + 3 columns x 32 tile low bytes; symbols are 48x32 (2 tiles per column), the 7 symbol first. Maps: genre
+  0x4ABF0, difficulty 0x4AC52, choices 0x4ACB4. Palette 160: white symbol F, ink 2 / 1 / 4, shadow E.
+- Genre symbols have their own tiles (0x6356 / 0x636C / 0x6382 + 2 * genre) and are redrawn in place. The
+  difficulty and choices symbols share tiles (難易 / 択), so those two maps move to page 0xFF (0xFF26-0xFF55,
+  C3/C4 padding; the 7 symbol is copied) and every symbol gets its own tiles: LEVEL N, N CHOICES.
+- MEDAL labels in the left panel (English in the original, but a 5-row MEDAL whose shadow closes the gaps):
+  redrawn 6 rows tall with the shadow only below (tiles 0x166C-0x1670, 0x1672-0x1675).
+- build.py writes the P ROM after the C1/C2 graphics now, since slotgfx edits both.
+
 ## Story choices, fight banners (`tools/choicegfx.py`, `tools/wingfx.py`, `tools/mashgfx.py`)
 
 - Pick-who-to-talk-to labels (Ⓐ左側の人物 / Ⓑ右側の人物, Ⓐ木陰 Ⓑ手すり Ⓒベンチ, Ⓐ/Ⓑ ...の研究室): one row of 16x16
@@ -167,9 +180,12 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
 - Title logo: one 18x10-cell block from a packed map at 0x383B3 (pointers 0x3E02, 0x26778; format in
   `tools/titlegfx.py`), original tiles 0x56F5-0x5761 (72 cells on blank 0x56F5), palettes 64 chrome / 65 red / 66 blue
   by cell. Rebuilt in English by `titlegfx.py`: every cell gets its own tile 0xFC00+col*10+row (C3/C4 padding) and
-  the map is rewritten in place (<=341 bytes); each cell's palette byte follows the art (KING OF blue may tuck behind
-  the F). Masks `font/title_glyphs.txt` (QUIZ / F / KING OF / IGHTERS / ENGLISH). Keep the logo above y~148: the
-  INSERT COIN / PUSH START line is fix-layer text drawn on top at y~150.
+  the map is rewritten in place (<=341 bytes). The map's palette byte (0/1/2 = 64/65/66) is per cell, and those three
+  palettes belong to the logo alone (table at 0x42B68, colour 0 first), so the English logo brings its own colours.
+  Art: `font/title_logo.png`, indexed (16 * palette + colour), made offline by `tools/titlefit.py` from a reference
+  logo: scaled to 288x144, ENGLISH tag (`font/title_glyphs.txt`) drawn under FIGHTERS, original ™ after it, then
+  three 15-colour palettes fitted with one palette per cell. Keep the logo above y~148: the INSERT COIN / PUSH START
+  line is fix-layer text drawn on top at y~150.
 - Chapter card headings 第一章/第二章/第三章/最終章: tiles 0xF40-0xF5E (5x2 sprites, palette 0xF0), each card drawn by
   its own routine (0x4C9A, 0x90FC, 0xBE3A = 最終章, 0xC11A = 第三章 — ROM order, not story order) from a PC-relative
   table with the counts as immediates. Replaced by `tools/chaptergfx.py`: one shared routine at 0x20C00 + a data

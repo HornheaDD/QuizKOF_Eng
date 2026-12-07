@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -200,7 +200,6 @@ def main():
     for f in os.listdir(ORIG):          # MAME names: 080-p1.p1, 080-c1.c1, ...
         if f.endswith('.bin'):
             shutil.copyfile(os.path.join(ORIG, f), os.path.join(OUT, mame_name(f)))
-    open(os.path.join(OUT, mame_name('080-p1.bin')), 'wb').write(swap16(d))
 
     c1 = bytearray(open(os.path.join(ORIG, '080-c1.bin'), 'rb').read())
     c2 = bytearray(open(os.path.join(ORIG, '080-c2.bin'), 'rb').read())
@@ -208,6 +207,8 @@ def main():
         if code: pairfont.put_tile(c1, c2, code, pairfont.pair_pixels(pair))
     howtogfx.apply(c1, c2)
     shopgfx.apply_banner(c1, c2)
+    slotgfx.apply(d, c1, c2, c3, c4)        # also repoints two reel maps in d
+    open(os.path.join(OUT, mame_name('080-p1.bin')), 'wb').write(swap16(d))
     open(os.path.join(OUT, mame_name('080-c1.bin')), 'wb').write(c1)
     open(os.path.join(OUT, mame_name('080-c2.bin')), 'wb').write(c2)
     open(os.path.join(OUT, mame_name('080-c3.bin')), 'wb').write(c3)
