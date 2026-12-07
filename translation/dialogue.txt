@@ -1942,7 +1942,7 @@ Wouldn't you like to be my clown?
 A suspicious man is standing here.
 
 #0646
-The dirty old man appears!\nYour quota: {num} questions!
+A creepy old man appears!\nYour quota: {num} questions!
 
 #0647
 Tch! A guy? Whaddaya want?{page}Wanna know about Yuri? Answer my quiz first!

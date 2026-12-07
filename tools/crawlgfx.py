@@ -4,7 +4,7 @@ The crawl is a 20x11-cell sprite block from a packed map at 0x34113 (text lines 
 line 今、勇者達が結集する。 a 20x1 map at 0x340F3. Map format as in titlegfx.py, except that a run may continue into
 the next column (cells are filled column by column). Originally one glyph tile per Japanese character
 (0x3C13-0x3C4F, shared by both maps), blank 0x3A96.
-Here every text cell gets its own new tile with two English letters (font/font8x12.txt), coloured like the
+Here every text cell gets its own new tile with two English letters (font/font8x12.txt, emboldened 1 px), coloured like the
 original glyphs: index ~ 7.4 + 0.31*y - 0.35*x (3..C, the palette turns it into the blue-green gradient), with a
 colour F shadow to the right of / below each stroke. New tiles live in empty C3/C4 padding:
 crawl 0xFD00 (blank) + 0xFD01.., final line 0xFE00 (blank) + 0xFE01.. — one tile page each, so the maps need no
@@ -19,6 +19,8 @@ CRAWL, CRAWL_MAX = 0x34113, 490
 FINAL, FINAL_MAX = 0x340F3, 32
 CRAWL_PAGE, FINAL_PAGE = 0xFD00, 0xFE00
 LEFT = 1                      # first column of the crawl lines
+OUTLINE = True                # colour F outline instead of the drop shadow (separates bold letters)
+BOLD = True                   # embolden the 1-px font (user: the crawl text looked too thin)
 
 
 def decode(d, a):
@@ -60,23 +62,37 @@ def load_text():
     return ents
 
 
-def glyph_tile(pair):
-    """two characters -> 16x16 tile in the crawl's colours"""
+def line_tiles(text, col0, ncols):
+    """render a whole line (2 characters per 16-px cell from cell col0) as one strip, so the outline / shadow also
+    crosses cell boundaries (incl. into the blank cell before the line) -> {cell column: 16x16 tile}"""
     if pairfont.FONT is None: pairfont.FONT = pairfont.load_font()
-    ink = [[0] * 16 for _ in range(16)]
-    for half, ch in enumerate(pair):
+    W = ncols * 16
+    ink = [[0] * W for _ in range(16)]
+    for i, ch in enumerate(text):
         g = pairfont.FONT.get(ch)
         if g is None: raise SystemExit('crawl: no glyph for %r' % ch)
         for y, row in enumerate(g):
             for x, c in enumerate(row[:8]):
-                if c == '#': ink[pairfont.Y0 + y][half * 8 + x] = 1
-    px = [[0] * 16 for _ in range(16)]
+                if c == '#': ink[pairfont.Y0 + y][col0 * 16 + i * 8 + x] = 1
+    if BOLD:   # widen every stroke 1 px to the right (glyphs use columns 0-6 of their 8, so column 7 is free)
+        # (but never into a 1-px gap between strokes, so m, w, # etc. keep their counters open)
+        ink = [[1 if row[x] or (x > 0 and row[x - 1] and not (x < W - 1 and row[x + 1])) else 0 for x in range(W)]
+               for row in ink]
+    px = [[0] * W for _ in range(16)]
     for y in range(16):
-        for x in range(16):
-            if ink[y][x]: px[y][x] = max(3, min(12, round(7.4 + 0.31 * y - 0.35 * x)))
-            elif (x > 0 and ink[y][x - 1]) or (x > 0 and y > 0 and ink[y - 1][x - 1]) or (y > 0 and ink[y - 1][x]):
+        for x in range(W):
+            if ink[y][x]: px[y][x] = max(3, min(12, round(7.4 + 0.31 * y - 0.35 * (x % 16))))
+            elif OUTLINE and any(0 <= y + dy < 16 and 0 <= x + dx < W and ink[y + dy][x + dx]
+                                 for dy in (-1, 0, 1) for dx in (-1, 0, 1)):
+                px[y][x] = 0xF                         # dark outline all round
+            elif not OUTLINE and ((x > 0 and ink[y][x - 1]) or (x > 0 and y > 0 and ink[y - 1][x - 1])
+                                  or (y > 0 and ink[y - 1][x])):
                 px[y][x] = 0xF                         # shadow right, below-right and below
-    return px
+    out = {}
+    for c in range(ncols):
+        t = [r[c * 16:c * 16 + 16] for r in px]
+        if any(any(r) for r in t): out[c] = t
+    return out
 
 
 def pairs(text):
@@ -102,10 +118,9 @@ def apply(d, c3, c4):
     for i in range(6):
         ps = pairs(txt[str(i + 1)])
         if LEFT + len(ps) > w: raise SystemExit('crawl line %d too long (%d chars, max %d)' % (i + 1, len(txt[str(i + 1)]), 2 * (w - LEFT)))
-        for j, pr in enumerate(ps):
-            if pr == '  ': continue
-            c, r = LEFT + j, 2 * i
-            put(nxt, glyph_tile(pr)); new[c * h + r] = (nxt, cells[c * h + r][1]); nxt += 1
+        r = 2 * i
+        for c, tpx in sorted(line_tiles(txt[str(i + 1)], LEFT, w).items()):
+            put(nxt, tpx); new[c * h + r] = (nxt, cells[c * h + r][1]); nxt += 1
     assert nxt <= CRAWL_PAGE + 0x100
     blob = encode(w, h, new)
     assert len(blob) <= CRAWL_MAX, 'crawl map %d bytes > %d' % (len(blob), CRAWL_MAX)
@@ -121,9 +136,8 @@ def apply(d, c3, c4):
     x0 = (w - len(ps)) // 2
     new = [(FINAL_PAGE, pal) for _, pal in cells]
     nxt = FINAL_PAGE + 1
-    for j, pr in enumerate(ps):
-        if pr == '  ': continue
-        put(nxt, glyph_tile(pr)); new[x0 + j] = (nxt, 9); nxt += 1   # palette 9 = the text palette
+    for c, tpx in sorted(line_tiles(txt['final'], x0, w).items()):
+        put(nxt, tpx); new[c] = (nxt, 9); nxt += 1                      # palette 9 = the text palette
     blob = encode(w, h, new)
     assert len(blob) <= FINAL_MAX, 'final-line map %d bytes > %d' % (len(blob), FINAL_MAX)
     d[FINAL:FINAL + len(blob)] = blob

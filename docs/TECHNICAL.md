@@ -45,7 +45,8 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
 - Chapter titles 「...」 drawn tile by tile after the 第N章 graphic: 0x4D4E (13 tiles; 0x4D68 is code), 0x91B0 (7),
   0xBEF4 (8), 0xC1CE (7). Fixed length, padded with blanks.
 - How-to-play (controls) screen after Start: 3 lines x 10 tiles, interleaved table at 0x202A2 (stride 6; draw loop
-  0x2025A). The orange レバー label is font-range tiles 0x343-0x346 holding art (table 0x202DE) — reserved in build.py.
+  0x2025A). Table 0x202DE holds font codes 0x343-0x346 (reserved in build.py, purpose unclear); the orange レバー
+  label actually shown is sprite art in tiles 0x399C-0x39A7 (redrawn as STICK by `tools/howtogfx.py`).
 - Gold message, built at 0x6080: `<name> + は/たちは + <amount> + ゴールド獲得した。`. Each piece is
   `word count-1, codes...`. Name pointers at 0x615C-0x6170 (the code indexes 0x6158 + char*4, char from 1;
   0x6158 itself is code), は/たちは pointers at 0x6174/0x6178, amounts via 0x61A4+, suffix at 0x621E (9 codes max).
@@ -66,7 +67,8 @@ Japanese 255,164 question codes + 34,467 dialogue codes. English via pair tiles 
 (dialogue) in codes; projected full English ~462 KB. Distinct pair tiles fit V = 60.8 n^0.265 -> ~1700 for the whole
 text (3075 codes free once no Japanese is left). Question/dialogue records must stay contiguous (length = next
 pointer - this pointer); the pointer tables can live anywhere below 0x100000. Unused 0xFF runs outside the pool:
-0x20B24-0x25FFF (partly used: uistr 0x21000+, codepatch 0x25F00+), 0x3B002-0x3BFFF.
+0x20B24-0x25FFF (partly used: titletext 0x20B40+, chaptergfx 0x20C00+, uistr 0x21000+, codepatch 0x25F00+),
+0x3B002-0x3BFFF (partly used: attractgfx 0x3B010+).
 
 ## Question picking: genres and tiers (read from code, 2026-12-05)
 - Picker table 0x14334: 10 genres x 16 bytes = 4 tier block counts (x16 questions) + 4 tier start indices
@@ -107,7 +109,27 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
   the map is rewritten in place (<=341 bytes); each cell's palette byte follows the art (KING OF blue may tuck behind
   the F). Masks `font/title_glyphs.txt` (QUIZ / F / KING OF / IGHTERS / ENGLISH). Keep the logo above y~148: the
   INSERT COIN / PUSH START line is fix-layer text drawn on top at y~150.
-- 第一章 chapter numbers, 正解率, OK/途中参加, slot reels, shop menu — graphics, to be inventoried.
+- Chapter card headings 第一章/第二章/第三章/最終章: tiles 0xF40-0xF5E (5x2 sprites, palette 0xF0), each card drawn by
+  its own routine (0x4C9A, 0x90FC, 0xBE3A = 最終章, 0xC11A = 第三章 — ROM order, not story order) from a PC-relative
+  table with the counts as immediates. Replaced by `tools/chaptergfx.py`: one shared routine at 0x20C00 + a data
+  block per card (heading up to 12 columns, centred), "Chapter One:" etc. from `font/chapter_glyphs.txt` in new
+  tiles 0xFB40+. Each entry becomes `lea $3c0002,a0 ; lea BLOCK.l,a4 ; jmp $20C00.l`.
+- Title screen fix-layer text: records queued via 0x13244 (format in `tools/titletext.py`); the copyright line is
+  queued at 0x1732 and 0x3E32. Both now call a stub at 0x20B40 that also queues one extra line (row 23,
+  `tools/titletext.py`).
+  Lower-case fix glyphs added in empty fix tiles 0x3E1+ (bank 3 has upper case only). The build now writes s1.
+- Quiz HUD 正解率 (answer rate): fix tiles 0x300-0x305 / 0x310-0x315 (bank 3, palette 4), redrawn as CORRECT;
+  question banner 第N問: three objects spawned at 0x57F4-0x58D6 (x in D1 before each `jsr $120C2`): 第 (sprite glyph
+  tiles 0xB536-0xB539, x 0x60), the number (x 0x90, or 0x80 + 0xA0 for 10+), 問 (0xB53A-0xB53D, x 0xC0); arrival
+  delays in object byte +5. Now "ROUND N": the word spans the 第 + 問 glyphs placed side by side, centred, shifted
+  16 px left for two-digit numbers by a stub at 0x20BE0, and 問 arrives with 第. Both by `tools/hudgfx.py`
+- Attract mode: scene table slot 0x488 (scene 0 = attract, 0x4E8) points at a wrapper (`tools/attractgfx.py`) that
+  holds the attract start (sub-state -$43E8(A5) = 0, BIOS request $7DAE(A5) = 2) for 480 frames with a fix-layer
+  page (palette 15 set to white); timer word 0x10EE00. Fix font bank 3 has no . or ,: drawn into 0x3EE/0x3EF; - is
+  0x36B.
+- Continue countdown コンティニュー?: fix tiles 0x362-0x369 / 0x372-0x379 (bank 3, palette 7, 64x16), redrawn as
+  CONTINUE? by `tools/hudgfx.py`.
+- OK/途中参加, slot reels, shop menu — graphics, to be inventoried.
 
 ## English text: pair tiles (proof of concept working, 2026-12-04)
 

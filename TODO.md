@@ -30,19 +30,22 @@
       inventory the rest (name lists at 0xBD48, shop/genre reels, etc.). NB: any such table we don't know about
       loses glyphs silently, because build.py hands its codes to pair tiles (seen: 移 on the How-to-play
       screen). Tables may hold codes with a stride (0x202A2 was stride 6), so search masked/strided.
-- [ ] How-to-play screen: orange レバー label is art in font tiles 0x343-0x346 — redraw as "Stick"/"Lever"?
 - [ ] Identify the level-2 kanji tiles 0xD60+ (unmapped codes in the dumps)
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 
 ## Graphics (pre-drawn text)
-- [ ] 第一章 chapter cards,
-      正解率 / OK / 途中参加 labels (decided: the 2-player OK/途中参加 box becomes "P2 START!" or "P2 JOIN IN!"), slot-machine reels (スポーツ, 難易度...), shop menu labels, 勝ち banners
+- [ ] OK / 途中参加 labels (decided: the 2-player OK/途中参加 box becomes "P2 START!" or "P2 JOIN IN!"), slot-machine reels (スポーツ, 難易度...), shop menu labels, 勝ち banners
 
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
 - [ ] README with patching instructions; test on other emulators / hardware
 
 ## Done
+- [x] Chapter card headings "Chapter One:" .. "Final Chapter:" (chaptergfx.py), how-to-play STICK label
+      (howtogfx.py), title-screen text line (titletext.py),
+      quiz HUD 正解率 -> CORRECT and question banner 第N問 -> "ROUND N", continue countdown -> CONTINUE? (hudgfx.py);
+      #0646 痴漢の親父 now "A creepy old man"; opening crawl lettering emboldened
+      with a dark outline (crawlgfx.py); attract-mode text page (attractgfx.py) — 2026-12-06
 - [x] Text format decoded, full Japanese dump (script/questions_jp.txt, script/dialogue_jp.txt)
 - [x] Lossless round-trip of both text banks (tools/textbank.py), relocatable combined text pool
 - [x] Pair-tile English rendering, build pipeline, proof of concept in MAME

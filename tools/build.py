@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -99,7 +99,7 @@ def main():
         if i not in td: keep.update(s)
     reserved = set(range(0, 0x6C + 62 + 1))       # symbols/digits/Latin: may be used by fixed UI
     reserved |= set(entext.CMD_ARROWS.values())   # command arrows, written as plain ↑↗→↘↓↙←↖ in the text
-    reserved |= set(range(0x343, 0x347))          # レバー label art on the How-to-play screen (drawn from table 0x202DE)
+    reserved |= set(range(0x343, 0x347))          # codes in table 0x202DE (How-to-play screen); purpose unclear, kept reserved
     # full-width symbols the English text uses directly ({jp:X}, e.g. arrows) must keep their tiles
     for fp in qfiles + [os.path.join(ROOT, 'translation', fn) for fn in ('questions_localized.txt', 'dialogue.txt', 'ui.txt')]:
         if os.path.exists(fp):
@@ -149,6 +149,13 @@ def main():
     titlegfx.apply(d, open(os.path.join(ORIG, '080-c1.bin'), 'rb').read(), open(os.path.join(ORIG, '080-c2.bin'), 'rb').read(), c3, c4)
     menugfx.apply(c3, c4, d)
     crawlgfx.apply(d, c3, c4)
+    chaptergfx.apply(d, c3, c4)         # after uistr: copies the chapter subtitle tiles into its data blocks
+    s1 = bytearray(open(os.path.join(ORIG, '080-s1.bin'), 'rb').read())
+    titletext.apply(d, s1)
+    hudgfx.apply(s1)
+    hudgfx.apply_continue(s1)
+    hudgfx.apply_banner(d, c3, c4)
+    attractgfx.apply(d, s1)
 
     if errors:
         print('\n'.join(errors)); sys.exit(1)
@@ -187,10 +194,12 @@ def main():
     c2 = bytearray(open(os.path.join(ORIG, '080-c2.bin'), 'rb').read())
     for pair, code in alloc.map.items():
         if code: pairfont.put_tile(c1, c2, code, pairfont.pair_pixels(pair))
+    howtogfx.apply(c1, c2)
     open(os.path.join(OUT, mame_name('080-c1.bin')), 'wb').write(c1)
     open(os.path.join(OUT, mame_name('080-c2.bin')), 'wb').write(c2)
     open(os.path.join(OUT, mame_name('080-c3.bin')), 'wb').write(c3)
     open(os.path.join(OUT, mame_name('080-c4.bin')), 'wb').write(c4)
+    open(os.path.join(OUT, mame_name('080-s1.bin')), 'wb').write(s1)
 
     print('%s edition: questions translated %d (%d localized replacements%s), dialogue %d'
           % (edition.upper(), len(tq), len(loc) if edition == 'localized' else 0,
