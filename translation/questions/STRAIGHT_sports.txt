@@ -1205,6 +1205,245 @@ A: 42.195 km | 42.194 km | 42.193 km | 41.195 km
 ; K
 Q: In bobsleigh, the winner has the best total time over ____ runs.
 A: 4 | 2 | 6 | 3
+#0200
+; JP: プロボクシングのリングの一辺に　使われるロープは何本？ | ４本 / ３本 / ２本 / ５本
+; K
+Q: How many ropes are on each side of a pro boxing ring?
+A: 4 | 3 | 2 | 5
+
+#0201
+; JP: バスケットボールは、試合中　　　１チーム、[?][?]人でプレーする？ | ５ / ７ / ４ / １０
+; K
+Q: In basketball, each team plays with ____ players on court.
+A: 5 | 7 | 4 | 10
+
+#0202
+; JP: アメリカンフットボールでは、　　１回のタッチダウンで[?][?]点入る？ | ６ / ３ / ４ / ７
+; K
+Q: In American football, a touchdown is worth ____ points.
+A: 6 | 3 | 4 | 7
+
+#0203
+; JP: ハンドボールは、試合中　　　　　１チーム、[?][?]人でプレーする？ | ７ / ４ / ９ / １３
+; K
+Q: In handball, each team plays with ____ players on court.
+A: 7 | 4 | 9 | 13
+
+#0204
+; JP: スキーのジャンプ競技で、それ以上飛んだら危険とされる地点は？ | Ｋ点 / 限界線 / リミットライン / 治外法権
+; K - joke answer: extraterritoriality
+Q: In ski jumping, what point is it dangerous to jump past?
+A: K-point | Edge line | Limit line | No-man's-land
+
+#0205
+; JP: 乗馬で、足をのせる金具のことを　何という？ | あぶみ / 踏台 / 吊り輪 / プロミスリング
+; K
+Q: In riding, what holds the rider's feet?
+A: Stirrups | Step stool | Rings | Promise ring
+
+#0206
+; JP: サラブレッドの倍近い約１ｔの馬体で、重いそりをひいて争う競馬は？ | ばんえい競馬 / そり競馬 / 道産駒競馬 / 関取競馬
+; K - Hokkaido draft-horse racing
+Q: Which race has 1-ton horses pulling heavy sleds?
+A: Ban'ei | Sled racing | Dosanko racing | Sekitori racing
+
+#0207
+; JP: スタンレーカップといえば、どんなプロスポーツリーグの優勝カップ？ | アイスホッケー / バスケット / 野球 / 卓球
+; K
+Q: The Stanley Cup is the trophy of which pro sport?
+A: Ice hockey | Basketball | Baseball | Table tennis
+
+#0208
+; JP: アメリカのプロスポーツで、　　　ＮＨＬといえば？ | アイスホッケー / バスケットボール / バレーボール / 大リーグ
+; K
+Q: In US pro sports, what is the NHL?
+A: Ice hockey | Basketball | Volleyball | Major leagues
+
+#0209
+; JP: 冬山などを登る際に、登山靴に　　つける滑り止めの道具は？ | アイゼン / ピッケル / ハーケン / ヘッドロック
+; K
+Q: What do climbers strap to their boots for grip on ice?
+A: Crampons | Ice axe | Piton | Headlock
+
+#0210
+; JP: サッカーで、得点者に対してラストパスを出すプレイを何という？ | アシスト / スライディング / クリア / オフサイド
+; K
+Q: In soccer, what is the final pass to the scorer called?
+A: Assist | Sliding | Clear | Offside
+
+#0211
+; JP: １９９６年の夏のオリンピックが　開催される都市は？ | アトランタ / キーウェスト / シカゴ / ワシントン
+; K
+Q: Which city will host the 1996 Summer Olympics?
+A: Atlanta | Key West | Chicago | Washington
+
+#0212
+; JP: マラソンで、オリンピック２連覇を記録したのはチェルピンスキーと？ | アベベ / イカンガー / 谷口浩美 / 間寛平
+; K - joke answer: comedian Kanpei Hazama, who runs marathons
+Q: Who won two Olympic marathons, like Cierpinski?
+A: Abebe | Ikangaa | H. Taniguchi | Kanpei Hazama
+
+#0213
+; JP: アメリカのプロスポーツで、　　　ＮＦＬといえば？ | アメフト / バスケットボール / ボクシング / 丸太乗り大会
+; K
+Q: In US pro sports, what is the NFL?
+A: Football | Basketball | Boxing | Log rolling
+
+#0214
+; JP: 筋肉増強運動などに使う、二つの　鉄球を柄でつないだ形の用具を？ | アレイ / 砲丸 / エクスパンダー / ブルワーカー
+; K
+Q: What weight has two iron balls joined by a handle?
+A: Dumbbell | Shot | Expander | Bullworker
+
+#0215
+; JP: サッカーのＷ杯・アメリカ大会の　決勝で破れたチームは？ | イタリア / ブラジル / コロンビア / 韓国
+; K
+Q: Which team lost the final of the 1994 World Cup?
+A: Italy | Brazil | Colombia | South Korea
+
+#0216
+; JP: 野球の攻防の回数を表す単位を　　英語で？ | イニング / セット / クォーター / ラウンド
+; K
+Q: In baseball, what is each turn at bat and in the field?
+A: Inning | Set | Quarter | Round
+
+#0217
+; JP: ドイツ語で「尾を振る」の意味の　スキーの高等技術は？ | ウェーデルン / ボーゲン / パラレル / プリプリ
+; K
+Q: Which skiing technique is German for "wagging the tail"?
+A: Wedeln | Bogen | Parallel | Puri-puri
+
+#0218
+; JP: Ｊリーグ・ジェフ市原の　　　　　オルデネビッツの愛称は？ | オッツェ / オッツァン / オトッツァン / オッス
+; K
+Q: What is JEF United's Frank Ordenewitz nicknamed?
+A: Otze | Ottsan | Otottsan | Ossu
+
+#0219
+; JP: サーフィンで、陸から海へ向かって吹く風のことを？ | オフショア / ロコショア / サンドショア / オカショア
+; K
+Q: In surfing, what is a wind blowing from land to sea?
+A: Offshore | Locoshore | Sandshore | Okashore
+
+#0220
+; JP: サーフィンで波が盛りあがって崩れようとする時、波の裏側のことを？ | カール / チビノワ / ポッキー / オーザック
+; K - joke answers: Japanese snacks
+Q: In surfing, what is the hollow of a wave about to break?
+A: Curl | Chibinowa | Pocky | Oh Zack
+
+#0221
+; JP: 大相撲で、先場所負け越している　大関のことを[?][?]大関という？ | カド番 / ダメ / 未熟物 / 廃業
+; K
+Q: An ozeki who had a losing record last tournament is ____ ozeki.
+A: Kadoban | Dame | Mijukumono | Haigyo
+
+#0222
+; JP: バスケットボールで、攻撃の際に　最後方に位置する攻守の要は？ | ガード / フルバック / エース / リベロ
+; K
+Q: In basketball, who plays furthest back on offense?
+A: Guard | Fullback | Ace | Libero
+
+#0223
+; JP: ボクシングで、相手に抱きついて　攻撃を避ける技術は？ | クリンチ / 抱きつき / バッティング / ローブロー
+; K
+Q: In boxing, what is it to hold on to avoid punches?
+A: Clinch | Hug | Butting | Low blow
+
+#0224
+; JP: サーフィンで、ボードの上に左足を前にして立つ姿勢を？ | グーフィー / ミッキー / ポパイ / ダンボ
+; K - FIXED: JP says left foot forward, but goofy is right foot forward (left is regular)
+Q: In surfing, what is riding with your right foot forward?
+A: Goofy | Mickey | Popeye | Dumbo
+
+#0225
+; JP: 野球で５回以上の攻防の後、雨などでゲームが中止になることを？ | コールドゲーム / 没収試合 / ノーゲーム / パーフェクト
+; K
+Q: A baseball game stopped by rain after 5 innings is a ____.
+A: Called game | Forfeit | No game | Perfect game
+
+#0226
+; JP: プロ野球の最高権威機関を、　　　何という？ | コミッショナー / 監督同盟 / オーナー会議 / 全国４番会議
+; K - joke answer: "national cleanup hitters' meeting"
+Q: Who is the highest authority in pro baseball?
+A: Commissioner | Managers' union | Owners' meeting | Cleanup Council
+
+#0227
+; JP: スキー、水泳、自転車競技等で、　目を保護するためにするものは？ | ゴーグル / ヘルメット / ウィンク / アイパッチ
+; K
+Q: In skiing, swimming or cycling, what protects your eyes?
+A: Goggles | Helmet | Wink | Eye patch
+
+#0228
+; JP: 袋の中に砂、ゴムなどをつめて吊るしたボクシングの打撃練習用具は？ | サンドバッグ / ボストンバッグ / ハンドバッグ / エアバッグ
+; C - Japanese calls it a sandbag; the joke answers keep the bag pun
+Q: What hanging bag do boxers punch in training?
+A: Punching bag | Boston bag | Handbag | Airbag
+
+#0229
+; JP: １９９４年ウィンブルドン決勝で、イワニセビッチを破ったのは？ | サンプラス / コナーズ / ボルグ / マッケンロー
+; K
+Q: Who beat Ivanisevic in the 1994 Wimbledon final?
+A: Sampras | Connors | Borg | McEnroe
+
+#0230
+; JP: 登山用のロープのことを何という？ | ザイル / ロップ / モヒモヒ / 岩ワイヤー
+; C - Japanese climbers use the German Seil
+Q: Japanese climbers use a German word for rope. Which?
+A: Seil | Rop | Mohimohi | Rock wire
+
+#0231
+; JP: Ｊリーグ・清水エスパルスを退団　したブラジル人ゴールキーパーは？ | シジマール / スズマール / サザマール / ソゾマール
+; K
+Q: Which Brazilian goalkeeper left Shimizu S-Pulse?
+A: Sidmar | Suzumar | Sazamar | Sozomar
+
+#0232
+; JP: スキーのジャンプ台のことを　　　ドイツ語で何という？ | シャンツェ / ゲルマン / ドイッチェ / アウトバーン
+; K
+Q: What is a ski jump called in German?
+A: Schanze | German | Deutsche | Autobahn
+
+#0233
+; JP: カズがヴェルディ川崎から移った　イタリア・セリエＡのチームは？ | ジェノア / ＡＣミラン / バスコダガマ / ナポリ
+; K
+Q: Which Serie A club did Kazu join from Verdy Kawasaki?
+A: Genoa | AC Milan | Vasco da Gama | Napoli
+
+#0234
+; JP: ＮＢＡのチームで、ユタを本拠地とするチームは？ | ジャズ / ブルズ / ロケッツ / ビルズ
+; K
+Q: Which NBA team is based in Utah?
+A: Jazz | Bulls | Rockets | Bills
+
+#0235
+; JP: ＮＦＬの、ＮＦＣとＡＦＣの　　　優勝チームによる王座決定戦は？ | スーパーボール / ライスボール / サッカーボール / ローズボール
+; K
+Q: What is the NFL game between the NFC and AFC champions?
+A: Super Bowl | Rice Bowl | Soccer ball | Rose Bowl
+
+#0236
+; JP: 大型ヨットでは船長、小型ヨット　では舵手のことを指す言葉は？ | スキッパー / バウ / チョッパー / ストローク
+; K
+Q: Which word means a yacht's captain, or a dinghy's helmsman?
+A: Skipper | Bow | Chopper | Stroke
+
+#0237
+; JP: Ｊリーグ・ジュビロ磐田に所属するＷ杯イタリア大会の得点王は？ | スキラッチ / ストイコビッチ / サレンコ / レオナルド
+; K
+Q: Which Jubilo Iwata player was top scorer at Italia '90?
+A: Schillaci | Stojkovic | Salenko | Leonardo
+
+#0238
+; JP: アーチェリーで弓のグリップの上下に付ける安全装置をなんという？ | スタビライザー / セッティング / フルーレ / ターゲット
+; K
+Q: In archery, what rods on the bow keep it steady?
+A: Stabilizer | Setting | Foil | Target
+
+#0239
+; JP: サーフィンで、重心を後方にかけてボードの速度を落とすことを？ | ストールアウト / フェードアウト / ノックアウト / ダッグアウト
+; K
+Q: In surfing, leaning back to slow the board is a ____.
+A: Stall out | Fade out | Knockout | Dugout
 
 ; ---- Sports, tier 2 ----
 #0336

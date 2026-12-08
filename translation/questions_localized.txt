@@ -2718,6 +2718,63 @@ A: 17 | 16 | 19 | 21
 Src: https://en.wikipedia.org/wiki/Pel%C3%A9
 Status: ok
 
+; ---- Sports tier 1 (#0200-#0239): Ban'ei racing, J.League players, sumo rank, Japanese loanwords -> Western sport
+#0206
+; WAS: Which race has 1-ton horses pulling heavy sleds? | Ban'ei
+Q: In Alaska's Iditarod race, what pulls the sleds?
+A: Dogs | Horses | Reindeer | Snowmobiles
+Src: https://en.wikipedia.org/wiki/Iditarod_Trail_Sled_Dog_Race
+Status: ok
+
+#0218
+; WAS: What is JEF United's Frank Ordenewitz nicknamed? | Otze
+Q: Which German striker was nicknamed "Der Bomber"?
+A: Gerd Muller | Rudi Voller | Rummenigge | Klinsmann
+Src: https://en.wikipedia.org/wiki/Gerd_M%C3%BCller
+Status: ok
+
+#0221
+; WAS: An ozeki who had a losing record last tournament is ____ ozeki. | Kadoban
+Q: In tennis, what is a score of 40-40 called?
+A: Deuce | Love | Advantage | Bogey
+Src: https://en.wikipedia.org/wiki/Tennis_scoring_system
+Status: ok
+
+#0230
+; WAS: Japanese climbers use a German word for rope. Which? | Seil
+Q: Who first climbed Everest with Tenzing Norgay in 1953?
+A: Edmund Hillary | G. Mallory | R. Messner | C. Bonington
+Src: https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition
+Status: ok
+
+#0231
+; WAS: Which Brazilian goalkeeper left Shimizu S-Pulse? | Sidmar
+Q: Which Colombian goalkeeper is nicknamed "El Loco"?
+A: Rene Higuita | Valderrama | Freddy Rincon | Asprilla
+Src: https://en.wikipedia.org/wiki/Ren%C3%A9_Higuita
+Status: ok
+
+#0232
+; WAS: What is a ski jump called in German? | Schanze
+Q: Which country is ski jumper Matti Nykanen from?
+A: Finland | Norway | Austria | Sweden
+Src: https://en.wikipedia.org/wiki/Matti_Nyk%C3%A4nen
+Status: ok
+
+#0233
+; WAS: Which Serie A club did Kazu join from Verdy Kawasaki? | Genoa
+Q: Which Italian club did Roberto Baggio play for in 1994?
+A: Juventus | AC Milan | Inter Milan | Napoli
+Src: https://en.wikipedia.org/wiki/Roberto_Baggio
+Status: ok
+
+#0237
+; WAS: Which Jubilo Iwata player was top scorer at Italia '90? | Schillaci
+Q: Who was the top scorer at the 1990 World Cup?
+A: Schillaci | Lineker | Matthaus | Maradona
+Src: https://en.wikipedia.org/wiki/1990_FIFA_World_Cup
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police
