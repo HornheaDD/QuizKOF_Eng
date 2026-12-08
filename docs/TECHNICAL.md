@@ -51,7 +51,9 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
   `word count-1, codes...`. Name pointers at 0x615C-0x6170 (the code indexes 0x6158 + char*4, char from 1;
   0x6158 itself is code), は/たちは pointers at 0x6174/0x6178, amounts via 0x61A4+, suffix at 0x621E (9 codes max).
   Names are relocated to 0x21000+ (inside the 0xFF run 0x20B24-0x25FFF, verified never read in play).
-- Scanning for kana-heavy 16-bit runs (see TODO) finds more: e.g. a name list at 0xBD48.
+- Scanning for kana-heavy 16-bit runs (strides 2-8, original vs built ROM) finds one more real list: boss names
+  クラウザー / ギース / 天草四郎 at 0xBD48+ (pointers 0xBD3C-0xBD44). No reader found (MAME read tap: nothing in
+  boss fights, story or slot play); relocated in English by uistr.py anyway. The other hits are code and data.
 
 ## Code patches (`tools/codepatch.py`)
 

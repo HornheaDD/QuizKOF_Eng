@@ -49,3 +49,12 @@ got
 
 #gold.suffix
  gold!
+
+#boss.Krauser
+Krauser
+
+#boss.Geese
+Geese
+
+#boss.Amakusa
+Amakusa

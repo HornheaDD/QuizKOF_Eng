@@ -2521,6 +2521,203 @@ A: Flag | Towel | Card | Cone
 Src: https://en.wikipedia.org/wiki/Penalty_flag
 Status: ok
 
+; ---- Sports tier 1 (#0160-#0199): sumo, NPB, JRA racing, Japanese boxers/judoka and Japanese terms -> Western sport
+#0160
+; WAS: In sumo, what does the banner say when the hall is full? | Man-in Onrei
+Q: Which stadium is called "the House That Ruth Built"?
+A: Yankee Stadium | Fenway Park | Wrigley Field | Shea Stadium
+Src: https://en.wikipedia.org/wiki/Yankee_Stadium_(1923)
+Status: ok
+
+#0161
+; WAS: In sumo, which rank is just above maegashira? | Komusubi
+Q: In boxing, which is the heaviest weight class?
+A: Heavyweight | Cruiserweight | Middleweight | Welterweight
+Src: https://en.wikipedia.org/wiki/Weight_class_(boxing)
+Status: ok
+
+#0162
+; WAS: A sumo referee holds a war fan. What does the caller hold? | Folding fan
+Q: In boxing, what does the referee count to for a knockout?
+A: 10 | 8 | 12 | 3
+Src: https://en.wikipedia.org/wiki/Knockout
+Status: ok
+
+#0163
+; WAS: On which day does a sumo tournament end? | Sunday
+Q: On which day of the week is the Super Bowl played?
+A: Sunday | Saturday | Monday | Friday
+Src: https://en.wikipedia.org/wiki/Super_Bowl
+Status: ok
+
+#0164
+; WAS: Sumo's three prizes are Fighting Spirit, Technique and? | Outstanding
+Q: Golf's majors: the Masters, the US Open, the British Open and?
+A: US PGA | Ryder Cup | Skins Game | The Players
+Src: https://en.wikipedia.org/wiki/Men%27s_major_golf_championships
+Status: ok
+
+#0165
+; WAS: Which stable does Akebono, the 64th yokozuna, belong to? | Azumazeki
+Q: Which NBA team drafted Shaquille O'Neal in 1992?
+A: Orlando Magic | Miami Heat | LA Lakers | Phoenix Suns
+Src: https://en.wikipedia.org/wiki/Shaquille_O%27Neal
+Status: ok
+
+#0168
+; WAS: Which volleyball star is known as "Gaichi"? | Y. Nakagaichi
+Q: How many players per team are on a volleyball court?
+A: 6 | 5 | 11 | 9
+Src: https://en.wikipedia.org/wiki/Volleyball
+Status: ok
+
+#0169
+; WAS: Tomonohana was captain of the ____ University sumo club. | Nihon
+Q: Which university's teams are the "Fighting Irish"?
+A: Notre Dame | Michigan | Boston College | USC
+Src: https://en.wikipedia.org/wiki/Notre_Dame_Fighting_Irish
+Status: ok
+
+#0170
+; WAS: Which slugger moved from the Chunichi Dragons to the Giants? | H. Ochiai
+Q: Which team was Wayne Gretzky traded to in 1988?
+A: LA Kings | NY Rangers | Boston Bruins | St. Louis Blues
+Src: https://en.wikipedia.org/wiki/Wayne_Gretzky_trade
+Status: ok
+
+#0171
+; WAS: Who was Japan's first pro heavyweight boxer in 13 years? | Nishijima
+Q: Who knocked out Mike Tyson in Tokyo in 1990?
+A: Buster Douglas | Holyfield | Larry Holmes | Michael Spinks
+Src: https://en.wikipedia.org/wiki/Mike_Tyson_vs._Buster_Douglas
+Status: ok
+
+#0172
+; WAS: Japan's Triple Crown: the Derby, the Kikuka Sho and the? | Satsuki Sho
+Q: US Triple Crown: Kentucky Derby, Preakness and the ____?
+A: Belmont Stakes | Travers Stakes | Epsom Derby | Breeders' Cup
+Src: https://en.wikipedia.org/wiki/Triple_Crown_of_Thoroughbred_Racing_(United_States)
+Status: ok
+
+#0173
+; WAS: Which Japanese judoka is nicknamed "Yawara-chan"? | Ryoko Tamura
+Q: Which US skater was attacked weeks before the 1994 Olympics?
+A: Nancy Kerrigan | Tonya Harding | K. Yamaguchi | Michelle Kwan
+Src: https://en.wikipedia.org/wiki/Nancy_Kerrigan
+Status: ok
+
+#0174
+; WAS: What are the initials of the Japan Racing Association? | JRA
+Q: NBA stands for National Basketball ____.
+A: Association | Alliance | Assembly | Agency
+Src: https://en.wikipedia.org/wiki/National_Basketball_Association
+Status: ok
+
+#0175
+; WAS: As a boxer, what was actor Hidekazu Akai called? | Naniwa Rocky
+Q: Who wrote and starred in the boxing film Rocky (1976)?
+A: Stallone | Schwarzenegger | Van Damme | Norris
+Src: https://en.wikipedia.org/wiki/Rocky
+Status: ok
+
+#0176
+; WAS: What is the nickname of Makoto Suzuki, aiming for the majors? | Mac
+Q: Which baseball slugger is nicknamed "Mr. October"?
+A: Reggie Jackson | Babe Ruth | Pete Rose | Mickey Mantle
+Src: https://en.wikipedia.org/wiki/Reggie_Jackson
+Status: ok
+
+#0177
+; WAS: Which judo school did Jigoro Kano found in 1882? | Kodokan
+Q: Who founded the modern Olympic Games?
+A: P. de Coubertin | Avery Brundage | J.A. Samaranch | Jim Thorpe
+Src: https://en.wikipedia.org/wiki/Pierre_de_Coubertin
+Status: ok
+
+#0181
+; WAS: In Japanese, "yugekishu" is shortstop. What is "chukenshu"? | Center field
+Q: In baseball scoring, which position is number 6?
+A: Shortstop | Catcher | Center field | Pitcher
+Src: https://en.wikipedia.org/wiki/Baseball_positions
+Status: ok
+
+#0182
+; WAS: In Japan, what is a ballpark's female announcer called? | Warbler girl
+Q: Where do baseball relief pitchers warm up?
+A: Bullpen | Dugout | Clubhouse | Press box
+Src: https://en.wikipedia.org/wiki/Bullpen
+Status: ok
+
+#0184
+; WAS: Which sport did Rikidozan do before pro wrestling? | Sumo
+Q: Which Raiders running back also played for the KC Royals?
+A: Bo Jackson | Deion Sanders | Jim Brown | Marcus Allen
+Src: https://en.wikipedia.org/wiki/Bo_Jackson
+Status: ok
+
+#0185
+; WAS: Which sport born in Japan is based on croquet? | Gateball
+Q: Legend says Abner Doubleday invented which sport?
+A: Baseball | Football | Basketball | Golf
+Src: https://en.wikipedia.org/wiki/Abner_Doubleday
+Status: ok
+
+#0186
+; WAS: How is "dodgeball" written in Japanese kanji? | Avoid-ball
+Q: In which sport do you "hang ten"?
+A: Surfing | Skiing | Gymnastics | Bowling
+Src: https://en.wikipedia.org/wiki/Hang_ten
+Status: ok
+
+#0188
+; WAS: Which fastball pitcher was known for his "broadaxe" delivery? | Choji Murata
+Q: Which fastball pitcher is nicknamed "the Rocket"?
+A: Roger Clemens | Randy Johnson | Dwight Gooden | Greg Maddux
+Src: https://en.wikipedia.org/wiki/Roger_Clemens
+Status: ok
+
+#0189
+; WAS: Which boxer's finishing punch was the "phantom right"? | Guts Ishimatsu
+Q: Which boxer was nicknamed "the Brown Bomber"?
+A: Joe Louis | Joe Frazier | Rocky Marciano | Jack Dempsey
+Src: https://en.wikipedia.org/wiki/Joe_Louis
+Status: ok
+
+#0190
+; WAS: Japan's race for most pitching wins means "thrower". It's the? | Hurler Derby
+Q: Which award goes to the best pitcher in each MLB league?
+A: Cy Young Award | Gold Glove | Cobb Medal | MVP Award
+Src: https://en.wikipedia.org/wiki/Cy_Young_Award
+Status: ok
+
+#0191
+; WAS: In which country is Albertville, host of the 1992 Winter Games? | France (same as #0336)
+Q: Which city hosted the 1988 Winter Olympics?
+A: Calgary | Lillehammer | Sarajevo | Albertville
+Src: https://en.wikipedia.org/wiki/1988_Winter_Olympics
+Status: ok
+
+#0192
+; WAS: Which horse beat Biwa Hayahide in the 1993 Arima Kinen? | Tokai Teio
+Q: Which horse race is "the race that stops a nation"?
+A: Melbourne Cup | Sydney Cup | Cox Plate | Golden Slipper
+Src: https://en.wikipedia.org/wiki/Melbourne_Cup
+Status: ok
+
+#0193
+; WAS: What is the prize money for a top-division sumo title? | 10 million yen
+Q: Which trophy goes to the Super Bowl winner?
+A: Lombardi Trophy | Heisman Trophy | Stanley Cup | Grey Cup
+Src: https://en.wikipedia.org/wiki/Vince_Lombardi_Trophy
+Status: ok
+
+#0194
+; WAS: From what age can you register as a pro footballer in Japan? | 16
+Q: How old was Pele when he won the 1958 World Cup?
+A: 17 | 16 | 19 | 21
+Src: https://en.wikipedia.org/wiki/Pel%C3%A9
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

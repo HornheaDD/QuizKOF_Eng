@@ -966,6 +966,246 @@ A: Takamiyama | Konishiki | Akebono | Musashimaru
 Q: The yokozuna's rope for the ring ceremony is mainly made of what?
 A: Hemp | Hair | Wool | Straw
 
+#0160
+; JP: 大相撲で、場内が満員になると天井からの垂れ幕に何と書かれている？ | 満員御礼 / 千客万来 / 満員札止 / 大入満員
+; K - "thank you, full house"
+Q: In sumo, what does the banner say when the hall is full?
+A: Man-in Onrei | Senkyaku Banrai | Man-in Fudadome | Oiri Man-in
+
+#0161
+; JP: 大相撲で前頭のすぐ上の位は？ | 小結 / 十両 / 大関 / 横綱
+; K
+Q: In sumo, which rank is just above maegashira?
+A: Komusubi | Juryo | Ozeki | Yokozuna
+
+#0162
+; JP: 大相撲の行事が持つのは軍配ですが呼出しが力士を呼ぶ時持つのは？ | 扇子 / 拍子木 / マイク / 短冊
+; K
+Q: A sumo referee holds a war fan. What does the caller hold?
+A: Folding fan | Clappers | Microphone | Paper strip
+
+#0163
+; JP: 大相撲の最終日は何曜日？ | 日曜日 / 土曜日 / 金曜日 / 月曜日
+; K
+Q: On which day does a sumo tournament end?
+A: Sunday | Saturday | Friday | Monday
+
+#0164
+; JP: 大相撲の三賞とは、敢闘賞、技能賞と、もう一つは？ | 殊勲賞 / 平幕賞 / 力士賞 / 天皇賞
+; K
+Q: Sumo's three prizes are Fighting Spirit, Technique and?
+A: Outstanding | Maegashira | Rikishi | Emperor's Cup
+
+#0165
+; JP: 大相撲第６４代目横綱・曙が　　　所属する部屋は？ | 東関部屋 / 曙部屋 / 二子山部屋 / 布団部屋
+; K - joke answer: "futon stable"
+Q: Which stable does Akebono, the 64th yokozuna, belong to?
+A: Azumazeki | Akebono | Futagoyama | Futon
+
+#0166
+; JP: 卓球のラケットに貼られている、　ゴムのことを？ | ラバー / スポンジ / シート / ビブラムソール
+; K
+Q: In table tennis, what is the sheet on the paddle called?
+A: Rubber | Sponge | Sheet | Vibram sole
+
+#0167
+; JP: 「モスリエ」、「ディアミドフ」　という技のある男子体操種目は？ | 平行棒 / ボール / 床運動 / リボン
+; K - JP names two moves; the Diamidov is enough. Ball / ribbon are rhythmic gymnastics
+Q: Which men's gymnastics event has a move called the Diamidov?
+A: Parallel bars | Ball | Floor | Ribbon
+
+#0168
+; JP: 男子バレーボールの人気プレイヤー「ガイチ」といえば？ | 中恒内祐一 / 須賀一郎 / 青山雄一 / 大竹我壱
+; K - JP misprints 中垣内 (Nakagaichi) as 中恒内
+Q: Which volleyball star is known as "Gaichi"?
+A: Y. Nakagaichi | Ichiro Suga | Yuichi Aoyama | Gaichi Otake
+
+#0169
+; JP: 智ノ花は[?][?]大学相撲部の　　　　主将だった？ | 日本 / 東京 / 成城学院 / 青山学院
+; K
+Q: Tomonohana was captain of the ____ University sumo club.
+A: Nihon | Tokyo | Seijo Gakuin | Aoyama Gakuin
+
+#0170
+; JP: 中日から巨人へ移籍した主砲は？ | 落合博満 / 長島一茂 / 原　辰徳 / 石橋貴明
+; K - joke answer: comedian Takaaki Ishibashi
+Q: Which slugger moved from the Chunichi Dragons to the Giants?
+A: H. Ochiai | K. Nagashima | T. Hara | T. Ishibashi
+
+#0171
+; JP: 日本のヘビー級プロボクサーとして１３年ぶりに出現したのは？ | 西島洋介山 / 東島洋介山 / 北島洋介山 / 南島洋介山
+; K - joke answers swap west for east / north / south
+Q: Who was Japan's first pro heavyweight boxer in 13 years?
+A: Nishijima | Higashijima | Kitajima | Minamijima
+
+#0172
+; JP: 日本競馬の三冠とは、ダービーと　菊花賞と何？ | さつき賞 / バラ賞 / ひまわり賞 / さくら賞
+; K
+Q: Japan's Triple Crown: the Derby, the Kikuka Sho and the?
+A: Satsuki Sho | Rose Stakes | Sunflower Cup | Cherry Stakes
+
+#0173
+; JP: 日本女子柔道界の「ヤワラちゃん」といえば？ | 田村亮子 / 田村衿子 / 山口香 / 山本美優子
+; K
+Q: Which Japanese judoka is nicknamed "Yawara-chan"?
+A: Ryoko Tamura | Eriko Tamura | Kaori Yamaguchi | M. Yamamoto
+
+#0174
+; JP: 日本中央競馬会をアルファベット　３文字で？ | ＪＲＡ / ＴＢＳ / ＪＴＢ / ＪＲＳ
+; K
+Q: What are the initials of the Japan Racing Association?
+A: JRA | TBS | JTB | JRS
+
+#0175
+; JP: 俳優の赤井英和はプロボクサー時代、何と呼ばれていた？ | 浪速のロッキー / ボンバー赤井 / 浪速の暴れん坊 / どついたるねん
+; K - Dotsuitarunen is the film of his life
+Q: As a boxer, what was actor Hidekazu Akai called?
+A: Naniwa Rocky | Bomber Akai | Naniwa Rowdy | Dotsuitarunen
+
+#0176
+; JP: 米大リーグ入りを目指す鈴木誠の　愛称は？ | マック / サムライ / スーサン / マッキー
+; K
+Q: What is the nickname of Makoto Suzuki, aiming for the majors?
+A: Mac | Samurai | Suu-san | Mackey
+
+#0177
+; JP: 明治１５年に嘉納治五郎が創設した柔道場は？ | 講道館 / 日本武道館 / 正道館 / 蔵前国技館
+; K - 1882
+Q: Which judo school did Jigoro Kano found in 1882?
+A: Kodokan | Nippon Budokan | Seidokan | Kuramae Arena
+
+#0178
+; JP: 野球で、下手なげ投手のことを、　ある乗り物に例えて？ | サブマリン / モトクロス / ボート / ヘリコプター
+; K
+Q: In baseball, an underhand pitcher is called a ____.
+A: Submarine | Motocross | Boat | Helicopter
+
+#0179
+; JP: 野球で、打者の頭を故意に狙って　投げる反則球を？ | ビーンボール / ファイアーボール / ヘルボール / デビルボール
+; K
+Q: In baseball, what is a pitch thrown at the batter's head?
+A: Beanball | Fireball | Hell ball | Devil ball
+
+#0180
+; JP: 野球で、投手が走者や打者を惑わすような動作をする反則を？ | ボーク / デッドボール / 隠し玉 / クイックスロー
+; K
+Q: In baseball, what is a pitcher's illegal deceptive motion?
+A: Balk | Hit by pitch | Hidden ball | Quick throw
+
+#0181
+; JP: 野球のポジションで「遊撃手」と　いえばショート。「中堅手」とは？ | センター / キャッチャー / セカンド / ピッチャー
+; C - asks for the meaning of the Japanese position names
+Q: In Japanese, "yugekishu" is shortstop. What is "chukenshu"?
+A: Center field | Catcher | Second base | Pitcher
+
+#0182
+; JP: 野球場で、選手紹介のアナウンスをする女性のことを何という？ | ウグイス嬢 / ヒバリ嬢 / カナリヤ嬢 / フクロウ嬢
+; C - uguisu = bush warbler, a sweet-voiced bird
+Q: In Japan, what is a ballpark's female announcer called?
+A: Warbler girl | Skylark girl | Canary girl | Owl girl
+
+#0183
+; JP: 陸上競技を大きく２つに分けると、フィールド競技と何？ | トラック競技 / タクシー競技 / ジャンプ競技 / タウン競技
+; K
+Q: Athletics is split into two groups: field events and?
+A: Track | Taxi | Jump | Town
+
+#0184
+; JP: 力道山が、プロレスラーになる前にやっていたスポーツは？ | 相撲 / 野球 / 茶道 / カバティ
+; K
+Q: Which sport did Rikidozan do before pro wrestling?
+A: Sumo | Baseball | Tea ceremony | Kabaddi
+
+#0185
+; JP: 「クロッケー」を元に作られた、　日本生まれのスポーツは？ | ゲートボール / ソフトボール / ハンドボール / 水球
+; K
+Q: Which sport born in Japan is based on croquet?
+A: Gateball | Softball | Handball | Water polo
+
+#0186
+; JP: 「ドッジボール」は、　　　　　　漢字では、どう書く？ | 避球 / 逃球 / 当球 / 土持球
+; C - answers by the meaning of the kanji; 土持 (dochi) is a pun on "dodge"
+Q: How is "dodgeball" written in Japanese kanji?
+A: Avoid-ball | Flee-ball | Hit-ball | Earth-hold-ball
+
+#0187
+; JP: 「ピスト」と呼ばれるコートで　　行われる、１対１で戦う競技は？ | フェンシング / リフティング / エアホッケー / スカッシュ
+; K
+Q: Which one-on-one sport is played on a strip called a piste?
+A: Fencing | Lifting | Air hockey | Squash
+
+#0188
+; JP: 「マサカリ投法」で知られた、　　速球投手は？ | 村田兆治 / 村山実 / 野茂英雄 / マック鈴木
+; K - masakari = broadaxe
+Q: Which fastball pitcher was known for his "broadaxe" delivery?
+A: Choji Murata | Minoru Murayama | Hideo Nomo | Mac Suzuki
+
+#0189
+; JP: 「幻の右」というパンチを決め技　としたボクサーは？ | ガッツ石松 / 渡嘉敷勝男 / 矢吹丈 / 具志堅用高
+; K - Joe Yabuki is the hero of the manga Ashita no Joe
+Q: Which boxer's finishing punch was the "phantom right"?
+A: Guts Ishimatsu | K. Tokashiki | Joe Yabuki | Yoko Gushiken
+
+#0190
+; JP: 「投げる人」という意味があるプロ野球のピッチャーの勝ち星争いを？ | ハーラーダービー / スローダービー / ピッチドダービー / エースダービー
+; C - the Japanese term for the pitchers' race for wins
+Q: Japan's race for most pitching wins means "thrower". It's the?
+A: Hurler Derby | Throw Derby | Pitched Derby | Ace Derby
+
+#0191
+; JP: １９９２年冬季五輪が開催された、アルベールビルがある国は？ | フランス / スイス / スペイン / ノルウェー
+; K - same question as #0336
+Q: In which country is Albertville, host of the 1992 Winter Games?
+A: France | Switzerland | Spain | Norway
+
+#0192
+; JP: ９３年の有馬記念でビワハヤヒデを破った馬の名前は？ | トウカイテイオー / オグリキャップ / メジロパーマー / ヤマニンゼファー
+; K
+Q: Which horse beat Biwa Hayahide in the 1993 Arima Kinen?
+A: Tokai Teio | Oguri Cap | Mejiro Palmer | Yamanin Zephyr
+
+#0193
+; JP: 大相撲本場所の幕内優勝賞金は、　現在いくら？ | １０００万円 / ３０００万円 / ５０００万円 / ２５００万円
+; K
+Q: What is the prize money for a top-division sumo title?
+A: 10 million yen | 30 million yen | 50 million yen | 25 million yen
+
+#0194
+; JP: 日本でのプロサッカー選手として　登録できるのは何歳から？ | １６歳 / １７歳 / １２歳 / ２４歳
+; K
+Q: From what age can you register as a pro footballer in Japan?
+A: 16 | 17 | 12 | 24
+
+#0195
+; JP: バスケットボールの　　　　　　　ゴールの高さは？ | ３．０５ｍ / １．７３ｍ / ２．９５ｍ / ３．５５ｍ
+; K
+Q: How high is a basketball hoop?
+A: 3.05 m | 1.73 m | 2.95 m | 3.55 m
+
+#0196
+; JP: ウェイトリフティングの試技は、　１種目について何回？ | ３回 / ２回 / ４回 / ７回
+; K
+Q: In weightlifting, how many attempts per lift do you get?
+A: 3 | 2 | 4 | 7
+
+#0197
+; JP: バスケットボールの試合時間は、　前後半あわせて何分？ | ４０分 / ３０分 / ４５分 / ９０分
+; K - international rules (two 20-minute halves in 1995)
+Q: How many minutes are the two halves of a basketball game?
+A: 40 | 30 | 45 | 90
+
+#0198
+; JP: マラソンで走る距離は？ | ４２．１９５ｋｍ / ４２．１９４ｋｍ / ４２．１９３ｋｍ / ４１．１９５ｋｍ
+; K
+Q: How long is a marathon?
+A: 42.195 km | 42.194 km | 42.193 km | 41.195 km
+
+#0199
+; JP: ボブスレーは、合計[?][?]回のタイムで勝負を争う？ | ４ / ２ / ６ / ３
+; K
+Q: In bobsleigh, the winner has the best total time over ____ runs.
+A: 4 | 2 | 6 | 3
+
 ; ---- Sports, tier 2 ----
 #0336
 Q: In which country is Albertville, host of the 1992 Winter Games?

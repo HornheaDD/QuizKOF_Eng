@@ -26,10 +26,10 @@
       (5 KB) to the 0xFF block at 0x20B24, drop line padding (~16 KB, needs decoder changes), 4 KB at 0x3B002.
 - [ ] Pair tiles: ~1700 distinct pairs projected for the full text vs 3075 font codes once all Japanese is gone.
       Partial non-demo builds run out (untranslated Japanese holds its kanji codes) — use --demo until most text is done.
-- [ ] Remaining 16-bit "UI strings" in the program (tools/uistr.py has chapter titles + gold message);
-      inventory the rest (name lists at 0xBD48, shop/genre reels, etc.). NB: any such table we don't know about
-      loses glyphs silently, because build.py hands its codes to pair tiles (seen: 移 on the How-to-play
-      screen). Tables may hold codes with a stride (0x202A2 was stride 6), so search masked/strided.
+- [x] Leftover 16-bit "UI strings" in the program: scanned the whole P ROM (kana-heavy runs, strides 2-8, original
+      vs built) — 2026-12-07. Only one real list was left: boss names at 0xBD48 (no reader found, translated
+      anyway in ui.txt). Still worth a look during the endings play-test, since a table we don't know about loses
+      its glyphs silently (its codes become pair tiles).
 - [ ] Identify the level-2 kanji tiles 0xD60+ (unmapped codes in the dumps)
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 

@@ -32,6 +32,11 @@ SPEC = {
     'gold.single':   ('reloc', 0x6174),   # は
     'gold.team':     ('reloc', 0x6178),   # たちは
     'gold.suffix':   ('lstr', 0x621E, 9), # ゴールド獲得した。
+    # boss names クラウザー / ギース / 天草四郎: length-prefixed strings at 0xBD48+, pointers at 0xBD3C. No reader found
+    # (not read in boss fights, story or slot play); translated anyway, since their Japanese codes become pair tiles
+    'boss.Krauser':  ('reloc', 0xBD3C),
+    'boss.Geese':    ('reloc', 0xBD40),
+    'boss.Amakusa':  ('reloc', 0xBD44),
 }
 
 
