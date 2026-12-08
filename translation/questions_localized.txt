@@ -3800,6 +3800,195 @@ A: Louie | Lenny | Larry | Danny
 Src: https://en.wikipedia.org/wiki/Huey,_Dewey,_and_Louie
 Status: ok
 
+#0584
+; WAS: In "Doraemon", which gadget appears most often? | Bamboo-Copter
+Q: In "Inspector Gadget", what is Gadget's niece called?
+A: Penny | Sophie | Wendy | Lucy
+Src: https://en.wikipedia.org/wiki/Inspector_Gadget
+Status: ok
+
+#0585
+; WAS: In "Doraemon", what is Shizuka's family name? | Minamoto
+Q: What name does Superman use on Earth?
+A: Clark Kent | Bruce Wayne | Peter Parker | Lex Luthor
+Src: https://en.wikipedia.org/wiki/Clark_Kent
+Status: ok
+
+#0586
+; WAS: In "Aim for the Ace!", what is Reika Ryuzaki's nickname? | Mme. Butterfly
+Q: Which Batman villain is "the Clown Prince of Crime"?
+A: The Joker | The Riddler | The Penguin | Two-Face
+Src: https://en.wikipedia.org/wiki/Joker_(character)
+Status: ok
+
+#0587
+; WAS: In "Sukeban Deka", what weapon does Saki Asamiya use? | Yo-yo
+Q: Which weapon makes Wonder Woman's foes tell the truth?
+A: Lasso | Bracelets | Tiara | Sword
+Src: https://en.wikipedia.org/wiki/Lasso_of_Truth
+Status: ok
+
+#0588
+; WAS: Which sport is the manga "Aa Harimanada" about? | Sumo
+Q: Which Looney Tunes star asks "What's up, Doc?"
+A: Bugs Bunny | Daffy Duck | Porky Pig | Elmer Fudd
+Src: https://en.wikipedia.org/wiki/Bugs_Bunny
+Status: ok
+
+#0589
+; WAS: In "Slow Step", which sports club is Natsumi Nakazato in? | Softball
+Q: Which superhero team has Cyclops, Storm and Wolverine?
+A: X-Men | Avengers | Fantastic Four | Justice League
+Src: https://en.wikipedia.org/wiki/X-Men
+Status: ok
+
+#0591
+; WAS: In "Super Dimension Fortress Macross", who is the idol singer? | Minmay
+Q: In "Robotech", who is the idol singer?
+A: Lynn Minmei | Lisa Hayes | Miriya | Claudia
+Src: https://en.wikipedia.org/wiki/Lynn_Minmay
+Status: ok
+
+#0592
+; WAS: In "Dokaben", which high school does Taro Yamada attend? | Meikun
+Q: In "Tiny Toon Adventures", what is Buster and Babs' surname?
+A: Bunny | Hare | Rabbit | Toon
+Src: https://en.wikipedia.org/wiki/Buster_and_Babs_Bunny
+Status: ok
+
+#0593
+; WAS: In "Doraemon", which part of Doraemon did a mouse chew off? | His ears
+Q: What did Captain Hook lose to the crocodile?
+A: His hand | His leg | His eye | His hat
+Src: https://en.wikipedia.org/wiki/Captain_Hook
+Status: ok
+
+#0594
+; WAS: In "Dokaben", who is the huge third baseman with a leaf in his mouth? | Masami Iwaki
+Q: Which Disney film features Baloo the bear?
+A: The Jungle Book | Robin Hood | Pinocchio | Dumbo
+Src: https://en.wikipedia.org/wiki/Baloo
+Status: ok
+
+#0595
+; WAS: Doraemon is a ____-type robot. | Cat
+Q: In "Tom and Jerry", what kind of animal is Tom?
+A: A cat | A dog | A mouse | A rabbit
+Src: https://en.wikipedia.org/wiki/Tom_Cat
+Status: ok
+
+#0596
+; WAS: Gamer idol Reiko Chiba starred in which tokusatsu hero show? | Zyuranger
+Q: Who voiced the Genie in Disney's "Aladdin"?
+A: Robin Williams | Eddie Murphy | Steve Martin | Billy Crystal
+Src: https://en.wikipedia.org/wiki/Genie_(Disney_character)
+Status: ok
+
+#0601
+; WAS: In "8 Man", which detective became 8 Man? | Hachiro Azuma
+Q: Which comic-strip detective wears a yellow coat and hat?
+A: Dick Tracy | Sam Spade | Mike Hammer | Philip Marlowe
+Src: https://en.wikipedia.org/wiki/Dick_Tracy
+Status: ok
+
+#0603
+; WAS: In "Sailor Moon", whose guardian planet is Mercury? | Ami Mizuno
+Q: In the English "Sailor Moon", who is Sailor Mercury?
+A: Amy | Lita | Raye | Mina
+Src: https://en.wikipedia.org/wiki/Sailor_Mercury
+Status: ok
+
+#0607
+; WAS: In "Hiatari Ryoko!", what is the boarding house called? | Hidamari-so
+Q: Where do the Smurfs live?
+A: In mushrooms | In trees | In teapots | In old shoes
+Src: https://en.wikipedia.org/wiki/The_Smurfs
+Status: ok
+
+#0608
+; WAS: Who wrote the story of the manga "Oi! Ryoma"? | Tetsuya Takeda
+Q: Who created Mickey Mouse together with Ub Iwerks?
+A: Walt Disney | Chuck Jones | Walter Lantz | Max Fleischer
+Src: https://en.wikipedia.org/wiki/Mickey_Mouse
+Status: ok
+
+#0609
+; WAS: In which manga does Shiro Yamaoka create the Ultimate Menu? | Oishinbo
+Q: In "Popeye", what does Wimpy love to eat?
+A: Hamburgers | Spinach | Hot dogs | Pizza
+Src: https://en.wikipedia.org/wiki/J._Wellington_Wimpy
+Status: ok
+
+#0610
+; WAS: In "Kaibutsu-kun", who is NOT one of the young monster's servants? | Mummy Man
+Q: Which Marvel hero turns green when he gets angry?
+A: The Hulk | The Thing | Wolverine | Spider-Man
+Src: https://en.wikipedia.org/wiki/Hulk
+Status: ok
+
+#0611
+; WAS: In "Hana no Asuka-gumi", which Tokyo district is the story set in? | Kabukicho
+Q: Which city does Batman protect?
+A: Gotham City | Metropolis | Central City | Star City
+Src: https://en.wikipedia.org/wiki/Gotham_City
+Status: ok
+
+#0612
+; WAS: In "Slam Dunk", which school does Hanamichi Sakuragi attend? | Shohoku
+Q: Which town do the Simpsons live in?
+A: Springfield | Shelbyville | Capital City | Ogdenville
+Src: https://en.wikipedia.org/wiki/Springfield_(The_Simpsons)
+Status: ok
+
+#0613
+; WAS: In "GeGeGe no Kitaro", which part of his body does Kitaro shoot? | His hair
+Q: Which Marvel hero shoots webs from his wrists?
+A: Spider-Man | Daredevil | Batman | Iron Man
+Src: https://en.wikipedia.org/wiki/Spider-Man
+Status: ok
+
+#0615
+; WAS: In "Minashigo Hutch", what kind of bee is Hutch? | Honeybee
+Q: Which Disney bear loves honey?
+A: Winnie the Pooh | Baloo | Yogi | Paddington
+Src: https://en.wikipedia.org/wiki/Winnie-the-Pooh_(Disney_character)
+Status: ok
+
+#0617
+; WAS: In "Dr. Slump", what is the village called? | Penguin Village
+Q: In "Asterix", who is Asterix's best friend?
+A: Obelix | Getafix | Dogmatix | Vitalstatistix
+Src: https://en.wikipedia.org/wiki/Obelix
+Status: ok
+
+#0618
+; WAS: In "Ninja Hattori-kun", what is Hattori's little brother called? | Shinzo
+Q: What is the name of Mickey Mouse's dog?
+A: Pluto | Goofy | Max | Butch
+Src: https://en.wikipedia.org/wiki/Pluto_(Disney)
+Status: ok
+
+#0619
+; WAS: In "Kiteretsu Daihyakka", which robot did Kiteretsu build? | Korosuke
+Q: In "The Jetsons", what is the robot maid called?
+A: Rosie | Robby | Elroy | Astro
+Src: https://en.wikipedia.org/wiki/Rosie_the_Robot
+Status: ok
+
+#0620
+; WAS: In "Captain Tsubasa", what is Kojiro Hyuga's special shot? | Tiger Shot
+Q: Which NBA star teamed up with Bugs Bunny in 1992 Nike ads?
+A: Michael Jordan | Larry Bird | Magic Johnson | Charles Barkley
+Src: https://en.wikipedia.org/wiki/Space_Jam
+Status: ok
+
+#0623
+; WAS: In "Be-Bop High School", which school do Toru and Hiroshi attend? | Aitoku High
+Q: In "Beavis and Butt-head", which high school do they attend?
+A: Highland High | Hillside High | Bayside High | Shermer High
+Src: https://en.wikipedia.org/wiki/Beavis_and_Butt-Head
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

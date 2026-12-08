@@ -246,6 +246,246 @@ A: Harlock | Emeraldas | Tochiro | Maetel
 Q: What is the name of Doraemon's little sister?
 A: Dorami | Dorako | Jaiko | Dorae
 
+#0584
+; JP: アニメ「ドラえもん」で、　　　　最も、登場回数の多いアイテムは？ | タケコプター / どこでもドア / ウソ８００ / タイム風呂敷
+; R - English names from the 2014 dub
+Q: In "Doraemon", which gadget appears most often?
+A: Bamboo-Copter | Anywhere Door | Lie 800 | Time Cloth
+
+#0585
+; JP: アニメ「ドラえもん」に登場する、しずかちゃんの名字は？ | みなもと / みさき / みやもと / ゆめの
+; R
+Q: In "Doraemon", what is Shizuka's family name?
+A: Minamoto | Misaki | Miyamoto | Yumeno
+
+#0586
+; JP: アニメ「エースをねらえ！」に登場する、竜崎麗香のあだ名は？ | お蝶夫人 / 黒<d7e><d7f>夫人 / チャタレイ夫人 / 竜崎夫人
+; R - 2nd answer: 黒?夫人, glyphs unreadable; Black Rose a guess
+Q: In "Aim for the Ace!", what is Reika Ryuzaki's nickname?
+A: Mme. Butterfly | Mme. Black Rose | Lady Chatterley | Mme. Ryuzaki
+
+#0587
+; JP: 漫画「スケバン刑事」の麻宮サキが使用する武器は？ | ヨーヨー / コマ / ビー玉 / バット
+; R
+Q: In "Sukeban Deka", what weapon does Saki Asamiya use?
+A: Yo-yo | Spinning top | Marbles | Bat
+
+#0588
+; JP: 漫画「ああ播磨灘」で、　　　　　題材にされているスポーツは？ | 相撲 / 柔道 / 磯釣り / 鯛の落し込み釣り
+; R
+Q: Which sport is the manga "Aa Harimanada" about?
+A: Sumo | Judo | Rock fishing | Bream fishing
+
+#0589
+; JP: 漫画「スローステップ」のヒロイン中里夏美の所属する運動部は？ | ソフトボール / テニス / バスケットボール / 重量挙げ
+; R
+Q: In "Slow Step", which sports club is Natsumi Nakazato in?
+A: Softball | Tennis | Basketball | Weightlifting
+
+#0590
+; JP: アニメ「宝島」で、少年ジムと共に宝を狙う船長の名前は？ | シルバー / ゴールド / ブロンズ / スチール
+; K - Long John Silver
+Q: In "Treasure Island", which captain hunts treasure with Jim?
+A: Silver | Gold | Bronze | Steel
+
+#0591
+; JP: アニメ「超時空要塞マクロス」に　登場する、人気アイドル歌手は？ | ミンメイ / ミンミン / リンリン / リンメイ
+; K - Lynn Minmay (Robotech: Minmei)
+Q: In "Macross", who is the popular idol singer?
+A: Minmay | Minmin | Rinrin | Rinmei
+
+#0592
+; JP: 漫画「ドカベン」で、山田太郎が　通う、高校の名前は？ | 明訓 / 白新 / 東海 / 弁慶
+; R
+Q: In "Dokaben", which high school does Taro Yamada attend?
+A: Meikun | Hakushin | Tokai | Benkei
+
+#0593
+; JP: ドラえもんが、ネズミにかじられた体の一部はどこ？ | 耳 / シッポ / ヒゲ / ポケット
+; R
+Q: In "Doraemon", which part of Doraemon did a mouse chew off?
+A: His ears | His tail | His whiskers | His pocket
+
+#0594
+; JP: 漫画「ドカベン」に登場する、　　葉っぱをくわえた巨漢の三塁手は？ | 岩鬼正美 / 微笑三太郎 / 殿間一人 / 里中悟
+; R
+Q: In "Dokaben", who is the big third baseman chewing a leaf?
+A: Masami Iwaki | S. Hohoemi | Kazuto Tonoma | S. Satonaka
+
+#0595
+; JP: ドラえもんは[?][?]型ロボット？ | ネコ / タヌキ / 丸 / 破壊
+; R
+Q: Doraemon is a ____-type robot.
+A: Cat | Raccoon dog | Round | Destroyer
+
+#0596
+; JP: ゲーマーアイドル・千葉麗子が、　出演していた特撮ヒーロー番組は？ | ジュウレンジャー / ジェットマン / カクレンジャー / バイオマン
+; R - Mei / Ptera Ranger
+Q: Gamer idol Reiko Chiba starred in which tokusatsu hero show?
+A: Zyuranger | Jetman | Kakuranger | Bioman
+
+#0597
+; JP: アニメ「ヴィナス戦記」で、　　　舞台となった惑星は？ | 金星 / 火星 / 土星 / 地球
+; K
+Q: Which planet is the anime "Venus Wars" set on?
+A: Venus | Mars | Saturn | Earth
+
+#0598
+; JP: 漫画「めぞん一刻」の舞台、　　　一刻館の管理人は？ | 音無響子 / 音無美紀子 / 天堂あかね / 早乙女乱馬
+; K - Mikiko Otonashi = actress (joke)
+Q: In "Maison Ikkoku", who is the manager of Ikkoku-kan?
+A: Kyoko Otonashi | Mikiko Otonashi | Akane Tendo | Ranma Saotome
+
+#0599
+; JP: アニメ「アタックＮｏ．１」の題材となったスポーツは？ | バレーボール / ソフトボール / テニス / サッカー
+; K
+Q: Which sport is the anime "Attack No. 1" about?
+A: Volleyball | Softball | Tennis | Soccer
+
+#0600
+; JP: アニメ「愛の若草物語」の　　　　マーチ姉妹は、[?][?]人姉妹？ | ４ / ５ / ８ / ３
+; K
+Q: In "Tales of Little Women", there are ____ March sisters.
+A: 4 | 5 | 8 | 3
+
+#0601
+; JP: アニメ「エイトマン」で、　　　　エイトマンになった刑事の名は？ | 東八郎 / 西八郎 / 北八郎 / 南八郎
+; R - east/west/north/south pun
+Q: In "8 Man", which detective became 8 Man?
+A: Hachiro Azuma | Hachiro Nishi | Hachiro Kita | Hachiro Minami
+
+#0602
+; JP: 「美少女戦士セーラームーン」で、月野うさぎが変身に使用するのは？ | ブローチ / カチューシャ / ロッド / ペンダント
+; K
+Q: In "Sailor Moon", what does Usagi use to transform?
+A: Brooch | Headband | Rod | Pendant
+
+#0603
+; JP: 「美少女戦士セーラームーン」で、水星の守護星を持つのは誰？ | 水野亜美 / 木野まこと / 火野レイ / 愛野美奈子
+; R - dub names: Amy, Lita, Raye, Mina
+Q: In "Sailor Moon", whose guardian planet is Mercury?
+A: Ami Mizuno | Makoto Kino | Rei Hino | Minako Aino
+
+#0604
+; JP: 腐海に侵される地球を舞台にした、宮崎駿のＳＦアニメ作品は？ | 風の谷のナウシカ / となりのトトロ / 魔女の宅急便 / 紅の豚
+; K - Warriors of the Wind in the US
+Q: Which Miyazaki film is set on an Earth eaten by a toxic jungle?
+A: Nausicaa | Totoro | Kiki's Delivery | Porco Rosso
+
+#0605
+; JP: セーラーマーキュリー・水野亜美のＩＱは？ | ３００ / ３３３ / １３０ / ２８０
+; K
+Q: In "Sailor Moon", what is Sailor Mercury's IQ?
+A: 300 | 333 | 130 | 280
+
+#0606
+; JP: アニメ「機動戦士ガンダム」で、　初の量産型モビルスーツといえば？ | ザク / ドム / グフ / ジオング
+; K
+Q: In "Gundam", what was the first mass-produced mobile suit?
+A: Zaku | Dom | Gouf | Zeong
+
+#0607
+; JP: 漫画「陽あたり良好」の舞台となる下宿の名前は？ | ひだまり荘 / どくだみ荘 / ひあたり荘 / 一刻館
+; R - Ikkoku-kan = Maison Ikkoku (joke)
+Q: In "Hiatari Ryoko!", what is the boarding house called?
+A: Hidamari-so | Dokudami-so | Hiatari-so | Ikkoku-kan
+
+#0608
+; JP: 漫画「お〜い！竜馬」の　　　　　原作者は、誰？ | 武田鉄矢 / 小山ゆう / 武論尊 / 坂本千夏
+; R - Yu Koyama drew it
+Q: Who wrote the story of the manga "Oi! Ryoma"?
+A: Tetsuya Takeda | Yu Koyama | Buronson | Chika Sakamoto
+
+#0609
+; JP: 主人公・山岡士郎が究極のメニュー作りを目指す漫画のタイトルは？ | 美味しんぼ / 味いちもんめ / クッキング・パパ / 包丁人味平
+; R
+Q: In which manga does Shiro Yamaoka seek the Ultimate Menu?
+A: Oishinbo | Aji Ichimonme | Cooking Papa | Hochonin Ajihei
+
+#0610
+; JP: マンガ「怪物くん」で、怪物くんのお供でないのは、次のうち誰？ | ミイラ男 / ドラキュラ / おおかみ男 / フランケン
+; R
+Q: In "Kaibutsu-kun", who is NOT one of Kaibutsu's servants?
+A: Mummy Man | Dracula | Wolf Man | Franken
+
+#0611
+; JP: 次のうち、漫画「花のあすか組」の舞台になる町はどこ？ | 歌舞伎町 / 巣鴨 / 渋谷 / 人形町
+; R
+Q: In "Hana no Asuka-gumi", the story is set in which district?
+A: Kabukicho | Sugamo | Shibuya | Ningyocho
+
+#0612
+; JP: 漫画「ＳＬＡＭ・ＤＵＮＫ」で、　桜木花道の通う、学校の名前は？ | 湘北 / 湘南 / 湘東 / 湘西
+; R
+Q: In "Slam Dunk", which school does Hanamichi Sakuragi attend?
+A: Shohoku | Shonan | Shoto | Shosei
+
+#0613
+; JP: 「ゲゲゲの鬼太郎」で、鬼太郎が　飛び道具として使う、体の一部は？ | 髪の毛 / 左目 / 爪 / 歯
+; R
+Q: In "GeGeGe no Kitaro", what does Kitaro shoot from his body?
+A: His hair | His left eye | His nails | His teeth
+
+#0614
+; JP: ゲッターロボは、[?][?]機のメカが　合体したロボット？ | ３ / ４ / ５ / １５
+; K - Starvengers in the US
+Q: Getter Robo is made of ____ machines combined.
+A: 3 | 4 | 5 | 15
+
+#0615
+; JP: アニメ「みなしごハッチ」の　　　ハッチは、いったい何バチ？ | ミツバチ / スズメバチ / クマバチ / アブ
+; R - English title gives the answer away, so JP title
+Q: In "Minashigo Hutch", what kind of bee is Hutch?
+A: Honeybee | Hornet | Carpenter bee | Horsefly
+
+#0616
+; JP: 海外では「アストロボーイ」というアニメの国内でのタイトルは？ | 鉄腕アトム / 鉄人２８号 / ジェッターマルス / 遊星少年ソラン
+; K - Tetsujin 28 = Gigantor
+Q: What is "Astro Boy" called in Japan?
+A: Tetsuwan Atom | Tetsujin 28 | Jetter Mars | Space Boy Soran
+
+#0617
+; JP: 漫画「Ｄｒ．スランプ」の舞台の　村の名前は？ | ペンギン村 / ペリカン村 / カモメ村 / のどかな村
+; R
+Q: In "Dr. Slump", what is the village called?
+A: Penguin Village | Pelican Village | Seagull Village | Quiet Village
+
+#0618
+; JP: アニメ「忍者ハットリくん」で、　ハットリくんの弟の名前は？ | シンゾウ / ケムマキ / カンゾウ / シシマル
+; R
+Q: In "Ninja Hattori-kun", what is Hattori's little brother called?
+A: Shinzo | Kemumaki | Kanzo | Shishimaru
+
+#0619
+; JP: 「キテレツ大百科」で、発明好きのキテレツが作ったロボットは？ | コロ助 / コロッケ / コロ右衛門 / コロン坊
+; R
+Q: In "Kiteretsu Daihyakka", which robot did Kiteretsu build?
+A: Korosuke | Korokke | Koroemon | Korombo
+
+#0620
+; JP: 漫画「キャプテン翼」で、東邦学園の日向小次郎の必殺シュートは？ | タイガーショット / カミソリシュート / ドライブシュート / 幻の左！
+; R - Maboroshi no hidari = boxing (joke)
+Q: In "Captain Tsubasa", what is Kojiro Hyuga's special shot?
+A: Tiger Shot | Razor Shoot | Drive Shot | Phantom Left
+
+#0621
+; JP: アニメ「ルパン三世」で、ルパンの仲間の五右衛門が持つ刀の名は？ | 斬鉄剣 / 村正 / 虎徹 / なまくら刀
+; K
+Q: In "Lupin III", what is the name of Goemon's sword?
+A: Zantetsuken | Muramasa | Kotetsu | Dull blade
+
+#0622
+; JP: アニメ「ピーターパン」で登場する夢の国の名前は？ | ネバーランド / グリーンウッド / エバーランド / ドリームランド
+; K
+Q: In "Peter Pan", what is the dream land called?
+A: Neverland | Greenwood | Everland | Dreamland
+
+#0623
+; JP: 「ビー・バップ・ハイスクール」のトオルとヒロシの通う学校は？ | 愛徳高校 / 戸塚水産高校 / 城東高校 / 第五中学
+; R
+Q: In "Be-Bop High School", where do Toru and Hiroshi study?
+A: Aitoku High | Totsuka Fish. | Joto High | Daigo Middle
+
 ; ---- Anime & manga, tier 2 ----
 #0738
 Q: In the manga "Shonen Ashibe", what is the baby seal called?
