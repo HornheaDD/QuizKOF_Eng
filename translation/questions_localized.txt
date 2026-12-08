@@ -3989,6 +3989,160 @@ A: Highland High | Hillside High | Bayside High | Shermer High
 Src: https://en.wikipedia.org/wiki/Beavis_and_Butt-Head
 Status: ok
 
+#0625
+; WAS: "Pipiruma Pipiruma Purilinpa!" is whose transformation spell? | Minky Momo
+Q: Which hero says "By the power of Grayskull!"?
+A: He-Man | She-Ra | Lion-O | Skeletor
+Src: https://en.wikipedia.org/wiki/He-Man
+Status: ok
+
+#0626
+; WAS: Which Yoshikazu Yasuhiko work is based on Greek myth? | Arion
+Q: In "The Little Mermaid", who is Ariel's father?
+A: King Triton | Poseidon | Neptune | Sebastian
+Src: https://en.wikipedia.org/wiki/King_Triton
+Status: ok
+
+#0627
+; WAS: In the anime "Heidi", what is Heidi's goat called? | Yuki
+Q: In "Rocky and Bullwinkle", what kind of animal is Bullwinkle?
+A: A moose | A deer | An elk | A reindeer
+Src: https://en.wikipedia.org/wiki/Bullwinkle_J._Moose
+Status: ok
+
+#0628
+; WAS: In "Dokonjo Gaeru", what is the frog on Hiroshi's shirt called? | Pyonkichi
+Q: What is the name of the Muppets' frog?
+A: Kermit | Fozzie | Gonzo | Freddie
+Src: https://en.wikipedia.org/wiki/Kermit_the_Frog
+Status: ok
+
+#0629
+; WAS: In "Dokonjo Gaeru", which character is a sushi chef? | Ume
+Q: Which cartoon mouse is "the fastest mouse in all Mexico"?
+A: Speedy Gonzales | Mighty Mouse | Jerry | Fievel
+Src: https://en.wikipedia.org/wiki/Speedy_Gonzales
+Status: ok
+
+#0630
+; WAS: Which weekly magazine runs the manga "Ushio and Tora"? | Sunday
+Q: Which magazine's mascot is Alfred E. Neuman?
+A: MAD | Cracked | Dynamite | Boys' Life
+Src: https://en.wikipedia.org/wiki/Alfred_E._Neuman
+Status: ok
+
+#0631
+; WAS: In "Ikkyu-san", what does Ikkyu hang on a tree for his mother? | Teru teru bozu
+Q: In "Pinocchio", what grows when Pinocchio tells a lie?
+A: His nose | His ears | His hair | His feet
+Src: https://en.wikipedia.org/wiki/Pinocchio
+Status: ok
+
+#0634
+; WAS: Which character is famous from NTT Town Page phone book ads? | Wally
+Q: Which cartoon tiger sells Frosted Flakes?
+A: Tony | Tigger | Hobbes | Shere Khan
+Src: https://en.wikipedia.org/wiki/Tony_the_Tiger
+Status: ok
+
+#0638
+; WAS: In "Jungle Emperor", what is Leo's father called? | Panja
+Q: In the US "Kimba the White Lion", Kimba's father is?
+A: Caesar | Mufasa | Leo | Simba
+Src: https://en.wikipedia.org/wiki/Kimba_the_White_Lion
+Status: ok
+
+#0641
+; WAS: In "Tensai Bakabon", which university did Papa graduate from? | Bakada Univ.
+Q: Which cartoon bear is "smarter than the average bear"?
+A: Yogi | Boo-Boo | Baloo | Fozzie
+Src: https://en.wikipedia.org/wiki/Yogi_Bear
+Status: ok
+
+#0643
+; WAS: In "Kamen Rider", who turns into Kamen Rider 1? | Takeshi Hongo
+Q: Who becomes Captain Marvel by saying "Shazam!"?
+A: Billy Batson | Bruce Banner | Dick Grayson | Jimmy Olsen
+Src: https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics)
+Status: ok
+
+#0644
+; WAS: In "Rainbowman", who trained Takeshi Yamato? | Daiba Datta
+Q: Who trained the Teenage Mutant Ninja Turtles?
+A: Splinter | Shredder | Rocksteady | April
+Src: https://en.wikipedia.org/wiki/Splinter_(Teenage_Mutant_Ninja_Turtles)
+Status: ok
+
+#0647
+; WAS: In "Yawara!", what is the heroine's family name? | Inokuma
+Q: What is Wonder Woman's secret identity?
+A: Diana Prince | Lois Lane | Selina Kyle | Barbara Gordon
+Src: https://en.wikipedia.org/wiki/Wonder_Woman
+Status: ok
+
+#0651
+; WAS: In which era is the manga "Haikara-san ga Toru" set? | Taisho
+Q: In which century is "The Jetsons" set?
+A: 21st | 22nd | 25th | 30th
+Src: https://en.wikipedia.org/wiki/The_Jetsons
+Status: ok
+
+#0652
+; WAS: In "Himitsu no Akko-chan", what does Akko use for magic? | A compact
+Q: In "Aladdin", what does Aladdin rub to free the Genie?
+A: A lamp | A ring | A carpet | A bottle
+Src: https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)
+Status: ok
+
+#0653
+; WAS: Doraemon is blue. What color is his sister Dorami? | Yellow
+Q: What color is Barney the dinosaur?
+A: Purple | Green | Pink | Blue
+Src: https://en.wikipedia.org/wiki/Barney_%26_Friends
+Status: ok
+
+#0655
+; WAS: In "Minky Momo", where did the second Momo come from? | Marinarsa
+Q: Which planet do the Transformers come from?
+A: Cybertron | Gobotron | Eternia | Thundera
+Src: https://en.wikipedia.org/wiki/Cybertron
+Status: ok
+
+#0657
+; WAS: In "Yu Yu Hakusho", what is Yusuke's special move? | Spirit Gun
+Q: In "ThunderCats", what is Lion-O's sword called?
+A: Sword of Omens | Power Sword | Excalibur | Thunder Sword
+Src: https://en.wikipedia.org/wiki/Lion-O
+Status: ok
+
+#0659
+; WAS: Who is the voice of Lupin in "Lupin III"? | Yasuo Yamada
+Q: Who voiced Bugs Bunny for over 50 years?
+A: Mel Blanc | Daws Butler | June Foray | Don Messick
+Src: https://en.wikipedia.org/wiki/Mel_Blanc
+Status: ok
+
+#0660
+; WAS: In "Yatterman", who is the villains' boss? | Dokurobei
+Q: Who is Inspector Gadget's archenemy?
+A: Dr. Claw | Dr. Doom | Dr. Robotnik | Mumm-Ra
+Src: https://en.wikipedia.org/wiki/Dr._Claw
+Status: ok
+
+#0662
+; WAS: In "Sally the Witch", what was Sally's house originally? | A tree
+Q: Cinderella's fairy godmother turns a ____ into a carriage.
+A: A pumpkin | A mouse | A melon | A shoe
+Src: https://en.wikipedia.org/wiki/Cinderella_(1950_film)
+Status: ok
+
+#0663
+; WAS: In "Zyuranger", which spirit gave Burai his last days of life? | Clotho
+Q: Who is the friendly ghost of cartoon fame?
+A: Casper | Slimer | Spooky | Spider-Man
+Src: https://en.wikipedia.org/wiki/Casper_the_Friendly_Ghost
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

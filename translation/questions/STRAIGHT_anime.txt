@@ -486,6 +486,246 @@ A: Neverland | Greenwood | Everland | Dreamland
 Q: In "Be-Bop High School", where do Toru and Hiroshi study?
 A: Aitoku High | Totsuka Fish. | Joto High | Daigo Middle
 
+#0624
+; JP: アニメ「銀河鉄道９９９」で、　　星野鉄郎を９９９に乗せたのは？ | メーテル / アンドロメダ / 森雪 / エメラルダス
+; K
+Q: In "Galaxy Express 999", who brought Tetsuro aboard the 999?
+A: Maetel | Andromeda | Yuki Mori | Emeraldas
+
+#0625
+; JP: ピピルマ・ピピルマ・プリリンパ！さて、誰が変身する時の呪文？ | ミンキーモモ / ペルシャ / クリィミーマミ / マジカルエミ
+; R
+Q: "Pipiruma Pipiruma Purilinpa!" is whose transformation spell?
+A: Minky Momo | Persia | Creamy Mami | Magical Emi
+
+#0626
+; JP: 安彦良和が、ギリシャ神話を元に　描いた作品は？ | アリオン / イデオン / ヴィナス戦記 / 銀河英雄伝説
+; R
+Q: Which Yoshikazu Yasuhiko work is based on Greek myth?
+A: Arion | Ideon | Venus Wars | Galactic Heroes
+
+#0627
+; JP: アニメ「アルプスの少女ハイジ」でハイジが飼っているヤギの名は？ | ユキ / ヒョウ / アラレ / ミゾレ
+; R - Yuki is anime-only
+Q: In the anime "Heidi", what is Heidi's goat called?
+A: Yuki | Hyo | Arare | Mizore
+
+#0628
+; JP: アニメ「ど根性ガエル」で、ヒロシのシャツに付いた、カエルの名は？ | ピョン吉 / ピョン太 / ピョン助 / ピョン子
+; R
+Q: In "Dokonjo Gaeru", what is the frog on Hiroshi's shirt called?
+A: Pyonkichi | Pyonta | Pyonsuke | Pyonko
+
+#0629
+; JP: アニメ「ど根性ガエル」に登場する寿司職人は、次のうち誰？ | ウメ / マツ / タケ / ナミ
+; R
+Q: In "Dokonjo Gaeru", which character is a sushi chef?
+A: Ume | Matsu | Take | Nami
+
+#0630
+; JP: 漫画「うしおととら」が、　　　　掲載されている週刊誌は？ | サンデー / ジャンプ / マガジン / チャンピオン
+; R - Weekly Shonen Sunday
+Q: Which weekly magazine runs the manga "Ushio and Tora"?
+A: Sunday | Jump | Magazine | Champion
+
+#0631
+; JP: アニメ「一休さん」で、一休が母を思い、木にぶら下げている物は？ | てるてるぼうず / 母の似顔絵 / こいのぼり / 和尚の死体
+; R
+Q: In "Ikkyu-san", what does Ikkyu hang on a tree for his mother?
+A: Teru teru bozu | Mom's portrait | Carp streamer | Priest's corpse
+
+#0632
+; JP: アニメ「機動警察パトレイバー」で１号機の女性パイロットは？ | 泉　野明 / 泉　野庵 / 泉　野亜 / 泉　野阿
+; C - the original's 4 answers are kanji variants of "Noa", so new wrong answers
+Q: In "Patlabor", who is the woman who pilots Unit 1?
+A: Noa Izumi | Kanuka Clancy | Shinobu Nagumo | Asuma Shinohara
+
+#0633
+; JP: アニメ「機動戦士ガンダム」で、　アムロの宿敵で赤い<d6e>星といえば？ | シャア / リュウ / スレッガー / カイ
+; K
+Q: In "Gundam", who is Amuro's rival, the Red Comet?
+A: Char | Ryu | Sleggar | Kai
+
+#0634
+; JP: ＮＴＴタウンページのＣＭで有名なキャラクターは？ | ウォーリー / スヌーピー / シンプソンズ / Ｘ−ＭＥＮ
+; R - not verified
+Q: Which character is famous from NTT Town Page phone book ads?
+A: Wally | Snoopy | The Simpsons | X-Men
+
+#0635
+; JP: 正太郎少年が操る、巨大ロボットが活躍するアニメのタイトルは？ | 鉄人２８号 / 鉄腕アトム / 大鉄人１７ / おれは鉄兵
+; K - Gigantor in the US
+Q: In which anime does the boy Shotaro control a giant robot?
+A: Tetsujin 28 | Tetsuwan Atom | Daitetsujin 17 | Ore wa Teppei
+
+#0636
+; JP: アニメ「鉄腕アトム」で、アトムの妹の名前は？ | ウラン / コバルト / プルトン / オゾン
+; K
+Q: In "Astro Boy", what is Astro's little sister called?
+A: Uran | Cobalt | Pluton | Ozone
+
+#0637
+; JP: アニメ映画「となりのトトロ」で、バスになって登場した動物は？ | ネコ / イヌ / イタチ / タヌキ
+; K
+Q: In "My Neighbor Totoro", which animal turns up as a bus?
+A: Cat | Dog | Weasel | Raccoon dog
+
+#0638
+; JP: アニメ「ジャングル大帝」で、　　レオの父親の名前は？ | パンジャ / コジャ / ペルシャ / パジャマ
+; R - Caesar in the US dub
+Q: In "Jungle Emperor", what is Leo's father called?
+A: Panja | Koja | Persia | Pajama
+
+#0639
+; JP: 次のうち、ほうれん草を食べると　強くなるアニメの主人公は誰？ | ポパイ / スーパーマン / Ｘマン / スパイダーマン
+; K
+Q: Which cartoon hero gets strong by eating spinach?
+A: Popeye | Superman | X-Man | Spider-Man
+
+#0640
+; JP: 漫画「ああっ女神さまっ」に　　　登場する、女神三姉妹の長女は？ | ウルド / ベルダンディ / スクルド / バイキルト
+; K - Bikiruto = Dragon Quest spell (joke)
+Q: In "Oh My Goddess!", who is the eldest of the goddess sisters?
+A: Urd | Belldandy | Skuld | Bikiruto
+
+#0641
+; JP: アニメ「天才バカボン」の　　　　バカボンパパが卒業した大学は？ | バカダ大学 / アホセイ大学 / マヌケオー大学 / ダメージ大学
+; R - puns on Waseda / Keio
+Q: In "Tensai Bakabon", which college did Papa attend?
+A: Bakada Univ. | Ahosei Univ. | Manukeo Univ. | Damage Univ.
+
+#0642
+; JP: 宮崎駿作品のアニメ映画「紅の豚」の舞台となった国は？ | イタリア / オランダ / モナコ / ルクセンブルグ
+; K
+Q: Which country is Miyazaki's film "Porco Rosso" set in?
+A: Italy | Netherlands | Monaco | Luxembourg
+
+#0643
+; JP: 次のうち、「仮面ライダー」で、　仮面ライダー１号に変身するのは？ | 本郷猛 / 一文字隼人 / 風見志郎 / 神圭介
+; R
+Q: In "Kamen Rider", who turns into Kamen Rider 1?
+A: Takeshi Hongo | H. Ichimonji | Shiro Kazami | Keisuke Jin
+
+#0644
+; JP: 特撮「レインボーマン」に変身するヤマトタケシは誰の元で修行した？ | ダイバ・ダッタ / ダイバ・ヤッタ / ダイバ・デシタ / ダイバ・デンガナ
+; R - dialect puns on Daiba Datta
+Q: In "Rainbowman", who trained Takeshi Yamato?
+A: Daiba Datta | Daiba Yatta | Daiba Deshita | Daiba Dengana
+
+#0645
+; JP: アニメ「ベルサイユのばら」に　　登場する、男装の麗人の名前は？ | オスカル / アンドレ / シモーヌ / アントワネット
+; K - Lady Oscar
+Q: In "The Rose of Versailles", who is the woman dressed as a man?
+A: Oscar | Andre | Simone | Antoinette
+
+#0646
+; JP: アニメ「北斗の拳」の主人公、　　ケンシロウの恋人の名は？ | ユリア / ソリア / マリア / ドリア
+; K
+Q: In "Fist of the North Star", who is Kenshiro's love?
+A: Yuria | Soria | Maria | Doria
+
+#0647
+; JP: 漫画「ＹＡＷＡＲＡ！」の　　　　ヒロインの名字は？ | 猪熊 / 荒熊 / 藤堂 / 本阿弥
+; R
+Q: In "Yawara!", what is the heroine's family name?
+A: Inokuma | Araguma | Todo | Honami
+
+#0648
+; JP: 「らんま１／２」の早乙女乱馬は、お湯をかぶると[?][?]に変身する？ | 女の子 / パンダ / 黒豚 / ネコ
+; K - FIXED: the original says hot water; cold water makes Ranma a girl (hot water turns her back)
+Q: In "Ranma 1/2", cold water turns Ranma into a ____.
+A: Girl | Panda | Black pig | Cat
+
+#0649
+; JP: アニメ「リボンの騎士」の主人公の少女の名前は？ | サファイア / ルビー / オパール / ガーネット
+; K
+Q: In "Princess Knight", what is the heroine's name?
+A: Sapphire | Ruby | Opal | Garnet
+
+#0650
+; JP: 漫画家・高橋留美子の短編集の　　題名は、[?][?]ワールド？ | るーみっく / るみにずむ / るーみんぐ / るみこん
+; K
+Q: Rumiko Takahashi's short story collection is "____ World".
+A: Rumic | Ruminism | Ruming | Rumikon
+
+#0651
+; JP: 漫画「はいからさんが通る」の舞台となった、時代は？ | 大正 / 明治 / 昭和 / 江戸
+; R
+Q: In which era is the manga "Haikara-san ga Toru" set?
+A: Taisho | Meiji | Showa | Edo
+
+#0652
+; JP: アニメ「ひみつのアッコちゃん」でアッコちゃんが魔法で使うのは？ | コンパクト / ペンダント / 指輪 / ステッキ
+; R
+Q: In "Himitsu no Akko-chan", what does Akko use for magic?
+A: A compact | A pendant | A ring | A wand
+
+#0653
+; JP: ドラえもんの色は青色ですが、　　妹のドラミは何色？ | 黄 / ピンク / 紫 / 肌色
+; R
+Q: Doraemon is blue. What color is his sister Dorami?
+A: Yellow | Pink | Purple | Skin color
+
+#0654
+; JP: 初代ウルトラマンを倒した　　　　怪獣の名前は？ | ゼットン / バルタン星人 / ネロンガ / シーボーズ
+; K
+Q: Which monster defeated the original Ultraman?
+A: Zetton | Baltan | Neronga | Seabozu
+
+#0655
+; JP: アニメ「ミンキーモモ」で、　　　２代目モモはどこから来た？ | マリンナーサ / フェナリナーサ / ミンキナーサ / スカイナーサ
+; R
+Q: In "Minky Momo", where did the second Momo come from?
+A: Marinarsa | Fenarinarsa | Minkinarsa | Skynarsa
+
+#0656
+; JP: 「ルパン三世」で、ルパンを執<d80>に追いかけるＩＣＰＯの警部は？ | 銭形 / 士方 / 宗方 / 雛形
+; K
+Q: In "Lupin III", which ICPO inspector chases Lupin?
+A: Zenigata | Hijikata | Munakata | Hinagata
+
+#0657
+; JP: アニメ「幽☆遊☆白書」の主人公、浦飯幽助の必殺技は？ | 霊丸 / マッハパンチ / ペガサス流星拳 / 波動拳
+; R - Reigan
+Q: In "Yu Yu Hakusho", what is Yusuke's special move?
+A: Spirit Gun | Mach Punch | Pegasus Meteor | Hadoken
+
+#0658
+; JP: アニメ映画「魔女の宅急便」に、　登場する黒猫の名前は？ | ジジ / キキ / ララ / ルナ
+; K
+Q: In "Kiki's Delivery Service", what is the black cat called?
+A: Jiji | Kiki | Lala | Luna
+
+#0659
+; JP: アニメ「ルパン三世」で、ルパンの声をやっている人は？ | 山田康雄 / 山田隆夫 / 山田かまち / 山田五十鈴
+; R
+Q: Who is the voice of Lupin in "Lupin III"?
+A: Yasuo Yamada | Takao Yamada | Kamachi Yamada | Isuzu Yamada
+
+#0660
+; JP: 次のうち、アニメ「タイムボカン」の敵のボスの名前は？ | ドクロベエ / ヤジロベエ / トクロベエ / マグロベエ
+; R - FIXED: Dokurobei is the boss in "Yatterman", not "Time Bokan" (Time Bokan's villains have no boss)
+Q: In "Yatterman", who is the villains' boss?
+A: Dokurobei | Yajirobei | Tokurobei | Magurobei
+
+#0661
+; JP: アニメ「銀河鉄道９９９」で、　　メーテルと共に旅立った少年は？ | 鉄郎 / トチロー / 達郎 / 仙一
+; K
+Q: In "Galaxy Express 999", which boy set off with Maetel?
+A: Tetsuro | Tochiro | Tatsuro | Senichi
+
+#0662
+; JP: アニメ「魔法使いサリー」で、　　サリーが住む家は、元は何だった？ | 木 / ゴミ / カボチャ / 空き地
+; R - not verified
+Q: In "Sally the Witch", what was Sally's house originally?
+A: A tree | Garbage | A pumpkin | An empty lot
+
+#0663
+; JP: 「恐竜戦隊ジュウレンジャー」で、ブライに余命を与えた精霊の名は？ | クロト / プロト / クロス / タロス
+; R - not verified
+Q: In "Zyuranger", which spirit gave Burai more time to live?
+A: Clotho | Proto | Cross | Talos
+
 ; ---- Anime & manga, tier 2 ----
 #0738
 Q: In the manga "Shonen Ashibe", what is the baby seal called?
