@@ -3652,6 +3652,154 @@ A: LA Kings | Edmonton Oilers | St. Louis Blues | NY Rangers
 Src: https://en.wikipedia.org/wiki/The_Trade_(ice_hockey)
 Status: ok
 
+; ---- Anime & manga
+#0544
+; WAS: In "Touch", what is the heroine's name? | Minami Asakura
+Q: In "Ranma 1/2", who is Ranma's fiancee?
+A: Akane | Shampoo | Ukyo | Kodachi
+Src: https://en.wikipedia.org/wiki/Akane_Tendo
+Status: ok
+
+#0545
+; WAS: In "Touch", how did Kazuya Uesugi die? | Traffic accident
+Q: In "Bambi", what happens to Bambi's mother?
+A: Shot by hunter | Lost in a fire | Falls ill | Runs away
+Src: https://en.wikipedia.org/wiki/Bambi
+Status: ok
+
+#0546
+; WAS: In "Sazae-san", the Isono family has ____ members. | 4
+Q: In "The Simpsons", how many kids do Homer and Marge have?
+A: 3 | 2 | 4 | 5
+Src: https://en.wikipedia.org/wiki/The_Simpsons
+Status: ok
+
+#0547
+; WAS: In "Sazae-san", the Fuguta family has ____ members. | 3
+Q: In "The Flintstones", who is Fred and Wilma's daughter?
+A: Pebbles | Bamm-Bamm | Dino | Betty
+Src: https://en.wikipedia.org/wiki/Pebbles_Flintstone
+Status: ok
+
+#0550
+; WAS: In "Doraemon", what's the nickname of Nobita's big bully? | Gian
+Q: In "Calvin and Hobbes", who is the bully who picks on Calvin?
+A: Moe | Rosalyn | Susie | Hobbes
+Src: https://en.wikipedia.org/wiki/List_of_Calvin_and_Hobbes_characters
+Status: ok
+
+#0551
+; WAS: In "Ninja Hattori-kun", what is Hattori's dog called? | Shishimaru
+Q: Which cartoon dog solves mysteries with his pal Shaggy?
+A: Scooby-Doo | Astro | Snoopy | Muttley
+Src: https://en.wikipedia.org/wiki/Scooby-Doo_(character)
+Status: ok
+
+#0553
+; WAS: What was NHK's first anime series? | Conan
+Q: Which was the first Japanese TV anime shown in the US, in 1963?
+A: Astro Boy | Speed Racer | Kimba | Gigantor
+Src: https://en.wikipedia.org/wiki/Astro_Boy_(1963_TV_series)
+Status: ok
+
+#0554
+; WAS: In "Humanoid Monster Bem", the woman who uses a whip is? | Bela
+Q: In "The Addams Family", what is Gomez's wife called?
+A: Morticia | Wednesday | Lily | Elvira
+Src: https://en.wikipedia.org/wiki/Morticia_Addams
+Status: ok
+
+#0559
+; WAS: In "Urusei Yatsura", which rich boy always carries a katana? | Shutaro Mendo
+Q: Which Marvel hero is really millionaire Tony Stark?
+A: Iron Man | Captain America | Thor | Hulk
+Src: https://en.wikipedia.org/wiki/Iron_Man
+Status: ok
+
+#0561
+; WAS: In "Juspion", what is the female assistant android called? | Anri
+Q: In "Power Rangers", what color is Kimberly's suit?
+A: Pink | Yellow | Blue | White
+Src: https://en.wikipedia.org/wiki/Kimberly_Hart
+Status: ok
+
+#0563
+; WAS: In "The Laughing Salesman", what is the hero's name? | Fukuzo Moguro
+Q: In "Speed Racer", what is Speed's car called?
+A: Mach 5 | Mach 1 | Mach GoGoGo | Racer X
+Src: https://en.wikipedia.org/wiki/Mach_Five
+Status: ok
+
+#0565
+; WAS: Which steam engine is a regular on the kids' show "Ponkickies"? | Thomas
+Q: What number is painted on Thomas the Tank Engine?
+A: 1 | 2 | 3 | 7
+Src: https://en.wikipedia.org/wiki/Thomas_the_Tank_Engine
+Status: ok
+
+#0567
+; WAS: In "Mister Ajikko", what is the diner Yoichi runs called? | Hinode Diner
+Q: What is Garfield's favorite food?
+A: Lasagna | Pizza | Spaghetti | Burgers
+Src: https://en.wikipedia.org/wiki/Garfield_(character)
+Status: ok
+
+#0570
+; WAS: Which anime has time travel in insect-shaped machines? | Time Bokan
+Q: Which cartoon dog travels in time with the WABAC machine?
+A: Mr. Peabody | Snoopy | Scooby-Doo | Huckleberry
+Src: https://en.wikipedia.org/wiki/Mr._Peabody
+Status: ok
+
+#0572
+; WAS: Which Buichi Terasawa work aired on NHK satellite TV? | Kabuto
+Q: Who created Spider-Man together with Steve Ditko?
+A: Stan Lee | Jack Kirby | Bob Kane | Frank Miller
+Src: https://en.wikipedia.org/wiki/Spider-Man
+Status: ok
+
+#0573
+; WAS: In "Sailor Moon", who turns into Sailor Moon? | Usagi Tsukino
+Q: In the English "Sailor Moon", what is Sailor Moon's real name?
+A: Serena | Amy | Raye | Lita
+Src: https://en.wikipedia.org/wiki/Sailor_Moon_(character)
+Status: ok
+
+#0574
+; WAS: Which of these characters is the youngest? | Shin-chan
+Q: In "Peanuts", who is Charlie Brown's little sister?
+A: Sally | Lucy | Marcie | Frieda
+Src: https://en.wikipedia.org/wiki/Sally_Brown
+Status: ok
+
+#0577
+; WAS: In "Touch", which club was Tatsuya in before baseball? | Boxing
+Q: Which Looney Tunes character always chases the Road Runner?
+A: Wile E. Coyote | Sylvester | Elmer Fudd | Yosemite Sam
+Src: https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner
+Status: ok
+
+#0580
+; WAS: In "Ushio and Tora", Ushio wields the ____ Spear. | Beast
+Q: Which Marvel hero wields the hammer Mjolnir?
+A: Thor | Hercules | Iron Man | Hulk
+Src: https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)
+Status: ok
+
+#0581
+; WAS: In "Urusei Yatsura", which high school do Lum and Ataru attend? | Tomobiki High
+Q: In the Archie comics, which town do Archie and friends live in?
+A: Riverdale | Springfield | Smallville | Bedrock
+Src: https://en.wikipedia.org/wiki/Riverdale_(Archie_Comics)
+Status: ok
+
+#0583
+; WAS: What is the name of Doraemon's little sister? | Dorami
+Q: Donald Duck's three nephews are Huey, Dewey and ____.
+A: Louie | Lenny | Larry | Danny
+Src: https://en.wikipedia.org/wiki/Huey,_Dewey,_and_Louie
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

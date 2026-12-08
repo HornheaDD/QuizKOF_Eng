@@ -6,25 +6,245 @@
 ; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
 
 ; ---- Anime & manga, tier 1 ----
+#0544
+; JP: アニメ「タッチ」に登場する、　　ヒロインの名前は？ | 浅倉南 / 鹿島みゆき / 古賀春華 / 雨宮ひかり
+; R - Mitsuru Adachi's Touch
+Q: In "Touch", what is the heroine's name?
+A: Minami Asakura | Miyuki Kashima | Haruka Koga | Hikari Amamiya
+
+#0545
+; JP: アニメ「タッチ」で、上杉和也の　死因は？ | 交通事故 / 白血病 / 心臓マヒ / デッドボール
+; R
+Q: In "Touch", how did Kazuya Uesugi die?
+A: Car accident | Leukemia | Heart attack | Hit by a pitch
+
+#0546
+; JP: アニメ「サザエさん」、　　　　　さて、磯野家は[?][?]人家族？ | ４ / ７ / ５ / ８
+; R - Namihei, Fune, Katsuo, Wakame
+Q: In "Sazae-san", the Isono family has ____ members.
+A: 4 | 7 | 5 | 8
+
+#0547
+; JP: アニメ「サザエさん」、　　　　　さて、フグタ家は[?][?]人家族？ | ３ / ４ / ７ / ５
+; R - Sazae, Masuo, Tara
+Q: In "Sazae-san", the Fuguta family has ____ members.
+A: 3 | 4 | 7 | 5
+
 #0548
+; JP: アニメ「鉄腕アトム」で、アトムの兄弟はウランと誰？ | コバルト / ニッケル / マンガン / クローム
+; K
 Q: In "Astro Boy", Astro's siblings are Uran and who?
 A: Cobalt | Nickel | Manganese | Chrome
 
 #0549
+; JP: アニメ「機動戦士ガンダム」で、　連邦軍と戦っていたのは？ | ジオン公国 / ザンスカール帝国 / アクシズ / エゥーゴ
+; K
 Q: In "Mobile Suit Gundam", who was fighting the Federation?
 A: Zeon | Zanscare Empire | Axis | AEUG
 
 #0550
+; JP: アニメ「ドラえもん」で、のび太をいじめる大柄な少年のあだ名は？ | ジャイアン / ブタゴリラ / ゴリライモ / スネ夫
+; R - Butagorilla (Kiteretsu), Gorilaimo (Gonbe)
 Q: In "Doraemon", what's the nickname of Nobita's big bully?
-A: Gian | Butagorilla | Gorilla-imo | Suneo
+A: Gian | Butagorilla | Gorilaimo | Suneo
+
+#0551
+; JP: アニメ「忍者ハットリくん」で、　ハットリくんの飼い犬の名前は？ | シシマル / ケンイチ / ケムマキ / ピョン吉
+; R
+Q: In "Ninja Hattori-kun", what is Hattori's dog called?
+A: Shishimaru | Kenichi | Kemumaki | Pyonkichi
 
 #0552
+; JP: アニメ映画「魔女の宅急便」で、　主人公の女の子の名前は？ | キキ / トトロ / ナウシカ / シータ
+; K
 Q: Who is the heroine of the film "Kiki's Delivery Service"?
 A: Kiki | Totoro | Nausicaa | Sheeta
 
+#0553
+; JP: ＮＨＫ初のアニメのタイトルは？ | 未来少年コナン / 鉄腕アトム / 流星少年ソラン / 怪獣王子
+; R - Future Boy Conan (1978)
+Q: What was NHK's first anime series?
+A: Conan | Astro Boy | Space Boy Soran | Kaiju Prince
+
+#0554
+; JP: アニメ「妖怪人間ベム」で、　　　鞭を使う、女の妖怪人間の名前は？ | ベラ / ベロ / 五輪真弓 / ベム
+; R - Itsuwa Mayumi = singer (joke)
+Q: In "Humanoid Monster Bem", the woman who uses a whip is?
+A: Bela | Belo | Mayumi Itsuwa | Bem
+
 #0555
+; JP: 漫画「スラムダンク」で、　　　　描かれているスポーツは？ | バスケット / サッカー / ドッジボール / アメフト
+; K
 Q: Which sport is the manga "Slam Dunk" about?
 A: Basketball | Soccer | Dodgeball | Football
+
+#0556
+; JP: 特撮「仮面ライダー」で、ライダーのモチーフとなった昆虫は？ | バッタ / クワガタ / カマキリ / クモ
+; C - Masked Rider in the West
+Q: In "Kamen Rider", which insect is the Rider modeled on?
+A: Grasshopper | Stag beetle | Mantis | Spider
+
+#0557
+; JP: 「美少女戦士セーラームーン」で、主人公達を助ける謎の男性戦士は？ | タキシード仮面 / セーラー玉三郎 / 海野仮面 / けっこう仮面
+; K - Sailor Tamasaburo (joke), Umino
+Q: In "Sailor Moon", which mystery man helps the girls?
+A: Tuxedo Mask | Tamasaburo | Umino Mask | Kekko Kamen
+
+#0558
+; JP: アニメ「赤毛のアン」で、アンを　引き取った老人の名前は？ | マシュー / トーヤ / ジョルジュ / アダモちゃん
+; K - Adamo-chan = comedian (joke)
+Q: In "Anne of Green Gables", which old man takes Anne in?
+A: Matthew | Toya | Georges | Adamo-chan
+
+#0559
+; JP: 漫画「うる星やつら」で、日本刀を常備する、金持ちといえば？ | 面堂終太郎 / 新堂功太郎 / 諸星あたる / 山本コータロー
+; R - Kotaro Yamamoto = singer (joke)
+Q: In "Urusei Yatsura", which rich boy always carries a katana?
+A: Shutaro Mendo | Kotaro Shindo | Ataru Moroboshi | Kotaro Yamamoto
+
+#0560
+; JP: アニメ「うる星やつら」の主人公　ラムが普段着ている服の柄は？ | トラジマ / ヒョウガラ / チェック / ゼブラ
+; K
+Q: In "Urusei Yatsura", what pattern is Lum's usual outfit?
+A: Tiger stripes | Leopard print | Check | Zebra
+
+#0561
+; JP: 特撮「巨獣特捜ジャスピオン」の　女性助手アンドロイドの名前は？ | アンリ / タックル / ビジンダー / アニー
+; R - Kyoju Tokuso Juspion (1985), android Anri
+Q: In "Juspion", what is the female assistant android called?
+A: Anri | Tackle | Bijinder | Annie
+
+#0562
+; JP: アニメ映画「魔女の宅急便」で、　キキが一人立ちしたのは、[?][?]歳？ | １３ / １５ / １１ / １４
+; K
+Q: In "Kiki's Delivery Service", Kiki leaves home at age ____.
+A: 13 | 15 | 11 | 14
+
+#0563
+; JP: アニメ「笑ウせぇるすまん」の　　主人公は？ | 喪黒服造 / 羽黒服蔵 / 喪黒服蔵 / 服部半蔵
+; R - C - real name Fukuzo Moguro; the original's kanji-pun wrong answers don't survive romanization
+Q: In "The Laughing Salesman", what is the hero's name?
+A: Fukuzo Moguro | Fukuzo Haguro | Fukuzo Mokuro | Hanzo Hattori
+
+#0564
+; JP: ミッキーマウスの彼女の名前は？ | ミニー / アニー / ミミー / ドナルド
+; K
+Q: What is the name of Mickey Mouse's girlfriend?
+A: Minnie | Annie | Mimi | Donald
+
+#0565
+; JP: 「ポンキッキーズ」で、おなじみの機関車といえば？ | トーマス / トースト / ゴエモン / ヤエモン
+; R - Thomas segments ran on Ponkickies
+Q: Which steam engine is a regular on the kids' show "Ponkickies"?
+A: Thomas | Toast | Goemon | Yaemon
+
+#0566
+; JP: ミッキーマウスの友達の　　　　　アヒルの名前は？ | ドナルド / ロナルド / ロナウド / レオナルド
+; K
+Q: What is the name of Mickey Mouse's duck friend?
+A: Donald | Ronald | Ronaldo | Leonardo
+
+#0567
+; JP: 「ミスター味っ子」で、味吉陽一がきりもりする食堂の名前は？ | ひので食堂 / かえで食堂 / おいで食堂 / 味皇食堂
+; R
+Q: In "Mister Ajikko", what is the diner Yoichi runs called?
+A: Hinode Diner | Kaede Diner | Oide Diner | Ajiou Diner
+
+#0568
+; JP: アニメ「ポパイ」で、ポパイの　　彼女の名前は？ | オリーブ / アンアン / ノンノ / ハナコ
+; K - An-an, Non-no, Hanako = magazines (joke)
+Q: In "Popeye", what is Popeye's girlfriend called?
+A: Olive | An-an | Non-no | Hanako
+
+#0569
+; JP: 次のうち、アニメ「ポパイ」で、　ポパイの宿敵は誰？ | ブルート / プルート / フルード / フルーツ
+; K
+Q: In "Popeye", who is Popeye's archenemy?
+A: Bluto | Pluto | Fluto | Fruits
+
+#0570
+; JP: 次のうち、昆虫型のマシンでタイムトラベルをするアニメの題名は？ | タイムボカン / ミクロイドＳ / ムテキング / スタージンガー
+; R
+Q: Which anime has time travel in insect-shaped machines?
+A: Time Bokan | Microid S | Muteking | Starzinger
+
+#0571
+; JP: ウルトラマンが、地球上で戦える　時間は、[?][?]分？ | ３ / ５ / ７ / １５
+; K
+Q: Ultraman can only fight on Earth for ____ minutes.
+A: 3 | 5 | 7 | 15
+
+#0572
+; JP: ＮＨＫ衛星放送でオンエアーされていた、寺沢武一の作品は？ | カブト / コブラ / バオー / ゴクウ
+; R - not verified
+Q: Which Buichi Terasawa work aired on NHK satellite TV?
+A: Kabuto | Cobra | Baoh | Goku
+
+#0573
+; JP: 「美少女戦士セーラームーン」で、セーラームーンに変身するのは？ | 月野うさぎ / 雪野うさぎ / 海野うさぎ / 月野うなぎ
+; R - Serena in the English dub
+Q: In "Sailor Moon", who turns into Sailor Moon?
+A: Usagi Tsukino | Usagi Yukino | Usagi Umino | Unagi Tsukino
+
+#0574
+; JP: 次のキャラクターのうち、　　　　一番年下なの誰？ | のはらしんのすけ / さくらももこ / バカボン / 野比ノビ太
+; R - Shin-chan 5; Bakabon, Momoko, Nobita are schoolkids
+Q: Which of these characters is the youngest?
+A: Shin-chan | Momoko Sakura | Bakabon | Nobita Nobi
+
+#0575
+; JP: アニメ「宇宙戦艦ヤマト」で、空間をねじ曲げる航行法を何という？ | ワープ航法 / ループ航法 / ソープ航法 / テレポート航法
+; K - Star Blazers in the US
+Q: In "Space Battleship Yamato", bending space to travel is?
+A: Warp | Loop | Soap | Teleport
+
+#0576
+; JP: アニメ「フランダースの犬」で、　ネロが飼っていた犬の名前は？ | パトラッシュ / メルクル / フランダース / ラスカル
+; K
+Q: In "A Dog of Flanders", what is Nello's dog called?
+A: Patrasche | Merkle | Flanders | Rascal
+
+#0577
+; JP: 「タッチ」で、上杉達也が野球部に入る前に、入っていたクラブは？ | ボクシング部 / 新体操部 / 写真部 / サッカー部
+; R
+Q: In "Touch", which club was Tatsuya in before baseball?
+A: Boxing | Rhythmic gym. | Photography | Soccer
+
+#0578
+; JP: アニメ「アルプスの少女ハイジ」に登場した、足の不自由な少女は？ | クララ / ペリーヌ / セーラ / フローネ
+; K
+Q: In "Heidi, Girl of the Alps", which girl cannot walk?
+A: Clara | Perrine | Sara | Flone
+
+#0579
+; JP: 「赤毛のアン」の舞台、プリンス・エドワード島がある国は？ | カナダ / イギリス / アメリカ / 野生の王国
+; K - Wild Kingdom = TV show (joke)
+Q: Prince Edward Island, home of "Anne of Green Gables", is in?
+A: Canada | Britain | USA | Wild Kingdom
+
+#0580
+; JP: 漫画「うしおととら」で、うしおが持っている武器は“[?][?]の槍”？ | けもの / ロンギヌス / 清政 / オーディン
+; R - the Beast Spear
+Q: In "Ushio and Tora", Ushio wields the ____ Spear.
+A: Beast | Longinus | Kiyomasa | Odin
+
+#0581
+; JP: アニメ「うる星やつら」のラムや、あたるの通う高校の名は？ | 友引高校 / 仏滅高校 / 大安高校 / 先負高校
+; R - day names of the Japanese calendar
+Q: In "Urusei Yatsura", which high school do Lum and Ataru attend?
+A: Tomobiki High | Butsumetsu High | Taian High | Senbu High
+
+#0582
+; JP: アルカディア号を駆って、宇宙を　またにかける海賊の名前は？ | ハーロック / エメラルダス / トチロー / メーテル
+; K
+Q: Who is the pirate who roams space in the Arcadia?
+A: Harlock | Emeraldas | Tochiro | Maetel
+
+#0583
+; JP: ドラえもんの妹の名前は？ | ドラミ / ドラコ / ジャイコ / ドラエ
+; R
+Q: What is the name of Doraemon's little sister?
+A: Dorami | Dorako | Jaiko | Dorae
 
 ; ---- Anime & manga, tier 2 ----
 #0738
