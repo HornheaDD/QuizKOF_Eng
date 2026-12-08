@@ -2395,31 +2395,301 @@ Q: Racehorses are mainly Thoroughbreds and which breed?
 A: Arab | Mixed | Texas | French
 
 ; ---- Sports, tier 3 ----
+#0432
+; JP: ’９２年の皐月賞、日本ダービーを逃げきった馬の名前は？ | ミホノブルボン / ミホシンザン / ライスシャワー / トウカイテイオー
+; K
+Q: Which front-runner won the 1992 Satsuki Sho and Derby?
+A: Mihono Bourbon | Miho Shinzan | Rice Shower | Tokai Teio
+
+#0433
+; JP: ９３年にヤクルトが日本一を決めたとき、投げていた投手は？ | 高津臣吾 / 内藤尚行 / 岡林洋一 / 川崎憲次郎
+; K
+Q: Who was pitching when Yakult clinched the 1993 Japan Series?
+A: Shingo Takatsu | N. Naito | Y. Okabayashi | K. Kawasaki
+
 #0434
 Q: Nick Price won the 1994 British Open. Where is he from?
 A: Zimbabwe | Britain | South Africa | India
+
+#0435
+; JP: １９９３年プロ野球で王者になったヤクルトは何年ぶりの日本一？ | １５年 / １４年 / １７年 / １６年
+; K
+Q: Yakult's 1993 Japan Series win was its first in how many years?
+A: 15 | 14 | 17 | 16
 
 #0436
 Q: The term "dead heat" comes from which sport?
 A: Horse racing | Marathon | Auto racing | Weightlifting
 
+#0437
+; JP: ＷＡＲスペシャル、パワーボムを得意とする大相撲出身のレスラーは？ | 天龍源一郎 / 維新力 / アジャ・コング / 高田延彦
+; K
+Q: Which ex-sumo wrestler uses the WAR Special and powerbomb?
+A: G. Tenryu | Ishinriki | Aja Kong | Nobuhiko Takada
+
 #0438
 Q: In football (USA), how many players are on each team?
 A: 11 | 12 | 14 | 15
+
+#0439
+; JP: アントニオ猪木が、率いる新日本　プロレスの社長は？ | 坂口征二 / ジャイアント馬場 / 長州力 / 藤波辰<d92>
+; K
+Q: Who is president of Antonio Inoki's New Japan Pro-Wrestling?
+A: Seiji Sakaguchi | Giant Baba | Riki Choshu | T. Fujinami
 
 #0440
 Q: Who first ran the Olympic men's 100m in under 10 seconds?
 A: Hines | Lewis | Johnson | Smith
 
+#0441
+; JP: 広島アジア大会サッカーで、韓国に敗れ全日本監督を勇退したのは？ | ファルカン / オフト / ジーコ / バクスター
+; K
+Q: Which Japan coach quit after losing to Korea in 1994?
+A: Falcao | Ooft | Zico | Baxter
+
+#0442
+; JP: シンボリドルフがジャパンカップを勝った時の２着馬は？ | ロッキータイガー / カツラギエース / ミホシンザン / タマモクロス
+; K
+Q: Who was second when Symboli Rudolf won the Japan Cup?
+A: Rocky Tiger | Katsuragi Ace | Miho Shinzan | Tamamo Cross
+
 #0443
 Q: How many jumpers are on a ski jumping team?
 A: 4 | 3 | 6 | 5
 
+#0444
+; JP: スキーの複合競技団体戦は、　　　何人で行われるか？ | ３人 / ２人 / ４人 / ５人
+; K
+Q: How many skiers are on a Nordic combined team?
+A: 3 | 2 | 4 | 5
+
+#0445
+; JP: スポーツウェアなどに使われる、　ジャージーとは、何の名前？ | 島の名前 / 人の名前 / 山の名前 / 動物の名前
+; K
+Q: The sportswear fabric jersey is named after what?
+A: An island | A person | A mountain | An animal
+
+#0446
+; JP: ツール・ド・フランスの優勝者に与えられるマイヨ・ジョーヌの色は？ | 黄 / トリコロール / 青 / 茶
+; K
+Q: What color is the maillot jaune of the Tour de France winner?
+A: Yellow | Tricolor | Blue | Brown
+
+#0447
+; JP: トーネード、フライングダッチマン等のクラスがあるスポーツは？ | ヨット / ボードセイリング / サーフィン / スケートボード
+; K
+Q: Which sport has classes like the Tornado and the Flying Dutchman?
+A: Sailing | Windsurfing | Surfing | Skateboarding
+
+#0448
+; JP: ハンドボールで、プレイヤーは、　何歩までボールを持って歩ける？ | ３歩 / １歩 / ５歩 / ２歩
+; K
+Q: In handball, how many steps can you take holding the ball?
+A: 3 | 1 | 5 | 2
+
+#0449
+; JP: ビリヤードで、玉にひねりを与えることを何という？ | イングリッシュ / アメリカン / フレンチ / メキシカン
+; K
+Q: In billiards, what is putting spin on the ball called?
+A: English | American | French | Mexican
+
+#0450
+; JP: フェンシング用語で「初め」を示す言葉は？ | アレ / ソレ / コレ / ドレ
+; C - joke answers: Japanese "sore / kore / dore" (that / this / which)
+Q: Which word starts a bout in fencing?
+A: Allez | Sore | Kore | Dore
+
+#0451
+; JP: プロボクシングの１６階級で、　　ストロー級の次に軽い階級は？ | Ｊフライ / Ｊフェザー / Ｊバンタム / Ｊライト
+; K
+Q: Which boxing weight class is next above strawweight?
+A: Jr. fly | Jr. feather | Jr. bantam | Jr. light
+
+#0452
+; JP: プロ野球で、「ネッピー」という　マスコットを持つ球団は？ | オリックス / 日本ハム / ヤクルト / 横浜
+; K
+Q: Which Japanese baseball team has the mascot "Neppie"?
+A: Orix | Nippon-Ham | Yakult | Yokohama
+
+#0453
+; JP: プロ野球のセ・リーグで、　　　　グランド上にいる審判は何人？ | ４人 / ５人 / ６人 / ７人
+; K
+Q: How many umpires are on the field in a Central League game?
+A: 4 | 5 | 6 | 7
+
+#0454
+; JP: プロ野球の公式ボールの　　　　　縫目の数は？ | １０８ / １１８ / １２８ / １３８
+; K
+Q: How many stitches are on an official baseball?
+A: 108 | 118 | 128 | 138
+
+#0455
+; JP: プロ野球選手の年俸は、　　　　　次のうち、どれにあたる？ | 事業所得 / 給与所得 / 雑所得 / 不労所得
+; K
+Q: For Japanese tax, a pro baseball player's salary counts as?
+A: Business income | Wages | Misc. income | Unearned income
+
+#0456
+; JP: ボクシングで、足の位置をすばやく替えながらパンチを打つ攻撃を？ | シフトブロー / ステップブロー / スキップブロー / ウェイブブロー
+; K
+Q: In boxing, a punch thrown while switching feet is a?
+A: Shift blow | Step blow | Skip blow | Wave blow
+
+#0457
+; JP: ボクシングで、頭を下げたり上体をかがめて攻撃をかわす防御法を？ | ダッキング / ウェイビング / クリンチ / フリッカー
+; K
+Q: In boxing, dodging by dropping the head and upper body is?
+A: Ducking | Weaving | Clinch | Flicker
+
+#0458
+; JP: ボクシングのバンタム級において、その制限は何キロ以下？ | ５４キロ / ５７キロ / ５９キロ / ５２キロ
+; K
+Q: What is the weight limit for boxing's bantamweight class?
+A: 54 kg | 57 kg | 59 kg | 52 kg
+
+#0459
+; JP: マジック・ジョンソンがプレーしていたＮＢＡのチームは？ | レイカーズ / ブルズ / サンズ / ４９ｅｒｓ
+; K
+Q: Which NBA team did Magic Johnson play for?
+A: Lakers | Bulls | Suns | 49ers
+
+#0460
+; JP: リトアニアの、バルセロナ五輪公式ユニフォームをデザインした人は？ | 三宅一生 / 高田賢三 / 山本寛斎 / 森英恵
+; K
+Q: Who designed Lithuania's uniforms for Barcelona 1992?
+A: Issey Miyake | Kenzo Takada | Kansai Yamamoto | Hanae Mori
+
+#0461
+; JP: 引退した千代の富士が、最後に　　対戦したのは？ | 貴闘力 / 貴花田 / 曙 / 北の海
+; K
+Q: Who was the retiring Chiyonofuji's last opponent?
+A: Takatoriki | Takahanada | Akebono | Kitanoumi
+
+#0462
+; JP: 弓道では、的の真ん中のことを　　なんという？ | 図星 / 心中 / 道心 / 矢星
+; K
+Q: In Japanese archery, what is the center of the target called?
+A: Zuboshi | Shinju | Doshin | Yaboshi
+
+#0463
+; JP: 競馬などの写真判定に使われる　　カメラは？ | スリットカメラ / スポットカメラ / ドライブカメラ / ジャストカメラ
+; K
+Q: What camera is used for photo finishes in racing?
+A: Slit camera | Spot camera | Drive camera | Just camera
+
+#0464
+; JP: 近鉄バッファローズの野茂投手が、持っている資格は？ | 電卓検定 / 漢字検定 / ことわざ検定 / 洋裁検定
+; K
+Q: Which certificate does Kintetsu pitcher Nomo hold?
+A: Calculator | Kanji | Proverbs | Dressmaking
+
+#0465
+; JP: 元ロサンゼルス五輪選手の馳浩が、あみだしたオリジナルホールドは？ | 北斗原爆固め / 風車固め / 岩石落し / 膝きめ裸締め
+; K
+Q: Which hold did ex-Olympian Hiroshi Hase invent?
+A: Northern Lights | Windmill hold | Rock drop | Knee-lock choke
+
+#0466
+; JP: 現在、年に６回行われる相撲の本場所のうち、最も歴史の浅いのは？ | 名古屋場所 / 九州場所 / 大阪場所 / 夏場所
+; K
+Q: Of today's six sumo tournaments, which is the newest?
+A: Nagoya | Kyushu | Osaka | Summer
+
+#0467
+; JP: 最も多く横綱を輩出している　　　都道府県は？ | 北海道 / 青森県 / 鹿児島県 / 東京都
+; K
+Q: Which prefecture has produced the most yokozuna?
+A: Hokkaido | Aomori | Kagoshima | Tokyo
+
+#0468
+; JP: 次のＪリーガーのうち、　　　　　一番年上は？ | 本並健治 / メディナベージョ / オルデネビッツ / アルシンド
+; K
+Q: Which of these J.League players is the oldest?
+A: Kenji Honnami | Medina Bello | Ordenewitz | Alcindo
+
+#0469
+; JP: 次のＪリーガーのうち、ヴェルディの藤吉信次より年下なのは？ | ノ・ジュンユン / ロナウド / シジマール / アルシンド
+; K
+Q: Which of these is younger than Verdy's Shinji Fujiyoshi?
+A: Noh Jung-yoon | Ronaldo | Sidmar | Alcindo
+
+#0470
+; JP: 次のうち、全日本女子プロレス所属でないのは？ | キューティー鈴木 / ブル中野 / アジャ・コング / 北斗晶
+; K
+Q: Which of these is NOT in All Japan Women's Pro-Wrestling?
+A: Cutie Suzuki | Bull Nakano | Aja Kong | Akira Hokuto
+
+#0471
+; JP: 自動車レースのうち、　　　　　　最も歴史の古いものは？ | インディ５００ / ル・マン２４時間 / モナコグランプリ / サファリラリー
+; K
+Q: Which of these motor races is the oldest?
+A: Indy 500 | Le Mans | Monaco GP | Safari Rally
+
+#0472
+; JP: 柔道の技の３大分類といえば、　　投げ技、固め技ともう１つは？ | 当身技 / 捨身技 / 間接技 / 急所攻撃
+; K
+Q: Judo techniques are throws, grappling and what?
+A: Strikes | Sacrifices | Joint locks | Groin attacks
+
+#0473
+; JP: 正式な綱引きは、　　　　　　　　１チーム[?][?]人で構成される？ | ８ / ６ / ７ / ９
+; K
+Q: How many people are on an official tug-of-war team?
+A: 8 | 6 | 7 | 9
+
+#0474
+; JP: 台湾の「プロ野球」を、　　　　　漢字で書くと？ | 職業棒球 / 労働野球 / 企業累球 / 台湾星球
+; C - answers by the meaning of the kanji
+Q: How is Taiwan's "pro baseball" written in kanji?
+A: Job stick-ball | Labor ball | Company ball | Star ball
+
+#0475
+; JP: 大正６年大相撲で、回しが外れて　負けた男島の、負けの決まり手は？ | 不浄負け / 一物開陳敗 / 飛出負け / 忌物出
+; K
+Q: In 1917, Otokojima lost when his mawashi fell off. By what?
+A: Fujo-make | Ichimotsu-kai | Tobide-make | Imimono-de
+
+#0476
+; JP: 大相撲の若乃花の血液型はＢ型。　では、貴乃花は何型？ | Ｏ型 / Ｂ型 / Ａ型 / ＡＢ型
+; K
+Q: Wakanohana's blood type is B. What is Takanohana's?
+A: O | B | A | AB
+
+#0477
+; JP: 大相撲の松ヶ根親方の　　　　　　現役時のシコ名は？ | 若島津 / <d93>麟児 / 魁傑 / 琴風
+; K
+Q: What was stablemaster Matsugane's ring name?
+A: Wakashimazu | Kirinji | Kaiketsu | Kotokaze
+
+#0478
+; JP: 大相撲の第１７代の横綱といえば？ | 小錦八十吉 / 双葉山定次 / 朝潮太郎 / 鬼面山谷五郎
+; K
+Q: Who was the 17th yokozuna?
+A: Konishiki | Futabayama | Asashio | Kimenzan
+
+#0479
+; JP: 大相撲の力士・舞ノ海の本名は？ | 長尾秀平 / 小泉政人 / 浪岡貞博 / 松沢英行
+; K
+Q: What is sumo wrestler Mainoumi's real name?
+A: Shuhei Nagao | Masato Koizumi | S. Namioka | H. Matsuzawa
+
 ; ---- Sports, tier 4 ----
+#0496
+; JP: １９９２年に誕生した、読売巨人軍・桑田投手の子供の名前は？ | 真樹 / 真直 / 真人 / 真道
+; R - Masaki Kuwata (b. 1992)
+Q: What did Giants pitcher Kuwata name his son, born in 1992?
+A: Masaki | Manao | Masato | Masamichi
+
 #0497
 ; NOTE: the original marks "16th" as correct; Lillehammer 1994 was the 17th Winter Games.
 Q: The 1994 Lillehammer Olympics were which Winter Olympic Games?
 A: 17th | 16th | 15th | 14th
+
+#0498
+; JP: ９４年春の選抜高校野球大会で完全試合を達成した中野投手は何高校？ | 金沢高校 / 江の川高校 / 常総学園 / 智弁和歌山高校
+; R - Shinpaku Nakano, Kanazawa HS
+Q: Nakano threw a perfect game at the 1994 spring Koshien. For?
+A: Kanazawa HS | Gonokawa HS | Joso Gakuin | Chiben Wakayama
 
 #0499
 Q: An archery target has five colors. Which is in the middle?
@@ -2429,6 +2699,12 @@ A: Yellow | Red | Blue | White
 Q: What is "Handsome Dan", the Yale University mascot?
 A: A bulldog | A bald eagle | A bunny | A brown bear
 
+#0501
+; JP: オリンピックやＷ杯での、　　　　サッカーのサイドラインの長さは？ | １０５ｍ / １０６ｍ / １０４ｍ / １０７ｍ
+; K - FIFA recommended 105 x 68 m
+Q: How long is a World Cup soccer pitch's touchline?
+A: 105 m | 106 m | 104 m | 107 m
+
 #0502
 Q: Under golf rules, how long may you search for a lost ball?
 A: 5 minutes | 3 minutes | 10 minutes | 15 minutes
@@ -2436,3 +2712,147 @@ A: 5 minutes | 3 minutes | 10 minutes | 15 minutes
 #0503
 Q: In soccer, how far is the penalty mark from the goal?
 A: About 11 m | About 9 m | About 10 m | About 12 m
+
+#0504
+; JP: サッカーのセンターサークルの　　直径は？ | １８．３ｍ / １８．４ｍ / １８．５ｍ / １８．２ｍ
+; K - radius 9.15 m
+Q: What is the diameter of a soccer pitch's center circle?
+A: 18.3 m | 18.4 m | 18.5 m | 18.2 m
+
+#0505
+; JP: シンクロで腕と手の動きのみで位置を保ち、また移動を行うことを？ | スカーリング / クレーン / フロントパイク / ベントニー
+; K
+Q: In synchro swimming, moving with only the arms and hands is?
+A: Sculling | Crane | Front pike | Bent knee
+
+#0506
+; JP: ビルヌーブが、フェラーリで走ったのは６７回のＦ１レース中、何回？ | ６６ / ６５ / ６７ / ６４
+; K - Gilles: 67 starts, 1 for McLaren (1977)
+Q: How many of Gilles Villeneuve's 67 F1 races were for Ferrari?
+A: 66 | 65 | 67 | 64
+
+#0507
+; JP: ソフトボールの監督の背番号は３０番だが、キャプテンの背番号は？ | １０ / １ / ９ / ２０
+; R - Japanese softball rules; not verified
+Q: In Japanese softball the manager is #30. The captain is?
+A: 10 | 1 | 9 | 20
+
+#0508
+; JP: バレーボールの名セッター・猫田を記念した体育館はどこ？ | 広島 / 岡山 / 山口 / 島根
+; R - Nekoda Memorial Gym, Hiroshima
+Q: Where is the gym named after volleyball setter Nekoda?
+A: Hiroshima | Okayama | Yamaguchi | Shimane
+
+#0509
+; JP: バレーボール、日本リーグの　　　イトーヨーカドーの愛称は？ | ウイングス / オリオンズ / フラワーズ / フェニックス
+; R - not verified
+Q: What is Ito-Yokado's Japan League volleyball team called?
+A: Wings | Orions | Flowers | Phoenix
+
+#0510
+; JP: プロボクシングの計量は、　　　　試合開始の何時間前に行われる？ | ８時間前 / ７時間前 / ７．５時間前 / ８．５時間前
+; R - JBC rule at the time; not verified
+Q: How many hours before a pro boxing bout is the weigh-in?
+A: 8 hours | 7 hours | 7.5 hours | 8.5 hours
+
+#0511
+; JP: プロ野球の歴代投手の中で、　　　登板試合数９４９で第１位なのは？ | 米田哲也 / 金田正一 / 稲尾和久 / 別所穀彦
+; R - Tetsuya Yoneda, 949 games
+Q: Who pitched in a record 949 Japanese pro baseball games?
+A: T. Yoneda | Masaichi Kaneda | Kazuhisa Inao | T. Bessho
+
+#0512
+; JP: プロ野球ヤクルト岡林洋一投手が、中学２年まで生まれ育った国は？ | パラグアイ / キューバ / ベネズエラ / エクアドル
+; R - Paraguay
+Q: Yakult pitcher Yoichi Okabayashi grew up in which country?
+A: Paraguay | Cuba | Venezuela | Ecuador
+
+#0513
+; JP: プロ野球「最優秀新人賞」の資格は打者は５年以内、何試合まで有効？ | ６０試合 / ５０試合 / ４０試合 / ３０試合
+; R - NPB: batters up to 60 games within 5 years
+Q: Japan's Rookie of the Year: a batter can have played up to?
+A: 60 games | 50 games | 40 games | 30 games
+
+#0514
+; JP: ホーンスビーが記録した大リーグの年間最高打率は？ | ０．４２４ / ０．４５７ / ０．４０１ / ０．４２０
+; K - .424 in 1924
+Q: What was Rogers Hornsby's best single-season batting average?
+A: .424 | .457 | .401 | .420
+
+#0515
+; JP: リレハンメル五輪、ジャンプ団体で４人目の原田が飛んだ距離は？ | ９７．５ｍ / ９５．５ｍ / ９３．５ｍ / ９１．５ｍ
+; R - 97.5 m; Japan lost gold to Germany
+Q: How far did Japan's Harada jump in the 1994 team ski jump?
+A: 97.5 m | 95.5 m | 93.5 m | 91.5 m
+
+#0516
+; JP: レスリングのバンタム級において、その制限は何Ｋｇ以下？ | ５７Ｋｇ / ５６Ｋｇ / ５８Ｋｇ / ５５Ｋｇ
+; K - 57 kg in the 1990s
+Q: In wrestling, what is the bantamweight weight limit?
+A: 57 kg | 56 kg | 58 kg | 55 kg
+
+#0517
+; JP: 圧倒的人気のハイセイコーを破った、７３年日本ダービーの優勝馬は？ | タケホープ / ロングエース / コーネルランサー / タニノチカラ
+; R - Take Hope
+Q: Who beat the beloved Haiseiko in the 1973 Japanese Derby?
+A: Take Hope | Long Ace | Cornell Lancer | Tanino Chikara
+
+#0518
+; JP: 競馬で１枠の帽子の色は白。　　　では２枠の帽子の色は？ | 黒 / 黄 / 赤 / 青
+; R - JRA bracket cap colors
+Q: In Japanese racing, bracket 1 caps are white. Bracket 2?
+A: Black | Yellow | Red | Blue
+
+#0519
+; JP: 競輪の中野浩一選手の　　　　　　通算勝利数は？ | ６６６勝 / ５５５勝 / ７７７勝 / ４４４勝
+; R - 666 wins
+Q: How many career wins did keirin cyclist Koichi Nakano have?
+A: 666 | 555 | 777 | 444
+
+#0520
+; JP: 元プロ野球選手、田淵幸一の　　　通算本塁打数は？ | ４７４本 / ４７５本 / ４７６本 / ４７７本
+; R - 474
+Q: How many home runs did Koichi Tabuchi hit in his pro career?
+A: 474 | 475 | 476 | 477
+
+#0521
+; JP: 元ヘビー級チャンピオン、　　　　モハメッド・アリの通算成績は？ | ５６勝５敗 / ５７勝４敗 / ５５勝６敗 / ５４勝７敗
+; K - 56-5
+Q: What was Muhammad Ali's pro boxing record?
+A: 56-5 | 57-4 | 55-6 | 54-7
+
+#0522
+; JP: 現在の競馬の騎手の殆どが、実践　している騎乗法を何というか？ | モンキー乗り / ニークッション法 / クラウチング騎法 / グランママ騎乗法
+; K - horse racing (localized replaces it)
+Q: What is the riding style nearly all jockeys use today?
+A: Monkey seat | Knee cushion | Crouching seat | Grandma riding
+
+#0523
+; JP: 江川卓は、７３年春の甲子園で、　４試合で、いくつ三振を奪った？ | ６０三振 / ５５三振 / ６５三振 / ７０三振
+; R - 60 strikeouts, a record
+Q: How many did Suguru Egawa strike out in 4 games at Koshien '73?
+A: 60 | 55 | 65 | 70
+
+#0524
+; JP: 国際オリンピック委員会の　　　　初代会長ビケラスは、何国出身？ | ギリシア / スイス / ドイツ / スウェーデン
+; K - Demetrius Vikelas
+Q: Where was Demetrius Vikelas, the first IOC president, from?
+A: Greece | Switzerland | Germany | Sweden
+
+#0525
+; JP: 山下泰裕は、何年連続で　　　　　柔道全日本選手権に優勝したか？ | ９年 / ８年 / ７年 / １０年
+; R - 1977-1985
+Q: How many straight All-Japan judo titles did Yamashita win?
+A: 9 years | 8 years | 7 years | 10 years
+
+#0526
+; JP: 初期の野球では、　　　　　　　　先に何点取った方が勝ちだった？ | ２１点 / ２０点 / ２２点 / ２３点
+; K - Knickerbocker rules: first to 21 "aces"
+Q: In early baseball, the first team to score how many runs won?
+A: 21 | 20 | 22 | 23
+
+#0527
+; JP: 昭和の大横綱・双葉山は、現役時代どこの部屋に所属していたか？ | 立浪部屋 / 二子山部屋 / 高砂部屋 / 出羽海部屋
+; R - Tatsunami
+Q: Which stable was the great yokozuna Futabayama from?
+A: Tatsunami | Futagoyama | Takasago | Dewanoumi

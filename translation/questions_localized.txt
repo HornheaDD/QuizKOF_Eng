@@ -1900,7 +1900,7 @@ Src: https://en.wikipedia.org/wiki/Bullitt
 Status: ok
 
 #2814
-; WAS: How many 1992 Honda Africa Twins were built? | 150 (not verified)
+; WAS: How many 1992 Honda Africa Twins were built? | 150 (verified by user)
 Q: What US City is dubbed "The Motor City?"
 A: Detroit MI | Houston TX | Minot ND | Preston OH
 Src: https://en.wikipedia.org/wiki/Honda_Africa_Twin
@@ -1942,7 +1942,7 @@ Src: https://en.wikipedia.org/wiki/Benetton_B194
 Status: ok
 
 #2826
-; WAS: What chassis does Kazuyoshi Hoshino race in F3000 in 1994? | Lola (not verified)
+; WAS: What chassis does Kazuyoshi Hoshino race in F3000 in 1994? | Lola (verified by user)
 Q: Who won the 1994 CART IndyCar title?
 A: Al Unser Jr. | E. Fittipaldi | Paul Tracy | Nigel Mansell
 Src: https://en.wikipedia.org/wiki/1994_PPG_Indy_Car_World_Series
@@ -3334,6 +3334,322 @@ Status: ok
 Q: Which NHL trophy goes to the playoffs' most valuable player?
 A: Conn Smythe | Hart Trophy | Vezina Trophy | Art Ross Trophy
 Src: https://en.wikipedia.org/wiki/Conn_Smythe_Trophy
+Status: ok
+
+; ---- Sports tier 3 (#0432-#0479): NPB, puroresu, J.League, sumo, JRA racing and repeats of #0106 -> US sport, golf, soccer
+#0432
+; WAS: Which front-runner won the 1992 Satsuki Sho and Derby? | Mihono Bourbon
+Q: Who hit "the Shot Heard 'Round the World" in 1951?
+A: Bobby Thomson | Willie Mays | Ralph Branca | Duke Snider
+Src: https://en.wikipedia.org/wiki/Shot_Heard_%27Round_the_World_(baseball)
+Status: ok
+
+#0433
+; WAS: Who was pitching when Yakult clinched the 1993 Japan Series? | Shingo Takatsu
+Q: Who hit the home run that won the 1993 World Series?
+A: Joe Carter | Mitch Williams | Roberto Alomar | Paul Molitor
+Src: https://en.wikipedia.org/wiki/1993_World_Series
+Status: ok
+
+#0435
+; WAS: Yakult's 1993 Japan Series win was its first in how many years? | 15
+Q: In which year did the Cubs last win the World Series?
+A: 1908 | 1918 | 1945 | 1932
+Src: https://en.wikipedia.org/wiki/Chicago_Cubs
+Status: ok
+
+#0437
+; WAS: Which ex-sumo wrestler uses the WAR Special and powerbomb? | G. Tenryu
+Q: Which wrestler's finisher is the figure-four leglock?
+A: Ric Flair | Hulk Hogan | Bret Hart | Randy Savage
+Src: https://en.wikipedia.org/wiki/Ric_Flair
+Status: ok
+
+#0439
+; WAS: Who is president of Antonio Inoki's New Japan Pro-Wrestling? | Seiji Sakaguchi
+Q: Who ran the WWF in 1995?
+A: Vince McMahon | Ted Turner | Eric Bischoff | Verne Gagne
+Src: https://en.wikipedia.org/wiki/Vince_McMahon
+Status: ok
+
+#0441
+; WAS: Which Japan coach quit after losing to Korea in 1994? | Falcao
+Q: Who coached the US team at the 1994 World Cup?
+A: B. Milutinovic | Bob Gansler | Steve Sampson | C. Parreira
+Src: https://en.wikipedia.org/wiki/Bora_Milutinovi%C4%87
+Status: ok
+
+#0442
+; WAS: Who was second when Symboli Rudolf won the Japan Cup? | Rocky Tiger
+Q: Who made "The Catch" from Joe Montana in January 1982?
+A: Dwight Clark | Jerry Rice | Roger Craig | John Taylor
+Src: https://en.wikipedia.org/wiki/The_Catch_(American_football)
+Status: ok
+
+#0446
+; WAS: What color is the maillot jaune of the Tour de France winner? | Yellow
+Q: Which American won the Tour de France three times by 1990?
+A: Greg LeMond | Andy Hampsten | Davis Phinney | L. Armstrong
+Src: https://en.wikipedia.org/wiki/Greg_LeMond
+Status: ok
+
+#0452
+; WAS: Which Japanese baseball team has the mascot "Neppie"? | Orix
+Q: Which NBA team's mascot is a gorilla?
+A: Suns | Gorillas | Lakers | Celtics
+Src: https://en.wikipedia.org/wiki/Go_the_Gorilla
+Status: ok
+
+#0453
+; WAS: How many umpires are on the field in a Central League game? | 4
+Q: How many umpires work a regular-season MLB game?
+A: 4 | 6 | 3 | 5
+Src: https://en.wikipedia.org/wiki/Umpire_(baseball)
+Status: ok
+
+#0455
+; WAS: For Japanese tax, a pro baseball player's salary counts as? | Business income
+Q: Baseball's reserve clause gave way in 1976 to what?
+A: Free agency | Salary cap | The draft | Revenue sharing
+Src: https://en.wikipedia.org/wiki/Reserve_clause
+Status: ok
+
+#0460
+; WAS: Who designed Lithuania's uniforms for Barcelona 1992? | Issey Miyake
+Q: Which team did the US "Dream Team" beat in the 1992 final?
+A: Croatia | Lithuania | Spain | Unified Team
+Src: https://en.wikipedia.org/wiki/Basketball_at_the_1992_Summer_Olympics
+Status: ok
+
+#0461
+; WAS: Who was the retiring Chiyonofuji's last opponent? | Takatoriki
+Q: Who beat Muhammad Ali in his last fight, in 1981?
+A: Trevor Berbick | Larry Holmes | Leon Spinks | Ken Norton
+Src: https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Trevor_Berbick
+Status: ok
+
+#0462
+; WAS: In Japanese archery, what is the center of the target called? | Zuboshi
+Q: In darts, what is the center of the board called?
+A: Bullseye | Treble | Double | Oche
+Src: https://en.wikipedia.org/wiki/Darts
+Status: ok
+
+#0464
+; WAS: Which certificate does Kintetsu pitcher Nomo hold? | Calculator
+Q: Which MLB team signed Hideo Nomo in 1995?
+A: Dodgers | Mariners | Yankees | Giants
+Src: https://en.wikipedia.org/wiki/Hideo_Nomo
+Status: ok
+
+#0465
+; WAS: Which hold did ex-Olympian Hiroshi Hase invent? | Northern Lights
+Q: Which wrestler's finishing hold is the Sharpshooter?
+A: Bret Hart | Shawn Michaels | Owen Hart | Mr. Perfect
+Src: https://en.wikipedia.org/wiki/Bret_Hart
+Status: ok
+
+#0466
+; WAS: Of today's six sumo tournaments, which is the newest? | Nagoya
+Q: Which golf major was first played in 1934?
+A: The Masters | US Open | British Open | US PGA
+Src: https://en.wikipedia.org/wiki/Masters_Tournament
+Status: ok
+
+#0467
+; WAS: Which prefecture has produced the most yokozuna? | Hokkaido
+Q: Which country had won the most World Cups by 1994?
+A: Brazil | Italy | West Germany | Argentina
+Src: https://en.wikipedia.org/wiki/FIFA_World_Cup
+Status: ok
+
+#0468
+; WAS: Which of these J.League players is the oldest? | Kenji Honnami
+Q: Which star pitcher retired in 1993 at age 46?
+A: Nolan Ryan | Tom Seaver | Phil Niekro | Don Sutton
+Src: https://en.wikipedia.org/wiki/Nolan_Ryan
+Status: ok
+
+#0469
+; WAS: Which of these is younger than Verdy's Shinji Fujiyoshi? | Noh Jung-yoon
+Q: Who won the 1986 Masters at 46, its oldest winner?
+A: Jack Nicklaus | Arnold Palmer | Gary Player | Ben Hogan
+Src: https://en.wikipedia.org/wiki/1986_Masters_Tournament
+Status: ok
+
+#0470
+; WAS: Which of these is NOT in All Japan Women's Pro-Wrestling? | Cutie Suzuki
+Q: Which wrestler did Cyndi Lauper manage in 1985?
+A: Wendi Richter | Fabulous Moolah | Sherri Martel | Miss Elizabeth
+Src: https://en.wikipedia.org/wiki/Wendi_Richter
+Status: ok
+
+#0474
+; WAS: How is Taiwan's "pro baseball" written in kanji? | Job stick-ball
+Q: Which country won the first Olympic baseball gold, in 1992?
+A: Cuba | USA | Japan | Taiwan
+Src: https://en.wikipedia.org/wiki/Baseball_at_the_1992_Summer_Olympics
+Status: ok
+
+#0475
+; WAS: In 1917, Otokojima lost when his mawashi fell off. By what? | Fujo-make
+Q: In golf, what is three under par on a hole?
+A: Albatross | Eagle | Condor | Birdie
+Src: https://en.wikipedia.org/wiki/Albatross_(golf)
+Status: ok
+
+#0476
+; WAS: Wakanohana's blood type is B. What is Takanohana's? | O
+Q: Which NBA star's first name is really Earvin?
+A: Magic Johnson | Larry Bird | Julius Erving | Isiah Thomas
+Src: https://en.wikipedia.org/wiki/Magic_Johnson
+Status: ok
+
+#0477
+; WAS: What was stablemaster Matsugane's ring name? | Wakashimazu
+Q: What was Kareem Abdul-Jabbar's name at birth?
+A: Lew Alcindor | Cassius Clay | Lloyd Free | Walt Frazier
+Src: https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar
+Status: ok
+
+#0478
+; WAS: Who was the 17th yokozuna? | Konishiki
+Q: Who broke baseball's color line in 1947?
+A: Jackie Robinson | Satchel Paige | Larry Doby | Hank Aaron
+Src: https://en.wikipedia.org/wiki/Jackie_Robinson
+Status: ok
+
+#0479
+; WAS: What is sumo wrestler Mainoumi's real name? | Shuhei Nagao
+Q: Which two-sport star is nicknamed "Prime Time"?
+A: Deion Sanders | Bo Jackson | Jerry Rice | Emmitt Smith
+Src: https://en.wikipedia.org/wiki/Deion_Sanders
+Status: ok
+
+#0496
+; WAS: What did Giants pitcher Kuwata name his son, born in 1992? | Masaki
+Q: Which MLB star played in the 1990 outfield with his father?
+A: Ken Griffey Jr. | Barry Bonds | Cal Ripken Jr. | Sandy Alomar Jr
+Src: https://en.wikipedia.org/wiki/Ken_Griffey_Jr.
+Status: ok
+
+#0498
+; WAS: Pitcher Nakano threw a perfect game at the 1994 spring Koshien. His school? | Kanazawa HS
+Q: Which college did Michael Jordan play basketball for?
+A: North Carolina | Duke | Georgetown | Kentucky
+Src: https://en.wikipedia.org/wiki/Michael_Jordan
+Status: ok
+
+#0507
+; WAS: In Japanese softball, the manager wears #30. What does the captain wear? | 10
+Q: Which number did Michael Jordan wear on his March 1995 return?
+A: 45 | 23 | 12 | 33
+Src: https://en.wikipedia.org/wiki/Michael_Jordan
+Status: ok
+
+#0508
+; WAS: Where is the gym named after star volleyball setter Masami Nekoda? | Hiroshima
+Q: Roland Garros, of the French Open, was named after ____?
+A: An aviator | A tennis player | A general | A cyclist
+Src: https://en.wikipedia.org/wiki/Stade_Roland_Garros
+Status: ok
+
+#0509
+; WAS: What is the nickname of Ito-Yokado's Japan League volleyball team? | Wings
+Q: Which NHL team is nicknamed "The Habs"?
+A: Montreal | Toronto | Boston | Detroit
+Src: https://en.wikipedia.org/wiki/Montreal_Canadiens
+Status: ok
+
+#0510
+; WAS: How many hours before a pro boxing match is the weigh-in held? | 8 hours
+Q: Since the late '80s, how many rounds are in a title fight?
+A: 12 | 15 | 10 | 14
+Src: https://en.wikipedia.org/wiki/Duk-koo_Kim
+Status: ok
+
+#0511
+; WAS: Which pitcher holds Japan's pro baseball record of 949 games pitched? | T. Yoneda
+Q: Who holds baseball's record for career wins by a pitcher?
+A: Cy Young | Walter Johnson | C. Mathewson | Nolan Ryan
+Src: https://en.wikipedia.org/wiki/Cy_Young
+Status: ok
+
+#0512
+; WAS: Until age 14, Yakult pitcher Yoichi Okabayashi grew up in which country? | Paraguay
+Q: In which country was NBA center Hakeem Olajuwon born?
+A: Nigeria | Senegal | Sudan | Cameroon
+Src: https://en.wikipedia.org/wiki/Hakeem_Olajuwon
+Status: ok
+
+#0513
+; WAS: For Japan's Rookie of the Year, a batter must be in his first 5 years and play up to how many games? | 60 games
+Q: In MLB, a batter stays a rookie until how many at-bats?
+A: 130 | 100 | 150 | 200
+Src: https://en.wikipedia.org/wiki/Rookie_of_the_Year_(award)
+Status: ok
+
+#0515
+; WAS: In the Lillehammer team ski jump, how far did Japan's last jumper Harada go? | 97.5 m
+Q: Who won all three ski jumping golds at Calgary 1988?
+A: Matti Nykanen | Jens Weissflog | Eddie Edwards | Espen Bredesen
+Src: https://en.wikipedia.org/wiki/Matti_Nyk%C3%A4nen
+Status: ok
+
+#0517
+; WAS: Which horse beat the hugely popular Haiseiko in the 1973 Japanese Derby? | Take Hope
+Q: Who upset Mike Tyson in Tokyo in 1990 to take his titles?
+A: Buster Douglas | E. Holyfield | Razor Ruddock | Michael Spinks
+Src: https://en.wikipedia.org/wiki/Mike_Tyson_vs._Buster_Douglas
+Status: ok
+
+#0518
+; WAS: In Japanese horse racing, bracket 1 wears a white cap. What color is bracket 2? | Black
+Q: In snooker, which colored ball is worth the most points?
+A: Black | Pink | Blue | Brown
+Src: https://en.wikipedia.org/wiki/Snooker
+Status: ok
+
+#0519
+; WAS: How many career wins did keirin cyclist Koichi Nakano have? | 666
+Q: How many Tour de France titles did Eddy Merckx win?
+A: 5 | 4 | 6 | 7
+Src: https://en.wikipedia.org/wiki/Eddy_Merckx
+Status: ok
+
+#0520
+; WAS: How many home runs did Koichi Tabuchi hit in his pro career? | 474
+Q: How many home runs did Roger Maris hit in 1961?
+A: 61 | 60 | 59 | 62
+Src: https://en.wikipedia.org/wiki/Roger_Maris
+Status: ok
+
+#0522
+; WAS: What is the riding style that almost all jockeys use today called? | Monkey seat
+Q: Which high jump technique goes over the bar backwards?
+A: Fosbury Flop | Western roll | Straddle | Scissors
+Src: https://en.wikipedia.org/wiki/Fosbury_flop
+Status: ok
+
+#0523
+; WAS: In 4 games at the 1973 spring Koshien, how many batters did Suguru Egawa strike out? | 60
+Q: Who holds baseball's career strikeout record?
+A: Nolan Ryan | Steve Carlton | Roger Clemens | Tom Seaver
+Src: https://en.wikipedia.org/wiki/Nolan_Ryan
+Status: ok
+
+#0525
+; WAS: How many years in a row did Yasuhiro Yamashita win the All-Japan judo title? | 9 years
+Q: How many Wimbledon titles in a row did Bjorn Borg win?
+A: 5 | 4 | 6 | 3
+Src: https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg
+Status: ok
+
+#0527
+; WAS: Which stable did the great Showa-era yokozuna Futabayama belong to? | Tatsunami
+Q: Which NHL team did Wayne Gretzky join in his 1988 trade?
+A: LA Kings | Edmonton Oilers | St. Louis Blues | NY Rangers
+Src: https://en.wikipedia.org/wiki/The_Trade_(ice_hockey)
 Status: ok
 
 ; ---- Showbiz & music
