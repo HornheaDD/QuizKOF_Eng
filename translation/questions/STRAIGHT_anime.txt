@@ -966,26 +966,246 @@ A: Taison | Foreman | Duran | Ali
 Q: In "Jungle King Tar-chan", what is the mascot Etekichi?
 A: A monkey | A dog | A pheasant | Momotaro
 
+#0704
+; JP: アニメ「ムカムカパラダイス」の、ムカムカってどんな生き物？ | 恐竜 / 宇宙人 / 未来人 / ゲロ
+; R - Ge-ro = vomit (joke)
+Q: In "Muka Muka Paradise", what are the Mukamuka?
+A: Dinosaurs | Aliens | Future people | Vomit
+
+#0705
+; JP: サザエさんの名字は？ | フグタ / イソノ / イササカ / アナゴ
+; R - married into the Fuguta family
+Q: What is Sazae-san's family name?
+A: Fuguta | Isono | Isasaka | Anago
+
+#0706
+; JP: アニメ「ロードス島戦記」で、　　パーンを慕うエルフ族の女の子は？ | ディードリット / レイリア / ピロテース / シーリス
+; K
+Q: In "Record of Lodoss War", which elf girl adores Parn?
+A: Deedlit | Leylia | Pirotess | Shiris
+
+#0707
+; JP: 漫画「聖闘士星矢」で星矢を助けるゴールドクロスは何座のクロス？ | 射手座 / 天秤座 / 獅子座 / 水瓶座
+; K
+Q: In "Saint Seiya", which Gold Cloth comes to Seiya's aid?
+A: Sagittarius | Libra | Leo | Aquarius
+
+#0708
+; JP: 漫画「聖闘士星矢」で星矢がまとうクロスは何のクロス？ | ペガサス / ドラゴン / アンドロメダ / キグナス
+; K
+Q: In "Saint Seiya", which Cloth does Seiya wear?
+A: Pegasus | Dragon | Andromeda | Cygnus
+
+#0709
+; JP: 漫画「ＳＬＡＭＤＵＮＫ」で、　　中学の時ＭＶＰをとった選手は？ | 三井寿 / 流川楓 / 赤木剛憲 / 宮城リョータ
+; R
+Q: In "Slam Dunk", who was MVP in junior high?
+A: Hisashi Mitsui | Kaede Rukawa | Takenori Akagi | Ryota Miyagi
+
+#0710
+; JP: 「魔法騎士レイアース」で、主人公３人組、風、海ともう一人の名は？ | 光 / 空 / 地 / 雷
+; K - Hikaru = light, Fuu = wind, Umi = sea
+Q: In "Magic Knight Rayearth", the heroines are Fuu, Umi and who?
+A: Hikaru | Sora | Chi | Rai
+
+#0711
+; JP: アニメ「エースをねらえ！」で、　岡ひろみが飼っていた猫の名前は？ | ゴエモン / コジロウ / ゴンタ / タマ
+; R
+Q: In "Aim for the Ace!", what is Hiromi Oka's cat called?
+A: Goemon | Kojiro | Gonta | Tama
+
+#0712
+; JP: アニメ「リボンの騎士」で、　　　鼻の長い悪役は次の中の誰？ | ナイロン / プラスチック / ジュラルミン / アルミホイル
+; K
+Q: In "Princess Knight", which villain has a long nose?
+A: Nylon | Plastic | Duralumin | Tin Foil
+
+#0713
+; JP: 「機動警察パトレイバー」で、バドの操縦する黒いレイバーの名前は？ | グリフォン / ヘラクレス / ブロッケン / ペガサス
+; K
+Q: In "Patlabor", what is the black Labor that Bud pilots?
+A: Griffon | Hercules | Brocken | Pegasus
+
+#0714
+; JP: 漫画「赤ずきんチャチャ」で、　　狼に変身するのは誰？ | リーヤ / しいね / セラヴィー / お鈴
+; R
+Q: In "Akazukin Chacha", who turns into a wolf?
+A: Riiya | Shiine | Seravy | Orin
+
+#0715
+; JP: 漫画「ＳＬＡＭ　ＤＵＮＫ」で、　桜木花道が、試合で付ける番号は？ | １０番 / ４番 / ７番 / ６番
+; R
+Q: In "Slam Dunk", what number does Hanamichi Sakuragi wear?
+A: 10 | 4 | 7 | 6
+
+#0716
+; JP: 「赤ずきんチャチャ」でセラヴィーがいつも抱いている人形の名前は？ | エリザベス / どろしー / カトリーヌ / シャルロット
+; R
+Q: In "Akazukin Chacha", what is the doll Seravy always holds?
+A: Elizabeth | Dorothy | Catherine | Charlotte
+
+#0717
+; JP: 「蒼き伝説シュート！」で、主人公俊彦は、どの高校のサッカー部？ | 掛川 / 掛北 / 清水学苑 / 藤田東
+; R
+Q: In "Aoki Densetsu Shoot!", what is Toshihiko's school?
+A: Kakegawa | Kakekita | Shimizu Gakuen | Fujita Higashi
+
+#0718
+; JP: 「ＳＬＡＭ　ＤＵＮＫ」で、桜木　花道が通う高校の名前は？ | 湘北 / <d60>陽 / 三浦台 / 津久武
+; R - 2nd answer: first character unreadable in ROM; Shoyo (翔陽) is the rival school
+Q: In "Slam Dunk", which high school does Hanamichi attend?
+A: Shohoku | Shoyo | Miuradai | Tsukubu
+
+#0719
+; JP: 「勇者警察ジェイデッカー」の　　ビルドチームではないのは、どれ？ | デューク / マクレーン / ダンプソン / パワージョー
+; R
+Q: In "J-Decker", which of these is NOT in the Build Team?
+A: Duke | McCrane | Dumpson | Power Joe
+
 ; ---- Anime & manga, tier 2 ----
+#0736
+; JP: 漫画「湘南爆走族」の主人公は？ | 江口洋介 / 織田裕二 / 唐沢寿明 / 今田耕司
+; R - actors; Yosuke Eguchi starred in the 1987 film
+Q: Who played the hero of "Shonan Bakusozoku"?
+A: Yosuke Eguchi | Yuji Oda | T. Karasawa | Koji Imada
+
+#0737
+; JP: 漫画「東京ラブストーリー」で、　リカが完治を呼ぶ時の呼び方は？ | カンチ / カンジ / カンチャン / カンチョー
+; R - Kancho = a schoolyard prank (joke)
+Q: In "Tokyo Love Story", what does Rika call Kanji?
+A: Kanchi | Kanji | Kanchan | Kancho
+
 #0738
+; JP: 漫画「少年アシベ」に登場する、　アザラシの名前は？ | ゴマちゃん / コマちゃん / トドちゃん / コナちゃん
+; R
 Q: In the manga "Shonen Ashibe", what is the baby seal called?
 A: Goma-chan | Koma-chan | Todo-chan | Kona-chan
 
+#0739
+; JP: アニメ「らんま１／２」で出演している声優５人が作ったグループは？ | ＤＯＣＯ / ＤＯＲＡ / ＣＯＣＯ / ＭＩ−ＫＥ
+; R
+Q: Which group was formed by five "Ranma 1/2" voice actresses?
+A: DoCo | DoRa | CoCo | Mi-Ke
+
 #0740
-Q: Anpanman was made by Uncle {blank}?
+; JP: アンパンマンを作ったのは、[?][?]　おじさん？ | ジャム / ママレード / マスタード / バター
+; R
+Q: Anpanman was made by Uncle ____.
 A: Jam | Marmalade | Mustard | Butter
 
 #0741
+; JP: アニメ「それいけ！アンパンマン」で、アンパンマンの天敵の名前は？ | バイキンマン / カレーパンマン / サイキンマン / コサキンマン
+; R
 Q: In "Anpanman", who is Anpanman's arch-enemy?
 A: Baikinman | Currypanman | Saikinman | Kosakinman
 
+#0742
+; JP: 「超電子バイオマン」の反バイオ　同盟が作ったバイオハンターは？ | シルバ / ルンバ / ジルバ / ボサノバ
+; R - dance-name puns
+Q: In "Bioman", which Bio Hunter did the Anti-Bio Union create?
+A: Silva | Rumba | Jiruba | Bossa Nova
+
+#0743
+; JP: 次のうち、「にこにこ・ぷん」の　キャラクターでないのはどれ？ | ゴマちゃん / ジャジャマル / ポロリ / ピッコロ
+; R - Goma-chan is from Shonen Ashibe
+Q: Which is NOT a character in "Nikoniko Pun"?
+A: Goma-chan | Jajamaru | Porori | Piccolo
+
 #0744
+; JP: アニメ「キューティーハニー」で、ハニーの宿敵の組織の名は？ | パンサークロー / ジャガークロー / アイアンクロー / ブレーンクロー
+; R
 Q: In "Cutie Honey", what is the name of Honey's enemy group?
 A: Panther Claw | Jaguar Claw | Iron Claw | Brain Claw
 
+#0745
+; JP: 「小公子セディ」のセディの父親　ジェームズの職業は？ | 新聞記者 / 新聞配達 / 弁護士 / マフィア
+; R - 1988 anime; not verified (in the novel he is a soldier)
+Q: In "Little Prince Cedie", what is Cedie's father James's job?
+A: Reporter | Paperboy | Lawyer | Mafia
+
+#0746
+; JP: アニメ「覇王大系リューナイト」の主題歌を歌っていたアイドルは？ | 高橋由美子 / 内田有紀 / 観月ありさ / 西田ひかる
+; R - not verified
+Q: Which idol sang the theme of "Haou Taikei Ryu Knight"?
+A: Y. Takahashi | Yuki Uchida | Arisa Mizuki | Hikaru Nishida
+
 #0747
+; JP: 「美少女戦士セーラームーン」の　原作者は誰？ | 武内直子 / 柊あおい / 水沢めぐみ / 三石琴乃
+; K
 Q: Who created "Pretty Soldier Sailor Moon"?
 A: Naoko Takeuchi | Aoi Hiiragi | Megumi Mizusawa | K. Mitsuishi
+
+#0748
+; JP: 漫画「静かなるドン」の新鮮組総長近藤静也が勤めている会社は？ | 下着メーカー / 家電メーカー / 自動車メーカー / コーヒーメーカー
+; R
+Q: In "Shizukanaru Don", what kind of firm does Shizuya work at?
+A: Lingerie | Electronics | Car maker | Coffee maker
+
+#0749
+; JP: 「五星戦隊ダイレンジャー」の　　シシレンジャーの体の色は？ | 緑 / 赤 / 黒 / 青
+; R
+Q: In "Dairanger", what color is ShishiRanger?
+A: Green | Red | Black | Blue
+
+#0750
+; JP: 「エースをねらえ！」の岡ひろみの恋人のテニスプレイヤーは？ | 藤堂貴之 / 宗方仁 / 千葉茂 / 竜崎麗香
+; R - Jin Munakata is her coach
+Q: In "Aim for the Ace!", who is Hiromi's tennis star boyfriend?
+A: Takayuki Todo | Jin Munakata | Shigeru Chiba | Reika Ryuzaki
+
+#0751
+; JP: 「ルパン三世カリオストロの城」でルパンがクラリスから盗んだ物は？ | 心 / 宝石 / パンティ / 処女
+; K - Zenigata: "he has stolen your heart"
+Q: In "Castle of Cagliostro", what did Lupin steal from Clarisse?
+A: Her heart | Her jewels | Her panties | Her virtue
+
+#0752
+; JP: 「天空戦記シュラト」で、シュラト達が身にまとう鎧の呼び方は？ | シャクティ / クロス / ガーダー / 源氏の鎧
+; R
+Q: In "Shurato", what is the armor Shurato and his friends wear?
+A: Shakti | Cloth | Guarder | Genji Armor
+
+#0753
+; JP: アニメ「おもいでぽろぽろ」の　　舞台になった県はどこ？ | 山形県 / 岡山県 / 新潟県 / 山梨県
+; R
+Q: In which prefecture is the anime "Only Yesterday" set?
+A: Yamagata | Okayama | Niigata | Yamanashi
+
+#0754
+; JP: 「ジョジョの奇妙な冒険」に登場　する、イギーの大好物は？ | コーヒー味のガム / ピロシキ / 鳥の丸焼き / 人肉
+; R
+Q: In "JoJo's Bizarre Adventure", what is Iggy's favorite food?
+A: Coffee gum | Piroshki | Roast chicken | Human flesh
+
+#0755
+; JP: 「機動武闘伝Ｇガンダム」で、　　ネオフランス代表のガンダムは？ | ガンダムローズ / ジャンヌガンダム / エクレアガンダム / シューガンダム
+; R
+Q: In "G Gundam", which is Neo France's Gundam?
+A: Gundam Rose | Jeanne Gundam | Eclair Gundam | Choux Gundam
+
+#0756
+; JP: アニメ「小公子セディ」の舞台に　なった国は？ | イギリス / ベトナム / ケニア / アメリカ
+; K
+Q: Which country is "Little Lord Fauntleroy" set in?
+A: Britain | Vietnam | Kenya | USA
+
+#0757
+; JP: 漫画「ジョジョの奇妙な冒険」に　登場するペットショップの正体は？ | 鳥 / 犬 / 猿 / 人間
+; R
+Q: In "JoJo's Bizarre Adventure", what is Pet Shop really?
+A: A bird | A dog | A monkey | A human
+
+#0758
+; JP: 「眠れる森の美女」の姫の名前は？ | オーロラ / シンデレラ / モノグラム / イタレリ
+; K - Monogram, Italeri = model kit makers (joke)
+Q: What is the princess called in "Sleeping Beauty"?
+A: Aurora | Cinderella | Monogram | Italeri
+
+#0759
+; JP: アニメ「トムとジェリー」のトムはなんという動物？ | ネコ / イタチ / ネズミ / イヌ
+; K
+Q: In "Tom and Jerry", what kind of animal is Tom?
+A: A cat | A weasel | A mouse | A dog
 
 ; ---- Anime & manga, tier 3 ----
 #0832

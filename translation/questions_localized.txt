@@ -3872,9 +3872,9 @@ Status: ok
 
 #0595
 ; WAS: Doraemon is a ____-type robot. | Cat
-Q: In "Tom and Jerry", what kind of animal is Tom?
-A: A cat | A dog | A mouse | A rabbit
-Src: https://en.wikipedia.org/wiki/Tom_Cat
+Q: What kind of animal is Disney's Goofy?
+A: A dog | A cow | A horse | A goat
+Src: https://en.wikipedia.org/wiki/Goofy
 Status: ok
 
 #0596
@@ -4229,9 +4229,9 @@ Status: ok
 
 #0682
 ; WAS: In "Akazukin Chacha", which school do Chacha and friends attend? | Urara Academy
-Q: In Disney's "Sleeping Beauty", what is the princess called?
-A: Aurora | Belle | Ariel | Jasmine
-Src: https://en.wikipedia.org/wiki/Princess_Aurora
+Q: In "Lady and the Tramp", which dish do the dogs share?
+A: Spaghetti | Pizza | Lasagna | Ravioli
+Src: https://en.wikipedia.org/wiki/Lady_and_the_Tramp
 Status: ok
 
 #0683
@@ -4316,6 +4316,209 @@ Status: ok
 Q: In "Aladdin", what is Aladdin's monkey called?
 A: Abu | Iago | Rajah | Apu
 Src: https://en.wikipedia.org/wiki/Abu_(Aladdin)
+Status: ok
+
+#0704
+; WAS: In "Muka Muka Paradise", what kind of creatures are the Mukamuka? | Dinosaurs
+Q: In "The Land Before Time", what kind of dinosaur is Littlefoot?
+A: A longneck | A sharptooth | A three-horn | A flyer
+Src: https://en.wikipedia.org/wiki/Littlefoot
+Status: ok
+
+#0705
+; WAS: What is Sazae-san's family name? | Fuguta
+Q: In "Popeye", what is Olive's family name?
+A: Oyl | Oil | Olivetti | Oyster
+Src: https://en.wikipedia.org/wiki/Olive_Oyl
+Status: ok
+
+#0709
+; WAS: In "Slam Dunk", who was MVP in junior high? | Hisashi Mitsui
+Q: In "Peanuts", which position does Charlie Brown play?
+A: Pitcher | Catcher | Shortstop | Outfield
+Src: https://en.wikipedia.org/wiki/Charlie_Brown
+Status: ok
+
+#0711
+; WAS: In "Aim for the Ace!", what is Hiromi Oka's cat called? | Goemon
+Q: In "The Smurfs", what is Gargamel's cat called?
+A: Azrael | Lucifer | Sylvester | Figaro
+Src: https://en.wikipedia.org/wiki/Gargamel
+Status: ok
+
+#0714
+; WAS: In "Akazukin Chacha", who turns into a wolf? | Riiya
+Q: In "Gargoyles", what do the gargoyles turn into by day?
+A: Stone | Dust | Bats | Humans
+Src: https://en.wikipedia.org/wiki/Gargoyles_(TV_series)
+Status: ok
+
+#0715
+; WAS: In "Slam Dunk", what number does Hanamichi Sakuragi wear? | 10
+Q: Which hockey star had his own 1991 cartoon, "ProStars"?
+A: Wayne Gretzky | Mario Lemieux | Brett Hull | Mark Messier
+Src: https://en.wikipedia.org/wiki/ProStars
+Status: ok
+
+#0716
+; WAS: In "Akazukin Chacha", what is the doll Seravy always holds? | Elizabeth
+Q: Raggedy Ann's brother is Raggedy ____.
+A: Andy | Andrew | Dandy | Randy
+Src: https://en.wikipedia.org/wiki/Raggedy_Ann
+Status: ok
+
+#0717
+; WAS: In "Aoki Densetsu Shoot!", Toshihiko plays soccer for which school? | Kakegawa
+Q: Which sport do Disney's Mighty Ducks play?
+A: Ice hockey | Soccer | Baseball | Football
+Src: https://en.wikipedia.org/wiki/The_Mighty_Ducks_(franchise)
+Status: ok
+
+#0718
+; WAS: In "Slam Dunk", which high school does Hanamichi attend? | Shohoku
+Q: Which high school do Archie and his friends attend?
+A: Riverdale High | Rydell High | Bayside High | Central High
+Src: https://en.wikipedia.org/wiki/Archie_Andrews
+Status: ok
+
+#0719
+; WAS: In "J-Decker", which of these is NOT in the Build Team? | Duke
+Q: Which of these is NOT an Autobot in "Transformers"?
+A: Scrapper | Optimus Prime | Cliffjumper | Gears
+Src: https://en.wikipedia.org/wiki/Constructicons
+Status: ok
+
+#0736
+; WAS: Who played the hero of "Shonan Bakusozoku"? | Yosuke Eguchi
+Q: Who played Dick Tracy in the 1990 film?
+A: Warren Beatty | Al Pacino | Kevin Costner | Dustin Hoffman
+Src: https://en.wikipedia.org/wiki/Dick_Tracy_(1990_film)
+Status: ok
+
+#0737
+; WAS: In "Tokyo Love Story", what does Rika call Kanji? | Kanchi
+Q: On "Sesame Street", which Muppet lives in a trash can?
+A: Oscar | Grover | Elmo | Big Bird
+Src: https://en.wikipedia.org/wiki/Oscar_the_Grouch
+Status: ok
+
+#0738
+; WAS: In the manga "Shonen Ashibe", what is the baby seal called? | Goma-chan
+Q: In "Bloom County", what kind of bird is Opus?
+A: A penguin | A puffin | A pelican | A duck
+Src: https://en.wikipedia.org/wiki/Opus_the_Penguin
+Status: ok
+
+#0739
+; WAS: Which group was formed by five "Ranma 1/2" voice actresses? | DoCo
+Q: Which cartoon band is Alvin, Simon and Theodore?
+A: The Chipmunks | The Archies | The Monkees | The Beatles
+Src: https://en.wikipedia.org/wiki/Alvin_and_the_Chipmunks
+Status: ok
+
+#0740
+; WAS: Anpanman was made by Uncle ____. | Jam
+Q: Who created the comic strip "Garfield"?
+A: Jim Davis | Charles Schulz | Bill Watterson | Gary Larson
+Src: https://en.wikipedia.org/wiki/Jim_Davis_(cartoonist)
+Status: ok
+
+#0741
+; WAS: In "Anpanman", who is Anpanman's arch-enemy? | Baikinman
+Q: Who is Superman's archenemy?
+A: Lex Luthor | General Zod | Brainiac | Darkseid
+Src: https://en.wikipedia.org/wiki/Lex_Luthor
+Status: ok
+
+#0742
+; WAS: In "Bioman", which Bio Hunter did the Anti-Bio Union create? | Silva
+Q: In "Transformers", who leads the Decepticons?
+A: Megatron | Starscream | Soundwave | Shockwave
+Src: https://en.wikipedia.org/wiki/Megatron
+Status: ok
+
+#0743
+; WAS: Which is NOT a character in "Nikoniko Pun"? | Goma-chan
+Q: Which of these is NOT one of the Seven Dwarfs?
+A: Snoozy | Sleepy | Bashful | Doc
+Src: https://en.wikipedia.org/wiki/Seven_Dwarfs
+Status: ok
+
+#0744
+; WAS: In "Cutie Honey", what is the name of Honey's enemy group? | Panther Claw
+Q: Which team of villains fights Spider-Man?
+A: Sinister Six | Fearsome Five | Masters of Evil | Legion of Doom
+Src: https://en.wikipedia.org/wiki/Sinister_Six
+Status: ok
+
+#0745
+; WAS: In "Little Prince Cedie", what is Cedie's father James's job? | Reporter
+Q: What is Clark Kent's job?
+A: Reporter | Photographer | Editor | Teacher
+Src: https://en.wikipedia.org/wiki/Clark_Kent
+Status: ok
+
+#0746
+; WAS: Which idol sang the theme of "Haou Taikei Ryu Knight"? | Y. Takahashi
+Q: Who sang "A Whole New World" with Regina Belle?
+A: Peabo Bryson | Lionel Richie | Luther Vandross | Brian McKnight
+Src: https://en.wikipedia.org/wiki/A_Whole_New_World
+Status: ok
+
+#0748
+; WAS: In "Shizukanaru Don", what kind of company does Shizuya work for? | Lingerie
+Q: Which newspaper does Peter Parker work for?
+A: Daily Bugle | Daily Planet | Daily Star | Gotham Gazette
+Src: https://en.wikipedia.org/wiki/Daily_Bugle
+Status: ok
+
+#0749
+; WAS: In "Dairanger", what color is ShishiRanger? | Green
+Q: In "G Gundam", which is Neo France's Gundam?
+A: Gundam Rose | RX-78-2 | Tallgeese | Gundam Orchid
+Src: https://en.wikipedia.org/wiki/Mobile_Fighter_G_Gundam
+Status: ok
+
+#0750
+; WAS: In "Aim for the Ace!", who is Hiromi Oka's tennis star boyfriend? | Takayuki Todo
+Q: In Looney Tunes, Pepe Le Pew is always chasing what?
+A: A cat | A skunk | A rabbit | A duck
+Src: https://en.wikipedia.org/wiki/Pep%C3%A9_Le_Pew
+Status: ok
+
+#0752
+; WAS: In "Shurato", what is the armor Shurato and his friends wear? | Shakti
+Q: In "He-Man", what does Cringer turn into?
+A: Battle Cat | Panthor | Snarf | Stridor
+Src: https://en.wikipedia.org/wiki/Battle_Cat
+Status: ok
+
+#0753
+; WAS: In which prefecture is the anime "Only Yesterday" set? | Yamagata
+Q: Which country is "The Rescuers Down Under" set in?
+A: Australia | New Zealand | South Africa | India
+Src: https://en.wikipedia.org/wiki/The_Rescuers_Down_Under
+Status: ok
+
+#0754
+; WAS: In "JoJo's Bizarre Adventure", what is Iggy's favorite food? | Coffee gum
+Q: Which day of the week does Garfield hate?
+A: Monday | Friday | Sunday | Tuesday
+Src: https://en.wikipedia.org/wiki/Garfield
+Status: draft - **keep as original question.
+
+#0755
+; WAS: In "G Gundam", which is Neo France's Gundam? | Gundam Rose
+Q: In "Robotech", what is used as a type of fuel?
+A: Protoculture | Plutonium | Flower of Life | Neutrinos
+Src: https://en.wikipedia.org/wiki/Protoculture
+Status: ok
+
+#0757
+; WAS: In "JoJo's Bizarre Adventure", what is Pet Shop really? | A bird
+Q: In "Darkwing Duck", what is Darkwing's real name?
+A: Drake Mallard | Duke Mallard | Drake Drakeson | Launchpad
+Src: https://en.wikipedia.org/wiki/Darkwing_Duck_(character)
 Status: ok
 
 ; ---- Showbiz & music
