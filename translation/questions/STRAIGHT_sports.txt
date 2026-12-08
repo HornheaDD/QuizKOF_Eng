@@ -1928,6 +1928,30 @@ A: Antlers | Verdy | S-Pulse | Flugels
 Q: In which country is Albertville, host of the 1992 Winter Games?
 A: France | Switzerland | Spain | Norway
 
+#0337
+; JP: １９９３年有馬記念でビワハヤヒデをやぶった馬の名前は？ | トウカイテイオー / オグリキャップ / メジロパーマー / ヤマニンゼファー
+; K - same question as #0192
+Q: Which horse beat Biwa Hayahide in the 1993 Arima Kinen?
+A: Tokai Teio | Oguri Cap | Mejiro Palmer | Yamanin Zephyr
+
+#0338
+; JP: ９４年の皐月賞をレコードタイムで圧勝したナリタブライアンの兄は？ | ビワハヤヒデ / トウカイテイオー / ナリタタイシン / オグリキャップ
+; K
+Q: Who is the big brother of 1994 star Narita Brian?
+A: Biwa Hayahide | Tokai Teio | Narita Taishin | Oguri Cap
+
+#0339
+; JP: １９９４年、春の選抜高校野球で、優勝したのは？ | 智弁和歌山 / 常総学院 / ＰＬ学園 / 帝京高校
+; K
+Q: Which school won the 1994 spring high school baseball tournament?
+A: Chiben Wakayama | Joso Gakuin | PL Gakuen | Teikyo
+
+#0340
+; JP: １９歳で、一躍Ｊリーグのスター　となったジェフの城の出身高校は？ | 鹿児島実業 / 清水商業 / 帝京高校 / 国見高校
+; K
+Q: JEF's teen star Shoji Jo went to which high school?
+A: Kagoshima Jitsu | Shimizu Shogyo | Teikyo | Kunimi
+
 #0341
 Q: Which ball game is said to have been invented in the US in 1891?
 A: Basketball | Softball | Tennis | Dodgeball
@@ -1940,9 +1964,195 @@ A: Yuko Arimori | S. Yamashita | Yumi Kokamo | Akemi Masuda
 Q: Takanohana became the youngest ozeki in 1993. His real name?
 A: Koji Hanada | Hideo Hanada | Masaru Hanada | Taro Hanada
 
+#0344
+; JP: Ｊリーグ元年の、　　　　　　　　天皇杯優勝チームは？ | フリューゲルス / ヴェルディ / マリノス / エスパルス
+; K
+Q: Who won the Emperor's Cup in the J.League's first year?
+A: Flugels | Verdy | Marinos | S-Pulse
+
 #0345
 Q: How many players does an ice hockey team have on the ice?
 A: 6 | 10 | 8 | 4
+
+#0346
+; JP: オクトパスホールドというプロレスの必殺技は？ | <d8f>固め / ４の字固め / 地獄固め / 腕ひしぎ十字固め
+; C - JP gives the Japanese hold names; the octopus hold is the manji-gatame
+Q: What is the pro wrestling "octopus hold" called in Japan?
+A: Manji-gatame | Figure-four | Jigoku-gatame | Juji-gatame
+
+#0347
+; JP: オグリキャップ、イナリワンと共に３強時代を築いた馬は？ | スーパークリーク / スーパークリック / スーパークリーン / スーパークリーム
+; K
+Q: Which horse was in a "Big Three" with Oguri Cap and Inari One?
+A: Super Creek | Super Click | Super Clean | Super Cream
+
+#0348
+; JP: オリックスの佐藤和弘、近鉄の　　阿波野、中日の与田の出身高は？ | 亜細亜大学 / 駒沢大学 / 専修大学 / 東洋大学
+; K - JP says high school, but the answers are universities
+Q: Which university did Sato, Awano and Yoda all attend?
+A: Asia | Komazawa | Senshu | Toyo
+
+#0349
+; JP: オリンピックに、ソ連が初めて　　参加したのは何回目から？ | 第１５回 / 第４回 / 第１２回 / 第２５回
+; K - Helsinki 1952
+Q: At which Olympics did the Soviet Union first take part?
+A: 15th | 4th | 12th | 25th
+
+#0350
+; JP: オリンピックのサッカーで日本が　「銅メダル」を獲得した大会は？ | メキシコ大会 / 東京大会 / ミュンヘン大会 / ソウル大会
+; K
+Q: At which Olympics did Japan win bronze in soccer?
+A: Mexico City | Tokyo | Munich | Seoul
+
+#0351
+; JP: カレカがブラジル代表の座を蹴って移籍してきたチームは？ | 柏レイソル / 京都サンガ / 藤枝ブルックス / セレッソ大阪
+; K
+Q: Careca left Brazil's national team to join which club?
+A: Kashiwa Reysol | Kyoto Purple | Fujieda Blux | Cerezo Osaka
+
+#0352
+; JP: ゴルフで、ハンデ０の人を　　　　特に[?][?]プレイヤーという？ | スクラッチ / シングル / アベレージ / プロフェッサー
+; K
+Q: In golf, a player with a 0 handicap is a ____ player.
+A: Scratch | Single | Average | Professor
+
+#0353
+; JP: ゴルフの世界四大ツアーは全米プロ、全英オープン、マスターズと？ | 全米オープン / 全豪オープン / 全仏オープン / 日本オープン
+; K
+Q: Golf's majors: the US PGA, British Open, Masters and?
+A: US Open | Australian Open | French Open | Japan Open
+
+#0354
+; JP: ゴルフクラブでＸ、Ｓ、Ｒ、Ａ、Ｌなど、硬度で分けられる部分を？ | シャフト / グリップ / ネック / ヘッド
+; K
+Q: Which part of a golf club is graded X, S, R, A or L for flex?
+A: Shaft | Grip | Neck | Head
+
+#0355
+; JP: サッカーで、得点者へ最後のパスを送った人に記録されるプレーは？ | アシスト / ラストパス / セーブ / スルーパス
+; K - same as #0210
+Q: In soccer, what does the player who sets up a goal get?
+A: Assist | Last pass | Save | Through pass
+
+#0356
+; JP: スキーで滑った跡の事をシュプールというが、スケートでは？ | トレース / カット / ヌードル / マーキング
+; C - Japanese calls ski tracks "Spur" (German)
+Q: Ski tracks are "Spur" in Japanese. What are skate tracks?
+A: Trace | Cut | Noodle | Marking
+
+#0357
+; JP: スキーの距離競技に、　　　　　　射撃を組み合わせた競技は？ | バイアスロン / トライアスロン / ツインアスロン / バトルアスロン
+; K
+Q: Which sport mixes cross-country skiing and shooting?
+A: Biathlon | Triathlon | Twinathlon | Battlathlon
+
+#0358
+; JP: スキーの複合競技はジャンプと何？ | クロスカントリー / エアリアル / フィギュア / バイアスロン
+; K
+Q: Nordic combined is ski jumping and what?
+A: Cross-country | Aerials | Figure | Biathlon
+
+#0359
+; JP: スキーリゾートで有名な、　　　　サンモリッツといえばどこの国？ | スイス / イタリア / オーストリア / フランス
+; K
+Q: In which country is the ski resort of St. Moritz?
+A: Switzerland | Italy | Austria | France
+
+#0360
+; JP: セ・リーグで初めて、捕手として　首位打者になったのは？ | 古田敦也 / 山倉和博 / 八重樫幸雄 / 森祇晶
+; K
+Q: Who was the first catcher to win a Central League batting title?
+A: Atsuya Furuta | K. Yamakura | Y. Yaegashi | Masaaki Mori
+
+#0361
+; JP: テニスの「クレイコート」の　　　「クレイ」とは何のこと？ | 粘土 / 芝 / 砂 / 土
+; K
+Q: What is the "clay" on a tennis clay court?
+A: Clay | Grass | Sand | Soil
+
+#0362
+; JP: テニスの試合で、ネットに当たって相手のコートに入るボールは？ | コードボール / ワイヤーボール / ネットボール / ラッキーボール
+; K
+Q: In tennis, what is a ball that clips the net and drops over?
+A: Net cord | Wire ball | Net ball | Lucky ball
+
+#0363
+; JP: デビスカップといえばテニス、　　ではトマス杯といえば？ | バドミントン / スカッシュ / 卓球 / レスリング
+; K
+Q: The Davis Cup is tennis. Which sport has the Thomas Cup?
+A: Badminton | Squash | Table tennis | Wrestling
+
+#0364
+; JP: デンシモが、マラソンの世界記録を出した都市は？ | ロッテルダム / メキシコ / 東京 / 北京
+; K
+Q: In which city did Dinsamo set the marathon world record?
+A: Rotterdam | Mexico City | Tokyo | Beijing
+
+#0365
+; JP: トウショウボーイ、テンポイントとともに３強時代を築いた馬は？ | グリーングラス / クリーングラス / グリーンガラス / クリーンクラス
+; K
+Q: Which horse made a "Big Three" with Tosho Boy and Ten Point?
+A: Green Grass | Clean Grass | Green Glass | Clean Class
+
+#0366
+; JP: ナックルボールといえば野球、　　ではナックルパートは？ | ボクシング / ボート / ホッケー / ラクロス
+; K
+Q: A knuckleball is baseball. Where is a "knuckle part" a foul?
+A: Boxing | Rowing | Hockey | Lacrosse
+
+#0367
+; JP: ビリヤードでナインボールをする時に使う玉の数は？ | １０個 / ９個 / ８個 / １１個
+; K
+Q: How many balls are used in a game of nine-ball?
+A: 10 | 9 | 8 | 11
+
+#0368
+; JP: 陸上の高飛びで、　　　　　　　　バーを飛び越すことを？ | クリア / セーフ / ナイス / パス
+; K
+Q: In the high jump, getting over the bar is a ____.
+A: Clear | Safe | Nice | Pass
+
+#0369
+; JP: フェンシングで、選手が試合を行うところは？ | ピスト / プラットホーム / ステージ / コート
+; K - same as #0187
+Q: In fencing, where do the fencers compete?
+A: Piste | Platform | Stage | Court
+
+#0370
+; JP: フリースタイルスキーの３種類とはエアリアル、バレー、もう一つは？ | モーグル / フィギュア / スピード / ダンス
+; K
+Q: Freestyle skiing has aerials, ballet and what?
+A: Moguls | Figure | Speed | Dance
+
+#0371
+; JP: ブラジル代表ＧＫとして３度Ｗ杯に出場したレオン氏が退団したのは？ | エスパルス / サンフレッチェ / フリューゲルス / グランパス
+; K
+Q: Which club did Leao, Brazil's keeper at 3 World Cups, leave?
+A: S-Pulse | Sanfrecce | Flugels | Grampus
+
+#0372
+; JP: ボート競技「エイト」の、　　　　１艇の乗員は？ | ９ / ８ / ４ / ５
+; K
+Q: How many people are in a rowing eight's crew?
+A: 9 | 8 | 4 | 5
+
+#0373
+; JP: ボウリングの１ゲームの、　　　　最小投球数は？ | １１回 / １０回 / １２回 / １３回
+; K
+Q: What is the fewest throws in a game of bowling?
+A: 11 | 10 | 12 | 13
+
+#0374
+; JP: ボクシングで「チン」といえば、　あご、では「テンプル」は？ | こめかみ / みけん / ほお / はな
+; K
+Q: In boxing, the chin is the jaw. Where is the temple?
+A: Side of head | Between brows | Cheek | Nose
+
+#0375
+; JP: マラソンで、途中まで早いペースで集団を引っ張る選手のことを？ | ラビット / タートル / ラット / ガゼル
+; K
+Q: In a marathon, who sets a fast pace early on for the pack?
+A: Rabbit | Turtle | Rat | Gazelle
 
 ; ---- Sports, tier 3 ----
 #0434

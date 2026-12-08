@@ -2008,9 +2008,10 @@ Status: ok
 
 #0008
 ; WAS: Which horse beat unbeaten Mihono Bourbon in the '92 Kikuka Sho? | Rice Shower
-Q: Which famous horse race is run at Epsom?
-A: The Derby | Grand National | St Leger | Ascot Gold Cup
-Src: https://en.wikipedia.org/wiki/Epsom_Derby
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: How many points is a field goal worth in American football?
+A: 3 | 2 | 6 | 1
+Src: https://en.wikipedia.org/wiki/Field_goal
 Status: ok
 
 #0009
@@ -2022,9 +2023,10 @@ Status: ok
 
 #0011
 ; WAS: Which sister of Oguri Cap won the 1994 Oka Sho? | Oguri Roman
-Q: Which horse won the Grand National a record three times?
-A: Red Rum | Arkle | Desert Orchid | Shergar
-Src: https://en.wikipedia.org/wiki/Red_Rum
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Which NHL team plays in Montreal?
+A: Canadiens | Maple Leafs | Bruins | Flyers
+Src: https://en.wikipedia.org/wiki/Montreal_Canadiens
 Status: ok
 
 #0012
@@ -2341,9 +2343,10 @@ Status: ok
 ; ---- Sports tier 1 (#0120-#0159): sumo, puroresu, NPB and high school sport -> Western sport
 #0120
 ; WAS: Which popular jockey was the youngest ever to win 500 races? | Yutaka Take
-Q: Which jockey rode Secretariat to the Triple Crown?
-A: Ron Turcotte | W. Shoemaker | Eddie Arcaro | Steve Cauthen
-Src: https://en.wikipedia.org/wiki/Ron_Turcotte
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Which NFL quarterback is nicknamed "Joe Cool"?
+A: Joe Montana | Dan Marino | John Elway | Troy Aikman
+Src: https://en.wikipedia.org/wiki/Joe_Montana
 Status: ok
 
 #0121
@@ -2594,9 +2597,10 @@ Status: ok
 
 #0172
 ; WAS: Japan's Triple Crown: the Derby, the Kikuka Sho and the? | Satsuki Sho
-Q: US Triple Crown: Kentucky Derby, Preakness and the ____?
-A: Belmont Stakes | Travers Stakes | Epsom Derby | Breeders' Cup
-Src: https://en.wikipedia.org/wiki/Triple_Crown_of_Thoroughbred_Racing_(United_States)
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: In bowling, what is knocking down all 10 pins with one ball?
+A: Strike | Spare | Split | Gutter
+Src: https://en.wikipedia.org/wiki/Strike_(bowling)
 Status: ok
 
 #0173
@@ -2699,9 +2703,10 @@ Status: ok
 
 #0192
 ; WAS: Which horse beat Biwa Hayahide in the 1993 Arima Kinen? | Tokai Teio
-Q: Which horse race is "the race that stops a nation"?
-A: Melbourne Cup | Sydney Cup | Cox Plate | Golden Slipper
-Src: https://en.wikipedia.org/wiki/Melbourne_Cup
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: In golf, what is two under par on a hole?
+A: Eagle | Birdie | Albatross | Bogey
+Src: https://en.wikipedia.org/wiki/Eagle_(golf)
 Status: ok
 
 #0193
@@ -2884,16 +2889,18 @@ Status: ok
 
 #0292
 ; WAS: Japanese racing has the JRA and which other category? | Local racing
-Q: In horse racing, what is a race over jumps called?
-A: Steeplechase | Flat race | Sprint | Derby
-Src: https://en.wikipedia.org/wiki/Steeplechase_(horse_racing)
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Which NASCAR driver is nicknamed "the Intimidator"?
+A: Dale Earnhardt | Richard Petty | Jeff Gordon | Rusty Wallace
+Src: https://en.wikipedia.org/wiki/Dale_Earnhardt
 Status: ok
 
 #0293
 ; WAS: JRA bets are win, place, bracket quinella and? | Number quinella
-Q: In racing, a bet on 1st and 2nd in order is an ____.
-A: Exacta | Trifecta | Superfecta | Daily double
-Src: https://en.wikipedia.org/wiki/Exacta
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: In basketball, how many points is a shot from behind the arc?
+A: 3 | 2 | 4 | 1
+Src: https://en.wikipedia.org/wiki/Three-point_field_goal
 Status: ok
 
 #0294
@@ -2933,9 +2940,10 @@ Status: ok
 
 #0300
 ; WAS: Who rode Narita Brian to win the 1994 Kikuka Sho? | K. Minai
-Q: Which jockey has won a record 9 Epsom Derbys?
-A: Lester Piggott | Willie Carson | Pat Eddery | Frankie Dettori
-Src: https://en.wikipedia.org/wiki/Lester_Piggott
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Which NFL team is known as "America's Team"?
+A: Cowboys | Steelers | 49ers | Raiders
+Src: https://en.wikipedia.org/wiki/Dallas_Cowboys
 Status: ok
 
 #0301
@@ -3055,6 +3063,122 @@ Status: ok
 Q: Which team won the 1994 World Series?
 A: None (strike) | Braves | Blue Jays | Expos
 Src: https://en.wikipedia.org/wiki/1994_World_Series
+Status: ok
+
+; ---- Sports tier 2 (#0337-#0375): JRA racing, high school baseball, J.League, NPB, and repeats of #0164/#0187/#0210 -> Western sport
+#0337
+; WAS: Which horse beat Biwa Hayahide in the 1993 Arima Kinen? | Tokai Teio
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Who holds baseball's career home run record?
+A: Hank Aaron | Babe Ruth | Willie Mays | Mickey Mantle
+Src: https://en.wikipedia.org/wiki/Hank_Aaron
+Status: ok
+
+#0338
+; WAS: Who is the big brother of 1994 star Narita Brian? | Biwa Hayahide
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Who scored a record 92 goals in one NHL season?
+A: Wayne Gretzky | Mario Lemieux | Brett Hull | Mike Bossy
+Src: https://en.wikipedia.org/wiki/Wayne_Gretzky
+Status: ok
+
+#0339
+; WAS: Which school won the 1994 spring high school baseball tournament? | Chiben Wakayama
+Q: Which country won the 1994 Little League World Series?
+A: Venezuela | Taiwan | Japan | USA
+Src: https://en.wikipedia.org/wiki/1994_Little_League_World_Series
+Status: ok
+
+#0340
+; WAS: JEF's teen star Shoji Jo went to which high school? | Kagoshima Jitsu
+Q: Which college did Shaquille O'Neal play for?
+A: LSU | Duke | Kansas | Kentucky
+Src: https://en.wikipedia.org/wiki/Shaquille_O%27Neal
+Status: ok
+
+#0344
+; WAS: Who won the Emperor's Cup in the J.League's first year? | Flugels
+Q: What is the oldest cup competition in English soccer?
+A: FA Cup | League Cup | Charity Shield | UEFA Cup
+Src: https://en.wikipedia.org/wiki/FA_Cup
+Status: ok
+
+#0346
+; WAS: What is the pro wrestling "octopus hold" called in Japan? | Manji-gatame
+Q: Which wrestler's finishing move is the Tombstone?
+A: The Undertaker | Ric Flair | Randy Savage | Sting
+Src: https://en.wikipedia.org/wiki/The_Undertaker
+Status: ok
+
+#0347
+; WAS: Which horse was in a "Big Three" with Oguri Cap and Inari One? | Super Creek
+; (user, 2026-12-07: fewer horse-racing questions)
+Q: Who was the first driver to win the Indy 500 four times?
+A: A.J. Foyt | Al Unser | Rick Mears | Mario Andretti
+Src: https://en.wikipedia.org/wiki/A._J._Foyt
+Status: ok
+
+#0348
+; WAS: Which university did Sato, Awano and Yoda all attend? | Asia
+Q: Which college did Heisman winner Barry Sanders play for?
+A: Oklahoma State | Nebraska | Michigan | Texas
+Src: https://en.wikipedia.org/wiki/Barry_Sanders
+Status: ok
+
+#0350
+; WAS: At which Olympics did Japan win bronze in soccer? | Mexico City
+Q: Which country won Olympic soccer gold at Barcelona 1992?
+A: Spain | Poland | Ghana | Italy
+Src: https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics
+Status: ok
+
+#0351
+; WAS: Careca left Brazil's national team to join which club? | Kashiwa Reysol
+Q: With which Italian club did Maradona win Serie A?
+A: Napoli | Juventus | AC Milan | Roma
+Src: https://en.wikipedia.org/wiki/Diego_Maradona
+Status: ok
+
+#0353
+; WAS: Golf's majors: the US PGA, British Open, Masters and? | US Open
+Q: Who won the 1994 Masters golf tournament?
+A: J.M. Olazabal | Greg Norman | Nick Price | Fred Couples
+Src: https://en.wikipedia.org/wiki/1994_Masters_Tournament
+Status: ok
+
+#0355
+; WAS: In soccer, what does the player who sets up a goal get? | Assist
+Q: Which country won the first Women's World Cup, in 1991?
+A: USA | Norway | China | Sweden
+Src: https://en.wikipedia.org/wiki/1991_FIFA_Women%27s_World_Cup
+Status: ok
+
+#0360
+; WAS: Who was the first catcher to win a Central League batting title? | Atsuya Furuta
+Q: Who waved his 1975 World Series home run fair?
+A: Carlton Fisk | Johnny Bench | Thurman Munson | Gary Carter
+Src: https://en.wikipedia.org/wiki/Carlton_Fisk
+Status: ok
+
+#0365
+; WAS: Which horse made a "Big Three" with Tosho Boy and Ten Point? | Green Grass
+Q: Which horse beat War Admiral in their famous 1938 match race?
+A: Seabiscuit | Man o' War | Whirlaway | Citation
+Src: https://en.wikipedia.org/wiki/Seabiscuit
+Status: ok
+
+#0369
+; WAS: In fencing, where do the fencers compete? | Piste
+Q: In fencing, which weapon scores hits on the whole body?
+A: Epee | Foil | Sabre | Rapier
+Src: https://en.wikipedia.org/wiki/%C3%89p%C3%A9e
+Status: ok
+
+#0371
+; WAS: Which club did Leao, Brazil's keeper at 3 World Cups, leave? | S-Pulse
+Q: Who was Brazil's goalkeeper in the 1994 World Cup final?
+A: Taffarel | Zetti | Gilmar | Leao
+Src: https://en.wikipedia.org/wiki/Cl%C3%A1udio_Taffarel
 Status: ok
 
 ; ---- Showbiz & music
