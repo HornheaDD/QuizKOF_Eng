@@ -3181,6 +3181,161 @@ A: Taffarel | Zetti | Gilmar | Leao
 Src: https://en.wikipedia.org/wiki/Cl%C3%A1udio_Taffarel
 Status: ok
 
+; ---- Sports tier 2 (#0380-#0415): J.League, NPB, sumo, JRA racing and Japanese athletes -> US sport, hockey, golf, Olympics
+#0380
+; WAS: Which manager left Nagoya Grampus Eight? | Milne
+Q: Who coached the Chicago Bulls to three titles in 1991-93?
+A: Phil Jackson | Pat Riley | Chuck Daly | Red Auerbach
+Src: https://en.wikipedia.org/wiki/Phil_Jackson
+Status: ok
+
+#0381
+; WAS: 1994 relay order of Kono (K), Abe (A) and Ogiwara (O)? | K-A-O
+Q: Which Norwegian won three speed skating golds in 1994?
+A: Johann Koss | Dan Jansen | Bonnie Blair | Eric Heiden
+Src: https://en.wikipedia.org/wiki/Johann_Olav_Koss
+Status: ok
+
+#0383
+; WAS: How many career home runs did Sadaharu Oh hit? | 868
+Q: How many career home runs did Babe Ruth hit?
+A: 714 | 755 | 660 | 536
+Src: https://en.wikipedia.org/wiki/Babe_Ruth
+Status: ok
+
+#0384
+; WAS: A 1-2 finish by one owner's horses is a what-don? | Oyako-don
+Q: Which golf event pits the US against Europe?
+A: Ryder Cup | Davis Cup | Stanley Cup | America's Cup
+Src: https://en.wikipedia.org/wiki/Ryder_Cup
+Status: ok
+
+#0386
+; WAS: Which kanji do all Sadogatake stable wrestlers' names use? | Koto
+Q: Which NFL team's helmets have no logo?
+A: Browns | Raiders | Bears | Giants
+Src: https://en.wikipedia.org/wiki/Cleveland_Browns
+Status: ok
+
+#0387
+; WAS: Which of these sumo wrestlers is the heaviest? | Musoyama
+Q: Which NFL lineman was nicknamed "the Refrigerator"?
+A: William Perry | Joe Greene | Reggie White | Lawrence Taylor
+Src: https://en.wikipedia.org/wiki/William_Perry_(American_football)
+Status: ok
+
+#0389
+; WAS: Which team does volleyball star Mika Yamauchi play for? | Daiei
+Q: Mario Lemieux led which team to the 1991 and 1992 Stanley Cups?
+A: Penguins | Flyers | Red Wings | Blackhawks
+Src: https://en.wikipedia.org/wiki/Mario_Lemieux
+Status: ok
+
+#0391
+; WAS: Who won synchronized swimming gold at the 1994 Asian Games? | Fumiko Okuno
+Q: Which diver hit his head on the board yet won gold in 1988?
+A: Greg Louganis | Mark Spitz | Matt Biondi | Carl Lewis
+Src: https://en.wikipedia.org/wiki/Greg_Louganis
+Status: ok
+
+#0393
+; WAS: Which team won the 1994 Pacific League pennant? | Seibu
+Q: Bill Buckner's 1986 World Series error hurt which team?
+A: Red Sox | Mets | Angels | Cubs
+Src: https://en.wikipedia.org/wiki/Bill_Buckner
+Status: ok
+
+#0395
+; WAS: Tokyo disco Gold gave a ring apron to which popular wrestler? | Akebono
+Q: Who beat Marvin Hagler for the middleweight title in 1987?
+A: Ray Leonard | Thomas Hearns | Roberto Duran | Mike Tyson
+Src: https://en.wikipedia.org/wiki/Marvin_Hagler_vs._Sugar_Ray_Leonard
+Status: ok
+
+#0396
+; WAS: What number does Giants mascot Jabbit wear? | 555
+Q: What number did Babe Ruth wear for the Yankees?
+A: 3 | 7 | 4 | 5
+Src: https://en.wikipedia.org/wiki/Babe_Ruth
+Status: ok
+
+#0398
+; WAS: Who introduced judo to the West along with Japanese folk tales? | Koizumi Yakumo
+Q: Which sport was first called "mintonette" in 1895?
+A: Volleyball | Badminton | Basketball | Racquetball
+Src: https://en.wikipedia.org/wiki/Volleyball
+Status: ok
+
+#0399
+; WAS: Which seven-crown horse is called Japan's greatest ever? | Symboli Rudolf
+Q: Which NFL team had a perfect 17-0 season in 1972?
+A: Dolphins | Cowboys | Packers | Steelers
+Src: https://en.wikipedia.org/wiki/1972_Miami_Dolphins_season
+Status: ok
+
+#0400
+; WAS: Which cheerful wrestler calls Giant Baba "big brother"? | Rusher Kimura
+Q: Who was billed as "the Eighth Wonder of the World"?
+A: Andre the Giant | Big John Studd | Hulk Hogan | King Kong Bundy
+Src: https://en.wikipedia.org/wiki/Andr%C3%A9_the_Giant
+Status: ok
+
+#0401
+; WAS: What is a horse that is best over about a mile (1,600 m)? | Miler
+Q: Who ran the first mile in under four minutes, in 1954?
+A: Roger Bannister | John Landy | Jim Ryun | Seb Coe
+Src: https://en.wikipedia.org/wiki/Roger_Bannister
+Status: ok
+
+#0403
+; WAS: Which NBA "Running Fridge" faced Godzilla in an ad? | Barkley
+Q: Which NBA star went one-on-one with Godzilla in a Nike ad?
+A: Charles Barkley | Michael Jordan | Magic Johnson | Larry Bird
+Src: https://en.wikipedia.org/wiki/Charles_Barkley
+Status: ok
+
+#0410
+; WAS: Which pitcher hit 3 homers in a game where he threw a no-hitter? | T. Horiuchi
+Q: Who pitched no-hitters in two starts in a row in 1938?
+A: J. Vander Meer | Bob Feller | Cy Young | Lefty Grove
+Src: https://en.wikipedia.org/wiki/Johnny_Vander_Meer
+Status: ok
+
+#0411
+; WAS: Which team won the 1994 Central League pennant? | Giants
+Q: Which NFL team lost four Super Bowls in a row (1991-94)?
+A: Bills | Broncos | Vikings | Dolphins
+Src: https://en.wikipedia.org/wiki/Buffalo_Bills
+Status: ok
+
+#0412
+; WAS: Where did Yuka Sato finish in figure skating at Lillehammer? | 5th
+Q: Who won ladies' figure skating gold at Lillehammer 1994?
+A: Oksana Baiul | Nancy Kerrigan | Chen Lu | Surya Bonaly
+Src: https://en.wikipedia.org/wiki/Oksana_Baiul
+Status: ok
+
+#0413
+; WAS: Which Kansai TV announcer is famous for calling horse races? | K. Sugimoto
+Q: Which college football announcer is famous for "Whoa, Nellie!"?
+A: Keith Jackson | John Madden | Al Michaels | Howard Cosell
+Src: https://en.wikipedia.org/wiki/Keith_Jackson
+Status: ok
+
+#0414
+; WAS: What is a horse that is best over long distances? | Stayer
+Q: How many Wimbledon singles titles did Navratilova win?
+A: 9 | 7 | 6 | 8
+Src: https://en.wikipedia.org/wiki/Martina_Navratilova
+Status: ok
+
+#0415
+; WAS: Racehorses are mainly Thoroughbreds and which breed? | Arab
+Q: Which NHL trophy goes to the playoffs' most valuable player?
+A: Conn Smythe | Hart Trophy | Vezina Trophy | Art Ross Trophy
+Src: https://en.wikipedia.org/wiki/Conn_Smythe_Trophy
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

@@ -2154,6 +2154,246 @@ A: Side of head | Between brows | Cheek | Nose
 Q: In a marathon, who sets a fast pace early on for the pack?
 A: Rabbit | Turtle | Rat | Gazelle
 
+#0376
+; JP: マリナーズという大リーグのチームがあるアメリカの都市は？ | シアトル / ニューヨーク / フロリダ / マイアミ
+; K
+Q: In which city do the Mariners play major league baseball?
+A: Seattle | New York | Florida | Miami
+
+#0377
+; JP: ラグビーで、国の代表チーム同士が戦う試合の事を何マッチという？ | テスト / ネイションズ / カントリー / バトル
+; K
+Q: In rugby, what is a match between national teams called?
+A: Test match | Nations match | Country match | Battle match
+
+#0378
+; JP: ラグビーで、大型選手が起用されるスクラムの中心のポジションは？ | ロック / フルバック / スタンドオフ / センター
+; K
+Q: In rugby, which scrum position usually goes to big players?
+A: Lock | Fullback | Stand-off | Center
+
+#0379
+; JP: ラグビーの試合終了のことを？ | ノーサイド / タイムアップ / ゲームオーバー / Ｖエンド
+; K
+Q: In rugby, what is the end of the match traditionally called?
+A: No side | Time up | Game over | V-end
+
+#0380
+; JP: 名古屋グランパスエイトを退団した監督は？ | ミルン / バクスター / レオン / ゴン
+; K
+Q: Which manager left Nagoya Grampus Eight?
+A: Milne | Baxter | Leao | Gon
+
+#0381
+; JP: リレハンメル五輪ノルディック複合の日本チームの順番は？ | 河野・阿部・荻原 / 阿部・荻原・河野 / 河野・荻原・阿部 / 荻原・阿部・河野
+; K
+Q: 1994 relay order of Kono (K), Abe (A) and Ogiwara (O)?
+A: K-A-O | A-O-K | K-O-A | O-A-K
+
+#0382
+; JP: リレハンメル冬季五輪、　　　　　女子フィギュアスケートの銀は誰？ | ケリガン / 渡部絵美 / ボナリー / ハーディング
+; K - joke answer: Emi Watanabe, Japanese skater of the 1970s-80s
+Q: Who won ladies' figure skating silver at Lillehammer?
+A: Kerrigan | Emi Watanabe | Bonaly | Harding
+
+#0383
+; JP: 王貞治の通算本塁打数は？ | ８６８本 / ６７６本 / ７４７本 / ９６９本
+; K
+Q: How many career home runs did Sadaharu Oh hit?
+A: 868 | 676 | 747 | 969
+
+#0384
+; JP: 競馬の同じレースで同一馬主または厩舎の馬が１、２着することを？ | 親子どん / 天どん / かつどん / 他人どん
+; K - oyako-don (parent and child bowl); the joke answers are other rice bowls
+Q: A 1-2 finish by one owner's horses is a what-don?
+A: Oyako-don | Ten-don | Katsu-don | Tanin-don
+
+#0385
+; JP: 決勝はファイナル、では準々決勝は何ファイナル？ | クォーター / プレ / ユニ / セミ
+; K
+Q: The final is the final. The quarterfinal is the what-final?
+A: Quarter | Pre | Uni | Semi
+
+#0386
+; JP: 佐渡ヶ<d90>部屋の関取のシコ名に、　必ず使われる漢字一文字は？ | 琴 / 貴 / 錦 / 海
+; K
+Q: Which kanji do all Sadogatake stable wrestlers' names use?
+A: Koto | Taka | Nishiki | Umi
+
+#0387
+; JP: 次のうち、最も体重が重いのは？ | 武双山 / 貴ノ花 / 智ノ花 / 琴錦
+; K
+Q: Which of these sumo wrestlers is the heaviest?
+A: Musoyama | Takanohana | Tomonohana | Kotonishiki
+
+#0388
+; JP: 重量挙げをする４メートル四方の　きわめて丈夫な台を何という？ | プラットホーム / ステージ / ピステ / リンク
+; K
+Q: What is weightlifting's sturdy 4 m square stage called?
+A: Platform | Stage | Piste | Rink
+
+#0389
+; JP: 女子バレーボール界の人気者、　　山之内美加の所属チームは？ | ダイエー / イトーヨーカドー / 日立 / 新日<d91>
+; K
+Q: Which team does volleyball star Mika Yamauchi play for?
+A: Daiei | Ito-Yokado | Hitachi | Nippon Steel
+
+#0390
+; JP: 女子体操の種目は４種類。「跳馬」「平均台」「ゆか」となに？ | 段違い平行棒 / 平行棒 / つり輪 / 鉄棒
+; K
+Q: Women's gymnastics: vault, beam, floor and what?
+A: Uneven bars | Parallel bars | Rings | High bar
+
+#0391
+; JP: ９４年アジア大会シンクロで、金メダルをとったのは？ | 奥野史子 / 奥野文子 / 奥埜史子 / 奥野富美子
+; C - the wrong answers write her name with other kanji; romanized as other readings
+Q: Who won synchronized swimming gold at the 1994 Asian Games?
+A: Fumiko Okuno | Ayako Okuno | Fumiko Okuna | Fumiyo Okuno
+
+#0392
+; JP: 第１回の近代オリンピック夏期大会が開催された都市は？ | アテネ / パリ / ロンドン / ニューヨーク
+; K
+Q: Which city hosted the first modern Summer Olympics?
+A: Athens | Paris | London | New York
+
+#0393
+; JP: １９９４年、プロ野球パ・リーグを制したチームは？ | 西武 / 近鉄 / オリックス / ロッテ
+; K
+Q: Which team won the 1994 Pacific League pennant?
+A: Seibu | Kintetsu | Orix | Lotte
+
+#0394
+; JP: 鉄棒のシュタルダーという技は、　どこの国の選手の名前？ | スイス / ルクセンブルク / ハンガリー / 香港
+; K
+Q: The Stalder move on the high bar is named after a gymnast from?
+A: Switzerland | Luxembourg | Hungary | Hong Kong
+
+#0395
+; JP: 東京・芝浦のディスコ「ゴールド」が化粧回しを贈った人気力士は？ | 曙 / 舞の海 / 水戸泉 / 武蔵丸
+; K
+Q: Tokyo disco Gold gave a ring apron to which popular wrestler?
+A: Akebono | Mainoumi | Mitoizumi | Musashimaru
+
+#0396
+; JP: 読売ジャイアンツのマスコット、　「ジャビット」の背番号は？ | ５５５ / ３３３ / １１１ / ７７７
+; K
+Q: What number does Giants mascot Jabbit wear?
+A: 555 | 333 | 111 | 777
+
+#0397
+; JP: 南半球で唯一、オリンピックが開催されたオーストラリアの都市は？ | メルボルン / アデレード / キャンベラ / シドニー
+; K
+Q: Which city hosted the only Olympics south of the equator?
+A: Melbourne | Adelaide | Canberra | Sydney
+
+#0398
+; JP: 日本の民話とともに、柔道を欧米に紹介した人物は？ | 小泉八雲 / 野口雨情 / 宮沢賢治 / シーボルト
+; K - Koizumi Yakumo = Lafcadio Hearn
+Q: Who introduced judo to the West along with Japanese folk tales?
+A: Koizumi Yakumo | Ujo Noguchi | Kenji Miyazawa | Siebold
+
+#0399
+; JP: 日本競馬史上の最強馬といわれる、７冠馬の名前は？ | シンボリルドルフ / トウカイテイオー / オグリキャップ / カブラヤオー
+; K
+Q: Which seven-crown horse is called Japan's greatest ever?
+A: Symboli Rudolf | Tokai Teio | Oguri Cap | Kaburaya O
+
+#0400
+; JP: 馬場を「兄貴」と慕い、明るい　　プロレスを展開しているのは？ | ラッシャー木村 / 大仁田厚 / アントニオ猪木 / 佐竹雅昭
+; K
+Q: Which cheerful wrestler calls Giant Baba "big brother"?
+A: Rusher Kimura | Atsushi Onita | Antonio Inoki | M. Satake
+
+#0401
+; JP: 約１マイル、１６００ｍ前後の　　レースを得意とする馬のことを？ | マイラー / スプリンター / ショーター / ステイヤー
+; K
+Q: What is a horse that is best over about a mile (1,600 m)?
+A: Miler | Sprinter | Shorter | Stayer
+
+#0402
+; JP: 「トータルフットボール」の７０年代オランダチームの中心選手は？ | クライフ / フリット / ライカールト / ファンバステン
+; K
+Q: Who led the Dutch "Total Football" team of the 1970s?
+A: Cruyff | Gullit | Rijkaard | Van Basten
+
+#0403
+; JP: 「走る冷蔵庫」といわれ、ＣＭでゴジラと共演したＮＢＡのスターは？ | バークレー / ジョーダン / ジョンソン / スクリーナー
+; K - Barkley's 1992 Nike ad with Godzilla
+Q: Which NBA "Running Fridge" faced Godzilla in an ad?
+A: Barkley | Jordan | Johnson | Screener
+
+#0404
+; JP: アーチェリーの種目で、　　　　　飛距離を競うのは何という競技？ | フライト競技 / ターゲット競技 / ドラコン競技 / トラック競技
+; K
+Q: Which archery event is about shooting the farthest?
+A: Flight | Target | Long drive | Track
+
+#0405
+; JP: アメフトで、円陣を組んで攻撃の　作戦を練ることを何を組むという？ | ハドル / ハイパント / サークル / ミーティング
+; K
+Q: In football, the offense plans its play in a ____.
+A: Huddle | High punt | Circle | Meeting
+
+#0406
+; JP: ウィンブルドンで、　　　　　　　優勝していないのは？ | レンドル / エドベリ / マッケンロー / ボルグ
+; K
+Q: Which of these players never won Wimbledon?
+A: Lendl | Edberg | McEnroe | Borg
+
+#0407
+; JP: サッカーのゴールポストの　　　　柱の太さは？ | １２ｃｍ以下 / ３０ｃｍ以上 / １５ｃｍ / 決まっていない
+; K
+Q: How thick can soccer goalposts be?
+A: 12 cm max | 30 cm min | 15 cm | No rule
+
+#0408
+; JP: サッカーの天才マラドーナが、　　アルゼンチン代表に入ったのは？ | １６歳 / ２４歳 / １８歳 / １３歳
+; K
+Q: How old was Maradona when he first played for Argentina?
+A: 16 | 24 | 18 | 13
+
+#0409
+; JP: ダーツの先端の針の名称は？ | ポイント / とんがり / ピン / ピンポイント
+; K
+Q: What is the tip of a dart called?
+A: Point | Pointy | Pin | Pinpoint
+
+#0410
+; JP: ノーヒット・ノーランした試合で、３ホームランした投手は？ | 堀内恒夫 / 江川卓 / 江夏豊 / 金田正一
+; K
+Q: Which pitcher hit 3 homers in a game where he threw a no-hitter?
+A: T. Horiuchi | Suguru Egawa | Yutaka Enatsu | M. Kaneda
+
+#0411
+; JP: １９９４年、プロ野球セ・リーグを制したチームは？ | 巨人 / 西武 / 広島 / ヤクルト
+; K
+Q: Which team won the 1994 Central League pennant?
+A: Giants | Seibu | Hiroshima | Yakult
+
+#0412
+; JP: リレハンメル五輪の女子フィギュアスケートで佐藤有香は何位？ | ５位 / １位 / １０位 / ８位
+; K
+Q: Where did Yuka Sato finish in figure skating at Lillehammer?
+A: 5th | 1st | 10th | 8th
+
+#0413
+; JP: 関西テレビのアナウンサーで、　　競馬実況で、お馴染みの人は誰？ | 杉本清 / 山下清 / 木梨ノリゾー / 杉本高文
+; K - joke answers: painter Kiyoshi Yamashita; Sanma's real name Takafumi Sugimoto
+Q: Which Kansai TV announcer is famous for calling horse races?
+A: K. Sugimoto | K. Yamashita | Norizo Kinashi | T. Sugimoto
+
+#0414
+; JP: 競馬で、長距離レースを得意とする馬のことを？ | ステイヤー / ナガイヤー / ロンゲスト / ハスラー
+; K
+Q: What is a horse that is best over long distances?
+A: Stayer | Nagaiyer | Longest | Hustler
+
+#0415
+; JP: 競馬に使われる競走馬は、　　　　主にサラブレット種と、[?][?]種？ | アラブ / 雑 / テキサス / フランス
+; K
+Q: Racehorses are mainly Thoroughbreds and which breed?
+A: Arab | Mixed | Texas | French
+
 ; ---- Sports, tier 3 ----
 #0434
 Q: Nick Price won the 1994 British Open. Where is he from?
