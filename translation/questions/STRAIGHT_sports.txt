@@ -1444,6 +1444,245 @@ A: Stabilizer | Setting | Foil | Target
 ; K
 Q: In surfing, leaning back to slow the board is a ____.
 A: Stall out | Fade out | Knockout | Dugout
+#0240
+; JP: サッカーＷ杯・アメリカ大会の　　得点王はロシアのサレンコと誰？ | ストイチコフ / ロマーリオ / バッジオ / ストイコビッチ
+; K
+Q: At the 1994 World Cup, who shared top scorer with Salenko?
+A: Stoichkov | Romario | Baggio | Stojkovic
+
+#0241
+; JP: フィギュアスケートで、らせん形を描くような滑り方を？ | スパイラル / カトリセンコウ / バウムクーヘン / ナルト
+; K
+Q: In figure skating, what is a move gliding in a long curve?
+A: Spiral | Mosquito coil | Baumkuchen | Naruto
+
+#0242
+; JP: サーフィン用語で、海に入れない　ほど荒れた波の状態を何という？ | スプーキー / アレホーダイ / 今日は荒勢！ / ウォッチ
+; K
+Q: In surf slang, what are waves too rough to go out in?
+A: Spooky | Arehodai | Rough today! | Watch
+
+#0243
+; JP: バスケットボールで攻撃の時、　　最前線にいるゴール左右の２人を？ | センター / ハッキング / アタッカー / でかい二人
+; K - FIXED: JP answer is Center, but the two players up front either side of the basket are the forwards
+Q: In basketball, who are the two up front beside the hoop?
+A: Forwards | Hacking | Attackers | The big two
+
+#0244
+; JP: 野球で、フライが捕球されてから　ランナーが塁を離れることを？ | タッチアップ / ベースボール / キャッチゴー / 突っ込め清原
+; K - joke answer: "Charge, Kiyohara!"
+Q: In baseball, leaving your base after a fly is caught is a ____.
+A: Tag up | Baseball | Catch-and-go | Go, Kiyohara!
+
+#0245
+; JP: バスケットで、ボールをリングに　直接叩き込む豪快なシュートは？ | ダンク / ドリーム / Ｖゴール / ポイント
+; K
+Q: In basketball, what is slamming the ball through the hoop?
+A: Dunk | Dream | V-goal | Point
+
+#0246
+; JP: バタフライの足の動作で両足を一緒に上下に蹴るのは[?][?]キック？ | ドルフィン / ２ビート / ４ビート / マーメイド
+; K
+Q: Butterfly's kick with both legs together is the ____ kick.
+A: Dolphin | 2-beat | 4-beat | Mermaid
+
+#0247
+; JP: ＮＢＡのニューヨーク・ニックスのチーム名は？ | ニッカボッカーズ / ビルズ / ロケッツ / 走る冷蔵庫
+; K - joke answer: William "the Refrigerator" Perry
+Q: What is the NBA's New York Knicks' full name?
+A: Knickerbockers | Bills | Rockets | Running fridge
+
+#0248
+; JP: 韓国代表としてＷ杯アメリカ大会に出場したサンフレッチェの選手は？ | ノ・ジュンユン / チョウ・ヨンピル / キム・デジュン / カキ・クイネエ
+; K - joke answers: singer Cho Yong-pil, politician Kim Dae-jung, "I want oysters"
+Q: Which Sanfrecce player was in Korea's 1994 World Cup team?
+A: Noh Jung-yoon | Cho Yong-pil | Kim Dae-jung | Kaki Kuinee
+
+#0249
+; JP: 日本に帰化したグランパスエイトのゴール・キーパーは？ | ハーフナー / 宮沢ミッシェル / シジマール / 中山儀助
+; K
+Q: Which Grampus Eight goalkeeper became a Japanese citizen?
+A: Havenaar | M. Miyazawa | Sidmar | Gisuke Nakayama
+
+#0250
+; JP: ＮＢＡのフェニックス・サンズの　エースといえば？ | バークレー / ジョンソン / ジョーダン / 岡ひろみ
+; K - Hiromi Oka is the heroine of the tennis manga Ace o Nerae!
+Q: Who is the star of the NBA's Phoenix Suns?
+A: Barkley | Johnson | Jordan | Hiromi Oka
+
+#0251
+; JP: ヨットで艇首のことを？ | バウ / ストローク / ＮＯ，１ / スキッパー
+; K
+Q: On a yacht, what is the front of the boat called?
+A: Bow | Stroke | No. 1 | Skipper
+
+#0252
+; JP: アメリカのプロスポーツで、　　　ＮＢＡといえば？ | バスケットボール / アメフト / アイスホッケー / 丸太早切り大会
+; K
+Q: In US pro sports, what is the NBA?
+A: Basketball | Football | Ice hockey | Log sawing
+
+#0253
+; JP: ヨットの安定をよくするために、　船体の底におく重量物は？ | バラスト / ポート / セール / ドラム缶
+; K
+Q: What weight sits in a yacht's hull to keep it stable?
+A: Ballast | Port | Sail | Oil drum
+
+#0254
+; JP: ボクシングの試合の時、拳に巻く　やわらかい包帯のことを？ | バンデージ / ボンデージ / ビンテージ / コテージ
+; K
+Q: In boxing, what soft wrap goes around the fists?
+A: Bandage | Bondage | Vintage | Cottage
+
+#0255
+; JP: サーフィンで沖へ出る時、腹ばいで両手で水をかいて進むことを？ | パドリング / ハンドリング / セーリング / イヌカッキー
+; K
+Q: In surfing, lying on the board and stroking out is ____.
+A: Paddling | Handling | Sailing | Doggy paddle
+
+#0256
+; JP: カヌーで、水をこぐ道具のことを？ | パドル / ボード / セール / スプーン
+; K
+Q: In canoeing, what do you row with?
+A: Paddle | Board | Sail | Spoon
+
+#0257
+; JP: サーフボードが流出しないよう、　サーファーとボードを結ぶひもを？ | パワーコード / ライフライン / 足ひも / ボードガード
+; C - Japanese says "power cord"; in English it is the leash
+Q: What cord ties a surfer to the board so it isn't lost?
+A: Leash | Lifeline | Foot strap | Board guard
+
+#0258
+; JP: レスリングの技で本当にあるのは？ | パンケーキ / マドレーヌ / クリーム / マシュマロ
+; K
+Q: Which of these is a real wrestling move?
+A: Pancake | Madeleine | Cream | Marshmallow
+
+#0259
+; JP: プロ野球オリックス所属の日本人のカタカナ登録選手はイチローと誰？ | パンチ / サブ / マジックオオギ / サトチャン
+; K
+Q: Which Orix player goes by one katakana name, like Ichiro?
+A: Punch | Sub | Magic Ogi | Sato-chan
+
+#0260
+; JP: ヨットで艇が横に傾くことを？ | ヒール / ロール / カール / 危ないね！
+; K
+Q: On a yacht, what is it called when the boat leans over?
+A: Heel | Roll | Curl | Watch out!
+
+#0261
+; JP: 登山でテントや山小屋を使わず、　雪洞や岩の下などに寝ることを？ | ビバーク / トレッキング / ブリザード / ビビンバ
+; K
+Q: In climbing, sleeping in a snow cave without a tent is a ____.
+A: Bivouac | Trek | Blizzard | Bibimbap
+
+#0262
+; JP: スキーで、スキー板と靴を固定する重要な部品は？ | ビンディング / ゴーグル / セメダイン / スパッツ
+; K - joke answer: Cemedine glue
+Q: In skiing, what fixes the boot to the ski?
+A: Binding | Goggles | Cemedine | Spats
+
+#0263
+; JP: ボードセイリングのセール部分で、手で握る部分のことを？ | ブーム / エックス / ウィンク / ドリカム
+; K - joke answers: the bands X, Wink and Dreams Come True
+Q: In windsurfing, what part of the sail rig do you hold?
+A: Boom | X | Wink | Dreams C. True
+
+#0264
+; JP: サッカーのＷ杯・アメリカ大会の　優勝チームは？ | ブラジル / ロシア / アルゼンチン / サウジアラビア
+; K
+Q: Which team won the 1994 World Cup?
+A: Brazil | Russia | Argentina | Saudi Arabia
+
+#0265
+; JP: ラグビーで主にフォワードが頭部や耳を保護するためにかぶるものは？ | ヘッドギア / ヘッドロック / ヘッドパッド / ヘッドフォン
+; K
+Q: What do rugby forwards wear to protect head and ears?
+A: Headgear | Headlock | Head pad | Headphones
+
+#0266
+; JP: サーフィン用語で、絶好の大波の　ことを？ | ヘビーズ / ウェンズディ / ラッキー / ライツ
+; K - Big Wednesday is the 1978 surf film
+Q: In surf slang, what are perfect big waves called?
+A: Heavies | Wednesday | Lucky | Lights
+
+#0267
+; JP: バスケットボールで、ゴール近くで長身選手にボールを集め戦法を？ | ポストプレイ / ラフプレイ / フェアプレイ / 馬場に渡せ！
+; K - joke answer: "Pass to Baba!" (Giant Baba)
+Q: In basketball, feeding the ball to a tall player by the hoop is?
+A: Post play | Rough play | Fair play | Pass to Baba!
+
+#0268
+; JP: ツール・ド・フランスで、優勝者が着るジャージは？ | マイヨ・ジョーヌ / ハイヨ・ジョーヌ / ホイヨ・ジャーヌ / アイヨ・ジョーヌ
+; K
+Q: What does the Tour de France winner wear?
+A: Maillot jaune | Haillot jaune | Hoillot jaune | Aillot jaune
+
+#0269
+; JP: ９４年サッカーＷ杯大会中に、　　薬物使用で出場停止になったのは？ | マラドーナ / カニージャ / リネカー / 三浦和良
+; K
+Q: Who was banned for drugs during the 1994 World Cup?
+A: Maradona | Caniggia | Lineker | Kazu Miura
+
+#0270
+; JP: １９９４年・ウィンブルドン決勝でナブラチロワを破ったのは？ | マルチネス / 伊達公子 / エバート / ロドリゲス
+; K
+Q: Who beat Navratilova in the 1994 Wimbledon final?
+A: Martinez | Kimiko Date | Evert | Rodriguez
+
+#0271
+; JP: ＮＢＡのニューヨーク・ニックスのエースといえば？ | ユーイング / ミーイング / シーイング / ヒーイング
+; K - puns on "you-ing"
+Q: Who is the star of the NBA's New York Knicks?
+A: Ewing | Meeing | Seeing | Heeing
+
+#0272
+; JP: ヨットの舵のことを？ | ラダー / ハンドル / ステアリング / グリップ
+; K
+Q: What steers a yacht?
+A: Rudder | Handle | Steering | Grip
+
+#0273
+; JP: ９４年アジア大会でも活躍した中国女子陸上チームの事を？ | 馬軍団 / 鹿軍団 / 鬼軍団 / 豚軍団
+; K - Ma Junren's runners
+Q: What was China's women's track team nicknamed in 1994?
+A: Ma's Army | Deer Army | Demon Army | Pig Army
+
+#0274
+; JP: １９世紀のフランスの曲芸師の名前がついたスポーツの衣類といえば？ | レオタード / トランクス / スコート / スパッツ
+; K
+Q: Which garment is named after a 19th-century French acrobat?
+A: Leotard | Trunks | Skort | Spats
+
+#0275
+; JP: １９９４年６月、ニックスを破ってＮＢＡで全米一に輝いたのは？ | ロケッツ / ４９ｅｒｓ / スイマーズ / レッズ
+; K
+Q: In June 1994, who beat the Knicks to win the NBA title?
+A: Rockets | 49ers | Swimmers | Reds
+
+#0276
+; JP: ＮＢＡで、オラジュワンが所属するヒューストンのチーム名は？ | ロケッツ / ケロッピ / 祖師谷ズ / キッカーズ
+; K - joke answers: Keroppi (Sanrio frog), Soshigaya (a Tokyo district)
+Q: What is the Houston NBA team of Olajuwon called?
+A: Rockets | Keroppi | Soshigayas | Kickers
+
+#0277
+; JP: サッカーＷ杯で１試合５得点の記録を作ったサレンコはどこの選手？ | ロシア / ブラジル / 韓国 / カタール
+; K
+Q: Salenko scored 5 in one World Cup game. Which country?
+A: Russia | Brazil | South Korea | Qatar
+
+#0278
+; JP: テニスで、高く弧を描くように打つゆるいボールは？ | ロブ / ドライブ / バックスピン / スライス
+; K
+Q: In tennis, what is a slow, high, arcing shot called?
+A: Lob | Drive | Backspin | Slice
+
+#0279
+; JP: 野球で、ピッチャーが両手を大きく振り上げる投球予備動作を？ | ワインドアップ / サブマリン / ザトペック / トルネード
+; K - Zatopek: the runner; Tornado: Hideo Nomo's delivery
+Q: What is a pitcher's big arm swing before a pitch?
+A: Windup | Submarine | Zatopek | Tornado
 
 ; ---- Sports, tier 2 ----
 #0336

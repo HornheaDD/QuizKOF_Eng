@@ -2775,6 +2775,49 @@ A: Schillaci | Lineker | Matthaus | Maradona
 Src: https://en.wikipedia.org/wiki/1990_FIFA_World_Cup
 Status: ok
 
+; ---- Sports tier 1 (#0240-#0279): J.League players, NPB, and repeats of localized #0019/#0020/#0106 -> Western sport
+#0248
+; WAS: Which Sanfrecce player was in Korea's 1994 World Cup team? | Noh Jung-yoon
+Q: Which Asian team reached the 1966 World Cup quarter-finals?
+A: North Korea | South Korea | Japan | Iran
+Src: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup
+Status: ok
+
+#0249
+; WAS: Which Grampus Eight goalkeeper became a Japanese citizen? | Havenaar
+Q: Which goalkeeper captained Italy to win the 1982 World Cup?
+A: Dino Zoff | Walter Zenga | G. Pagliuca | Gigi Buffon
+Src: https://en.wikipedia.org/wiki/Dino_Zoff
+Status: ok
+
+#0259
+; WAS: Which Orix player goes by one katakana name, like Ichiro? | Punch
+Q: Which pitcher is nicknamed "the Big Unit"?
+A: Randy Johnson | Roger Clemens | Nolan Ryan | Greg Maddux
+Src: https://en.wikipedia.org/wiki/Randy_Johnson
+Status: ok
+
+#0264
+; WAS: Which team won the 1994 World Cup? | Brazil (same as localized #0019)
+Q: Which country won the 1986 World Cup?
+A: Argentina | West Germany | Brazil | Italy
+Src: https://en.wikipedia.org/wiki/1986_FIFA_World_Cup
+Status: ok
+
+#0268
+; WAS: What does the Tour de France winner wear? | Maillot jaune (overlaps localized #0106)
+Q: Which Spaniard won the Tour de France from 1991 to 1994?
+A: Miguel Indurain | Pedro Delgado | Greg LeMond | Laurent Fignon
+Src: https://en.wikipedia.org/wiki/Miguel_Indurain
+Status: ok
+
+#0277
+; WAS: Salenko scored 5 in one World Cup game. Which country? | Russia (overlaps localized #0020)
+Q: Which country won the first World Cup, in 1930?
+A: Uruguay | Argentina | Italy | Brazil
+Src: https://en.wikipedia.org/wiki/1930_FIFA_World_Cup
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police
