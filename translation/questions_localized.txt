@@ -4143,6 +4143,181 @@ A: Casper | Slimer | Spooky | Spider-Man
 Src: https://en.wikipedia.org/wiki/Casper_the_Friendly_Ghost
 Status: ok
 
+#0664
+; WAS: In "Peacock King", where is the temple of exorcist Kujaku? | Mt. Koya
+Q: In "DuckTales", where does Scrooge McDuck keep his fortune?
+A: Money Bin | Gold Vault | Treasure Cave | Duckburg Bank
+Src: https://en.wikipedia.org/wiki/Scrooge_McDuck
+Status: ok
+
+#0665
+; WAS: In "Mad Bull 34", who is the Black partner of the Japanese-American cop? | Sleepy
+Q: In "Who Framed Roger Rabbit", who is the detective?
+A: Eddie Valiant | Judge Doom | Baby Herman | Benny
+Src: https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit
+Status: ok
+
+#0666
+; WAS: In "Sazae-san", how many children are there in Katsuo's family? | 3
+Q: How many puppies in all are rescued in "101 Dalmatians"?
+A: 99 | 101 | 15 | 84
+Src: https://en.wikipedia.org/wiki/One_Hundred_and_One_Dalmatians
+Status: ok
+
+#0667
+; WAS: In "GeGeGe no Kitaro", who is Kitaro's father? | Medama-oyaji
+Q: In Disney's "Beauty and the Beast", Belle's father is ____.
+A: Maurice | Gaston | Lumiere | Philippe
+Src: https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)
+Status: ok
+
+#0670
+; WAS: In "Wacky Races", what is Dick Dastardly's dog called in Japan? | Kenken
+Q: In "Wacky Races", what is Dick Dastardly's dog called?
+A: Muttley | Scrappy | Droopy | Odie
+Src: https://en.wikipedia.org/wiki/Muttley
+Status: ok
+
+#0672
+; WAS: Which pioneering adult anime has a heroine named Ami? | Cream Lemon
+Q: Which 1988 anime film is set in Neo-Tokyo?
+A: Akira | Wicked City | Venus Wars | Dominion
+Src: https://en.wikipedia.org/wiki/Akira_(1988_film)
+Status: ok
+
+#0673
+; WAS: Which masked Go Nagai heroine, wearing nothing else, just came out on video? | Kekko Kamen
+Q: Which Go Nagai robot was "Tranzor Z" in the US?
+A: Mazinger Z | Grendizer | Getter Robo | Gaiking
+Src: https://en.wikipedia.org/wiki/Mazinger_Z
+Status: ok
+
+#0674
+; WAS: In "GeGeGe no Kitaro", what does Medama-oyaji use as a bathtub? | A rice bowl
+Q: On "Sesame Street", what is Ernie's favorite bath toy?
+A: Rubber duckie | Toy boat | Sponge | Tin frog
+Src: https://en.wikipedia.org/wiki/Rubber_Duckie
+Status: ok
+
+#0675
+; WAS: Which Harold Sakuishi manga is named for its hero Sadakichi's nickname? | Gorillaman
+Q: Which Marvel hero is "the Man Without Fear"?
+A: Daredevil | Punisher | Captain America | Ghost Rider
+Src: https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)
+Status: ok
+
+#0676
+; WAS: Which anime had comedian Norio Nishikawa in its voice cast? | Jarinko Chie
+Q: Who sang "Can You Feel the Love Tonight" for The Lion King?
+A: Elton John | Phil Collins | Sting | Billy Joel
+Src: https://en.wikipedia.org/wiki/Can_You_Feel_the_Love_Tonight
+Status: ok
+
+#0680
+; WAS: In "Tsuyoshi Shikkari Shinasai", what is Tsuyoshi's family name? | Igawa
+Q: What is Dennis the Menace's family name?
+A: Mitchell | Wilson | Johnson | Miller
+Src: https://en.wikipedia.org/wiki/Dennis_the_Menace_(U.S._comics)
+Status: ok
+
+#0681
+; WAS: Which anime was used in Nippon Life's long-running TV ads? | Ashita no Joe
+Q: The Rice Krispies elves are Snap, Crackle and ____.
+A: Pop | Bang | Fizz | Boom
+Src: https://en.wikipedia.org/wiki/Snap,_Crackle_and_Pop
+Status: ok
+
+#0682
+; WAS: In "Akazukin Chacha", which school do Chacha and friends attend? | Urara Academy
+Q: In Disney's "Sleeping Beauty", what is the princess called?
+A: Aurora | Belle | Ariel | Jasmine
+Src: https://en.wikipedia.org/wiki/Princess_Aurora
+Status: ok
+
+#0683
+; WAS: In "Crayon Shin-chan", what is Shin-chan's dad called? | Hiroshi
+Q: In the comic strip "Blondie", who is Blondie's husband?
+A: Dagwood | Herb | Elmo | Mr. Dithers
+Src: https://en.wikipedia.org/wiki/Dagwood_Bumstead
+Status: ok
+
+#0685
+; WAS: In "Kiteretsu Daihyakka", what is Butagorilla's real name? | Kaoru Kumada
+Q: What is Captain America's real name?
+A: Steve Rogers | Steve Austin | Tony Stark | Reed Richards
+Src: https://en.wikipedia.org/wiki/Steve_Rogers_(Marvel_Cinematic_Universe)
+Status: ok
+
+#0686
+; WAS: In the manga "Shoot!", which high school is the story set at? | Kakegawa
+Q: Which comic strip stars a hairy, hungry Viking?
+A: Hagar | Beetle Bailey | B.C. | Andy Capp
+Src: https://en.wikipedia.org/wiki/H%C3%A4gar_the_Horrible
+Status: ok
+
+#0687
+; WAS: In "Yu Yu Hakusho", which boy can control plants? | Kurama
+Q: In "Captain Planet", which is NOT one of the five powers?
+A: Light | Heart | Wind | Fire
+Src: https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers
+Status: ok
+
+#0688
+; WAS: In "Montana Jones", which professor gives Montana his orders? | Gilde
+Q: In "G.I. Joe", what is the evil organization called?
+A: Cobra | Hydra | Decepticons | Spectre
+Src: https://en.wikipedia.org/wiki/Cobra_(G.I._Joe)
+Status: ok
+
+#0691
+; WAS: In "GS Mikami", which ghost girl is Reiko's assistant? | Okinu
+Q: In "The Real Ghostbusters", what is the green ghost called?
+A: Slimer | Stay Puft | Zuul | Gozer
+Src: https://en.wikipedia.org/wiki/Slimer
+Status: ok
+
+#0693
+; WAS: In "Tico of the Seven Seas", which silver glowing animal does Scott seek? | Whale
+Q: In "The Little Mermaid", what kind of animal is Sebastian?
+A: A crab | A lobster | A fish | A shrimp
+Src: https://en.wikipedia.org/wiki/Sebastian_(The_Little_Mermaid)
+Status: ok
+
+#0695
+; WAS: Who created "Anpanman"? | Takashi Yanase
+Q: Who created "The Simpsons"?
+A: Matt Groening | Mike Judge | Jim Davis | Gary Larson
+Src: https://en.wikipedia.org/wiki/Matt_Groening
+Status: ok
+
+#0697
+; WAS: In "The Silent Service", what is Kaieda's nuclear sub nation called? | Yamato
+Q: In which country is "Beauty and the Beast" set?
+A: France | Italy | Germany | Austria
+Src: https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)
+Status: ok
+
+#0701
+; WAS: In "Yu Yu Hakusho", what is Kurama's human name? | Shuichi
+Q: What is the Flash's real name?
+A: Barry Allen | Hal Jordan | Oliver Queen | Arthur Curry
+Src: https://en.wikipedia.org/wiki/Barry_Allen
+Status: ok
+
+#0702
+; WAS: Who is the hero of the manga "Rokudenashi Blues"? | Taison
+Q: Which boxer starred in his own cartoon series in 1977?
+A: Muhammad Ali | Joe Frazier | George Foreman | Ken Norton
+Src: https://en.wikipedia.org/wiki/I_Am_the_Greatest:_The_Adventures_of_Muhammad_Ali
+Status: ok
+
+#0703
+; WAS: In "Jungle King Tar-chan", what is the mascot Etekichi? | A monkey
+Q: In "Aladdin", what is Aladdin's monkey called?
+A: Abu | Iago | Rajah | Apu
+Src: https://en.wikipedia.org/wiki/Abu_(Aladdin)
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

@@ -726,6 +726,246 @@ A: A tree | Garbage | A pumpkin | An empty lot
 Q: In "Zyuranger", which spirit gave Burai more time to live?
 A: Clotho | Proto | Cross | Talos
 
+#0664
+; JP: 漫画「孔雀王」で、退魔士・孔雀が属している寺はどこにある？ | 高野山 / 比叡山 / 恐山 / 湯殿山
+; R
+Q: In "Peacock King", where is the temple of exorcist Kujaku?
+A: Mt. Koya | Mt. Hiei | Mt. Osore | Mt. Yudono
+
+#0665
+; JP: 漫画「マッド☆ブル３４」で日系人警官の相棒の黒人警官といえば？ | スリーピー / スヌーピー / スリービー / バービー
+; R - FIXED: the original calls Sleepy the Japanese-American cop's Black partner; Sleepy is Daizaburo Ban, the Japanese-American rookie himself (partner of John "Mad Bull" Estes)
+Q: In "Mad Bull 34", what is rookie cop Daizaburo Ban's nickname?
+A: Sleepy | Snoopy | Sleeby | Barbie
+
+#0666
+; JP: アニメ「サザエさん」のカツオ君は何人兄弟？ | ３ / ４ / ２ / １
+; R - Sazae, Katsuo, Wakame
+Q: In "Sazae-san", Katsuo is one of how many siblings?
+A: 3 | 4 | 2 | 1
+
+#0667
+; JP: 漫画「ゲゲゲの鬼太郎」で、　　　鬼太郎の父親の名前は？ | 目玉おやじ / ネズミ男 / ぬりかべ / 子泣きじじい
+; R
+Q: In "GeGeGe no Kitaro", who is Kitaro's father?
+A: Medama-oyaji | Nezumi-otoko | Nurikabe | Konaki-jiji
+
+#0668
+; JP: 漫画「ああっ女神さまっ」で、　　森里蛍一が呼び出した女神の名は？ | ベルダンディ / スズダンディ / ベルナルディ / カネダンディ
+; K - bell / suzu / kane puns
+Q: In "Oh My Goddess!", which goddess did Keiichi summon?
+A: Belldandy | Suzudandy | Bernardi | Kanedandy
+
+#0669
+; JP: モンキーパンチ原作で怪盗ルパンの孫が活躍する漫画のタイトルは？ | ルパン三世 / 不二子とルパン / とられてたまるか / 泥棒日記
+; K
+Q: Which Monkey Punch manga stars the grandson of the thief Lupin?
+A: Lupin III | Fujiko & Lupin | Torarete Tamaru | Thief's Diary
+
+#0670
+; JP: 「チキチキマシーン猛レース」で、ブラック魔王の相棒の犬の名は？ | ケンケン / ピンピン / チンチン / ビンビン
+; R - Japanese dub names: Black Maou = Dick Dastardly, Kenken = Muttley
+Q: In "Wacky Races", what is Dick Dastardly's dog called in Japan?
+A: Kenken | Pinpin | Chinchin | Binbin
+
+#0671
+; JP: 「風の谷のナウシカ」に登場する、巨大な虫の名前は？ | オーム / アーム / コーム / チーム
+; K
+Q: In "Nausicaa", what are the giant insects called?
+A: Ohmu | Arm | Comb | Team
+
+#0672
+; JP: アダルトアニメの草分け的存在で、主人公が亜美といえばタイトルは？ | くりいむレモン / クリーミィマミ / うろつき童子 / フルーツポンチ
+; R - adult OVA series
+Q: Which pioneering adult anime has a heroine named Ami?
+A: Cream Lemon | Creamy Mami | Urotsukidoji | Fruit Punch
+
+#0673
+; JP: 永井豪原作で先頃ビデオ化された、全裸にマスクの女戦士の名前は？ | けっこう仮面 / 月光仮面 / 淫行仮面 / 乱交仮面
+; R
+Q: Which Go Nagai heroine fights in nothing but a mask?
+A: Kekko Kamen | Gekko Kamen | Inko Kamen | Ranko Kamen
+
+#0674
+; JP: 「ゲゲゲの鬼太郎」の目玉おやじが風呂代わりにしている器は？ | 茶碗 / 洗面器 / 便器 / 金魚鉢
+; R
+Q: In "GeGeGe no Kitaro", what does Medama-oyaji use as a bathtub?
+A: A rice bowl | A washbasin | A toilet | A fishbowl
+
+#0675
+; JP: 主人公・池戸定吉のあだ名が題名になったハロルド作石の作品は？ | ゴリラーマン / アンパンマン / フリーマン / ゴジラーマン
+; R
+Q: Which Harold Sakuishi manga is named after its hero's nickname?
+A: Gorillaman | Anpanman | Freeman | Godzillaman
+
+#0676
+; JP: 西川のりおが声の出演をした、　　アニメ作品のタイトルは？ | じゃりん子チエ / ちゃりんこチエ / ホルモン屋チエ / めちゃん子チエ
+; R
+Q: Which anime had comedian Norio Nishikawa in its voice cast?
+A: Jarinko Chie | Charinko Chie | Horumonya Chie | Mechanko Chie
+
+#0677
+; JP: アニメ「ライオン・キング」の　　主人公のライオンの名は？ | シンバ / キンバ / ランバ / レオ
+; K
+Q: In "The Lion King", what is the lion hero called?
+A: Simba | Kimba | Lamba | Leo
+
+#0678
+; JP: 高橋留美子のヒットコミックの　　題名は、「らんま[?][?]」？ | １／２ / １／３ / １／４ / １／５
+; K
+Q: Rumiko Takahashi's hit manga is "Ranma ____".
+A: 1/2 | 1/3 | 1/4 | 1/5
+
+#0679
+; JP: ケイとユリの２人の美少女が活躍　するスペースオペラのタイトルは？ | ダーティーペア / ビューティーペア / キューティーペア / カーティーケア
+; K
+Q: Which space opera stars the two beauties Kei and Yuri?
+A: Dirty Pair | Beauty Pair | Cutie Pair | Curty Care
+
+#0680
+; JP: 漫画「ツヨシしっかりしなさい」のツヨシ一家の名字は？ | イガワ / イグチ / イザキ / イノキ
+; R
+Q: In "Tsuyoshi Shikkari Shinasai", what is Tsuyoshi's family name?
+A: Igawa | Iguchi | Izaki | Inoki
+
+#0681
+; JP: 日本生命のロング・ランのＴＶＣＦに使用されたアニメのタイトルは？ | あしたのジョー / タイガーマスク / 北斗の拳 / 天才バカボン
+; R - not verified
+Q: Which anime was used in Nippon Life's long-running TV ads?
+A: Ashita no Joe | Tiger Mask | Fist of N. Star | Tensai Bakabon
+
+#0682
+; JP: 漫画「赤ずきんチャチャ」で、　　チャチャ達が通っていた学校は？ | うらら学園 / あらら学園 / おらら学園 / つらら学園
+; R
+Q: In "Akazukin Chacha", what school do Chacha and co. attend?
+A: Urara Academy | Arara Academy | Orara Academy | Tsurara Academy
+
+#0683
+; JP: 漫画「クレヨンしんちゃん」の　　野原家のパパの名は？ | ヒロシ / シンヤ / モトキ / シンゾウ
+; R
+Q: In "Crayon Shin-chan", what is Shin-chan's dad called?
+A: Hiroshi | Shinya | Motoki | Shinzo
+
+#0684
+; JP: アニメ「ドラゴンボール」で、　　悟空の宿命のライバルと言えば？ | ベジータ / バジータ / ブジータ / アーシタ
+; K - Ashita = "tomorrow" (joke)
+Q: In "Dragon Ball", who is Goku's destined rival?
+A: Vegeta | Bajita | Bujita | Ashita
+
+#0685
+; JP: アニメ「キテレツ大百科」の　　　ブタゴリラの本名は？ | くまだかおる / ぶただごりお / かばだかおる / おかぴだかおる
+; R
+Q: In "Kiteretsu Daihyakka", what is Butagorilla's real name?
+A: Kaoru Kumada | Gorio Butada | Kaoru Kabada | Kaoru Okapida
+
+#0686
+; JP: 漫画「シュート！」の舞台となる、高校の名は？ | 掛川 / 掛山 / 掛易 / 掛蕎
+; R
+Q: In the manga "Shoot!", which high school is the story set at?
+A: Kakegawa | Kakeyama | Kakeeki | Kakesoba
+
+#0687
+; JP: 漫画「幽☆遊☆白書」で、植物を　自在に操る少年の名は？ | くらま / おくら / くらい / くらまたまいった
+; R - Kurama-tamaitta = pun
+Q: In "Yu Yu Hakusho", which boy can control plants?
+A: Kurama | Okura | Kurai | Kuramatta
+
+#0688
+; JP: アニメ「モンタナ・ジョーンズ」でモンタナに指令を出す博士の名は？ | ギルド / ジルバ / ドルゲ / ボルボ
+; R - not verified
+Q: In "Montana Jones", which professor sends Montana out?
+A: Gilde | Jiruba | Dorge | Volvo
+
+#0689
+; JP: アニメ「美女と野獣」で、いやがるベルに迫るキザな二枚目は？ | ガストン / オメガン / ガッソール / ガスト
+; K
+Q: In "Beauty and the Beast", which vain hunk pesters Belle?
+A: Gaston | Omegan | Gassol | Gust
+
+#0690
+; JP: アニメ「アラジン」に登場する、　王女の名は？ | ジャスミン / ベンジャミン / ビタミン / ムーミン
+; K
+Q: In "Aladdin", what is the princess called?
+A: Jasmine | Benjamin | Vitamin | Moomin
+
+#0691
+; JP: アニメ「ＧＳ美神」で、麗子の助手を勤める幽霊少女の名は？ | おキヌ / おソノ / おカヨ / おシメ
+; R - Oshime = diaper (joke)
+Q: In "GS Mikami", which ghost girl is Reiko's assistant?
+A: Okinu | Osono | Okayo | Oshime
+
+#0692
+; JP: 漫画「セーラームーン」で、　　　セーラーＶとして活躍したのは？ | ビーナス / マーキュリー / マーズ / タキシード仮面
+; K
+Q: In the "Sailor Moon" manga, who was once "Sailor V"?
+A: Venus | Mercury | Mars | Tuxedo Mask
+
+#0693
+; JP: アニメ「七つの海のティコ」で、　スコットが探す銀色に光る動物は？ | クジラ / サメ / イルカ / アザラシ
+; R - the Glowing Whale
+Q: In "Tico of the Seven Seas", what glowing animal is sought?
+A: Whale | Shark | Dolphin | Seal
+
+#0694
+; JP: アニメ「ザ・シンプソンズ」の　　主人公のワルガキの名は？ | バート / ハート / パート / バット
+; K
+Q: In "The Simpsons", what is the name of the bratty hero?
+A: Bart | Hart | Part | Bat
+
+#0695
+; JP: アニメ「アンパンマン」の　　　　原作者は誰？ | やなせたかし / やなせおかし / やなせかかし / やなせいそがし
+; R - takashi / okashi / kakashi / isogashi puns
+Q: Who created "Anpanman"?
+A: Takashi Yanase | Okashi Yanase | Kakashi Yanase | Isogashi Yanase
+
+#0696
+; JP: アニメ「ガンダム」に登場する、　ロボット兵器のことを？ | モビルスーツ / ヘビーメタル / ウォーカーマシン / オーラバトラー
+; K
+Q: In "Gundam", what are the robot weapons called?
+A: Mobile Suits | Heavy Metal | Walker Machine | Aura Battler
+
+#0697
+; JP: 漫画「沈黙の艦隊」で、海江田率　いる原子力潜水艦の独立国家名は？ | やまと / はやと / ながと / むさし
+; R
+Q: In "The Silent Service", what is Kaieda's submarine nation?
+A: Yamato | Hayato | Nagato | Musashi
+
+#0698
+; JP: 手塚治虫作品に最多出演した、　　キャラクターは？ | ヒゲオヤジ / ブラックジャック / アトム / アセチレンランプ
+; K
+Q: Which character appears in the most Osamu Tezuka works?
+A: Mustachio | Black Jack | Astro | Acetylene Lamp
+
+#0699
+; JP: 漫画「寄生獣」で、主人公の少年の右手に寄生した生物の名は？ | ミギー / ヒダリー / アタマー / メー
+; K
+Q: In "Parasyte", what is the boy's right-hand parasite called?
+A: Migi | Hidari | Atama | Me
+
+#0700
+; JP: 漫画「３×３ＥＹＥＳ」に登場する三つ目のヒロインの名は？ | パイ / パオ / パヤ / パフ
+; K
+Q: In "3x3 Eyes", what is the three-eyed heroine called?
+A: Pai | Pao | Paya | Puff
+
+#0701
+; JP: 漫画「幽☆遊☆白書」の蔵馬の　　人間界での名前は？ | シュウイチ / コウイチ / ショウイチ / チンイツ
+; R - Chinitsu = mahjong hand (joke)
+Q: In "Yu Yu Hakusho", what is Kurama's human name?
+A: Shuichi | Koichi | Shoichi | Chinitsu
+
+#0702
+; JP: 漫画「ろくでなしＢＬＵＥＳ」の　主人公は？ | タイソン / フォアマン / デュラン / アリ
+; R - Taison Maeda; the others are boxers
+Q: Who is the hero of the manga "Rokudenashi Blues"?
+A: Taison | Foreman | Duran | Ali
+
+#0703
+; JP: 「ジャングルの王者ターちゃん」でマスコットのエテ吉は何者？ | 猿 / 犬 / <d81> / 桃太郎
+; R - 3rd answer unreadable in ROM: pheasant (Momotaro's companions)
+Q: In "Jungle King Tar-chan", what is the mascot Etekichi?
+A: A monkey | A dog | A pheasant | Momotaro
+
 ; ---- Anime & manga, tier 2 ----
 #0738
 Q: In the manga "Shonen Ashibe", what is the baby seal called?
