@@ -2818,6 +2818,245 @@ A: Uruguay | Argentina | Italy | Brazil
 Src: https://en.wikipedia.org/wiki/1930_FIFA_World_Cup
 Status: ok
 
+; ---- Sports tier 1 (#0280-#0319): sumo, J.League, NPB, JRA racing and Japanese marathons -> Western sport
+#0280
+; WAS: What is the decorated apron of the sumo ring ceremony? | Kesho-mawashi
+Q: In judo, what color belt does a beginner wear?
+A: White | Black | Brown | Red
+Src: https://en.wikipedia.org/wiki/Rank_in_judo
+Status: ok
+
+#0281
+; WAS: An ozeki with two losing records in a row drops to? | Sekiwake
+Q: Which tennis Grand Slam is played on clay?
+A: French Open | Wimbledon | US Open | Australian Open
+Src: https://en.wikipedia.org/wiki/French_Open
+Status: ok
+
+#0283
+; WAS: In sumo, what is the last bout of the day called? | Musubi
+Q: How many rounds is a world title fight in 1995?
+A: 12 | 15 | 10 | 8
+Src: https://en.wikipedia.org/wiki/Boxing#Rounds
+Status: ok
+
+#0284
+; WAS: In sumo, whose job is it to build the ring? | Yobidashi
+Q: In golf, who carries a player's clubs?
+A: Caddie | Steward | Marshal | Starter
+Src: https://en.wikipedia.org/wiki/Caddie
+Status: ok
+
+#0285
+; WAS: Which team won the first stage of the 1994 J.League? | Hiroshima
+Q: Which team won Super Bowl XXIX in January 1995?
+A: 49ers | Chargers | Cowboys | Bills
+Src: https://en.wikipedia.org/wiki/Super_Bowl_XXIX
+Status: ok
+
+#0287
+; WAS: In sumo, what is the crouch before the charge called? | Shikiri
+Q: What do sprinters push off from at the start?
+A: Starting blocks | Hurdles | Batons | Spikes
+Src: https://en.wikipedia.org/wiki/Starting_blocks
+Status: ok
+
+#0288
+; WAS: Which prefecture has the most J.League clubs? | Kanagawa
+Q: Which city is home to both the Lakers and the Clippers?
+A: Los Angeles | San Diego | Seattle | San Francisco
+Src: https://en.wikipedia.org/wiki/Los_Angeles_Clippers
+Status: ok
+
+#0289
+; WAS: A long sumo bout is paused: it's "putting in the ____". | Water
+Q: How many periods are there in an ice hockey game?
+A: 3 | 2 | 4 | 5
+Src: https://en.wikipedia.org/wiki/Ice_hockey
+Status: ok
+
+#0290
+; WAS: Which is Japan's biggest marathon? | Ome
+Q: Which city marathon, first run in 1897, is the oldest?
+A: Boston | New York | London | Chicago
+Src: https://en.wikipedia.org/wiki/Boston_Marathon
+Status: ok
+
+#0292
+; WAS: Japanese racing has the JRA and which other category? | Local racing
+Q: In horse racing, what is a race over jumps called?
+A: Steeplechase | Flat race | Sprint | Derby
+Src: https://en.wikipedia.org/wiki/Steeplechase_(horse_racing)
+Status: ok
+
+#0293
+; WAS: JRA bets are win, place, bracket quinella and? | Number quinella
+Q: In racing, a bet on 1st and 2nd in order is an ____.
+A: Exacta | Trifecta | Superfecta | Daily double
+Src: https://en.wikipedia.org/wiki/Exacta
+Status: ok
+
+#0294
+; WAS: Who was the first foreign sumo wrestler to win with 15-0? | Musashimaru
+Q: Who won the tennis "Golden Slam" in 1988?
+A: Steffi Graf | Monica Seles | Navratilova | Chris Evert
+Src: https://en.wikipedia.org/wiki/Steffi_Graf
+Status: ok
+
+#0295
+; WAS: Which Giants pitcher threw a perfect game in May 1994? | H. Makihara
+Q: Who pitched the only perfect game in a World Series?
+A: Don Larsen | Sandy Koufax | Whitey Ford | Cy Young
+Src: https://en.wikipedia.org/wiki/Don_Larsen%27s_perfect_game
+Status: ok
+
+#0296
+; WAS: Which Kintetsu ace went the distance with 16 walks in 1994? | Hideo Nomo
+Q: Which NBA star is nicknamed "the Mailman"?
+A: Karl Malone | John Stockton | Charles Barkley | Patrick Ewing
+Src: https://en.wikipedia.org/wiki/Karl_Malone
+Status: ok
+
+#0298
+; WAS: Who scored the first goal of the 1994 J.League first stage? | Shoji Jo
+Q: Who won the Golden Boot at the 1986 World Cup?
+A: Gary Lineker | Peter Shilton | Bryan Robson | Glenn Hoddle
+Src: https://en.wikipedia.org/wiki/1986_FIFA_World_Cup
+Status: ok
+
+#0299
+; WAS: Who scored the very first J.League goal in 1993? | Meyer
+Q: Who scored the "Hand of God" goal in 1986?
+A: Maradona | Pele | Platini | Zico
+Src: https://en.wikipedia.org/wiki/Hand_of_God_goal
+Status: ok
+
+#0300
+; WAS: Who rode Narita Brian to win the 1994 Kikuka Sho? | K. Minai
+Q: Which jockey has won a record 9 Epsom Derbys?
+A: Lester Piggott | Willie Carson | Pat Eddery | Frankie Dettori
+Src: https://en.wikipedia.org/wiki/Lester_Piggott
+Status: ok
+
+#0301
+; WAS: Which team were the first J.League champions in 1993? | Verdy
+Q: Which club won the first Premier League, in 1993?
+A: Man United | Blackburn | Arsenal | Liverpool
+Src: https://en.wikipedia.org/wiki/1992%E2%80%9393_FA_Premier_League
+Status: ok
+
+#0302
+; WAS: Which high school did Grampus Eight's Ogura go to? | Yokkaichi Chuo
+Q: Which college did Patrick Ewing play for?
+A: Georgetown | Duke | UCLA | Kentucky
+Src: https://en.wikipedia.org/wiki/Patrick_Ewing
+Status: ok
+
+#0303
+; WAS: Who was Ogura's teammate at Yokkaichi Chuo Tech? | E. Nakanishi
+Q: Who was the 49ers' quarterback in 1994?
+A: Steve Young | Joe Montana | John Elway | Dan Marino
+Src: https://en.wikipedia.org/wiki/Steve_Young
+Status: ok
+
+#0304
+; WAS: What is Jubilo Iwata's Schillaci nicknamed? | Toto
+Q: Which Dutch striker is "the Swan of Utrecht"?
+A: Van Basten | Ruud Gullit | Frank Rijkaard | Bergkamp
+Src: https://en.wikipedia.org/wiki/Marco_van_Basten
+Status: ok
+
+#0305
+; WAS: What position did S-Pulse coach Leao play? | GK
+Q: In soccer, who may handle the ball in the penalty area?
+A: Goalkeeper | Sweeper | Striker | Winger
+Src: https://en.wikipedia.org/wiki/Goalkeeper_(association_football)
+Status: ok
+
+#0306
+; WAS: Which Brazilian star striker joined Kashiwa Reysol last year? | Careca
+Q: Who was FIFA World Player of the Year for 1994?
+A: Romario | Bebeto | Dunga | Rai
+Src: https://en.wikipedia.org/wiki/FIFA_World_Player_of_the_Year
+Status: ok
+
+#0307
+; WAS: Who set a J.League record with 4 goals in one game in 1994? | M. Fukuda
+Q: Who scored a hat-trick in the 1966 World Cup final?
+A: Geoff Hurst | Bobby Charlton | Martin Peters | Jimmy Greaves
+Src: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final
+Status: ok
+
+#0308
+; WAS: Who was the first chairman of the J.League? | Kawabuchi
+Q: Who has been FIFA's president since 1974?
+A: Joao Havelange | Sepp Blatter | Stanley Rous | J.A. Samaranch
+Src: https://en.wikipedia.org/wiki/Jo%C3%A3o_Havelange
+Status: ok
+
+#0311
+; WAS: In the 1993 World Cup qualifiers, Japan lost only to? | Iran
+Q: Who beat England in the 1990 World Cup semi-final?
+A: West Germany | Argentina | Italy | Cameroon
+Src: https://en.wikipedia.org/wiki/1990_FIFA_World_Cup
+Status: ok
+
+#0312
+; WAS: In 1994, the J.League's sudden death was renamed what? | V-goal
+Q: Soccer's "golden goal" in extra time is also called?
+A: Sudden death | Shootout | Overtime | Tiebreak
+Src: https://en.wikipedia.org/wiki/Golden_goal
+Status: ok
+
+#0313
+; WAS: Who managed Sanfrecce Hiroshima to the 1994 first stage title? | Baxter
+Q: Who managed England to win the 1966 World Cup?
+A: Alf Ramsey | Bobby Robson | Don Revie | Graham Taylor
+Src: https://en.wikipedia.org/wiki/Alf_Ramsey
+Status: ok
+
+#0314
+; WAS: Which Japan Soccer League team did Kamamoto play for? | Yanmar
+Q: Which US club did Franz Beckenbauer play for?
+A: NY Cosmos | LA Aztecs | Chicago Sting | Tampa Bay
+Src: https://en.wikipedia.org/wiki/Franz_Beckenbauer
+Status: ok
+
+#0315
+; WAS: Who was S-Pulse's Yasutoshi Miura's high school teammate? | Ken Mukojima
+Q: Which baseball great was "the Splendid Splinter"?
+A: Ted Williams | Joe DiMaggio | Stan Musial | Willie Mays
+Src: https://en.wikipedia.org/wiki/Ted_Williams
+Status: ok
+
+#0316
+; WAS: Which high school did Verdy Kawasaki's Takeda go to? | Shimizu Higashi
+Q: Which college football team is the "Crimson Tide"?
+A: Alabama | Ohio State | Nebraska | Penn State
+Src: https://en.wikipedia.org/wiki/Alabama_Crimson_Tide_football
+Status: ok
+
+#0317
+; WAS: Which comedian went to Gamba Osaka's Matsunami's school? | N. Kinashi
+Q: In the golf comedy Caddyshack, who plays the groundskeeper?
+A: Bill Murray | Chevy Chase | R. Dangerfield | Ted Knight
+Src: https://en.wikipedia.org/wiki/Caddyshack
+Status: ok
+
+#0318
+; WAS: Which ground is Gamba Osaka's home stadium? | Expo '70
+Q: Which London stadium is famous for its twin towers?
+A: Wembley | Highbury | Anfield | Old Trafford
+Src: https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)
+Status: ok
+
+#0319
+; WAS: Which team won the first stage of the 1993 J.League? | Antlers
+Q: Which team won the 1994 World Series?
+A: None (strike) | Braves | Blue Jays | Expos
+Src: https://en.wikipedia.org/wiki/1994_World_Series
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

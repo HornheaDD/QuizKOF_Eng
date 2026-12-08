@@ -1683,6 +1683,245 @@ A: Lob | Drive | Backspin | Slice
 ; K - Zatopek: the runner; Tornado: Hideo Nomo's delivery
 Q: What is a pitcher's big arm swing before a pitch?
 A: Windup | Submarine | Zatopek | Tornado
+#0280
+; JP: 力士が、土俵入りのときに用いる、美しい絵や模様のあるまわしは？ | 化粧まわし / 紋回まわし / 刺繍まわし / 皿まわし
+; K - joke answer: sara-mawashi, plate spinning
+Q: What is the decorated apron of the sumo ring ceremony?
+A: Kesho-mawashi | Monkai-mawashi | Shishu-mawashi | Sara-mawashi
+
+#0281
+; JP: 大相撲で大関は二場所連続負け越しになると、何に格下げとなる？ | 関脇 / 十両 / 小結 / 飯炊き
+; K - joke answer: rice cook
+Q: An ozeki with two losing records in a row drops to?
+A: Sekiwake | Juryo | Komusubi | Rice cook
+
+#0282
+; JP: サッカーＷ杯アメリカ大会の　　　アジア代表はサウジアラビアと？ | 韓国 / 日本 / カタール / 香港
+; K
+Q: Which Asian team joined Saudi Arabia at USA '94?
+A: South Korea | Japan | Qatar | Hong Kong
+
+#0283
+; JP: 大相撲で、取り組みの最後の相撲を何という？ | 結びの一番 / けじめの一番 / いの一番 / 大入り一番
+; K
+Q: In sumo, what is the last bout of the day called?
+A: Musubi | Kejime | I no ichiban | Oiri ichiban
+
+#0284
+; JP: 大相撲の土俵作りは、誰の仕事？ | 呼出し / 親方 / 力士 / 横綱
+; K
+Q: In sumo, whose job is it to build the ring?
+A: Yobidashi | Stablemaster | Wrestlers | Yokozuna
+
+#0285
+; JP: Ｊリーグ・１９９４年前期の　　　優勝チームは？ | 広島 / 浦和 / 平塚 / 東京
+; K
+Q: Which team won the first stage of the 1994 J.League?
+A: Hiroshima | Urawa | Hiratsuka | Tokyo
+
+#0286
+; JP: ペンシルバニア僧正の言葉、オリンピックは何することに意義がある？ | 参加 / 見る / 勝つ / 応援
+; K
+Q: A Pennsylvania bishop said the Olympics are about what?
+A: Taking part | Watching | Winning | Cheering
+
+#0287
+; JP: 相撲で、立ち合いのための構えを？ | 仕切り / がぶり寄り / はっけよい / つっぱり
+; K
+Q: In sumo, what is the crouch before the charge called?
+A: Shikiri | Gaburi-yori | Hakkeyoi | Tsuppari
+
+#0288
+; JP: Ｊリーグで、チームの本拠地が　　一番多い都道府県はどこ？ | 神奈川県 / 大阪府 / 広島県 / 千葉県
+; K
+Q: Which prefecture has the most J.League clubs?
+A: Kanagawa | Osaka | Hiroshima | Chiba
+
+#0289
+; JP: 相撲で長時間勝負がつかない時、　一時休むことを「[?][?]が入る」？ | 水 / 土 / 塩 / 茶シバキ
+; K - joke answer: "tea break" in Kansai slang
+Q: A long sumo bout is paused: it's "putting in the ____".
+A: Water | Earth | Salt | Tea
+
+#0290
+; JP: 毎年一万人以上の人が参加する　　日本最大のマラソンは？ | 青梅マラソン / 黄梅マラソン / 赤梅マラソン / 黒梅マラソン
+; K - joke answers swap the colour in Ome ("blue plum")
+Q: Which is Japan's biggest marathon?
+A: Ome | Oume (yellow) | Akaume | Kuroume
+
+#0291
+; JP: オリンピックの旗の５つの輪の色は青・黄・黒・緑ともう一色は？ | 赤 / ピンク / 灰色 / 金
+; K
+Q: The Olympic rings are blue, yellow, black, green and?
+A: Red | Pink | Grey | Gold
+
+#0292
+; JP: 日本の競馬界には２つのカテゴリーがあるが、それは中央競馬と何？ | 地方競馬 / 国民競馬 / 草競馬 / やぶさめ競馬
+; K
+Q: Japanese racing has the JRA and which other category?
+A: Local racing | National racing | Grass racing | Yabusame racing
+
+#0293
+; JP: 中央競馬で発売している馬券は、　単勝式、複勝式、枠番連勝式と何？ | 馬番連勝式 / 旗手成績式 / 馬体色つや式 / 血統優先式
+; K
+Q: JRA bets are win, place, bracket quinella and?
+A: Number quinella | Jockey record | Coat shine | Pedigree pick
+
+#0294
+; JP: 大相撲で、初めて全勝優勝した　　外人力士は？ | 武蔵丸 / 高見山 / 曙 / 武双山
+; K
+Q: Who was the first foreign sumo wrestler to win with 15-0?
+A: Musashimaru | Takamiyama | Akebono | Musoyama
+
+#0295
+; JP: １９９４年６月に、完全試合を　　達成した巨人軍の投手は？ | 槙原寛巳 / 桑田真澄 / 猫丸犬蔵 / 堀内恒夫
+; K - FIXED: the perfect game was on May 18, 1994, not in June
+Q: Which Giants pitcher threw a perfect game in May 1994?
+A: H. Makihara | Masumi Kuwata | Nekomaru | T. Horiuchi
+
+#0296
+; JP: ９４年に、毎回の１６四死球を出しながら完投勝利した近鉄の投手は？ | 野茂英雄 / 星飛雄馬 / 金田正一 / 江川卓
+; K - joke answer: Hyuma Hoshi of Kyojin no Hoshi
+Q: Which Kintetsu ace went the distance with 16 walks in 1994?
+A: Hideo Nomo | Hyuma Hoshi | Masaichi Kaneda | Suguru Egawa
+
+#0297
+; JP: １９９２年から始まった、テニスの男女混合国別対抗戦は[?][?]カップ？ | ホップマン / フェデレーション / デビス / ウィンブルドン
+; K - FIXED: the Hopman Cup began in 1989, not 1992
+Q: The mixed tennis nations' event since 1989 is the ____ Cup.
+A: Hopman | Federation | Davis | Wimbledon
+
+#0298
+; JP: ９４年、Ｊリーグの１ｓｔステージ第１号のゴールゲッターは？ | 城彰司 / 三浦和良 / トニーニョ / 中山雅史
+; K
+Q: Who scored the first goal of the 1994 J.League first stage?
+A: Shoji Jo | Kazu Miura | Toninho | M. Nakayama
+
+#0299
+; JP: １９９３年Ｊリーグの記念すべき、第１ゴールを上げた選手は？ | マイヤー / ラモス / カズ / エバートン
+; K
+Q: Who scored the very first J.League goal in 1993?
+A: Meyer | Ramos | Kazu | Everton
+
+#0300
+; JP: ９４年菊花賞を制したナリタブライアンに騎乗したのは？ | 南井克巳 / 武　豊 / 岡部幸雄 / 柴田善臣
+; K
+Q: Who rode Narita Brian to win the 1994 Kikuka Sho?
+A: K. Minai | Yutaka Take | Yukio Okabe | Y. Shibata
+
+#0301
+; JP: ９３年Ｊリーグの初代チャンピオンチームは？ | ヴェルディ / アントラーズ / グランパスエイト / レッズ
+; K
+Q: Which team were the first J.League champions in 1993?
+A: Verdy | Antlers | Grampus Eight | Reds
+
+#0302
+; JP: 名古屋グランパスエイトの　　　　小倉選手の母校は？ | 四日市中央工 / 鹿児島実業 / 東海大一 / 清水商
+; K
+Q: Which high school did Grampus Eight's Ogura go to?
+A: Yokkaichi Chuo | Kagoshima Jitsu | Tokai Daiichi | Shimizu Sho
+
+#0303
+; JP: 次のうち、高校時代に四日市中央工で小倉のチームメイトだったのは？ | 中西永輔 / 城彰司 / ミッシェル宮沢 / 本並健治
+; K
+Q: Who was Ogura's teammate at Yokkaichi Chuo Tech?
+A: E. Nakanishi | Shoji Jo | M. Miyazawa | Kenji Honnami
+
+#0304
+; JP: ジュビロ磐田のスキラッチ選手の　愛称は？ | トト / トド / トトロ / スキヤネン
+; K - joke answers: todo = sea lion, Totoro, a Finnish-sounding name
+Q: What is Jubilo Iwata's Schillaci nicknamed?
+A: Toto | Todo | Totoro | Sukiyanen
+
+#0305
+; JP: エスパルスを退団したレオン監督の現役時代のポジションは？ | ＧＫ / ＤＦ / ＭＦ / ＦＷ
+; K
+Q: What position did S-Pulse coach Leao play?
+A: GK | DF | MF | FW
+
+#0306
+; JP: 柏レイソルに去年から在籍しているブラジルの大物ストライカーは？ | カレカ / ジーコ / ペレ / セナ
+; K
+Q: Which Brazilian star striker joined Kashiwa Reysol last year?
+A: Careca | Zico | Pele | Senna
+
+#0307
+; JP: ９４年１ｓｔステージで、Ｊリーグ新記録１試合４得点をあげたのは？ | 福田正博 / 三浦和良 / バウベル / エドゥー
+; K
+Q: Who set a J.League record with 4 goals in one game in 1994?
+A: M. Fukuda | Kazu Miura | Valdir | Edu
+
+#0308
+; JP: Ｊリーグの初代チェアマン　　　　の名前は？ | 川淵 / 出<d86> / 長<d86> / 田淵
+; K - joke answers: Debuchi, singer Tsuyoshi Nagabuchi, baseball's Koichi Tabuchi
+Q: Who was the first chairman of the J.League?
+A: Kawabuchi | Debuchi | Nagabuchi | Tabuchi
+
+#0309
+; JP: 俗にボールに回転をあたえて曲げるシュートのことを何という？ | バナナシュート / メロンシュート / パインシュート / カーブシュート
+; K
+Q: What is a shot that bends in the air with spin called?
+A: Banana shot | Melon shot | Pineapple shot | Curve shot
+
+#0310
+; JP: 「鍵をかける」という意味をもつ、イタリア得意のサッカーの陣形を？ | カテナシオ / ピスタチオ / ナシオナル / カテーテル
+; K
+Q: Which Italian defensive system means "bolt"?
+A: Catenaccio | Pistachio | Nacional | Catheter
+
+#0311
+; JP: ’９３年サッカーＷ杯・アジア地区大会予選日本が唯一敗北した国は？ | イラン / イラク / 韓国 / 中国
+; K
+Q: In the 1993 World Cup qualifiers, Japan lost only to?
+A: Iran | Iraq | South Korea | China
+
+#0312
+; JP: ９４年からＪリーグでサドンデスに変えて用いらられた言葉は？ | Ｖゴール / Ｖリーグ / Ｖシネマ / Ｖコール
+; K
+Q: In 1994, the J.League's sudden death was renamed what?
+A: V-goal | V-league | V-cinema | V-call
+
+#0313
+; JP: ９４年前期優勝した時のサンフレッチェ広島の監督は？ | バクスター / レオン / サンスター / ベーダー
+; K
+Q: Who managed Sanfrecce Hiroshima to the 1994 first stage title?
+A: Baxter | Leao | Sunstar | Vader
+
+#0314
+; JP: 釜本監督が現役時代に所属していた日本リーグのチームは？ | ヤンマー / ヤマハ / 松下電器 / ガンバ
+; K
+Q: Which Japan Soccer League team did Kamamoto play for?
+A: Yanmar | Yamaha | Matsushita | Gamba
+
+#0315
+; JP: 次のうち清水エスパルスの三浦泰と高校でチームメイトだったのは？ | 向島健 / 大榎克美 / 中山雅史 / 柱谷哲二
+; K
+Q: Who was S-Pulse's Yasutoshi Miura's high school teammate?
+A: Ken Mukojima | K. Oenoki | M. Nakayama | T. Hashiratani
+
+#0316
+; JP: ヴェルディ川崎の武田選手の　　　母校は？ | 清水東 / 清水商業 / 山城 / ＰＬ学園
+; K
+Q: Which high school did Verdy Kawasaki's Takeda go to?
+A: Shimizu Higashi | Shimizu Shogyo | Yamashiro | PL Gakuen
+
+#0317
+; JP: 次のうち、ガンバ大阪・松波選手の母校の先輩といえば？ | 木梨憲武 / 内村光良 / 松本人志 / 大竹まこと
+; K - all comedians: Kinashi (Tunnels), Uchimura, Matsumoto, Otake
+Q: Which comedian went to Gamba Osaka's Matsunami's school?
+A: N. Kinashi | T. Uchimura | H. Matsumoto | Makoto Otake
+
+#0318
+; JP: ガンバ大阪のメイングラウンド　　として使用されている競技場は？ | 万博公園運動場 / 西京極陸上競技場 / 大阪城公園球技城 / 長居陸上競技場
+; K
+Q: Which ground is Gamba Osaka's home stadium?
+A: Expo '70 | Nishikyogoku | Osaka Castle | Nagai Stadium
+
+#0319
+; JP: ９３年Ｊリーグ・１ｓｔステージ　優勝チームは？ | アントラーズ / ヴェルディ / エスパルス / フリューゲルス
+; K
+Q: Which team won the first stage of the 1993 J.League?
+A: Antlers | Verdy | S-Pulse | Flugels
 
 ; ---- Sports, tier 2 ----
 #0336
