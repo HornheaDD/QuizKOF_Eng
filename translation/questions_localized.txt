@@ -4500,13 +4500,6 @@ A: Australia | New Zealand | South Africa | India
 Src: https://en.wikipedia.org/wiki/The_Rescuers_Down_Under
 Status: ok
 
-#0754
-; WAS: In "JoJo's Bizarre Adventure", what is Iggy's favorite food? | Coffee gum
-Q: Which day of the week does Garfield hate?
-A: Monday | Friday | Sunday | Tuesday
-Src: https://en.wikipedia.org/wiki/Garfield
-Status: draft - **keep as original question.
-
 #0755
 ; WAS: In "G Gundam", which is Neo France's Gundam? | Gundam Rose
 Q: In "Robotech", what is used as a type of fuel?

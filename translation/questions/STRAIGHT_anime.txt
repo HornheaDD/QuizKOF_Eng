@@ -1173,7 +1173,7 @@ A: Yamagata | Okayama | Niigata | Yamanashi
 
 #0754
 ; JP: 「ジョジョの奇妙な冒険」に登場　する、イギーの大好物は？ | コーヒー味のガム / ピロシキ / 鳥の丸焼き / 人肉
-; R
+; K - user: keep in the localized edition too
 Q: In "JoJo's Bizarre Adventure", what is Iggy's favorite food?
 A: Coffee gum | Piroshki | Roast chicken | Human flesh
 
