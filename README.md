@@ -44,4 +44,18 @@ No game data is included in this repository: put your own `quizkof` ROM files in
 `work/roms` must contain `neogeo.zip` and must NOT contain the original `quizkof.zip` (MAME picks ROMs by
 CRC and would silently use the Japanese set). MAME warns about wrong checksums — that's expected.
 
+## Console (AES) mode in MAME
+
+In home-console mode the game adds a third MODE SELECT item, PROFILES (the character profile database).
+MAME's MVS driver can run it that way without an AES BIOS or UniBIOS:
+
+    mame quizkof -bios japan -rompath "build/localized/mame;work/roms" -autoboot_script tools/consolemode.lua
+
+## MiSTer
+
+    python3 tools/mkneo.py                       # Mister/quizkof_en.neo (localized)
+    python3 tools/mkneo.py --edition straight    # Mister/quizkof_en_straight.neo
+
+Run `tools/build.py` first. Copy the .neo to `games/NeoGeo/` on the MiSTer and load it from the NeoGeo core.
+
 See `docs/TECHNICAL.md` for the formats and `TODO.md` for what's next.

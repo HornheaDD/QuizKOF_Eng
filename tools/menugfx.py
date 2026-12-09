@@ -5,6 +5,7 @@ Mode select items (sprite strips drawn from byte lists at 0x69AE8: `b5 01 <low b
               is shared, so STORY needs 5 new tiles; 0xFB39-0xFFFF is empty padding after the last graphic.
               (Not "blank" tiles inside the art: 0xB59A looks unused but is filler in the win animation.)
   対戦クイズ  0xB584-0xB588
+  キャラ紹介  0xB589-0xB58D  (third item, only shown in home/AES mode; leads to the character profiles)
 Style of the originals: 1-pixel strokes on tile rows 1-14, colour by row (3 at the top, 4..D on rows 5..14 —
 the item palettes turn that into the gradient), colour 2 shadow on the pixel to the right.
 Glyphs: font/menu_glyphs.txt. usage (preview): menugfx.py out.png
@@ -17,10 +18,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAP = 3                  # columns between letters (1 is taken by the shadow)
 SPACE = 6
 
-# (text, tiles, layout): 'tile' = one letter centred per tile (like the Japanese), 'prop' = proportional, centred
+# (text, tiles, layout[, gap]): 'tile' = one letter centred per tile (like the Japanese), 'prop' = proportional,
+# centred. PROFILES needs gap 2 to fit 80 px (82 px at the default 3).
 ITEMS = [
-    ('STORY',   [0xFF80, 0xFF81, 0xFF82, 0xFF83, 0xFF84], 'tile'),
-    ('VS QUIZ', [0xB584, 0xB585, 0xB586, 0xB587, 0xB588], 'prop'),
+    ('STORY',    [0xFF80, 0xFF81, 0xFF82, 0xFF83, 0xFF84], 'tile'),
+    ('VS QUIZ',  [0xB584, 0xB585, 0xB586, 0xB587, 0xB588], 'prop'),
+    ('PROFILES', [0xB589, 0xB58A, 0xB58B, 0xB58C, 0xB58D], 'prop', 2),
 ]
 
 
@@ -38,7 +41,7 @@ def colour(row):
     return 3 if row <= 4 else row - 1
 
 
-def render(text, ntiles, layout):
+def render(text, ntiles, layout, gap=GAP):
     g = load(); W = ntiles * 16
     ink = [[0] * W for _ in range(16)]
     def put(ch, x0):
@@ -50,12 +53,12 @@ def render(text, ntiles, layout):
             w = len(g[ch][0]); put(ch, i * 16 + (15 - w) // 2)
     else:
         widths = [SPACE if ch == ' ' else len(g[ch][0]) for ch in text]
-        total = sum(widths) + GAP * (len(text) - 1) + 1
+        total = sum(widths) + gap * (len(text) - 1) + 1
         if total > W: raise SystemExit('menu text too wide: %r (%d > %d px)' % (text, total, W))
         x = (W - total) // 2
         for ch, w in zip(text, widths):
             if ch != ' ': put(ch, x)
-            x += w + GAP
+            x += w + gap
     px = [[colour(y) if ink[y][x] else 0 for x in range(W)] for y in range(16)]
     for y in range(16):
         for x in range(1, W):
@@ -124,8 +127,8 @@ def apply_banner(c3, c4, d):
 def apply(c3, c4, d=None):
     """c3/c4: bytearrays of the C ROM pair holding tiles 0x8000-0xFFFF; d: P ROM (big-endian) for the banner layout."""
     if d is not None: apply_banner(c3, c4, d)
-    for text, tiles, layout in ITEMS:
-        for t, px in zip(tiles, render(text, len(tiles), layout)):
+    for text, tiles, layout, *gap in ITEMS:
+        for t, px in zip(tiles, render(text, len(tiles), layout, *gap)):
             if t >= 0xFB39:     # padding area: must still be empty
                 o = (t - 0x8000) * 64
                 assert not any(c3[o:o + 64]) and not any(c4[o:o + 64]), 'tile 0x%X not free' % t
@@ -135,10 +138,10 @@ def apply(c3, c4, d=None):
 if __name__ == '__main__':
     from PIL import Image
     pal = [(0, 0, 80), (0, 0, 0), (60, 30, 0)] + [(255, 255 - i * 14, 40) for i in range(13)]
-    im = Image.new('RGB', (80, 40), pal[0])
-    for k, (text, tiles, layout) in enumerate(ITEMS):
-        for i, px in enumerate(render(text, len(tiles), layout)):
+    im = Image.new('RGB', (80, 20 * len(ITEMS)), pal[0])
+    for k, (text, tiles, layout, *gap) in enumerate(ITEMS):
+        for i, px in enumerate(render(text, len(tiles), layout, *gap)):
             for y in range(16):
                 for x in range(16):
                     if px[y][x]: im.putpixel((i * 16 + x, k * 20 + y), pal[px[y][x]])
-    im.resize((480, 240), Image.NEAREST).save(sys.argv[1])
+    im.resize((480, 120 * len(ITEMS)), Image.NEAREST).save(sys.argv[1])

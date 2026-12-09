@@ -15,7 +15,7 @@
   difficulty since tiers are adaptive levels (docs/TECHNICAL.md): e.g. "Khaaan!" (Star Trek II), Kirk's middle name
   Tiberius, Picard / Data (TNG), Klingon homeworld. Lit/History #3095 (Blish "Uchuu Daisakusen" = Star Trek) -> R.
 - [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
-      character profile database (#0875-#1229, how is it reached?), the command-input quiz (#0997-#1021), VS win
+      character profile database (#0875-#1229: MODE SELECT > PROFILES, console mode only — tools/consolemode.lua), the command-input quiz (#0997-#1021), VS win
       quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
 - [ ] Names to confirm: the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Granmar";
       the Ryo/Robert fence pun (#1267-1268) is localized, not literal
