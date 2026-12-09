@@ -1,5 +1,5 @@
 """Attack-bar labels on the fight screen (left column under the score): 必殺技 / ジャンプ攻撃 / 大キック / 大パンチ /
-小キック / 小パンチ, now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH; sword fighters have 大斬り / 中斬り /
+小キック / 小パンチ, now SPECIAL / JUMP / H KICK / H PUNCH / L KICK / L PUNCH; sword fighters have 大斬り / 中斬り /
 小斬り instead of the punches and kicks, now H SLASH / M SLASH / L SLASH (tiles 0x51-0x56, also used by the
 ALL BIG PUNCHES item's all-大斬り layout).
 
@@ -13,22 +13,24 @@ animation, each fighter's move set, both sides), but a row's second-column tile 
 
 Shared tiles would pin HVY / LT / KICK / PUNCH to the same x in several bars, so every bar gets its own 4 new tiles in
 the empty C3/C4 padding (0xFE80-0xFE97 for the first six labels, 0xFE60-0xFE6B for the slashes) and every record is repointed (page byte B5 -> FE, low bytes
-remapped). The original tiles are left as they are. Lettering: the shop/HUD 13-row font (2-px strokes), fill
-coloured by row like the original (9 orange at the top .. E white at the bottom), F shadow right of / below the
-strokes, each label (with its shadow) centred on the whole bar. The clean bar is rebuilt from the six originals (per pixel, the majority
+remapped). The original tiles are left as they are. Lettering: brush strokes (smallbrush.py; thin nib and
+little slant so H PUNCH stays legible in 47 px), fill coloured by row like the original (9 orange at the top ..
+E white at the bottom), F shadow right of / below the strokes, each label (with its shadow) centred on the whole
+bar. ジャンプ攻撃 is just JUMP: JUMP ATK in brush letters was too cramped. (Until 2026-12-09 the bars used the
+shop/HUD 13-row block font; render_block() keeps that version.) The clean bar is rebuilt from the six originals (per pixel, the majority
 non-letter colour).
 """
 import os, sys, re
 from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
-import pairfont, titlegfx
+import pairfont, titlegfx, smallbrush
 from shopgfx import G13
 
 OLD_HI = 0xB5
 OLD = [(0x3E, 0x42, 0x48, 0x4D), (0x3F, 0x43, 0x49, 0x4E), (0x40, 0x44, 0x4A, 0x4F), (0x40, 0x45, 0x4B, 0x50),
        (0x41, 0x46, 0x4C, 0x4F), (0x41, 0x47, 0x4B, 0x50),
        (0x40, 0x52, 0x55, 0x56), (0x51, 0x53, 0x55, 0x56), (0x41, 0x54, 0x55, 0x56)]    # 大斬り 中斬り 小斬り
-LABELS = ['SPECIAL', 'JUMP ATK', 'H KICK', 'H PUNCH', 'L KICK', 'L PUNCH', 'H SLASH', 'M SLASH', 'L SLASH']
+LABELS = ['SPECIAL', 'JUMP', 'H KICK', 'H PUNCH', 'L KICK', 'L PUNCH', 'H SLASH', 'M SLASH', 'L SLASH']
 NEW_HI = 0xFE                        # padding; crawlgfx uses 0xFE00-0xFE11, p2modegfx 0xFE12-0xFE45, vsgfx 0xFEA0+
 NEW_LO = [0x80, 0x84, 0x88, 0x8C, 0x90, 0x94, 0x60, 0x64, 0x68]   # first of each label's 4 new tiles
 RECORDS = 211                        # 130 for the punch / kick fighters, 81 with the sword fighters' slash bars
@@ -64,7 +66,7 @@ def clean(bars):
     return out
 
 
-def render(bg, text):
+def render_block(bg, text):
     body = [[0] * 64 for _ in range(16)]
     w = width(text)
     x = (CENTRE2 - w + 1) // 2        # letters plus their 1-px shadow (w + 1 px) centred on the bar
@@ -83,9 +85,21 @@ def render(bg, text):
     return px
 
 
+BRUSH = dict(stroke=1.4, gap=1.6, slant=.06)
+BRUSH_MAXW = 47                      # centred on CENTRE2 with its shadow, x must stay within LEFT..RIGHT
+
+
+def render(bg, text, seed=1):
+    m = smallbrush.mask(text, BRUSH_MAXW, seed=seed, **BRUSH)
+    w = len(m[0])
+    x = (CENTRE2 - w) // 2
+    assert x >= LEFT and x + w + 1 <= RIGHT, text
+    return smallbrush.paint(bg, m, x, 1 + (13 - len(m)) // 2, FILL, 0xF)
+
+
 def bars(c3, c4):
     bg = clean(read(c3, c4))
-    return [render(bg, t) for t in LABELS]
+    return [render(bg, t, k + 1) for k, t in enumerate(LABELS)]
 
 
 def records(d):

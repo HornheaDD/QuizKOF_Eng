@@ -1,0 +1,50 @@
+Terry:  message: Change to "If you see me at the arcade, say hey! C'mon. C'mon!"
+
+hobbies: Change meessage to Video games! Come at me from any angle and I'll take you down!
+
+Fight style: change to "Martial arts Jeff Bogard street brawlin'! BURN KNUCKLE!"
+
+
+Andy: Change message to "I'm always training for a real fight!"
+
+Joe:
+Message - change to "After a day at the arcade, lets go sing karaoke!"
+
+
+Kim Kaphwan:
+Change message to "I'll teach you a lesson with my Taekwondo! Anytime, Anywhere!"
+Homeown: "South Korea"
+
+
+Tung Fu Rue:
+Hobbies: change to "Meditation and fighting in the rain."
+
+Billy Kane: Fight Style: Bo-jutsu & Kung Fu, old chap!
+
+Axel Hawk: Change fight style to "Im the former world heavyweight boxing champ!"
+change message to: When I get back in the ring, I'll rock the boxing world with a Tornado Upper whirlwind!"
+
+Geese Howard:
+
+Change message to "Those found in my way will be destroyed by my Raging Storm!"
+change hobbies to "Running Southtown."
+change fight style to : "Aikijujutsu and Aikido."
+
+Wolfgang Krauser:
+Fighting style: "Stroheim, Kampfringen, Pankration.""
+Birthday "Unknown."
+Message: "My Krauser Wave will obliterate you."
+
+Haohmaru: Hometown: Musashi Province, Japan
+
+Ukyo Tachibana:
+
+Galford: Hobbies: "Inventing new ninja moves and playing with Poppy, I guess!"
+
+Gen-an : Fight Style: Madō na Ryū - The way of the evil path!
+
+Amakusa: Message: Come, gentle one. I will cure you of the disease called life.
+
+
+For stats (all chars) Can we have Height: (the number), Weight: (the number)
+

@@ -113,11 +113,16 @@ the option labels are read from the ROM each time.
   (`tools/joingfx.py`: stroke paths stamped with an oval nib at 4x, reduced and shaded; the navy texture repeats
   every 9 rows, so the clean background is rebuilt from it).
 - Attack-bar labels 必殺技/ジャンプ攻撃/大キック/大パンチ/小キック/小パンチ (62x14 bars, 4 tiles each in the 0xB5xx page,
-  palette 125, 大/小/キック/パンチ tiles shared) now SPECIAL / JUMP ATK / H KICK / H PUNCH / L KICK / L PUNCH
-  (`tools/attackgfx.py`). Sword fighters' 大斬り/中斬り/小斬り (tiles 0x51-0x56) are now H SLASH / M SLASH / L SLASH.
+  palette 125, 大/小/キック/パンチ tiles shared) now SPECIAL / JUMP / H KICK / H PUNCH / L KICK / L PUNCH in small
+  brush lettering (`tools/attackgfx.py`, `tools/smallbrush.py`; 47 px of lettering fits a bar). Sword fighters' 大斬り/中斬り/小斬り (tiles 0x51-0x56) are now H SLASH / M SLASH / L SLASH.
   Every bar gets its own new tiles (0xFE80-0xFE97, slashes 0xFE60-0xFE6B) and all 211 layout records (both player sides)
   (`B5 pp` + 24 tile bytes or 24 tile/attribute pairs) are repointed, so each label
   is centred on the bar independently. Original tiles untouched.
+- Character profile screen (console mode only: MODE SELECT > PROFILES): labels
+  格闘スタイル/生年月日/血液型/出身地 and 趣味好物/身長体重/メッセージ/EXIT are two 80x64 blocks (5 columns x 4 tiles,
+  column c = first + 4c, one 80x16 label per tile row) at 0xE369 and 0xE37D, palette 241 (1-6 blue plate, 7 frame,
+  8 bevel, 9 shadow, A-F red letters). Redrawn in place in brush lettering (`tools/profilegfx.py`): FIGHT STYLE /
+  BIRTHDAY / BLOOD TYPE / HOMETOWN / HOBBIES / STATS / MESSAGE / EXIT.
 - P2 boxes (`tools/joingfx.py`, palette 209, 64x80, 4 cols x 5 tiles): join box 0x858C-0x859F (P2 / PRESS / START!)
   and the please-wait box しばらくお待ち下さい 0x85A0-0x85B3 (P2 / PLEASE / WAIT), both redrawn in place, static
   (an alternating-blink version against CRT burn-in was tried and dropped).

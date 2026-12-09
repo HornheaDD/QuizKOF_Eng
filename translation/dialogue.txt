@@ -2680,7 +2680,7 @@ Geese Howard
 Wolfgang Krauser
 
 #0892
-Martial arts plus Jeff's street brawling. OK?
+Martial arts plus Jeff Bogard's street brawlin'! BURN KNUCKLE!
 
 #0893
 March 15, 1971.
@@ -2692,13 +2692,13 @@ Type O.
 South Town, USA!
 
 #0896
-182cm, 77kg.
+Height: 182cm, Weight: 77kg.
 
 #0897
-Video games. Come at me from any angle, I won't lose!
+Video games! Come at me from any angle and I'll take you down!
 
 #0898
-If you see me at the arcade, say hi! OK?
+If you see me at the arcade, say hey! C'mon. C'mon!
 
 #0899
 Koppo. I don't go down easy!
@@ -2713,13 +2713,13 @@ Type A.
 South Town, USA.
 
 #0903
-171cm, 69kg.
+Height: 171cm, Weight: 69kg.
 
 #0904
 My favorite food is natto spaghetti!
 
 #0905
-My training is always a real fight!{page}Looking forward to our match at the arcade!
+I'm always training for a real fight!{page}Looking forward to our match at the arcade!
 
 #0906
 Muay Thai! Make way for the genius, Joe Higashi!
@@ -2734,13 +2734,13 @@ Type AB.
 Japan!
 
 #0910
-180cm, 72kg.
+Height: 180cm, Weight: 72kg.
 
 #0911
 My favorite food? Fried alligator! What else?
 
 #0912
-After a sweat at the arcade, let's go sing enka at karaoke!{page}The real old-school stuff! What else?
+After a day at the arcade, let's go sing karaoke!
 
 #0913
 Wrestling. Don't you call these koala ears!{page}You've been warned!
@@ -2755,7 +2755,7 @@ Type O.
 Australia!
 
 #0917
-202cm, 210kg.
+Height: 202cm, Weight: 210kg.
 
 #0918
 Amusement parks, any of 'em! Fuggaah!
@@ -2776,7 +2776,7 @@ Type A.
 Japan, of course!
 
 #0924
-156cm, 50kg.
+Height: 156cm, Weight: 50kg.
 
 #0925
 Soft-boiled hot spring eggs are my favorite!
@@ -2797,7 +2797,7 @@ Type O-shoo!
 Taiwan-shoo!
 
 #0931
-160cm, 100kg.
+Height: 160cm, Weight: 100kg.
 
 #0932
 Cheng loves ramen-shoo!
@@ -2815,16 +2815,16 @@ December 21, 1964!
 Type A.
 
 #0937
-Korea!
+South Korea.
 
 #0938
-176cm, 78kg.
+Height: 176cm, Weight: 78kg.
 
 #0939
 Karaoke!
 
 #0940
-Come at me anytime! I'll give you a lesson!
+I'll teach you a lesson with my Taekwondo! Anytime, anywhere!
 
 #0941
 Hello! Ever since I was little, I've been taught ninjutsu!
@@ -2839,7 +2839,7 @@ Type B! People say I'm a bit headstrong!{page}Do you think so too?
 Japan!
 
 #0945
-164cm, 50kg.{page}Measurements: B85, W54, H90.
+Height: 164cm, Weight: 50kg.{page}Measurements: B85, W54, H90.
 
 #0946
 Cooking New Year's feasts!
@@ -2860,7 +2860,7 @@ Type B!
 USA!
 
 #0952
-179cm, 62kg.
+Height: 179cm, Weight: 62kg.
 
 #0953
 Dance! Dance! Dance! C'mon, baby!{page}What else?
@@ -2881,16 +2881,16 @@ Type A!
 China!
 
 #0959
-163cm, 46kg.
+Height: 163cm, Weight: 46kg.
 
 #0960
-Meditation.
+Meditation and fighting in the rain.
 
 #0961
 Come at me anytime! I'll treat you to some Hakkyoku Seiken.
 
 #0962
-Nobody beats Billy's staff, man!
+Bo-jutsu and Kung Fu, old chap!
 
 #0963
 December 25, 1966!
@@ -2902,7 +2902,7 @@ Type B!
 England!
 
 #0966
-179cm, 77kg.
+Height: 179cm, Weight: 77kg.
 
 #0967
 I love doing laundry. Know a good detergent? Tell me!{page}Don't forget the fabric softener!
@@ -2911,7 +2911,7 @@ I love doing laundry. Know a good detergent? Tell me!{page}Don't forget the fabr
 I'm gonna be the strongest in the world! Just watch!
 
 #0969
-I'm the former world heavyweight champion!
+I'm the former world heavyweight boxing champ!
 
 #0970
 June 13, 1954!
@@ -2923,13 +2923,13 @@ Type AB!
 USA!
 
 #0973
-196cm, 125kg.
+Height: 196cm, Weight: 125kg.
 
 #0974
 Radio-control cars, I guess!
 
 #0975
-When I get back in the ring, I'll hit the boxing world{page}with a Tornado Upper whirlwind!
+When I get back in the ring, I'll rock the boxing world{page}with a Tornado Upper whirlwind!
 
 #0976
 My own matador fighting style.
@@ -2944,7 +2944,7 @@ Type B! My blood is redder than roses!
 Spain!
 
 #0980
-195cm, 95kg.
+Height: 195cm, Weight: 95kg.
 
 #0981
 On a moonlit Madrid night, I may play guitar for a lady.
@@ -2953,7 +2953,7 @@ On a moonlit Madrid night, I may play guitar for a lady.
 Perhaps your blood will dye my cape red!
 
 #0983
-Ancient martial arts.
+Aikijujutsu and Aikido.
 
 #0984
 January 21, 1953!
@@ -2965,19 +2965,19 @@ Type B!
 USA!
 
 #0987
-183cm, 82kg.
+Height: 183cm, Weight: 82kg.
 
 #0988
-Nothing in particular.
+Running South Town.
 
 #0989
-Those in my way will be erased.
+Those found in my way will be destroyed by my Raging Storm!
 
 #0990
-Total martial arts!
+Stroheim, Kampfringen, Pankration.
 
 #0991
-That is none of your concern.
+Unknown.
 
 #0992
 Type A!
@@ -2986,13 +2986,13 @@ Type A!
 Germany!
 
 #0994
-200cm, 145kg.
+Height: 200cm, Weight: 145kg.
 
 #0995
 I collect medieval antiques!{page}All far beyond your reach!
 
 #0996
-Those in my way will be erased.
+My Krauser Wave will obliterate you.
 
 #0997
 Input the command shown the set number of times in 30 sec!{page}1P faces right, 2P faces left when using the lever.
@@ -3118,10 +3118,10 @@ September 5, 1763, age 25.
 Type A.
 
 #1038
-Musashi Province.
+Musashi Province, Japan.
 
 #1039
-5 shaku 8 sun, 18 kan (176cm, 68kg).
+Height: 176cm, Weight: 68kg.
 
 #1040
 Traveling the world, fighting strong guys!
@@ -3142,7 +3142,7 @@ How about a match? I'll teach you the way of a man!
 ...Magusa Village, Koka, Omi Province.
 
 #1046
-...5 shaku 8 sun, 11 kan (176cm, 41kg).
+...Height: 176cm, Weight: 41kg.
 
 #1047
 ...Embroidery.
@@ -3163,7 +3163,7 @@ Type A.
 The mountains of Dewa.
 
 #1053
-5 shaku 9 sun, 16 kan (179cm, 60kg).
+Height: 179cm, Weight: 60kg.
 
 #1054
 On my days off, I enjoy tea.
@@ -3184,10 +3184,10 @@ Type O.
 San Francisco, USA!
 
 #1060
-71 inches, 143 pounds!
+Height: 71 inches, Weight: 143 pounds!
 
 #1061
-Inventing new ninja moves, I guess!
+Inventing new ninja moves and playing with Poppy, I guess!
 
 #1062
 I'm working on a new move! You'll be the first to see it!
@@ -3205,7 +3205,7 @@ Type AB! Don't blame me if you get burned!
 Kamui Kotan, in Ainu Mosir!
 
 #1067
-5 shaku 1 sun (155cm), weight... Measurements: 73-50-82.{page}Eek, I said it!
+Height: 155cm, Weight... Measurements: 73-50-82.{page}Eek, I said it!
 
 #1068
 Listening to the voice of nature.
@@ -3226,7 +3226,7 @@ Type B.
 France!
 
 #1074
-72 inches tall, 105 pounds.{page}Measurements: 86-55-89.
+Height: 72 inches, Weight: 105 pounds.{page}Measurements: 86-55-89.
 
 #1075
 Embroidery!
@@ -3247,7 +3247,7 @@ Type O!
 Tosa!
 
 #1081
-6 shaku 1 sun, 19 kan (185cm, 71kg)!
+Height: 185cm, Weight: 71kg!
 
 #1082
 Cutting things down!
@@ -3268,7 +3268,7 @@ Maya type A. Tam Tam has justice blood.
 Green Hell.
 
 #1088
-285cm, 55kg.
+Height: 285cm, Weight: 55kg.
 
 #1089
 Beat bad guys.
@@ -3289,7 +3289,7 @@ Type B, indeed.
 Flowery Edo, indeed!
 
 #1095
-5 shaku 4 sun, 16 kan (164cm, 60kg), indeed.
+Height: 164cm, Weight: 60kg, indeed.
 
 #1096
 Caring for this hair, indeed.
@@ -3310,7 +3310,7 @@ Type O!
 China. I'm of royal descent!
 
 #1102
-6 shaku 6 sun, 30 kan (200cm, 113kg)!
+Height: 200cm, Weight: 113kg!
 
 #1103
 I never skip my strength training!
@@ -3331,7 +3331,7 @@ No blood type for demon blood! Kekeke!
 Demon Island! Kekeke!
 
 #1109
-5 shaku, 18 kan (152cm, 68kg)! Kekeke!
+Height: 152cm, Weight: 68kg! Kekeke!
 
 #1110
 Wicked times with the family! Kekeke!
@@ -3352,7 +3352,7 @@ Type A!
 Texas, USA!
 
 #1116
-112 inches, 1380 pounds.
+Height: 112 inches, Weight: 1380 pounds.
 
 #1117
 Collecting treasure! I'll go anywhere!
@@ -3379,7 +3379,7 @@ I watch you from the dark side.
 ......
 
 #1125
-I watch you from the dark side.{page}When your soul turns to evil, I shall come for you at once!
+Come, gentle one. I will cure you of the disease called life.
 
 #1126
 Ryo Sakazaki
@@ -3433,7 +3433,7 @@ Type O.
 Japan.
 
 #1143
-179cm, 68kg.
+Height: 179cm, Weight: 68kg.
 
 #1144
 I'm Japanese, so I like mochi and natto.
@@ -3454,7 +3454,7 @@ Type AB!
 Italy!
 
 #1150
-180cm, 85kg!
+Height: 180cm, Weight: 85kg!
 
 #1151
 My favorite foods? Yakisoba and sushi!
@@ -3475,7 +3475,7 @@ Type A.
 Japan.
 
 #1157
-168cm, 50kg. My measurements are...{page}B82, W56, H80!
+Height: 168cm, Weight: 50kg. My measurements are...{page}B82, W56, H80!
 
 #1158
 I love any kind of Japanese food.
@@ -3496,7 +3496,7 @@ Type O.
 Japan. I haven't been back in a while.
 
 #1164
-180cm, 70kg.
+Height: 180cm, Weight: 70kg.
 
 #1165
 Rice and miso soup are all I need.
@@ -3517,7 +3517,7 @@ Type B!
 Japan!
 
 #1171
-172cm, 70kg.
+Height: 172cm, Weight: 70kg.
 
 #1172
 Play? Out of the question! My path is the path of battle.
@@ -3538,7 +3538,7 @@ Type A, dasu.
 Mongolia, dasu!
 
 #1178
-150cm, 85kg.
+Height: 150cm, Weight: 85kg.
 
 #1179
 Lately I watch Japanese sumo a lot, dasu. Very helpful, dasu.
@@ -3559,7 +3559,7 @@ Type O!
 USA!
 
 #1185
-184cm, 138kg.
+Height: 184cm, Weight: 138kg.
 
 #1186
 I always listen to hard rock. Electrifying!
@@ -3580,7 +3580,7 @@ Type O.
 Taiwan.
 
 #1192
-171cm, 62kg.
+Height: 171cm, Weight: 62kg.
 
 #1193
 Peking opera is always a joy! Hyo hyo hyo hyo...
@@ -3601,7 +3601,7 @@ Type A.
 France.
 
 #1199
-175cm, 58kg. Measurements: B86, W56, H85.
+Height: 175cm, Weight: 58kg. Measurements: B86, W56, H85.
 
 #1200
 I'm a vegetarian, so I only eat vegetables.
@@ -3622,7 +3622,7 @@ Type A!
 USA!
 
 #1206
-189cm, 80kg.
+Height: 189cm, Weight: 80kg.
 
 #1207
 I'm a good dancer, too!
@@ -3643,7 +3643,7 @@ Type B!
 USA!
 
 #1213
-182cm, 76kg.
+Height: 182cm, Weight: 76kg.
 
 #1214
 If you're cute, I'd take you on a sky date in my jet{page}"FIRE BOY"!
@@ -3664,7 +3664,7 @@ Type B!
 Hmph! None of your business!
 
 #1220
-187cm, 81kg.
+Height: 187cm, Weight: 81kg.
 
 #1221
 Caviar and foie gras! My tongue only takes the finest!
@@ -3685,7 +3685,7 @@ Type A!
 Japan!
 
 #1227
-174cm, 65kg.
+Height: 174cm, Weight: 65kg.
 
 #1228
 My favorite music is enka.
