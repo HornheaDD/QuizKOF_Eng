@@ -726,6 +726,246 @@ A: T. Nishida | Tonpei Hidari | H. Ogura | Toru Watanabe
 Q: What is the name of singer Masao Sen's wife?
 A: Amanda | Shepherd | Imelda | Diana
 
+#1096
+; JP: 歌舞伎で早替わり等、観客があっと驚くような技術をなんという？ | ケレン / タメゴロウ / マジック / サーカス
+; R
+Q: In kabuki, what are stunts like quick changes called?
+A: Keren | Tamegoro | Magic | Circus
+
+#1097
+; JP: 歌舞伎役者が観客に挨拶する事を？ | 口上 / みえきり / おたけび / けんか
+; K
+Q: What is a kabuki actor's formal greeting to the audience?
+A: Kojo | Miekiri | Otakebi | Kenka
+
+#1098
+; JP: 芥川賞作家・唐十郎と女優・李礼仙の息子といえば？ | 大鶴義丹 / 江口洋介 / 織田裕二 / 武田真治
+; R
+Q: Who is the son of writer Juro Kara and actress Reisen Ri?
+A: Gitan Otsuru | Yosuke Eguchi | Yuji Oda | Shinji Takeda
+
+#1099
+; JP: 間寛平が、映画初主演した時の　　役柄は？ | 体育教師 / 猿の飼育係 / お笑い芸人 / 実業家
+; R
+Q: What did Kanpei Hazama play in his first starring film?
+A: A PE teacher | A monkey keeper | A comedian | A tycoon
+
+#1100
+; JP: 間寛平のギャグは、次のうちどれ？ | かい〜の / コマネチ / 聞いてないョ〜 / タカさんったらッ
+; R
+Q: Which of these is a catchphrase of Kanpei Hazama?
+A: Kai~no | Komanechi | No one told me! | Oh, Taka-san!
+
+#1101
+; JP: 関根勤は以前、動物の名前を芸名につけていましたが、それは？ | ラビット関根 / ラット関根 / トータス関根 / ピグモン関根
+; R
+Q: Which animal was once in comedian Tsutomu Sekine's name?
+A: Rabbit | Rat | Tortoise | Pigmon
+
+#1102
+; JP: 菊池桃子と婚約したプロゴルファー西川哲の母親は？ | 五月みどり / 小松みどり / 西川峰子 / デヴィ夫人
+; R
+Q: Who is the mother of pro golfer Tetsu Nishikawa?
+A: Midori Satsuki | Midori Komatsu | M. Nishikawa | Dewi Sukarno
+
+#1103
+; JP: 久米宏はフリーになる前は、どこのアナウンサーだった？ | ＴＢＳ / テレビ朝日 / ＮＨＫ / 琉球放送
+; R
+Q: Which station was newscaster Hiroshi Kume at first?
+A: TBS | TV Asahi | NHK | Ryukyu Radio
+
+#1104
+; JP: 久本雅美が所属する劇団は？ | ワハハ本舗 / ガハハ本舗 / イヒヒ本舗 / ウシシ本舗
+; R
+Q: Which theater troupe is Masami Hisamoto in?
+A: Wahaha Hompo | Gahaha Hompo | Ihihi Hompo | Ushishi Hompo
+
+#1105
+; JP: 宮沢りえが初挑戦したストリッパーを題材にしたミュージカルは？ | ジプシー / サンタフェ / 椿姫 / 西遊記
+; R
+Q: In which stripper musical was Rie Miyazawa to star?
+A: Gypsy | Santa Fe | Camille | Saiyuki
+
+#1106
+; JP: 宮沢りえ主演の「西遊記」で、　　孫悟空を演じたのは？ | 本木雅弘 / 唐沢寿明 / 堺　正章 / 江口洋介
+; R
+Q: Who played Son Goku in Rie Miyazawa's "Saiyuki"?
+A: M. Motoki | T. Karasawa | Masaaki Sakai | Yosuke Eguchi
+
+#1107
+; JP: 映画の巨匠フランシス・コッポラのミドルネームは？ | フォード / クライスラー / ワーゲン / ベンツ
+; K
+Q: What is film director Francis Coppola's middle name?
+A: Ford | Chrysler | Volkswagen | Benz
+
+#1108
+; JP: 隅田川を舞台にした唱歌「花」で、花と散るものは？ | <d64>のしずく / 人生 / 船頭 / 春のうらら
+; R
+Q: In the song "Hana", what scatters like blossoms?
+A: Drops off oars | Life | The boatman | Spring sun
+
+#1109
+; JP: 熊本民謡「おてもやん」の歌詞に　でてくる鳥は？ | ヒバリ / スズメ / タカ / ツバメ
+; R
+Q: Which bird is in the Kumamoto folk song "Otemoyan"?
+A: Lark | Sparrow | Hawk | Swallow
+
+#1110
+; JP: 元おニャン子クラブで、　　　　　現在、秋元康夫人と言えば？ | 高井麻巳子 / 河合その子 / 国生さゆり / 福永恵規
+; R
+Q: Which ex-Onyanko Club member married Yasushi Akimoto?
+A: Mamiko Takai | Sonoko Kawai | S. Kokusho | Yuki Fukunaga
+
+#1111
+; JP: 元バービーボーイズの　　　　　　紅一点といえば？ | 杏子 / ＮＯＫＫＯ / 杏里 / 野沢直子
+; R
+Q: Who was the only woman in the band Barbee Boys?
+A: Kyoko | NOKKO | Anri | Naoko Nozawa
+
+#1112
+; JP: 元マラソン選手の増田明美のドラマ初挑戦作は「[?][?]でごめんね！」？ | ブス / ノロマ / 嘘つき / 処女
+; R - not verified
+Q: Runner Akemi Masuda's first TV drama is "Sorry I'm ____!"
+A: Ugly | Slow | A Liar | A Virgin
+
+#1113
+; JP: 元女優で喜多嶋舞の母親といえば？ | 内藤洋子 / 北原美枝 / 北原佐和子 / 芦川いづみ
+; R
+Q: Which former actress is the mother of Mai Kitajima?
+A: Yoko Naito | Mie Kitahara | Sawako Kitahara | Izumi Ashikawa
+
+#1114
+; JP: 高橋真梨子が歌った、ＮＨＫ　　　リレハンメル五輪のテーマ曲は？ | 遥かな人へ / 虹と雪のバラード / 負けないで / 冬の日の１９９４
+; R
+Q: What was NHK's Lillehammer song by Mariko Takahashi?
+A: To One Far Away | Rainbow & Snow | Don't Lose | Winter Day 1994
+
+#1115
+; JP: 高嶋政宏・政伸兄弟の母親で、　　元タカラジェンヌといえば？ | 寿美花代 / 鳳蘭 / 京唄子 / 小柳ルミ子
+; R
+Q: Who is the mother of actors Masahiro and Masanobu Takashima?
+A: Hanayo Sumi | Ran Otori | Utako Kyo | R. Koyanagi
+
+#1116
+; JP: 黒柳徹子のトレードマークの　　　ヘアスタイルは何と言われている？ | たまねぎ / ねぎぼうず / くり / だいこん
+; R
+Q: What is Tetsuko Kuroyanagi's famous hairstyle called?
+A: Onion | Leek flower | Chestnut | Radish
+
+#1117
+; JP: 今は亡き美空ひばりの本名は？ | 加藤和枝 / 鈴木梅子 / 田中真紀子 / 美空ひばり
+; R
+Q: What was the late Hibari Misora's real name?
+A: Kazue Kato | Umeko Suzuki | Makiko Tanaka | Hibari Misora
+
+#1118
+; JP: 世界で最も多くのアーチストが、　カバーしているビートルズの曲は？ | イエスタデイ / ミッシェル / ラブミードゥ / ヘルプ
+; K
+Q: Which Beatles song has been covered by the most artists?
+A: Yesterday | Michelle | Love Me Do | Help!
+
+#1119
+; JP: 坂本九「上を向いて歩こう」の　　海外でのタイトルは？ | スキヤキ / ゲイシャ / テンプラ / フジヤマ
+; K
+Q: What is Kyu Sakamoto's hit "Ue o Muite Aruko" called abroad?
+A: Sukiyaki | Geisha | Tempura | Fujiyama
+
+#1120
+; JP: 榊原郁恵の夫、渡辺徹が所属する　劇団は？ | 文学座 / 劇団四季 / 第三舞台 / 乙女塾
+; R
+Q: Which theater troupe is actor Toru Watanabe in?
+A: Bungakuza | Shiki | Daisan Butai | Otomejuku
+
+#1121
+; JP: 榊原郁恵が優勝したのは、　　　　どこのスカウトキャラバン？ | ホリプロ / ナベプロ / 東宝 / 虫プロ
+; R
+Q: Whose talent contest did Ikue Sakakibara win?
+A: Horipro | Nabepro | Toho | Mushi Pro
+
+#1122
+; JP: 作家の伊集院静が作詞等を手掛ける時に使っているペンネームは？ | 伊達　歩 / 伊達政宗 / 伊達　巻 / 伊達　男
+; R
+Q: Which pen name does Shizuka Ijuin use to write lyrics?
+A: Ayumi Date | Masamune Date | Maki Date | Otoko Date
+
+#1123
+; JP: 作詞・作曲家の小椋佳が、かつて　勤めていた銀行は？ | 第一勧業銀行 / あさひ銀行 / 足利銀行 / 三和銀行
+; R
+Q: Which bank did songwriter Kei Ogura once work for?
+A: Daiichi Kangyo | Asahi Bank | Ashikaga Bank | Sanwa Bank
+
+#1124
+; JP: 三田佳子の主演で日野富子の生涯を描いた大河ドラマは？ | 花の乱 / 太閤記 / 草と風と虹と / 信長の野望
+; R
+Q: Which NHK drama told the life of Tomiko Hino?
+A: Hana no Ran | Taikoki | Grass and Wind | Nobunaga
+
+#1125
+; JP: 三波春夫のヒット曲の中でも、　　有名なのは「[?][?]おけさ」？ | チャンチキ / チキチキ / インチキ / トンチキ
+; R
+Q: Haruo Minami's famous hit is "____ Okesa".
+A: Chanchiki | Chikichiki | Inchiki | Tonchiki
+
+#1126
+; JP: 三<d9a>連太郎の息子の俳優は誰？ | 佐藤浩市 / 真田広之 / 三国連三郎 / 中井貴一
+; R
+Q: Which actor is the son of Rentaro Mikuni?
+A: Koichi Sato | H. Sanada | R. Sangoku | Kiichi Nakai
+
+#1127
+; JP: 史上最強のステージママとも　　　いわれる宮沢りえの母親の名前は？ | 宮沢光子 / 宮沢ミッシェル / 宮沢洋子 / 宮沢美津子
+; R
+Q: What is the name of Rie Miyazawa's famous stage mother?
+A: Mitsuko | Michelle | Yoko | Mizuko
+
+#1128
+; JP: 時代劇等で登場する奉行所の罪人を裁く場所を何という？ | 白州 / 黒州 / 赤州 / 銀州
+; R
+Q: What is the court of a samurai-era magistrate called?
+A: Shirasu | Kurosu | Akasu | Ginsu
+
+#1129
+; JP: 次のうち、最もコンビ結成が　　　古いのは？ | とんねるず / ダウンタウン / ウンナン / ナインティナイン
+; R
+Q: Which of these comedy duos has been together longest?
+A: Tunnels | Downtown | Unnan | Ninety-Nine
+
+#1130
+; JP: 次のうち、宝塚出身でないのは？ | 倍賞美津子 / 黒木瞳 / 遥くらら / 小柳ルミ子
+; R
+Q: Which of these stars did NOT come from Takarazuka?
+A: M. Baisho | Hitomi Kuroki | Kurara Haruka | R. Koyanagi
+
+#1131
+; JP: ドラマ「毎度おさわがせします」で衝撃的デビューをしたアイドルは？ | 中山美穂 / 小泉今日子 / 森高千里 / 原田知世
+; R
+Q: Which idol made her debut in "Maido Osawagase Shimasu"?
+A: Miho Nakayama | Kyoko Koizumi | C. Moritaka | Tomoyo Harada
+
+#1132
+; JP: 次のうち、二年連続で　　　　　　日本レコード大賞を受賞した人は？ | 中森明菜 / 近藤真彦 / 光ＧＥＮＪＩ / 田原俊彦
+; R
+Q: Who won the Japan Record Award two years in a row?
+A: Akina Nakamori | Masahiko Kondo | Hikaru Genji | Toshi Tahara
+
+#1133
+; JP: 次のうち、本名でないのは誰？ | キューティー鈴木 / 桜井幸子 / 伊藤みどり / 田村亮子
+; R
+Q: Which of these stars does NOT use her real name?
+A: Cutie Suzuki | Sachiko Sakurai | Midori Ito | Ryoko Tamura
+
+#1134
+; JP: 次のうち、「ミス・セブンティーン・コンテスト」の出身者は誰？ | 渡辺美里 / 松本明子 / 戸川　純 / 松居直美
+; R
+Q: Which singer came out of the "Miss Seventeen" contest?
+A: Misato Watanabe | Akiko Matsumoto | Jun Togawa | Naomi Matsui
+
+#1135
+; JP: ジュンスカイウォーカーズの　　　リードボーカルは誰？ | 宮田和弥 / 桑田佳祐 / 純空あゆみ / 池田貴族
+; R
+Q: Who is the lead singer of the band Jun Sky Walker(s)?
+A: Kazuya Miyata | Keisuke Kuwata | Ayumi Junku | Kizoku Ikeda
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?

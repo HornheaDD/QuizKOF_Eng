@@ -6014,3 +6014,255 @@ A: Jane Fonda | Sally Field | Raquel Welch | Joan Collins
 Src: https://en.wikipedia.org/wiki/Jane_Fonda
 Status: ok
 
+#1096
+; WAS: In kabuki, what are stunts like quick changes called? | Keren
+Q: Which magician made the Statue of Liberty vanish?
+A: D. Copperfield | Harry Houdini | Penn & Teller | Doug Henning
+Src: https://en.wikipedia.org/wiki/David_Copperfield_(illusionist)
+Status: ok
+
+#1098
+; WAS: Who is the son of writer Juro Kara and actress Reisen Ri? | Gitan Otsuru
+Q: Which actor is Charlie Sheen's brother?
+A: Emilio Estevez | Joe Estevez | Sean Penn | Matt Dillon
+Src: https://en.wikipedia.org/wiki/Emilio_Estevez
+Status: ok
+
+#1099
+; WAS: What did Kanpei Hazama play in his first starring film? | A PE teacher
+Q: In "Who's the Boss?", what is Tony's job?
+A: Housekeeper | Boxer | Cab driver | Chef
+Src: https://en.wikipedia.org/wiki/Who's_the_Boss?
+Status: ok
+
+#1100
+; WAS: Which of these is a catchphrase of Kanpei Hazama? | Kai~no
+Q: Whose catchphrase is "I pity the fool"?
+A: Mr. T | Hulk Hogan | Arnold | Rambo
+Src: https://en.wikipedia.org/wiki/Mr._T
+Status: ok
+
+#1101
+; WAS: Which animal was once in comedian Tsutomu Sekine's name? | Rabbit
+Q: Who sang "Hungry Like the Wolf"?
+A: Duran Duran | The Cure | Depeche Mode | INXS
+Src: https://en.wikipedia.org/wiki/Hungry_Like_the_Wolf
+Status: ok
+
+#1102
+; WAS: Who is the mother of pro golfer Tetsu Nishikawa? | Midori Satsuki
+Q: Which singer is Whitney Houston's cousin?
+A: Dionne Warwick | Aretha Franklin | Gladys Knight | Patti LaBelle
+Src: https://en.wikipedia.org/wiki/Dionne_Warwick
+Status: ok
+
+#1103
+; WAS: Which station was newscaster Hiroshi Kume at first? | TBS
+Q: Which network was David Letterman on before CBS?
+A: NBC | ABC | Fox | CNN
+Src: https://en.wikipedia.org/wiki/David_Letterman
+Status: ok
+
+#1104
+; WAS: Which theater troupe is Masami Hisamoto in? | Wahaha Hompo
+Q: Complete the line: "Live from ____, it's Saturday Night!"
+A: New York | Hollywood | Chicago | Las Vegas
+Src: https://en.wikipedia.org/wiki/Saturday_Night_Live
+Status: ok
+
+#1105
+; WAS: In which stripper musical was Rie Miyazawa to star? | Gypsy
+Q: Which musical has the song "Summer Nights"?
+A: Grease | Hair | Cabaret | Oklahoma!
+Src: https://en.wikipedia.org/wiki/Grease_(musical)
+Status: ok
+
+#1106
+; WAS: Who played Son Goku in Rie Miyazawa's "Saiyuki"? | M. Motoki
+Q: Who stars in "Walker, Texas Ranger"?
+A: Chuck Norris | Steven Seagal | Lee Majors | Burt Reynolds
+Src: https://en.wikipedia.org/wiki/Walker,_Texas_Ranger
+Status: ok
+
+#1108
+; WAS: In the song "Hana", what scatters like blossoms? | Drops off oars
+Q: Complete the name of Prince's 1984 hit: "Purple ____".
+A: Rain | Snow | Tears | Velvet
+Src: https://en.wikipedia.org/wiki/Purple_Rain_(song)
+Status: ok
+
+#1109
+; WAS: Which bird is in the Kumamoto folk song "Otemoyan"? | Lark
+Q: In the cop show "Baretta", what kind of bird is Fred?
+A: Cockatoo | Owl | Crow | Canary
+Src: https://en.wikipedia.org/wiki/Baretta
+Status: ok
+
+#1110
+; WAS: Which ex-Onyanko Club member married Yasushi Akimoto? | Mamiko Takai
+Q: Which supermodel is married to David Bowie?
+A: Iman | Naomi Campbell | Elle Macpherson | Kate Moss
+Src: https://en.wikipedia.org/wiki/Iman_(model)
+Status: ok
+
+#1111
+; WAS: Who was the only woman in the band Barbee Boys? | Kyoko
+Q: Who is the singer of the duo Eurythmics?
+A: Annie Lennox | Alison Moyet | Bonnie Tyler | Kim Wilde
+Src: https://en.wikipedia.org/wiki/Eurythmics
+Status: ok
+
+#1112
+; WAS: Runner Akemi Masuda's first TV drama is "Sorry I'm ____!" | Ugly
+Q: Complete the name of Right Said Fred's hit: "I'm Too ____".
+A: Sexy | Ugly | Slow | Shy
+Src: https://en.wikipedia.org/wiki/I'm_Too_Sexy
+Status: ok
+
+#1113
+; WAS: Which former actress is the mother of Mai Kitajima? | Yoko Naito
+Q: Which actress is the mother of Melanie Griffith?
+A: Tippi Hedren | Janet Leigh | Kim Novak | Grace Kelly
+Src: https://en.wikipedia.org/wiki/Melanie_Griffith
+Status: ok
+
+#1114
+; WAS: What was NHK's Lillehammer song by Mariko Takahashi? | To One Far Away
+Q: Who sang "One Moment in Time" for the 1988 Olympics?
+A: Whitney Houston | Gloria Estefan | Celine Dion | Tina Turner
+Src: https://en.wikipedia.org/wiki/One_Moment_in_Time
+Status: ok
+
+#1115
+; WAS: Who is the mother of actors Masahiro and Masanobu Takashima? | Hanayo Sumi
+Q: Who plays the mother in "The Partridge Family"?
+A: Shirley Jones | Barbara Eden | Marion Ross | F. Henderson
+Src: https://en.wikipedia.org/wiki/The_Partridge_Family
+Status: ok
+
+#1116
+; WAS: What is Tetsuko Kuroyanagi's famous hairstyle called? | Onion
+Q: What is Bob Marley's famous hairstyle called?
+A: Dreadlocks | Mohawk | Beehive | Mullet
+Src: https://en.wikipedia.org/wiki/Dreadlocks
+Status: ok
+
+#1117
+; WAS: What was the late Hibari Misora's real name? | Kazue Kato
+Q: What is Madonna's family name?
+A: Ciccone | Minogue | Benatar | Lauper
+Src: https://en.wikipedia.org/wiki/Madonna
+Status: ok
+
+#1120
+; WAS: Which theater troupe is actor Toru Watanabe in? | Bungakuza
+Q: Which band made the rock opera "Tommy"?
+A: The Who | Queen | The Kinks | Styx
+Src: https://en.wikipedia.org/wiki/Tommy_(The_Who_album)
+Status: ok
+
+#1121
+; WAS: Whose talent contest did Ikue Sakakibara win? | Horipro
+Q: Which Detroit label made stars of The Temptations?
+A: Motown | Stax | Atlantic | Def Jam
+Src: https://en.wikipedia.org/wiki/Motown
+Status: ok
+
+#1122
+; WAS: Which pen name does Shizuka Ijuin use to write lyrics? | Ayumi Date
+Q: Which duo was George Michael in?
+A: Wham! | Pet Shop Boys | Erasure | Soft Cell
+Src: https://en.wikipedia.org/wiki/Wham!
+Status: ok
+
+#1123
+; WAS: Which bank did songwriter Kei Ogura once work for? | Daiichi Kangyo
+Q: What was Sting's job before he was a rock star?
+A: Teacher | Banker | Barber | Boxer
+Src: https://en.wikipedia.org/wiki/Sting_(musician)
+Status: ok
+
+#1124
+; WAS: Which NHK drama told the life of Tomiko Hino? | Hana no Ran
+Q: Which 1980 miniseries is set in samurai Japan?
+A: Shogun | Roots | The Thorn Birds | V
+Src: https://en.wikipedia.org/wiki/Shōgun_(1980_miniseries)
+Status: ok
+
+#1125
+; WAS: Haruo Minami's famous hit is "____ Okesa". | Chanchiki
+Q: Complete the name of the Beach Boys' hit: "Good ____".
+A: Vibrations | Times | Morning Vietnam | Golly
+Src: https://en.wikipedia.org/wiki/Good_Vibrations
+Status: ok
+
+#1126
+; WAS: Which actor is the son of Rentaro Mikuni? | Koichi Sato
+Q: Which rock star named his children Moon Unit and Dweezil?
+A: Frank Zappa | Alice Cooper | Ozzy Osbourne | Iggy Pop
+Src: https://en.wikipedia.org/wiki/Frank_Zappa
+Status: ok
+
+#1127
+; WAS: What is the name of Rie Miyazawa's famous stage mother? | Mitsuko
+Q: What is the name of Michael Jackson's father?
+A: Joe | Tito | Berry | Jesse
+Src: https://en.wikipedia.org/wiki/Joe_Jackson_(manager)
+Status: ok
+
+#1128
+; WAS: What is the court of a samurai-era magistrate called? | Shirasu
+Q: On which TV show does Judge Wapner hear real cases?
+A: People's Court | Night Court | L.A. Law | Perry Mason
+Src: https://en.wikipedia.org/wiki/The_People's_Court
+Status: ok
+
+#1129
+; WAS: Which of these comedy duos has been together longest? | Tunnels
+Q: Which of these TV shows is the oldest?
+A: Gunsmoke | Star Trek | Columbo | Hawaii Five-O
+Src: https://en.wikipedia.org/wiki/Gunsmoke
+Status: ok
+
+#1130
+; WAS: Which of these stars did NOT come from Takarazuka? | M. Baisho
+Q: Who was NOT one of "Charlie's Angels"?
+A: Lynda Carter | Farrah Fawcett | Jaclyn Smith | Kate Jackson
+Src: https://en.wikipedia.org/wiki/Charlie's_Angels
+Status: ok
+
+#1131
+; WAS: Which idol made her debut in "Maido Osawagase Shimasu"? | Miho Nakayama
+Q: Which child star played Punky Brewster?
+A: Soleil M. Frye | Alyssa Milano | Tina Yothers | Tracey Gold
+Src: https://en.wikipedia.org/wiki/Punky_Brewster
+Status: ok
+
+#1132
+; WAS: Who won the Japan Record Award two years in a row? | Akina Nakamori
+Q: Who made the album "The Dark Side of the Moon"?
+A: Pink Floyd | Led Zeppelin | Rush | Yes
+Src: https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon
+Status: ok
+
+#1133
+; WAS: Which of these stars does NOT use her real name? | Cutie Suzuki
+Q: Which of these stars uses a stage name?
+A: Ringo Starr | Phil Collins | Paul Simon | Billy Joel
+Src: https://en.wikipedia.org/wiki/Ringo_Starr
+Status: ok
+
+#1134
+; WAS: Which singer came out of the "Miss Seventeen" contest? | Misato Watanabe
+Q: Which singer was the first black Miss America?
+A: V. Williams | Toni Braxton | Paula Abdul | Janet Jackson
+Src: https://en.wikipedia.org/wiki/Vanessa_Williams
+Status: ok
+
+#1135
+; WAS: Who is the lead singer of the band Jun Sky Walker(s)? | Kazuya Miyata
+Q: Who is the lead singer of the Rolling Stones?
+A: Mick Jagger | Keith Richards | Roger Daltrey | Robert Plant
+Src: https://en.wikipedia.org/wiki/The_Rolling_Stones
+Status: ok
+
