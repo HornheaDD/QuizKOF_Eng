@@ -7309,3 +7309,185 @@ A: Pamela Anderson | Nicole Eggert | Yasmine Bleeth | Erika Eleniak
 Src: https://en.wikipedia.org/wiki/C._J._Parker
 Status: ok
 
+#1312
+; WAS: Which "Fairy Age" idol married Hirohide Yakumaru? | Hidemi Ishikawa
+Q: Which rock drummer married Pamela Anderson in 1995?
+A: Tommy Lee | Lars Ulrich | Phil Collins | Alex Van Halen
+Src: https://en.wikipedia.org/wiki/Tommy_Lee
+Status: ok
+
+#1313
+; WAS: In kabuki, men play every part. What are male roles called? | Tachiyaku
+Q: What is the highest type of singing voice called?
+A: Soprano | Alto | Tenor | Baritone
+Src: https://en.wikipedia.org/wiki/Soprano
+Status: ok
+
+#1314
+; WAS: Which singer received Japan's People's Honor Award in 1992? | Ichiro Fujiyama
+Q: Who won Album of the Year in 1972 with "Tapestry"?
+A: Carole King | Joni Mitchell | Carly Simon | Roberta Flack
+Src: https://en.wikipedia.org/wiki/Tapestry_(Carole_King_album)
+Status: ok
+
+#1315
+; WAS: Who was the model for the fifth Licca-chan doll in 1992? | Arisa Mizuki
+Q: What was Barbie's 1980s rock band called?
+A: The Rockers | The Holograms | The Misfits | The Heartbeats
+Src: https://en.wikipedia.org/wiki/Barbie_and_the_Rockers:_Out_of_This_World
+Status: ok
+
+#1316
+; WAS: Who was Best New Artist at the 1993 Japan Record Awards? | Y. Yamane
+Q: Who won the Best New Artist Grammy in 1985?
+A: Cyndi Lauper | Madonna | Tina Turner | Pat Benatar
+Src: https://en.wikipedia.org/wiki/Cyndi_Lauper
+Status: ok
+
+#1317
+; WAS: Which singer won the 1993 Japan Record Award? | Kaori Kozai
+Q: Which Fleetwood Mac album was Album of the Year in 1978?
+A: Rumours | Tusk | Mirage | Tango in Night
+Src: https://en.wikipedia.org/wiki/Rumours_(album)
+Status: ok
+
+#1318
+; WAS: Where did the Hibari Misora museum open in 1993? | Kyoto
+Q: In which city is the Rock and Roll Hall of Fame?
+A: Cleveland | Detroit | Memphis | Nashville
+Src: https://en.wikipedia.org/wiki/Rock_and_Roll_Hall_of_Fame
+Status: ok
+
+#1320
+; WAS: Which actor is a trained dancer named Daisuke Tamagawa? | Hiroyuki Sanada
+Q: Which movie star was once Hong Kong's cha-cha champion?
+A: Bruce Lee | Jackie Chan | Sammo Hung | Jet Li
+Src: https://en.wikipedia.org/wiki/Bruce_Lee
+Status: ok
+
+#1321
+; WAS: Which rap group is made up of ANI, BOSE and SHINCO? | Scha Dara Parr
+Q: Which rapper had a 1989 hit with "Bust a Move"?
+A: Young MC | Tone Loc | MC Hammer | Biz Markie
+Src: https://en.wikipedia.org/wiki/Bust_a_Move_(song)
+Status: ok
+
+#1323
+; WAS: Who did the theme music for NHK's "Winds of the Ryukyus"? | S. Tanimura
+Q: Who composed the famous "Peter Gunn" theme?
+A: Henry Mancini | Lalo Schifrin | Quincy Jones | Mike Post
+Src: https://en.wikipedia.org/wiki/Peter_Gunn
+Status: ok
+
+#1324
+; WAS: RC Succession's first single is "I Don't Buy ____". | Lottery Tickets
+Q: The Beatles' first single was "Love Me ____".
+A: Do | Too | Tender | Now
+Src: https://en.wikipedia.org/wiki/Love_Me_Do
+Status: ok
+
+#1325
+; WAS: Who plays Michitaka Tsutsui's mother in "Asunaro"? | Mariko Kaga
+Q: Who plays mother Carol in "The Brady Bunch"?
+A: F. Henderson | Shirley Jones | Ann B. Davis | Eve Plumb
+Src: https://en.wikipedia.org/wiki/Florence_Henderson
+Status: ok
+
+#1326
+; WAS: Which flower is at the end of "The 101st Proposal"? | Lily
+Q: Seal's hit is "Kiss from a ____".
+A: Rose | Lily | Stranger | Star
+Src: https://en.wikipedia.org/wiki/Kiss_from_a_Rose
+Status: ok
+
+#1327
+; WAS: Noriko Awaya is the "Queen of the Blues". Who is Boogie's? | Shizuko Kasagi
+Q: Which bandleader was known as "the King of Swing"?
+A: Benny Goodman | Glenn Miller | Duke Ellington | Count Basie
+Src: https://en.wikipedia.org/wiki/Benny_Goodman
+Status: ok
+
+#1328
+; WAS: Which Wink song won the 1989 Japan Record Award? | Lonely Fish
+Q: Kim Carnes's award-winning 1981 hit is "____ Davis Eyes".
+A: Bette | Betty | Sammy | Miles
+Src: https://en.wikipedia.org/wiki/Bette_Davis_Eyes
+Status: ok
+
+#1329
+; WAS: In which country did Issei Ishida study for a year? | Australia
+Q: Which country is the band Men at Work from?
+A: Australia | England | Canada | New Zealand
+Src: https://en.wikipedia.org/wiki/Men_at_Work
+Status: ok
+
+#1330
+; WAS: Who designed Chikako Kaku's wedding dress? | Jun Ashida
+Q: Who designed Madonna's famous cone bra?
+A: J. P. Gaultier | Versace | Calvin Klein | Armani
+Src: https://en.wikipedia.org/wiki/Jean_Paul_Gaultier
+Status: ok
+
+#1331
+; WAS: Which anime's theme was Tunnels' first record? | Dokonjo Gaeru
+Q: Which band sings the theme song of "Friends"?
+A: The Rembrandts | Spin Doctors | Gin Blossoms | Blues Traveler
+Src: https://en.wikipedia.org/wiki/I'll_Be_There_for_You_(The_Rembrandts_song)
+Status: ok
+
+#1332
+; WAS: Which band was Belinda Carlisle in? | The Go-Go's
+Q: Which band was Morrissey the singer of?
+A: The Smiths | The Cure | New Order | Joy Division
+Src: https://en.wikipedia.org/wiki/The_Smiths
+Status: ok
+
+#1333
+; WAS: Who composed Ann Lewis's hit "La Saison"? | Kenji Sawada
+Q: Who wrote the Monkees hit "I'm a Believer"?
+A: Neil Diamond | Paul Simon | Neil Sedaka | Burt Bacharach
+Src: https://en.wikipedia.org/wiki/I'm_a_Believer
+Status: ok
+
+#1334
+; WAS: What shop does comic Teruyoshi Uchimura's family run? | Liquor store
+Q: In "Three's Company", what is Jack Tripper's job?
+A: Chef | Plumber | Bartender | Salesman
+Src: https://en.wikipedia.org/wiki/Jack_Tripper
+Status: ok
+
+#1341
+; WAS: Who formed the "Group of Three" with Akutagawa and Mayuzumi? | Ikuma Dan
+Q: Which Beatle was in the Traveling Wilburys?
+A: George Harrison | Ringo Starr | Paul McCartney | John Lennon
+Src: https://en.wikipedia.org/wiki/Traveling_Wilburys
+Status: ok
+
+#1342
+; WAS: Who made her debut with the single "Legendary Girl"? | Arisa Mizuki
+Q: Which "Miami Vice" star had a 1986 hit with "Heartbeat"?
+A: Don Johnson | P. M. Thomas | E. J. Olmos | M. Talbott
+Src: https://en.wikipedia.org/wiki/Heartbeat_(Don_Johnson_song)
+Status: ok
+
+#1346
+; WAS: What is the record number of dancers in a Takarazuka line? | 91
+Q: What are Radio City Music Hall's high-kicking dancers called?
+A: The Rockettes | The Go-Gos | The Fly Girls | Laker Girls
+Src: https://en.wikipedia.org/wiki/The_Rockettes
+Status: ok
+
+#1350
+; WAS: In "Mito Komon", the secret bodyguard is Tobizaru of ____. | Tsuge
+Q: What is the Lone Ranger's horse called?
+A: Silver | Trigger | Scout | Champion
+Src: https://en.wikipedia.org/wiki/Lone_Ranger
+Status: ok
+
+#1351
+; WAS: Who sang the theme of "Hissatsu Watashinin"? | M. Nakamura
+Q: Who sang the 1966 TV theme hit "Secret Agent Man"?
+A: Johnny Rivers | Tom Jones | Bobby Darin | Johnny Cash
+Src: https://en.wikipedia.org/wiki/Secret_Agent_Man_(Johnny_Rivers_song)
+Status: ok
+

@@ -1927,25 +1927,246 @@ Q: Which former adult star is popular on "Gilgamesh Night"?
 A: Ai Iijima | Ai Ijima | Ay Iijima | Mei Iijima
 
 ; ---- Showbiz & music, tier 2 ----
+
+#1312
+; JP: 「妖精時代」でデビューし、　　　現在は薬丸裕英の奥さんといえば？ | 石川秀美 / 早見　優 / 倉田まり子 / 高田みづえ
+; R
+Q: Which "Fairy Age" idol married Hirohide Yakumaru?
+A: Hidemi Ishikawa | Yu Hayami | Mariko Kurata | Mizue Takada
+
 #1313
+; JP: 歌舞伎は男性だけで全ての役を演　じるが、その男性役の事を？ | 立役 / 女形役 / 敵役 / 子役
+; R
 Q: In kabuki, men play every part. What are male roles called?
 A: Tachiyaku | Onnagata | Katakiyaku | Koyaku
 
 #1314
+; JP: １９９２年に国民栄誉賞を授賞した歌手は誰？ | 藤山一郎 / 島倉千代子 / 美空ひばり / 沢田研二
+; R
 Q: Which singer received Japan's People's Honor Award in 1992?
 A: Ichiro Fujiyama | C. Shimakura | Hibari Misora | Kenji Sawada
 
+#1315
+; JP: １９９２年に登場した「５代目リカちゃん人形」のイメージモデルは？ | 観月ありさ / 西村知美 / 一色紗英 / ダンプ松本
+; R
+Q: Who was the model for the fifth Licca-chan doll in 1992?
+A: Arisa Mizuki | T. Nishimura | Sae Isshiki | Dump Matsumoto
+
+#1316
+; JP: １９９３年末の日本レコード大賞で最優秀新人賞に輝いたのは？ | 山根康弘 / ＴＨＥ虎舞竜 / 香西かおり / 高山　巌
+; R - not verified
+Q: Who was Best New Artist at the 1993 Japan Record Awards?
+A: Y. Yamane | The Tora-Bu-Ryu | Kaori Kozai | Gen Takayama
+
+#1317
+; JP: １９９３年末の日本レコード大賞でレコード大賞に輝いた歌手は？ | 香西かおり / 五木ひろし / 藤井フミヤ / 高山　巌
+; R
+Q: Which singer won the 1993 Japan Record Award?
+A: Kaori Kozai | Hiroshi Itsuki | Fumiya Fujii | Gen Takayama
+
 #1318
+; JP: １９９３年に美空ひばり記念館が　できた場所はどこ？ | 京都 / 東京 / 函館 / 福岡
+; R - not verified
 Q: Where did the Hibari Misora museum open in 1993?
 A: Kyoto | Tokyo | Hakodate | Fukuoka
 
 #1319
-Q: Whitney Houston won 1993's female pop vocal Grammy. Male?
+; JP: ９３年グラミー賞の最優秀女性歌手はＨ・ヒューストンでは男性は？ | スティング / スピルバーグ / ビリー・ジョエル / ガンズ
+; K
+Q: Houston won 1993's female pop Grammy. Which man won?
 A: Sting | Spielberg | Billy Joel | Guns N' Roses
 
+#1320
+; JP: ６才から日本舞踊を始め、玉川大輔という名取り名を持つのは？ | 真田広之 / 坂東玉三郎 / 志村けん / ビートたけし
+; R
+Q: Which actor is a trained dancer named Daisuke Tamagawa?
+A: Hiroyuki Sanada | Tamasaburo | Ken Shimura | Beat Takeshi
+
+#1321
+; JP: ＡＮＩ、ＢＯＳＥ、ＳＨＩＮＣＯの三人のラップグループは？ | スチャダラパー / シャ乱Ｑ / ＲＥＶ / ヒップアップ
+; R
+Q: Which rap group is made up of ANI, BOSE and SHINCO?
+A: Scha Dara Parr | Sharam Q | REV | Hip Up
+
 #1322
+; JP: ８４年グラミー賞でＭ・ジャクソンの「スリラー」は何部門受賞した？ | ８ / ７ / ６ / ５
+; K
 Q: At the 1984 Grammys, how many awards did Michael Jackson win?
 A: 8 | 7 | 6 | 5
+
+#1323
+; JP: ＮＨＫ「琉球の風」でテーマ音楽を手がけたのは？ | 谷村新司 / さだまさし / 堀内孝雄 / 大槻ケンヂ
+; R
+Q: Who did the theme music for NHK's "Winds of the Ryukyus"?
+A: S. Tanimura | Masashi Sada | Takao Horiuchi | Kenji Otsuki
+
+#1324
+; JP: ＲＣサクセションのデビュー曲は、「[?][?]を買わない」？ | 宝くじ / 馬券 / 家 / 女
+; R
+Q: RC Succession's first single is "I Don't Buy ____".
+A: Lottery Tickets | Betting Slips | Houses | Women
+
+#1325
+; JP: ＴＶドラマ「あすなろ白書」で、　筒井道隆の母親を演じたのは？ | 加賀まりこ / 吉行和子 / 泉ピン子 / 菅井きん
+; R
+Q: Who plays Michitaka Tsutsui's mother in "Asunaro"?
+A: Mariko Kaga | K. Yoshiyuki | Pinko Izumi | Kin Sugai
+
+#1326
+; JP: 「１０１回目のプロポーズ」の最後で浅野温子が持っている花は？ | ユリ / バラ / ラベンダー / レンゲ
+; R - not verified
+Q: Which flower is at the end of "The 101st Proposal"?
+A: Lily | Rose | Lavender | Milk vetch
+
+#1327
+; JP: 「ブルースの女王」は、淡谷のり子では、「ブギの女王」は？ | 笠置シヅ子 / 阿川泰子 / 山本リンダ / 美空ひばり
+; R
+Q: Noriko Awaya is the "Queen of the Blues". Who is Boogie's?
+A: Shizuko Kasagi | Y. Agawa | L. Yamamoto | Hibari Misora
+
+#1328
+; JP: １９８９年のレコード大賞を、　　Ｗｉｎｋが受賞した時の曲は？ | 淋しい熱帯魚 / 愛がとまらない / 矢切の渡し / 涙をみせないで
+; R
+Q: Which Wink song won the 1989 Japan Record Award?
+A: Lonely Fish | Ai ga Tomaranai | Yagiri Ferry | Don't Cry
+
+#1329
+; JP: いしだ壱成が、１年間　　　　　　留学していた国は？ | オーストラリア / ドイツ / イギリス / 中国
+; R - not verified
+Q: In which country did Issei Ishida study for a year?
+A: Australia | Germany | England | China
+
+#1330
+; JP: 賀来千香子のウエディングドレスをデザインしたのは？ | 芦田　純 / 森　英恵 / 賀来千香子 / 宅麻　伸
+; R - not verified
+Q: Who designed Chikako Kaku's wedding dress?
+A: Jun Ashida | Hanae Mori | Chikako Kaku | Shin Takuma
+
+#1331
+; JP: とんねるずがレコードデビューしたアニメの主題歌はどれ？ | ど根性ガエル / ドラえもん / 天才バカボン / セーラームーン
+; R - not verified
+Q: Which anime's theme was Tunnels' first record?
+A: Dokonjo Gaeru | Doraemon | Bakabon | Sailor Moon
+
+#1332
+; JP: ベリンダ・カーライルがいた、　　バンド名は？ | ゴーゴーズ / バングルス / ノーランズ / シュープリームス
+; R - localized #1155 already asks about this band, so the localized edition replaces it
+Q: Which band was Belinda Carlisle in?
+A: The Go-Go's | The Bangles | The Nolans | The Supremes
+
+#1333
+; JP: アン・ルイスのヒット曲、　　　　「ラ・セゾン」の作曲者は誰？ | 沢田研二 / 山口百恵 / 郷ひろみ / さだまさし
+; R
+Q: Who composed Ann Lewis's hit "La Saison"?
+A: Kenji Sawada | Momoe Yamaguchi | Hiromi Go | Masashi Sada
+
+#1334
+; JP: ウッチャンナンチャンの内村光良の実家は何屋？ | 酒屋 / タバコ屋 / 花屋 / 銭湯
+; R - not verified
+Q: What shop does comic Teruyoshi Uchimura's family run?
+A: Liquor store | Tobacco shop | Flower shop | Bathhouse
+
+#1335
+; JP: オードリー・ヘップバーンが、　　お気に入りだったデザイナーは？ | ジバンシー / ディオール / ラクロア / 山本寛斎
+; K
+Q: Who was Audrey Hepburn's favorite fashion designer?
+A: Givenchy | Dior | Lacroix | Kansai Yamamoto
+
+#1336
+; JP: オペラのソロは伴奏のついた朗読　「レチタティーポ」と歌の長い何？ | アリア / マリア / ダリア / ドリア
+; K
+Q: Opera solos: the recitative is spoken. What is the song called?
+A: Aria | Maria | Dahlia | Doria
+
+#1337
+; JP: クラシックの名曲「聖母の宝石」の作曲者は？ | フェラーリ / トヨタ / ホンダ / ミツビシ
+; K - JP gives just "Ferrari" for the joke with the car makers
+Q: Who composed the classic opera "The Jewels of the Madonna"?
+A: Wolf-Ferrari | Toyota | Honda | Mitsubishi
+
+#1338
+; JP: グラミー賞の「グラミー」の　　　語源は？ | 蓄音器 / 写真機 / あんま器 / 印刷器
+; K
+Q: Which machine is the Grammy Award named after?
+A: Gramophone | Camera | Massager | Printing press
+
+#1339
+; JP: コーヒー大流行を皮肉った「コーヒー・カンタータ」を作曲したのは？ | バッハ / 嘉門達夫 / ブラームス / 小林亜星
+; K
+Q: Who wrote the "Coffee Cantata", poking fun at a coffee craze?
+A: Bach | Tatsuo Kamon | Brahms | Asei Kobayashi
+
+#1340
+; JP: サイモン＆ガーファンクルが、　　最初デビューした時の名前は？ | トム＆ジェリー / チップ＆デール / ポール＆アート / ミッキー＆ミニー
+; K
+Q: What were Simon & Garfunkel called when they started out?
+A: Tom & Jerry | Chip & Dale | Paul & Art | Mickey & Minnie
+
+#1341
+; JP: 芥川也寸志、黛敏郎と「３人の会」を結成した作曲家は？ | <d88>伊玖磨 / 小林亜星 / アントニオ古賀 / 山本直純
+; R
+Q: Who formed the "Group of Three" with Akutagawa and Mayuzumi?
+A: Ikuma Dan | Asei Kobayashi | Antonio Koga | N. Yamamoto
+
+#1342
+; JP: シングル「伝説の少女」で、　　　歌手デビューを果たしたのは？ | 観月ありさ / アグネス・ラム / 有賀さつき / Ｃ．Ｃ．ガールズ
+; R
+Q: Who made her debut with the single "Legendary Girl"?
+A: Arisa Mizuki | Agnes Lum | Satsuki Ariga | C.C. Girls
+
+#1343
+; JP: ジャズ界の大御所、　　　　　　　ルイ・アームストロングの愛称は？ | サッチモ / ニッチモ / ドッチモ / ソッチモ
+; K
+Q: What was jazz great Louis Armstrong's nickname?
+A: Satchmo | Nitchmo | Dotchmo | Sotchmo
+
+#1344
+; JP: ジャズの名曲「Ａ列車でいこう」のＡ列車はどこを走っている列車？ | ニューヨーク / ニューオリンズ / 北海道 / 金門橋
+; K
+Q: Where does the train in "Take the 'A' Train" run?
+A: New York | New Orleans | Hokkaido | Golden Gate
+
+#1345
+; JP: ジャネット・ジャクソンのヒット曲は次のうちどれ？ | ｉｆ / ＢＡＤ / ＡＮＤ / ＶＯＧＵＥ
+; K
+Q: Which of these is a Janet Jackson hit?
+A: If | Bad | And | Vogue
+
+#1346
+; JP: タカラヅカの名物ラインダンス。　舞台にあがった過去最高の人数は？ | ９１人 / １０人 / １０１人 / １０００人
+; R - not verified
+Q: What is the record number of dancers in a Takarazuka line?
+A: 91 | 10 | 101 | 1,000
+
+#1347
+; JP: ダンス音楽の「サルサ」は、元々はスペイン語で何を表す？ | ソース / 猿 / ケチャップ / マヨネーズ
+; K
+Q: What does the dance music name "salsa" mean in Spanish?
+A: Sauce | Monkey | Ketchup | Mayonnaise
+
+#1348
+; JP: 「くるみ割り人形」、主人公の　　女の子の名前は？ | クララ / メイ / ローラパーマー / ハイジ
+; K
+Q: What is the name of the girl in "The Nutcracker"?
+A: Clara | May | Laura Palmer | Heidi
+
+#1349
+; JP: テネシー・ウィリアムズの戯曲　　「欲望という名の電車」の舞台は？ | ニューオーリンズ / デトロイト / ニューヨーク / アラスカ
+; K
+Q: In which city is "A Streetcar Named Desire" set?
+A: New Orleans | Detroit | New York | Alaska
+
+#1350
+; JP: 「水戸黄門」で野村将希演じる、　影の護衛役を[?][?]の飛猿という？ | 柘植 / ましら / 伊賀 / かげろう
+; R
+Q: In "Mito Komon", the secret bodyguard is Tobizaru of ____.
+A: Tsuge | Mashira | Iga | Kagero
+
+#1351
+; JP: テレビ必殺シリーズ第２０弾「必殺渡し人」の主題歌を歌ったのは誰？ | 中村雅俊 / 三田村邦彦 / 渡辺篤史 / 藤田まこと
+; R - not verified
+Q: Who sang the theme of "Hissatsu Watashinin"?
+A: M. Nakamura | K. Mitamura | A. Watanabe | Makoto Fujita
 
 ; ---- Showbiz & music, tier 3 ----
 #1478
