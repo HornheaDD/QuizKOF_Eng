@@ -246,6 +246,246 @@ A: Yu Aihara | H. Moriguchi | Mami Yamase | Miyuki Imori
 Q: Who is the Japanese voice of Lupin III and Clint Eastwood?
 A: Yasuo Yamada | Nachi Nozawa | Yu Mizushima | F. Tokita
 
+#1016
+; JP: アメリカの黒人教会から生まれた、福音は？ | ゴスペル / ビバップ / ジャズ / チャールストン
+; K
+Q: Which kind of music was born in black American churches?
+A: Gospel | Bebop | Jazz | Charleston
+
+#1017
+; JP: アメリカの賞で映画はアカデミー、では演劇は？ | トニー / エミー / セザール / キネマ
+; K
+Q: Movies have the Academy Awards. What are the stage awards?
+A: Tony Awards | Emmy Awards | Cesar Awards | Kinema Awards
+
+#1018
+; JP: ドラマ「刑事コジャック」で、　　コジャックを演じたのは？ | Ｔ・サバラス / Ｅ・マーフィ− / Ｓ・コスギ / Ｐ・フォーク
+; K
+Q: Who plays the detective on TV's "Kojak"?
+A: Telly Savalas | Eddie Murphy | Sho Kosugi | Peter Falk
+
+#1019
+; JP: ヒット曲「ホテルカリフォルニア」を歌ったイーグルスは何人組？ | ５人 / ２人 / ３人 / ６人
+; K
+Q: How many Eagles were there on their hit "Hotel California"?
+A: 5 | 2 | 3 | 6
+
+#1020
+; JP: カーペンターズのヒット曲、　　　「プリーズ・ミスター・[?][?]」？ | ポストマン / ロビンソン / ポール / ポリスマン
+; K
+Q: The Carpenters had a hit with "Please Mr. ____".
+A: Postman | Robinson | Paul | Policeman
+
+#1021
+; JP: カトリック教会での「死者のためのミサ曲」の事を何という？ | レクイエム / ゴスペル / セレナーデ / バロック
+; K
+Q: What is a Catholic mass for the dead called?
+A: Requiem | Gospel | Serenade | Baroque
+
+#1022
+; JP: クイーンのボーカル、　　　　　　フレディ・マーキュリーの死因は？ | エイズ / 交通事故 / 白血病 / 癌
+; R
+Q: What did Queen singer Freddie Mercury die of?
+A: AIDS | Car accident | Leukemia | Cancer
+
+#1023
+; JP: シャンソン歌手で、俳優でもある、本名「丸山臣吾」とは誰？ | 美輪明宏 / ピーター / 美川憲一 / 高田純次
+; R
+Q: Which chanson singer and actor's real name is Shingo Maruyama?
+A: Akihiro Miwa | Peter | Kenichi Mikawa | Junji Takada
+
+#1024
+; JP: シンガポールのスター、ディック・リー原案出演のミュージカルは？ | ファンテイジア / ミスサイゴン / アニー / 七人の侍
+; R - not verified
+Q: Which musical did Singapore's Dick Lee create and star in?
+A: Fantasia | Miss Saigon | Annie | Seven Samurai
+
+#1025
+; JP: ジュビロ磐田の中山がＣＭ「タンスにゴン」で一緒に踊った女優は？ | 桃井かおり / 沢口靖子 / 古手川祐子 / 和田アキ子
+; R - not verified
+Q: Who danced with soccer's Nakayama in a mothball ad?
+A: Kaori Momoi | Y. Sawaguchi | Yuko Kotegawa | Akiko Wada
+
+#1026
+; JP: ジョン・レノンとオノ・ヨーコの間に生まれた息子の名前は？ | ショーン / ジュリアン / マイケル / ケンタ
+; K
+Q: What is the name of John Lennon and Yoko Ono's son?
+A: Sean | Julian | Michael | Kenta
+
+#1027
+; JP: スキンヘッドがトレードマークの　芸術家、篠原勝之の愛称は？ | クマさん / トラさん / ツルさん / ウサちゃん
+; R
+Q: What is the nickname of bald artist Katsuyuki Shinohara?
+A: Kuma-san | Tora-san | Tsuru-san | Usa-chan
+
+#1028
+; JP: スポーツ万能で、ヘアヌード写真集も出した男性俳優は誰？ | にしきのあきら / いしだ壱成 / 坂本一生 / 千昌夫
+; R
+Q: Which sporty male star released a nude photo book?
+A: A. Nishikino | Issei Ishida | Kazuo Sakamoto | Masao Sen
+
+#1029
+; JP: タカラヅカの編成は、花組、月組、雪組ともう一つは？ | 星組 / 夢組 / 桜組 / め組
+; R
+Q: Takarazuka has Flower, Moon and Snow Troupes, and the ____.
+A: Star Troupe | Dream Troupe | Cherry Troupe | Me Troupe
+
+#1030
+; JP: タレントの三田寛子が結婚した、　歌舞伎役者は？ | 中村橋之助 / 坂東玉三郎 / 市川猿之助 / 片岡孝夫
+; R
+Q: Which kabuki actor did Hiroko Mita marry?
+A: H. Nakamura | T. Bando | E. Ichikawa | T. Kataoka
+
+#1031
+; JP: タレントの中山　忍、石田ひかりが通った大学はどこ？ | 亜細亜大学 / お茶の水女子大 / 乙女塾 / フェリス女子大
+; R
+Q: Shinobu Nakayama and Hikari Ishida went to ____ University.
+A: Asia | Ochanomizu | Otomejuku | Ferris
+
+#1032
+; JP: タレント姉妹で、姉は「カレン」、妹は「ノエル」。二人の母親は？ | 桐島洋子 / Ｆ・モレシャン / 内藤洋子 / りえママ
+; R
+Q: Who is the mother of celebrity sisters Karen and Noelle?
+A: Yoko Kirishima | F. Moreshand | Yoko Naito | Rie's mama
+
+#1033
+; JP: ダイアナ・ロスが結成していた、　グループは？ | シュープリームス / ジャクソンズ / クイーン / シュークリーム
+; K
+Q: Which group did Diana Ross sing with?
+A: The Supremes | The Jacksons | Queen | The Cream Puffs
+
+#1034
+; JP: ダウンタウンが、坂本龍一と組んで作ったラップバンドは？ | ゲイシャガールズ / フジヤマガールズ / スキヤキガールズ / ナニワガールズ
+; R
+Q: Which rap group did Downtown form with Ryuichi Sakamoto?
+A: Geisha Girls | Fujiyama Girls | Sukiyaki Girls | Naniwa Girls
+
+#1035
+; JP: ダウンタウンがＣＭに出演しているコンビニは？ | ａｍｐｍ / セブンイレブン / ローソン / ニコマート
+; R - not verified
+Q: Which convenience store do Downtown advertise?
+A: am/pm | 7-Eleven | Lawson | Nikomart
+
+#1036
+; JP: チェッカーズの２枚目のヒット曲は「[?][?]のリクエスト」？ | 涙 / 歌 / 有線 / ヤング
+; R
+Q: The Checkers' second hit was "Request of ____".
+A: Tears | Songs | Cable Radio | Youth
+
+#1037
+; JP: チャイコフスキーが作曲したのは、「眠れる[?][?]の美女」？ | 森 / 竹林 / 洞穴 / イビキがうるさい
+; C - the original asks for the "Woods" of the Japanese title "The Sleeping Beauty in the Woods"
+Q: Tchaikovsky wrote the ballet "The Sleeping ____".
+A: Beauty | Forest | Cave | Snorer
+
+#1038
+; JP: ＴＶ時代劇「水戸黄門」でただ一人第１部から出演している俳優は誰？ | 中谷一郎 / あおい輝彦 / 由美かおる / 西村　晃
+; R
+Q: Who has been in "Mito Komon" since the very first series?
+A: Ichiro Nakatani | Teruhiko Aoi | Kaoru Yumi | Ko Nishimura
+
+#1039
+; JP: 「<d60>べ！必殺うらごろし」の主題歌「愛して」の作詞作曲者は？ | 浜田省吾 / 小田和正 / 玉置浩二 / 財津和夫
+; R
+Q: Who wrote "Aishite", the theme of "Hissatsu Urakoroshi"?
+A: Shogo Hamada | Kazumasa Oda | Koji Tamaki | Kazuo Zaitsu
+
+#1040
+; JP: デイブ・スペクターがＣＭで演じたヤキソバンの敵キャラは？ | ケトラー / ヤカーン / ポッター / ドビーン
+; R
+Q: Which foe of Yakisoban did Dave Spector play in the ads?
+A: Kettler | Yakaan | Potter | Dobeen
+
+#1041
+; JP: デイブ・スペクターは、どこの　　テレビ局のプロデューサー？ | ＡＢＣ / ＮＨＫ / ＢＢＣ / 中華人民テレビ
+; R
+Q: Dave Spector is a producer for which TV network?
+A: ABC | NHK | BBC | China TV
+
+#1042
+; JP: ドラマ「太陽にほえろ」で、　　　殉職しなかったのは、次のうち誰？ | 三田村邦彦 / 松田優作 / 勝野　洋 / 渡辺　徹
+; R
+Q: Who did NOT die on duty in "Taiyo ni Hoero!"?
+A: K. Mitamura | Yusaku Matsuda | Hiroshi Katsuno | Toru Watanabe
+
+#1043
+; JP: トップモデルのＳ・クロフォードと結婚した人気俳優は？ | リチャード・ギア / トム・クルーズ / ミッキー・ローク / トム・ハンクス
+; K
+Q: Which star did supermodel Cindy Crawford marry?
+A: Richard Gere | Tom Cruise | Mickey Rourke | Tom Hanks
+
+#1044
+; JP: ト音記号、ヘ音記号の他に、　　　バイオリン等で用いられるのは？ | ハ音記号 / イロハ記号 / バイオリン記号 / ホ音記号
+; K - FIXED: the original says the violin, which uses the treble clef; the viola uses the C clef
+Q: Besides treble and bass, which clef is used for the viola?
+A: C clef | E clef | A clef | H clef
+
+#1045
+; JP: ドラマなどで活躍中のいしだ壱成のデビューシングルは？ | ＷＡＲＮＩＮＧ / 壱ちゃんの独り言 / 純一と俺 / 屋根の下の兄弟
+; R
+Q: What is the title of actor Issei Ishida's debut single?
+A: Warning | Icchan's Words | Junichi & Me | Roof Brothers
+
+#1046
+; JP: ドラマ「ひとつ屋根の下」でドラマの中でも女優の役で出ていたのは？ | 内田有紀 / 酒井法子 / 大路恵美 / 後藤久美子
+; R - not verified
+Q: Who plays an actress in the drama "Under One Roof"?
+A: Yuki Uchida | Noriko Sakai | Megumi Oji | Kumiko Goto
+
+#1047
+; JP: ドラマ「ひとつ屋根の下」の　　　主題歌は？ | サボテンの花 / 心の旅 / 銀の指輪 / 魔法の黄色い靴
+; R
+Q: What is the theme song of the drama "Under One Roof"?
+A: Cactus Flower | Heart's Journey | Silver Ring | Yellow Shoes
+
+#1048
+; JP: ドラマ「もしも願いが叶うなら」で中山美穂の兄・虎男を演じたのは？ | 浜田雅功 / 浜崎貴司 / うじきつよし / 松本人志
+; R
+Q: In "If Wishes Come True", who plays the brother Torao?
+A: M. Hamada | T. Hamazaki | Tsuyoshi Ujiki | H. Matsumoto
+
+#1049
+; JP: ドラマ「悪魔のＫＩＳＳ」でサザンオールスターズが歌った主題歌は？ | エロティカセブン / 決戦は金曜日 / 真夏の夜の夢 / 悪魔のＫＩＳＳ
+; R
+Q: Which Southern All Stars song opens "Devil's Kiss"?
+A: Erotica Seven | Decisive Friday | Midsummer Dream | Devil's Kiss
+
+#1050
+; JP: ＴＶ版「高校教師」で、先生と恋に落ちる女子校生・繭を演じたのは？ | 桜井幸子 / 内田有紀 / 安達祐美 / 久本雅美
+; R
+Q: In TV's "High School Teacher", who plays schoolgirl Mayu?
+A: Sachiko Sakurai | Yuki Uchida | Yumi Adachi | M. Hisamoto
+
+#1051
+; JP: ＴＶ版「高校教師」で主題歌として使われた森田童子の曲は？ | ぼくたちの失敗 / 私たちの成功 / 繭の歌 / 祈りのテーマ
+; R
+Q: Which Doji Morita song is the "High School Teacher" theme?
+A: Our Failure | Our Success | Mayu's Song | Prayer Theme
+
+#1052
+; JP: ドラマ「太陽にほえろ」で小野寺昭演じる島公之のニックネームは？ | デンカ / ゴリさん / チョウさん / マカロニ
+; R
+Q: In "Taiyo ni Hoero!", what is Detective Shima's nickname?
+A: Denka | Gori-san | Cho-san | Macaroni
+
+#1053
+; JP: 山城新伍が主人公葵太郎を演じた、なつかしの時代劇は？ | 白馬童子 / 怪傑！黒頭巾 / 座頭市 / 笛吹童子
+; R
+Q: In which old samurai show did Shingo Yamashiro play Aoi Taro?
+A: Hakuba Doji | Black Hood | Zatoichi | Fuefuki Doji
+
+#1054
+; JP: ドラマ「東京ラブストーリー」で、鈴木保奈美が演じた名前は？ | 赤名リカ / 青名リカ / 黒名リカ / 金名リカ
+; R
+Q: Who does Honami Suzuki play in "Tokyo Love Story"?
+A: Rika Akana | Rika Aona | Rika Kurona | Rika Kinna
+
+#1055
+; JP: ドラマ「同級生」「あすなろ白書」の原作者は？ | 柴門ふみ / 内田春菊 / くらもちふさこ / 池波正太郎
+; R
+Q: Who wrote the manga behind "Classmates" and "Asunaro"?
+A: Fumi Saimon | S. Uchida | F. Kuramochi | S. Ikenami
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?

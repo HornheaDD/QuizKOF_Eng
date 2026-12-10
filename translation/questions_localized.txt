@@ -5615,3 +5615,206 @@ A: Vincent Price | Boris Karloff | Christopher Lee | Peter Cushing
 Src: https://en.wikipedia.org/wiki/Thriller_(song)
 Status: ok
 
+#1022
+; WAS: What did Queen singer Freddie Mercury die of? | AIDS
+Q: Which rock band made Slash famous as a guitarist?
+A: Guns N' Roses | Aerosmith | Metallica | Bon Jovi
+Src: https://en.wikipedia.org/wiki/Slash_(musician)
+Status: ok
+
+#1023
+; WAS: Which chanson singer and actor's real name is Shingo Maruyama? | Akihiro Miwa
+Q: Which rock star's real name is Vincent Furnier?
+A: Alice Cooper | Meat Loaf | Iggy Pop | Gene Simmons
+Src: https://en.wikipedia.org/wiki/Alice_Cooper
+Status: ok
+
+#1024
+; WAS: Which musical did Singapore's Dick Lee create and star in? | Fantasia
+Q: Who composed "Cats" and "The Phantom of the Opera"?
+A: A. Lloyd Webber | F. Lloyd Wright | Cole Porter | L. Bernstein
+Src: https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber
+Status: ok
+
+#1025
+; WAS: Who danced with soccer's Nakayama in a mothball ad? | Kaori Momoi
+Q: Which soft drink did Michael Jackson advertise in the '80s?
+A: Pepsi | Coca-Cola | Dr Pepper | 7UP
+Src: https://en.wikipedia.org/wiki/Pepsi
+Status: ok
+
+#1027
+; WAS: What is the nickname of bald artist Katsuyuki Shinohara? | Kuma-san
+Q: What is Elvis Presley's famous nickname?
+A: The King | The Duke | The Count | The Godfather
+Src: https://en.wikipedia.org/wiki/Elvis_Presley
+Status: ok
+
+#1028
+; WAS: Which sporty male star released a nude photo book? | A. Nishikino
+Q: Who plays lifeguard Mitch Buchannon on TV?
+A: D. Hasselhoff | Don Johnson | Tom Selleck | Lorenzo Lamas
+Src: https://en.wikipedia.org/wiki/David_Hasselhoff
+Status: ok
+
+#1029
+; WAS: Takarazuka has Flower, Moon and Snow Troupes, and the ____. | Star Troupe
+Q: Complete the name of the folk trio: Peter, Paul and ____.
+A: Mary | Jane | Susan | Joan
+Src: https://en.wikipedia.org/wiki/Peter,_Paul_and_Mary
+Status: ok
+
+#1030
+; WAS: Which kabuki actor did Hiroko Mita marry? | H. Nakamura
+Q: Which country singer did Julia Roberts marry in 1993?
+A: Lyle Lovett | Dwight Yoakam | Garth Brooks | Vince Gill
+Src: https://en.wikipedia.org/wiki/Lyle_Lovett
+Status: ok
+
+#1031
+; WAS: Shinobu Nakayama and Hikari Ishida went to ____ University. | Asia
+Q: In which city is "The Golden Girls" set?
+A: Miami | Los Angeles | Phoenix | Las Vegas
+Src: https://en.wikipedia.org/wiki/The_Golden_Girls
+Status: ok
+
+#1032
+; WAS: Who is the mother of celebrity sisters Karen and Noelle? | Yoko Kirishima
+Q: Which star was Liza Minnelli's mother?
+A: Judy Garland | Debbie Reynolds | Doris Day | Lucille Ball
+Src: https://en.wikipedia.org/wiki/Liza_Minnelli
+Status: ok
+
+#1034
+; WAS: Which rap group did Downtown form with Ryuichi Sakamoto? | Geisha Girls
+Q: Which duo lost a Grammy because they didn't really sing?
+A: Milli Vanilli | Wham! | Tears for Fears | Roxette
+Src: https://en.wikipedia.org/wiki/Milli_Vanilli
+Status: ok
+
+#1035
+; WAS: Which convenience store do Downtown advertise? | am/pm
+Q: Which burger chain's ads asked "Where's the beef?"
+A: Wendy's | McDonald's | Burger King | Hardee's
+Src: https://en.wikipedia.org/wiki/Where's_the_beef?
+Status: ok
+
+#1036
+; WAS: The Checkers' second hit was "Request of ____". | Tears
+Q: Bon Jovi's 1986 hit is "Livin' on a ____".
+A: Prayer | Dream | Dollar | Highway
+Src: https://en.wikipedia.org/wiki/Livin'_on_a_Prayer
+Status: ok
+
+#1038
+; WAS: Who has been in "Mito Komon" since the very first series? | Ichiro Nakatani
+Q: In "Cheers", who is the mailman?
+A: Cliff Clavin | Norm Peterson | Woody Boyd | Sam Malone
+Src: https://en.wikipedia.org/wiki/Cliff_Clavin
+Status: ok
+
+#1039
+; WAS: Who wrote "Aishite", the theme of "Hissatsu Urakoroshi"? | Shogo Hamada
+Q: Who wrote Whitney Houston's hit "I Will Always Love You"?
+A: Dolly Parton | Carole King | Diane Warren | Linda Ronstadt
+Src: https://en.wikipedia.org/wiki/I_Will_Always_Love_You
+Status: ok
+
+#1040
+; WAS: Which foe of Yakisoban did Dave Spector play in the ads? | Kettler
+Q: Which McDonald's character is always stealing burgers?
+A: Hamburglar | Grimace | Mayor McCheese | Birdie
+Src: https://en.wikipedia.org/wiki/McDonaldland
+Status: ok
+
+#1041
+; WAS: Dave Spector is a producer for which TV network? | ABC
+Q: Which US network airs the news show "60 Minutes"?
+A: CBS | NBC | ABC | Fox
+Src: https://en.wikipedia.org/wiki/60_Minutes
+Status: ok
+
+#1042
+; WAS: Who did NOT die on duty in "Taiyo ni Hoero!"? | K. Mitamura
+Q: In "Dallas", who shot J.R.?
+A: Kristin | Sue Ellen | Cliff | Pam
+Src: https://en.wikipedia.org/wiki/Who_shot_J.R.?
+Status: ok
+
+#1045
+; WAS: What is the title of actor Issei Ishida's debut single? | Warning
+Q: What was Mariah Carey's first single?
+A: Vision of Love | Hero | Dreamlover | Emotions
+Src: https://en.wikipedia.org/wiki/Vision_of_Love
+Status: ok
+
+#1046
+; WAS: Who plays an actress in the drama "Under One Roof"? | Yuki Uchida
+Q: In "Married... with Children", what does Al Bundy sell?
+A: Shoes | Used cars | Hats | Insurance
+Src: https://en.wikipedia.org/wiki/Al_Bundy
+Status: ok
+
+#1047
+; WAS: What is the theme song of the drama "Under One Roof"? | Cactus Flower
+Q: Which cop show has a hit theme tune by Jan Hammer?
+A: Miami Vice | Kojak | CHiPs | Columbo
+Src: https://en.wikipedia.org/wiki/Miami_Vice_Theme
+Status: ok
+
+#1048
+; WAS: In "If Wishes Come True", who plays the brother Torao? | M. Hamada
+Q: Who plays Kramer in "Seinfeld"?
+A: M. Richards | J. Alexander | Jerry Stiller | Wayne Knight
+Src: https://en.wikipedia.org/wiki/Cosmo_Kramer
+Status: ok
+
+#1049
+; WAS: Which Southern All Stars song opens "Devil's Kiss"? | Erotica Seven
+Q: Which TV family lives at 1313 Mockingbird Lane?
+A: The Munsters | The Cleavers | The Bradys | The Waltons
+Src: https://en.wikipedia.org/wiki/The_Munsters
+Status: ok
+
+#1050
+; WAS: In TV's "High School Teacher", who plays schoolgirl Mayu? | Sachiko Sakurai
+Q: Who plays the nerd Steve Urkel in "Family Matters"?
+A: Jaleel White | Alfonso Ribeiro | Emmanuel Lewis | Gary Coleman
+Src: https://en.wikipedia.org/wiki/Steve_Urkel
+Status: ok
+
+#1051
+; WAS: Which Doji Morita song is the "High School Teacher" theme? | Our Failure
+Q: Who had a 1990 hit with "Nothing Compares 2 U"?
+A: Sinead O'Connor | Enya | Kate Bush | Annie Lennox
+Src: https://en.wikipedia.org/wiki/Nothing_Compares_2_U
+Status: ok
+
+#1052
+; WAS: In "Taiyo ni Hoero!", what is Detective Shima's nickname? | Denka
+Q: In "The A-Team", who is afraid of flying?
+A: B.A. | Hannibal | Face | Murdock
+Src: https://en.wikipedia.org/wiki/B._A._Baracus
+Status: ok
+
+#1053
+; WAS: In which old samurai show did Shingo Yamashiro play Aoi Taro? | Hakuba Doji
+Q: Who wrote the 1990 hit "Nothing Compares 2 U"?
+A: Prince | Michael Jackson | Sinead O'Connor | Mike Patton
+Src: https://en.wikipedia.org/wiki/Nothing_Compares_2_U
+Status: ok
+
+#1054
+; WAS: Who does Honami Suzuki play in "Tokyo Love Story"? | Rika Akana
+Q: In "Twin Peaks", whose murder is investigated?
+A: Laura Palmer | Audrey Horne | Donna Hayward | Shelly Johnson
+Src: https://en.wikipedia.org/wiki/Twin_Peaks
+Status: ok
+
+#1055
+; WAS: Who wrote the manga behind "Classmates" and "Asunaro"? | Fumi Saimon
+Q: Who wrote "Roots", the book behind the hit TV series?
+A: Alex Haley | James Baldwin | Alice Walker | Toni Morrison
+Src: https://en.wikipedia.org/wiki/Roots:_The_Saga_of_an_American_Family
+Status: ok
+
