@@ -2168,6 +2168,246 @@ A: Tsuge | Mashira | Iga | Kagero
 Q: Who sang the theme of "Hissatsu Watashinin"?
 A: M. Nakamura | K. Mitamura | A. Watanabe | Makoto Fujita
 
+#1352
+; JP: ＴＶ時代劇「暗闇仕置人」の副題に必ずついた言葉は？ | 候 / 主水でござる / 仕留めます / だよーん
+; R - not verified
+Q: How do all episode titles of "Kurayami Shiokinin" end?
+A: ...soro | Mondo de gozaru | Shitomemasu | Da yo~n
+
+#1353
+; JP: 「１０１回目のプロポーズ」で、　武田鉄矢がボーナスで買った物は？ | 馬券 / 指輪 / つぼ / バラの花
+; R - not verified
+Q: What does Takeda buy with his bonus in "101st Proposal"?
+A: Betting slips | A ring | A vase | Roses
+
+#1354
+; JP: 関口宏の父親は誰？ | 佐野周二 / 大滝秀治 / 佐分利信 / 上原　謙
+; R
+Q: Who is TV host Hiroshi Sekiguchi's father?
+A: Shuji Sano | Hideji Otaki | Shin Saburi | Ken Uehara
+
+#1355
+; JP: ドラマ「素顔のままで」で安田成美はドラマの中で何の病気になった？ | 心臓病 / 白血病 / 痔 / アトピー
+; R - not verified
+Q: What illness does Narumi Yasuda have in "Sugao no Mama de"?
+A: Heart disease | Leukemia | Hemorrhoids | Eczema
+
+#1356
+; JP: ドラマ「素晴らしきかな人生」で、佐藤浩市の職業は？ | 銀行員 / 教師 / カメラマン / テキヤ
+; R - not verified
+Q: What is Koichi Sato's job in the drama "Wonderful Life"?
+A: Banker | Teacher | Photographer | Street vendor
+
+#1357
+; JP: 「太陽にほえろ」のダンディな、　一匹狼スコッチ刑事を演じたのは？ | 沖　雅也 / 神田正輝 / 露口　茂 / 世良公則
+; R
+Q: Who played Detective Scotch in "Taiyo ni Hoero!"?
+A: Masaya Oki | Masaki Kanda | S. Tsuyuguchi | Masanori Sera
+
+#1358
+; JP: ドラマ「東京ラブストーリー」は、全[?][?]話放映された？ | １１ / １３ / １５ / １８
+; R
+Q: How many episodes of "Tokyo Love Story" were there?
+A: 11 | 13 | 15 | 18
+
+#1359
+; JP: ドリームズ・カム・トゥルーの　　ヒット曲「決戦は[?][?]曜日」？ | 金 / 木 / 日 / 土
+; R
+Q: Dreams Come True's hit is "The Showdown Is on ____".
+A: Friday | Thursday | Sunday | Saturday
+
+#1360
+; JP: 次のうち、ビートルズが来日した時にコンサートの前座を務めたのは？ | ザ・ドリフターズ / ザ・テンプターズ / ブルーコメッツ / ダチョウ倶楽部
+; R
+Q: Who opened for the Beatles at their concerts in Japan?
+A: The Drifters | The Tempters | Blue Comets | Dachou Club
+
+#1361
+; JP: ビートルズにリンゴ・スターが、　加わる前のドラマーは誰？ | ピート・ベスト / フィル・コリンズ / Ｋ・パーマー / 村上ポン太
+; K
+Q: Who was the Beatles' drummer before Ringo Starr?
+A: Pete Best | Phil Collins | Carl Palmer | Ponta Murakami
+
+#1362
+; JP: フィルハーモニーの「フィル」の　意味は？ | 愛 / 憎しみ / 調和 / コリンズ
+; K
+Q: What does the "phil" in "philharmonic" mean?
+A: Love | Hate | Harmony | Collins
+
+#1363
+; JP: フォークダンスに使われる「マイム・マイム」はどこの国の曲？ | イスラエル / ハンガリー / アメリカ / 日本
+; K
+Q: Which country is the folk dance "Mayim Mayim" from?
+A: Israel | Hungary | America | Japan
+
+#1364
+; JP: ベートーヴェンがテレーザと言う　１７才の少女に送った曲は？ | エリーゼのために / 月光 / 熱情 / この暗き墓場に
+; K - the JP gives Therese's age as 17; she was about 18, so the age is left out
+Q: Which piece did Beethoven send to a girl named Therese?
+A: Fur Elise | Moonlight | Appassionata | In This Tomb
+
+#1365
+; JP: マイケル富岡のヤキソバンで評判の「ＵＦＯ」の製造メーカーは？ | 日清食品 / 東洋水産 / サッポロ食品 / ペヤング
+; R
+Q: Which company makes U.F.O. fried noodles?
+A: Nissin | Toyo Suisan | Sapporo Foods | Peyoung
+
+#1366
+; JP: マライア・キャリーの黄金の喉は、[?][?]オクターブ出ると言われる？ | ７ / １２ / ２０ / ８
+; K - FIXED: the JP says 7; her range is usually given as five octaves
+Q: How many octaves is Mariah Carey's voice said to span?
+A: 5 | 12 | 20 | 8
+
+#1367
+; JP: ライオネル・リッチーが以前いた、グループは？ | コモドアーズ / マンハッタンズ / ＪＡＰＡＮ / クール＆ギャング
+; K
+Q: Which group was Lionel Richie in before going solo?
+A: Commodores | The Manhattans | JAPAN | Kool & the Gang
+
+#1368
+; JP: ロックバンド、ハウンドドッグの　デビュー曲は？ | 嵐の金曜日 / 晴れの日曜日 / 決戦は金曜日 / 雨の土曜日
+; R
+Q: What was the rock band Hound Dog's first single?
+A: Stormy Friday | Sunny Sunday | Friday Showdown | Rainy Saturday
+
+#1369
+; JP: 映画「東京物語」等で知られる　　原節子は「永遠の何」といわれた？ | 処女 / アイドル / 悪女 / 寿命
+; R
+Q: "Tokyo Story" star Setsuko Hara was "the Eternal ____".
+A: Virgin | Idol | Bad Girl | Lifespan
+
+#1370
+; JP: 演劇で役者が、一人でセリフを　　しゃべる事を何という？ | モノローグ / モノクローム / プロローグ / ワンマンショー
+; K
+Q: What is a speech by one actor alone called?
+A: Monologue | Monochrome | Prologue | One-man show
+
+#1371
+; JP: 音楽で「ゆるやかに」という速度を表す言葉は？ | アンダンテ / アルデンテ / スロー / アレグロ
+; K
+Q: Which musical term means "at a relaxed, walking pace"?
+A: Andante | Al dente | Slow | Allegro
+
+#1372
+; JP: 音楽用語で斉唱の事を何という？ | ユニゾン / コーラス / アカペラ / シャウト
+; K
+Q: What is it called when everyone sings the same melody?
+A: Unison | Chorus | A cappella | Shout
+
+#1373
+; JP: 夏目雅子がスターとなる、きっかけとなったのは、どこの会社のＣＭ？ | カネボウ / グリコ / ＪＡＬ / コーセー
+; R
+Q: Whose TV ad made Masako Natsume a star?
+A: Kanebo | Glico | JAL | Kose
+
+#1374
+; JP: 歌舞伎で使う定式幕は、黒と柿色とあと一色は、[?][?]色？ | もえぎ / 金 / 灰 / よもぎ
+; R
+Q: The kabuki curtain is black, persimmon and which color?
+A: Light green | Gold | Gray | Mugwort
+
+#1375
+; JP: 歌舞伎に登場する男女で、お染めといえば久松ですが、お夏といえば？ | 清十郎 / 又三郎 / 団十郎 / 勘九郎
+; R
+Q: In kabuki, Osome loves Hisamatsu. Who does Onatsu love?
+A: Seijuro | Matasaburo | Danjuro | Kankuro
+
+#1376
+; JP: 歌舞伎の看板やプログラムに使っている、丸くて太い書体を何という？ | かんてい流 / かぶき流 / まるもじ流 / はなやぎ流
+; R
+Q: What is the thick, round writing on kabuki signs called?
+A: Kantei style | Kabuki style | Marumoji style | Hanayagi style
+
+#1377
+; JP: 歌舞伎の舞台で雪が降っている場面を表す楽器は？ | 太鼓 / 横笛 / カスタネット / <d89>
+; R
+Q: Which instrument stands for falling snow in kabuki?
+A: Drum | Flute | Castanets | Gong
+
+#1378
+; JP: 関西学院大の聴講制度「オープン・カレッジ」に合格した芸能人は誰？ | 月亭八方 / 桂ざこば / 島田紳助 / 明石家さんま
+; R - not verified
+Q: Which comic got into Kwansei Gakuin's "Open College"?
+A: Happo Tsukitei | Zakoba Katsura | S. Shimada | Sanma Akashiya
+
+#1379
+; JP: 寄席で真打のすぐ前に登場する人を何という？ | ひざがわり / まくらがわり / はやがわり / さまがわり
+; R
+Q: At a yose theater, who goes on just before the star?
+A: Hiza-gawari | Makura-gawari | Haya-gawari | Sama-gawari
+
+#1380
+; JP: 吉本興業が東京進出の拠点として、オープンしたのは？ | 銀座７丁目劇場 / 日本劇場 / 帝国劇場 / 有楽町マリオン
+; R
+Q: Which theater did Yoshimoto open as its Tokyo base?
+A: Ginza 7-chome | Nihon Gekijo | Teikoku Gekijo | Mullion
+
+#1381
+; JP: 狂言でいう主役は「シテ」。　　　では、脇役は？ | アド / ワキ / チョイ / ミズ
+; R
+Q: The lead in kyogen is the "shite". What is the support?
+A: Ado | Waki | Choi | Mizu
+
+#1382
+; JP: 狂言では、「サルに始まり、[?][?]に終わる」という？ | キツネ / イタチ / タヌキ / カワウソ
+; R
+Q: A kyogen actor's career starts as a monkey and ends as a ____.
+A: Fox | Weasel | Raccoon dog | Otter
+
+#1383
+; JP: 熊谷真実が押し掛けて女房になった前の夫といえば誰？ | つかこうへい / 鴻上尚史 / 平田　満 / 風間杜夫
+; R
+Q: Who was actress Mami Kumagai's first husband?
+A: Kohei Tsuka | Shoji Kokami | Mitsuru Hirata | Morio Kazama
+
+#1384
+; JP: 劇団７曜日を主宰している、　　　コメディアンは？ | 渡辺正行 / ラサール石井 / ルー大柴 / 関根勤
+; R
+Q: Which comedian leads the theater troupe Seven Days?
+A: M. Watanabe | La Salle Ishii | Lou Oshiba | Tsutomu Sekine
+
+#1385
+; JP: 元ＹＭＯの細野晴臣と高校時代に　同級生だった漫画家は？ | 西岸良平 / 池田理代子 / 車田正美 / 鳥山　明
+; R - not verified
+Q: Which manga artist was YMO's Hosono's schoolmate?
+A: Ryohei Saigan | Riyoko Ikeda | M. Kurumada | Akira Toriyama
+
+#1386
+; JP: 江戸北町奉行所は呉服橋にあったが南町奉行所はどの辺りにあった？ | 数寄屋橋阪急 / 神田三省堂 / 日本橋高島屋 / 築地市場
+; R
+Q: Where in today's Tokyo was the South Magistrate's office?
+A: Sukiyabashi | Kanda | Nihonbashi | Tsukiji
+
+#1387
+; JP: 国際政治学者・舛添要一の　　　　出身地はどこ？ | 福岡県 / 北海道 / 栃木県 / 石川県
+; R
+Q: Where is politics expert Yoichi Masuzoe from?
+A: Fukuoka | Hokkaido | Tochigi | Ishikawa
+
+#1388
+; JP: 今は亡き、美空ひばりは　　　　　[?][?]年生まれ？ | 昭和１２ / 昭和５ / 大正１５ / 昭和元
+; R
+Q: In which year was the late Hibari Misora born?
+A: 1937 | 1930 | 1926 | 1928
+
+#1389
+; JP: 梱包の芸術家・クリストが’８５年に布で包んでしまったのは？ | ポンヌフ橋 / 大阪城 / 自由の女神 / 東京タワー
+; K
+Q: What did the artist Christo wrap in cloth in 1985?
+A: The Pont Neuf | Osaka Castle | Lady Liberty | Tokyo Tower
+
+#1390
+; JP: 最後のアルバム名にもなっている、ジャニス・ジョップリンの愛称は？ | パール / ローズ / プリン / デビル
+; K
+Q: Which nickname of Janis Joplin is also her last album?
+A: Pearl | Rose | Pudding | Devil
+
+#1391
+; JP: 細川ふみえのバストのカップは、　[?][?]カップ？ | Ｆ / Ｅ / ＪＡＰＡＮ / Ｄ
+; R
+Q: What is Fumie Hosokawa's bra cup size?
+A: F | E | JAPAN | D
+
 ; ---- Showbiz & music, tier 3 ----
 #1478
 Q: Which famous composer had as many as 20 children?

@@ -7491,3 +7491,206 @@ A: Johnny Rivers | Tom Jones | Bobby Darin | Johnny Cash
 Src: https://en.wikipedia.org/wiki/Secret_Agent_Man_(Johnny_Rivers_song)
 Status: ok
 
+#1352
+; WAS: How do all episode titles of "Kurayami Shiokinin" end? | ...soro
+Q: Walter Cronkite ended the news with "And that's the way ____".
+A: it is | it goes | we like it | I see it
+Src: https://en.wikipedia.org/wiki/Walter_Cronkite
+Status: ok
+
+#1353
+; WAS: What does Takeda buy with his bonus in "101st Proposal"? | Betting slips
+Q: In "The Honeymooners", what is Ralph Kramden's job?
+A: Bus driver | Plumber | Policeman | Mailman
+Src: https://en.wikipedia.org/wiki/The_Honeymooners
+Status: ok
+
+#1354
+; WAS: Who is TV host Hiroshi Sekiguchi's father? | Shuji Sano
+Q: Which Beach Boy has two daughters in Wilson Phillips?
+A: Brian Wilson | Mike Love | Al Jardine | Bruce Johnston
+Src: https://en.wikipedia.org/wiki/Wilson_Phillips
+Status: ok
+
+#1355
+; WAS: What illness does Narumi Yasuda have in "Sugao no Mama de"? | Heart disease
+Q: What is the diner in "Beverly Hills, 90210" called?
+A: The Peach Pit | The Max | Arnold's | Mel's
+Src: https://en.wikipedia.org/wiki/Beverly_Hills,_90210
+Status: ok
+
+#1356
+; WAS: What is Koichi Sato's job in the drama "Wonderful Life"? | Banker
+Q: In "The Jeffersons", what is George Jefferson's business?
+A: Dry cleaning | Used cars | Groceries | Plumbing
+Src: https://en.wikipedia.org/wiki/George_Jefferson
+Status: ok
+
+#1357
+; WAS: Who played Detective Scotch in "Taiyo ni Hoero!"? | Masaya Oki
+Q: Who plays Detective Sipowicz in "NYPD Blue"?
+A: Dennis Franz | Jimmy Smits | David Caruso | Jerry Orbach
+Src: https://en.wikipedia.org/wiki/Andy_Sipowicz
+Status: ok
+
+#1358
+; WAS: How many episodes of "Tokyo Love Story" were there? | 11
+Q: How many castaways are there on "Gilligan's Island"?
+A: 7 | 5 | 8 | 10
+Src: https://en.wikipedia.org/wiki/Gilligan's_Island
+Status: ok
+
+#1359
+; WAS: Dreams Come True's hit is "The Showdown Is on ____". | Friday
+Q: The Carpenters' hit is "Rainy Days and ____".
+A: Mondays | Sundays | Fridays | Holidays
+Src: https://en.wikipedia.org/wiki/Rainy_Days_and_Mondays
+Status: ok
+
+#1360
+; WAS: Who opened for the Beatles at their concerts in Japan? | The Drifters
+Q: Which band had Jimi Hendrix as its opening act in 1967?
+A: The Monkees | The Beatles | The Beach Boys | The Doors
+Src: https://en.wikipedia.org/wiki/The_Jimi_Hendrix_Experience
+Status: ok
+
+#1365
+; WAS: Which company makes U.F.O. fried noodles? | Nissin
+Q: Whose pizza ads told you to "Avoid the Noid"?
+A: Domino's | Pizza Hut | Little Caesars | Papa John's
+Src: https://en.wikipedia.org/wiki/The_Noid
+Status: ok
+
+#1368
+; WAS: What was the rock band Hound Dog's first single? | Stormy Friday
+Q: What was Madonna's first single?
+A: Everybody | Holiday | Borderline | Lucky Star
+Src: https://en.wikipedia.org/wiki/Everybody_(Madonna_song)
+Status: ok
+
+#1369
+; WAS: "Tokyo Story" star Setsuko Hara was "the Eternal ____". | Virgin
+Q: Which country star is called "the Man in Black"?
+A: Johnny Cash | Roy Orbison | Merle Haggard | George Jones
+Src: https://en.wikipedia.org/wiki/Johnny_Cash
+Status: ok
+
+#1373
+; WAS: Whose TV ad made Masako Natsume a star? | Kanebo
+Q: Famous TV ad song: "I'd like to buy the world a ____".
+A: Coke | Pepsi | Burger | Beer
+Src: https://en.wikipedia.org/wiki/I'd_Like_to_Teach_the_World_to_Sing_(In_Perfect_Harmony)
+Status: ok
+
+#1374
+; WAS: The kabuki curtain is black, persimmon and which color? | Light green
+Q: The Beatles' 1968 double album is known as the "____ Album".
+A: White | Black | Blue | Red
+Src: https://en.wikipedia.org/wiki/The_Beatles_(album)
+Status: ok
+
+#1375
+; WAS: In kabuki, Osome loves Hisamatsu. Who does Onatsu love? | Seijuro
+Q: George Gershwin's opera is called "Porgy and ____".
+A: Bess | Beth | Clara | Juliet
+Src: https://en.wikipedia.org/wiki/Porgy_and_Bess
+Status: ok
+
+#1376
+; WAS: What is the thick, round writing on kabuki signs called? | Kantei style
+Q: What is the program at a Broadway show called?
+A: Playbill | TV Guide | Variety | Billboard
+Src: https://en.wikipedia.org/wiki/Playbill
+Status: ok
+
+#1377
+; WAS: Which instrument stands for falling snow in kabuki? | Drum
+Q: In "Peter and the Wolf", which instrument plays the duck?
+A: Oboe | Flute | Clarinet | French horn
+Src: https://en.wikipedia.org/wiki/Peter_and_the_Wolf
+Status: ok
+
+#1378
+; WAS: Which comic got into Kwansei Gakuin's "Open College"? | Happo Tsukitei
+Q: Which university did Brooke Shields graduate from?
+A: Princeton | Harvard | Yale | Stanford
+Src: https://en.wikipedia.org/wiki/Brooke_Shields
+Status: ok
+
+#1379
+; WAS: At a yose theater, who goes on just before the star? | Hiza-gawari
+Q: What is an actor who learns the star's role as backup called?
+A: Understudy | Stuntman | Prompter | Extra
+Src: https://en.wikipedia.org/wiki/Understudy
+Status: ok
+
+#1380
+; WAS: Which theater did Yoshimoto open as its Tokyo base? | Ginza 7-chome
+Q: In which part of New York is the famous Apollo Theater?
+A: Harlem | Greenwich | Brooklyn | The Bronx
+Src: https://en.wikipedia.org/wiki/Apollo_Theater
+Status: ok
+
+#1381
+; WAS: The lead in kyogen is the "shite". What is the support? | Ado
+Q: In a comedy duo, what is the serious partner called?
+A: Straight man | Top banana | Heckler | Ham
+Src: https://en.wikipedia.org/wiki/Double_act
+Status: ok
+
+#1382
+; WAS: A kyogen actor's career starts as a monkey and ends as a ____. | Fox
+Q: What do you tell an actor for good luck? "Break a ____!"
+A: leg | arm | glass | mirror
+Src: https://en.wikipedia.org/wiki/Break_a_leg
+Status: ok
+
+#1383
+; WAS: Who was actress Mami Kumagai's first husband? | Kohei Tsuka
+Q: Which rock star is model Jerry Hall's longtime partner?
+A: Mick Jagger | Rod Stewart | David Bowie | Ric Ocasek
+Src: https://en.wikipedia.org/wiki/Jerry_Hall
+Status: ok
+
+#1384
+; WAS: Which comedian leads the theater troupe Seven Days? | M. Watanabe
+Q: Which comedy trio were Larry, Moe and Curly?
+A: Three Stooges | Marx Brothers | Ritz Brothers | The Goodies
+Src: https://en.wikipedia.org/wiki/The_Three_Stooges
+Status: ok
+
+#1385
+; WAS: Which manga artist was YMO's Hosono's schoolmate? | Ryohei Saigan
+Q: Which "Superman" star was Robin Williams's classmate?
+A: Chris Reeve | Gene Hackman | Margot Kidder | Ned Beatty
+Src: https://en.wikipedia.org/wiki/Robin_Williams
+Status: ok
+
+#1386
+; WAS: Where in today's Tokyo was the South Magistrate's office? | Sukiyabashi
+Q: On which street is the famous Hollywood Walk of Fame?
+A: Hollywood Blvd. | Rodeo Drive | Melrose Avenue | Mulholland Dr.
+Src: https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame
+Status: ok
+
+#1387
+; WAS: Where is politics expert Yoichi Masuzoe from? | Fukuoka
+Q: Which city is Prince from?
+A: Minneapolis | Detroit | Chicago | Philadelphia
+Src: https://en.wikipedia.org/wiki/Prince_(musician)
+Status: ok
+
+#1388
+; WAS: In which year was the late Hibari Misora born? | 1937
+Q: In which year did Elvis Presley die?
+A: 1977 | 1970 | 1974 | 1980
+Src: https://en.wikipedia.org/wiki/Elvis_Presley
+Status: ok
+
+#1391
+; WAS: What is Fumie Hosokawa's bra cup size? | F
+Q: How many keys does a standard piano have?
+A: 88 | 66 | 76 | 100
+Src: https://en.wikipedia.org/wiki/Piano
+Status: ok
+
