@@ -4514,6 +4514,377 @@ A: Drake Mallard | Duke Mallard | Drake Drakeson | Launchpad
 Src: https://en.wikipedia.org/wiki/Darkwing_Duck_(character)
 Status: ok
 
+#0761
+; WAS: What name does Superman go by on Earth? | Clark Kent
+Q: Which comic hero is known as "the Caped Crusader"?
+A: Batman | Superman | Zorro | The Phantom
+Src: https://en.wikipedia.org/wiki/Batman
+Status: ok
+
+#0764
+; WAS: Which popular band sang the theme song of "Yadamon"? | Lindberg
+Q: Which cartoon band had a 1969 No. 1 hit with "Sugar, Sugar"?
+A: The Archies | The Monkees | The Cowsills | The Chipmunks
+Src: https://en.wikipedia.org/wiki/Sugar,_Sugar
+Status: ok
+
+#0767
+; WAS: In "Sally the Witch", what is Sally's little brother called? | Kabu
+Q: What is the name of Donald Duck's girlfriend?
+A: Daisy | Minnie | Clarabelle | Olive
+Src: https://en.wikipedia.org/wiki/Daisy_Duck
+Status: ok
+
+#0768
+; WAS: Which sport is Fuyumi Soryo's manga "Boyfriend" about? | Basketball
+Q: In "Calvin and Hobbes", which game never has the same rules?
+A: Calvinball | Hobbesball | Tigerball | Spaceball
+Src: https://en.wikipedia.org/wiki/Calvin_and_Hobbes
+Status: ok
+
+#0771
+; WAS: In "Babel II", which is NOT one of Koichi's servants? | Gaia
+Q: Which of these is NOT a member of the Fantastic Four?
+A: Cyclops | Human Torch | The Thing | Invisible Woman
+Src: https://en.wikipedia.org/wiki/Fantastic_Four
+Status: ok
+
+#0772
+; WAS: In "Bastard!!", what is the ninja master called? | Gara
+Q: Which G.I. Joe is a silent ninja commando?
+A: Snake Eyes | Storm Shadow | Duke | Roadblock
+Src: https://en.wikipedia.org/wiki/Snake_Eyes_(G.I._Joe)
+Status: ok
+
+#0773
+; WAS: Which manga does "Gunbuster" (Aim for the Top!) parody? | Aim for the Ace
+Q: Which cartoon was based on the sitcom "The Honeymooners"?
+A: The Flintstones | The Jetsons | Top Cat | Yogi Bear
+Src: https://en.wikipedia.org/wiki/The_Flintstones
+Status: ok
+
+#0774
+; WAS: In "You're Under Arrest", what model is Natsumi and Miyuki's car? | Today
+Q: Which Transformer turns into a Volkswagen Beetle?
+A: Bumblebee | Jazz | Cliffjumper | Wheeljack
+Src: https://en.wikipedia.org/wiki/Bumblebee_(Transformers)
+Status: ok
+
+#0775
+; WAS: In "Yu Yu Hakusho", who is Yusuke's delinquent buddy? | Kuwabara
+Q: In "The Ren & Stimpy Show", what kind of dog is Ren?
+A: A chihuahua | A poodle | A terrier | A beagle
+Src: https://en.wikipedia.org/wiki/Ren_H%C3%B6ek
+Status: ok
+
+#0776
+; WAS: In "Armored Trooper Votoms", who is the AT pilot hero? | Chirico
+Q: Which giant robot is formed by five robot lions?
+A: Voltron | Gobots | Mighty Orbots | Gigantor
+Src: https://en.wikipedia.org/wiki/Voltron
+Status: ok
+
+#0778
+; WAS: In "Nineteen 19", what job did Masana Fujisaki have? | Model
+Q: What is Mr. Magoo's famous problem?
+A: Poor eyesight | Deafness | Forgetfulness | Clumsiness
+Src: https://en.wikipedia.org/wiki/Mr._Magoo
+Status: ok
+
+#0779
+; WAS: How many Kamen Riders were there, from No. 1 to J? | 14
+Q: How many Planeteers are there in "Captain Planet"?
+A: 5 | 4 | 6 | 3
+Src: https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers
+Status: ok
+
+#0781
+; WAS: In "Dai's Great Adventure", who does Dai train under? | Avan
+Q: In "The Sword in the Stone", which wizard teaches Arthur?
+A: Merlin | Gandalf | Mim | Archimedes
+Src: https://en.wikipedia.org/wiki/The_Sword_in_the_Stone_(1963_film)
+Status: ok
+
+#0783
+; WAS: In "Aura Battler Dunbine", what is the other world called? | Byston Well
+Q: Where do the Care Bears live?
+A: Care-a-Lot | Bear Valley | Cloudland | Funland
+Src: https://en.wikipedia.org/wiki/Care_Bears
+Status: ok
+
+#0784
+; WAS: In "Kakuranger", what sword do the Kakurangers use? | Kakuremaru
+Q: Which metal coats Wolverine's skeleton and claws?
+A: Adamantium | Vibranium | Titanium | Uru
+Src: https://en.wikipedia.org/wiki/Adamantium
+Status: ok
+
+#0785
+; WAS: In "Nozomi Witches", where did Nozomi live before Japan? | New Zealand
+Q: From which country did Paddington Bear come?
+A: Peru | Bolivia | Chile | Brazil
+Src: https://en.wikipedia.org/wiki/Paddington_Bear
+Status: ok
+
+#0786
+; WAS: In "Baoh", which group put the Baoh parasite in Ikuro? | Dress
+Q: Which spy agency is run by Marvel's Nick Fury?
+A: SHIELD | SWORD | AIM | HAMMER
+Src: https://en.wikipedia.org/wiki/S.H.I.E.L.D.
+Status: ok
+
+#0787
+; WAS: In "Cyber Formula", what is Hayato's car called? | Asurada
+Q: In "Speed Racer", who is the masked Racer X really?
+A: His brother | His father | His uncle | Sparky
+Src: https://en.wikipedia.org/wiki/Speed_Racer
+Status: ok
+
+#0788
+; WAS: In which Kadokawa anime did Hiroyuki Sanada voice the hero Jiro? | Kamui no Ken
+Q: Who voices Batman in "Batman: The Animated Series"?
+A: Kevin Conroy | Adam West | Mark Hamill | Michael Keaton
+Src: https://en.wikipedia.org/wiki/Kevin_Conroy
+Status: ok
+
+#0790
+; WAS: Which idol sang the theme of "Ganbare! Kickers"? | T. Nishimura
+Q: Which Disney film has the song "Hakuna Matata"?
+A: The Lion King | Aladdin | The Jungle Book | Pocahontas
+Src: https://en.wikipedia.org/wiki/Hakuna_Matata_(song)
+Status: ok
+
+#0791
+; WAS: In "Captain Tsubasa", which team did Tsubasa join? | Nankatsu FC
+Q: Which sport do the cartoon Harlem Globetrotters play?
+A: Basketball | Baseball | Football | Ice hockey
+Src: https://en.wikipedia.org/wiki/Harlem_Globetrotters_(TV_series)
+Status: ok
+
+#0795
+; WAS: In "Patalliro!", what is the country Patalliro rules? | Malynera
+Q: In "The Little Mermaid", which kingdom does Triton rule?
+A: Atlantica | Atlantis | Coralia | Neptunia
+Src: https://en.wikipedia.org/wiki/The_Little_Mermaid_(1989_film)
+Status: ok
+
+#0797
+; WAS: In "Kikaider", what does Jiro play when he appears? | Guitar
+Q: Which instrument does Lisa Simpson play?
+A: Saxophone | Flute | Clarinet | Trumpet
+Src: https://en.wikipedia.org/wiki/Lisa_Simpson
+Status: ok
+
+#0798
+; WAS: How many girls are there in "Shushutrian"? | 3
+Q: In "Transformers", who is NOT a G1 Dinobot?
+A: Dinobot | Swoop | Slag | Grimlock
+Src: https://en.wikipedia.org/wiki/Dinobots
+Status: ok
+
+#0800
+; WAS: In "Cyber Formula", who is Asuka Sugo's brother? | Schumacher
+Q: In "Speed Racer", what is the name of the pet chimp?
+A: Chim-Chim | Spritle | Sparky | Cheetah
+Src: https://en.wikipedia.org/wiki/Speed_Racer
+Status: ok
+
+#0801
+; WAS: In "Silent Mobius", which AMP member is a cyborg? | Kiddy
+Q: Which X-Man can turn his whole body into organic steel?
+A: Colossus | Iceman | Nightcrawler | Beast
+Src: https://en.wikipedia.org/wiki/Colossus_(character)
+Status: ok
+
+#0803
+; WAS: Who sang the theme song of "Aura Battler Dunbine"? | MIO
+Q: Who composed the "Pink Panther" theme?
+A: Henry Mancini | John Barry | Lalo Schifrin | Quincy Jones
+Src: https://en.wikipedia.org/wiki/The_Pink_Panther_Theme
+Status: ok
+
+#0804
+; WAS: In "Ryu Knight", which huge sword marks the world's center? | Earth Blade
+Q: On which planet does He-Man live?
+A: Eternia | Etheria | Thundera | Cybertron
+Src: https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe
+Status: ok
+
+#0805
+; WAS: In "You're Under Arrest", where do Miyuki and Natsumi work? | Bokuto Station
+Q: In "The Simpsons", who is the chief of police?
+A: Wiggum | Skinner | Quimby | Burns
+Src: https://en.wikipedia.org/wiki/Chief_Wiggum
+Status: ok
+
+#0807
+; WAS: In "J-Decker", which is NOT one of the Brave Police? | Horn Bomber
+Q: Which of these is NOT one of the ThunderCats?
+A: Mumm-Ra | Cheetara | Panthro | Tygra
+Src: https://en.wikipedia.org/wiki/ThunderCats_(1985_TV_series)
+Status: ok
+
+#0808
+; WAS: In "Might Gaine", which is NOT one of Maito's enemies? | Victim
+Q: Which of these is NOT a Batman villain?
+A: Green Goblin | Two-Face | The Riddler | Mr. Freeze
+Src: https://en.wikipedia.org/wiki/Green_Goblin
+Status: ok
+
+#0809
+; WAS: In "Shoot!", who is Shimizu High's "field magician"? | N. Serizawa
+Q: In "Baseball Bugs", Bugs Bunny takes on the Gas-House ____.
+A: Gorillas | Bulldogs | Tigers | Giants
+Src: https://en.wikipedia.org/wiki/Baseball_Bugs
+Status: ok
+
+#0811
+; WAS: In "Yaiba", which god's sword does Yaiba Kurogane wield? | Thunder God
+Q: Which Ninja Turtle fights with two swords?
+A: Leonardo | Raphael | Donatello | Michelangelo
+Src: https://en.wikipedia.org/wiki/Leonardo_(Teenage_Mutant_Ninja_Turtles)
+Status: ok
+
+#0812
+; WAS: In "Might Gaine", which train does Gaine turn into? | Nozomi
+Q: In "Thomas the Tank Engine", what color is James?
+A: Red | Blue | Green | Yellow
+Src: https://en.wikipedia.org/wiki/The_Railway_Series
+Status: ok
+
+#0813
+; WAS: In "Galactic Heroes", who is Reinhard's best friend and aide? | Kircheis
+Q: Who is Batman's loyal butler?
+A: Alfred | Jarvis | Jeeves | Mrs. Beakley
+Src: https://en.wikipedia.org/wiki/Alfred_Pennyworth
+Status: ok
+
+#0814
+; WAS: Who sang the theme of the film "The Five Star Stories"? | Yoko Nagayama
+Q: Who sang the hit "Beauty and the Beast" with Peabo Bryson?
+A: Celine Dion | Regina Belle | Linda Ronstadt | Whitney Houston
+Src: https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(Disney_song)
+Status: ok
+
+#0815
+; WAS: Who voices Minami, Akane, Jean and Shiine? | Noriko Hidaka
+Q: Which radio DJ is the voice of Shaggy in "Scooby-Doo"?
+A: Casey Kasem | Wolfman Jack | Dick Clark | Rick Dees
+Src: https://en.wikipedia.org/wiki/Casey_Kasem
+Status: ok
+
+#0833
+; WAS: Who sang the theme of the anime "I Caught Santa Claus"? | Eri Hiramatsu
+Q: Who narrates TV's "Rudolph the Red-Nosed Reindeer"?
+A: Burl Ives | Boris Karloff | Fred Astaire | Jimmy Durante
+Src: https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(TV_special)
+Status: ok
+
+#0834
+; WAS: In "Samurai Giants", what is Ban Banba's uniform number? | 4
+Q: In "Speed Racer", what number is on Racer X's car?
+A: 9 | 5 | 3 | 7
+Src: https://en.wikipedia.org/wiki/Speed_Racer
+Status: ok
+
+#0835
+; WAS: In "Dougram", which colony planet fights for independence? | Deloyer
+Q: Which planet does the Silver Surfer come from?
+A: Zenn-La | Krypton | Titan | Asgard
+Src: https://en.wikipedia.org/wiki/Silver_Surfer
+Status: ok
+
+#0836
+; WAS: In "Fighbird", where does the final showdown take place? | Guiana
+Q: Which country is ruled by Marvel's Doctor Doom?
+A: Latveria | Genosha | Wakanda | Symkaria
+Src: https://en.wikipedia.org/wiki/Latveria
+Status: ok
+
+#0838
+; WAS: In "Orguss", which of these is a singularity point like Kei? | Olson
+Q: Which anime became "Battle of the Planets" in the US?
+A: Gatchaman | Yamato | Harlock | Casshan
+Src: https://en.wikipedia.org/wiki/Battle_of_the_Planets
+Status: ok
+
+#0839
+; WAS: In "Techno Police 21C", what is the runaway tank called? | Temjin
+Q: What was the robot Tetsujin 28 called in the US?
+A: Gigantor | Tranzor Z | Voltron | Raydeen
+Src: https://en.wikipedia.org/wiki/Gigantor
+Status: ok
+
+#0840
+; WAS: Who designed the mecha for TV's "Ugo Ugo Lhuga"? | Y. Izubuchi
+Q: Who drew the comic "The Far Side"?
+A: Gary Larson | Bill Watterson | Berke Breathed | Jim Davis
+Src: https://en.wikipedia.org/wiki/The_Far_Side
+Status: ok
+
+#0843
+; WAS: Who designed the characters of "The Weathering Continent"? | Nobuteru Yuki
+Q: Which director created the Road Runner cartoons?
+A: Chuck Jones | Tex Avery | Friz Freleng | Walter Lantz
+Src: https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner
+Status: ok
+
+#0847
+; WAS: Which was Popy's first Chogokin robot that could transform? | Raideen
+Q: Which company launched the "Transformers" toys in the US?
+A: Hasbro | Mattel | Kenner | Tonka
+Src: https://en.wikipedia.org/wiki/Transformers
+Status: ok
+
+#0848
+; WAS: In "Gridman", which computer is the source of his power? | Junk
+Q: Which 1994 cartoon series was made entirely using CGI?
+A: ReBoot | Gargoyles | The Tick | Animaniacs
+Src: https://en.wikipedia.org/wiki/ReBoot
+Status: ok
+
+#0849
+; WAS: In "Dynaman", where was Prince Megid locked up? | 1000-Year Cave
+Q: Where are Batman's rogues kept when arrested?
+A: Arkham Asylum | Ravencroft | The Vault | Belle Reve
+Src: https://en.wikipedia.org/wiki/Arkham_Asylum
+Status: ok
+
+#0850
+; WAS: At the end of "Vifam", where do Katue and Jimmy stay behind? | Kukto
+Q: In "DuckTales", which city does Scrooge McDuck live in?
+A: Duckburg | St. Canard | Cape Suzette | Spoonerville
+Src: https://en.wikipedia.org/wiki/Duckburg
+Status: ok
+
+#0851
+; WAS: In "Vifam", what is the heroes' spaceship called? | Janus
+Q: In "Star Blazers", what is the battleship Yamato renamed?
+A: Argo | Arcadia | Andromeda | Galactica
+Src: https://en.wikipedia.org/wiki/Star_Blazers
+Status: ok
+
+#0852
+; WAS: What was Japan's first original 3-D anime? | Dead Heat
+Q: What was the first cartoon up for the Best Picture Oscar?
+A: Beauty & Beast | Snow White | Aladdin | The Lion King
+Src: https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)
+Status: ok
+
+#0854
+; WAS: In "Samurai Troopers", what is Ryo's white tiger called? | Byakuen
+Q: In "Ronin Warriors", Ryo's tiger is called White ____.
+A: Blaze | Fang | Storm | Claw
+Src: https://en.wikipedia.org/wiki/Ronin_Warriors
+Status: ok
+
+#0855
+; WAS: In "Xabungle", what do the Walker Machines run on? | Gasoline
+Q: What can Disney's Gummi Bears do after drinking their juice?
+A: Bounce | Fly | Shrink | Explode
+Src: https://en.wikipedia.org/wiki/Disney's_Adventures_of_the_Gummi_Bears
+Status: ok
+
 ; ---- Showbiz & music
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police

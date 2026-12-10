@@ -1207,26 +1207,486 @@ A: Aurora | Cinderella | Monogram | Italeri
 Q: In "Tom and Jerry", what kind of animal is Tom?
 A: A cat | A weasel | A mouse | A dog
 
+#0760
+; JP: チャーリーブラウンが、飼っている犬の名前は？ | スヌーピー / スリーピー / ケンケン / ウォーリー
+; K - Kenken = Muttley, Wally = Waldo
+Q: What is the name of Charlie Brown's dog?
+A: Snoopy | Sleepy | Kenken | Wally
+
+#0761
+; JP: 「スーパーマン」の地球上での名前は何という？ | クラーク・ケント / ダン・クラーク / カル・リプケン / ケン・トーマス
+; K - Cal Ripken (joke); localized replaces it only because #0585 asks the same
+Q: What name does Superman go by on Earth?
+A: Clark Kent | Dan Clark | Cal Ripken | Ken Thomas
+
+#0762
+; JP: 「シンデレラ」で、彼女が舞踏会の時に落としていった物は？ | ガラスの靴 / 木の靴 / ガラスの靴下 / ガラスのパンティ
+; K
+Q: In "Cinderella", what does she leave behind at the ball?
+A: Glass slipper | Wooden shoe | Glass sock | Glass panties
+
+#0763
+; JP: 宮崎駿のアニメ「名探偵ホームズ」のキャラクターは何？ | 犬 / 猫 / 人間 / ロボット
+; K - Sherlock Hound
+Q: In Miyazaki's "Sherlock Hound", what are the characters?
+A: Dogs | Cats | Humans | Robots
+
+#0764
+; JP: アニメ「ヤダモン」の主題歌を歌う人気バンドは？ | リンドバーグ / ゴーバンズ / ＫＩＸ’Ｓ / パーソンズ
+; R - not verified
+Q: Which popular band sang the theme song of "Yadamon"?
+A: Lindberg | Go-Bang's | Kix-S | Personz
+
+#0765
+; JP: 「美少女戦士セーラームーンＲ」で登場した新たな敵は？ | ブラックムーン / デスバスターズ / ダークキングダム / ショッカー
+; K
+Q: Which new enemy appeared in "Sailor Moon R"?
+A: Black Moon | Death Busters | Dark Kingdom | Shocker
+
+#0766
+; JP: 「ルパン三世カリオストロの城」に登場するカリオストロ家の姫は？ | クラリス / クララ / クライフ / クライド
+; K
+Q: In "The Castle of Cagliostro", who is the Cagliostro princess?
+A: Clarisse | Clara | Cruyff | Clyde
+
+#0767
+; JP: アニメ「魔法使いサリー」でサリーの弟の名前は？ | カブ / トンキチ / チンペイ / カンタ
+; R - not verified
+Q: In "Sally the Witch", what is Sally's little brother called?
+A: Kabu | Tonkichi | Chinpei | Kanta
+
+#0768
+; JP: 惣領冬美の「ボーイフレンド」で、描かれているスポーツは？ | バスケットボール / バレーボール / ハンドボール / サッカー
+; R
+Q: Which sport is Fuyumi Soryo's manga "Boyfriend" about?
+A: Basketball | Volleyball | Handball | Soccer
+
+#0769
+; JP: 「美少女戦士セーラームーン」に　登場する白猫の名前は？ | アルテミス / チビウサ / ルナ / アルテイシア
+; K
+Q: In "Sailor Moon", what is the white cat called?
+A: Artemis | Chibiusa | Luna | Artesia
+
+#0770
+; JP: アニメ「機動武闘伝Ｇガンダム」の主人公の名前は？ | ドモン・カッシュ / シモン・カッシュ / ベルク・カッツェ / アモン・カッシュ
+; K
+Q: Who is the hero of "Mobile Fighter G Gundam"?
+A: Domon Kasshu | Simon Kasshu | Berg Katse | Amon Kasshu
+
+#0771
+; JP: アニメ「バビル二世」で、浩一の　下僕でないのは、どれ？ | ガイア / ロデム / ロプロス / ポセイドン
+; R
+Q: In "Babel II", which is NOT one of Koichi's servants?
+A: Gaia | Rodem | Ropross | Poseidon
+
+#0772
+; JP: 漫画「ＢＡＳＴＥＲＤ！！」に登場するニンジャマスターの名前は？ | ガラ / バラ / カルビ / タン
+; R - cuts of meat (joke)
+Q: In "Bastard!!", what is the ninja master called?
+A: Gara | Bara | Karubi | Tan
+
+#0773
+; JP: アニメ「トップをねらえ！」は、　次の、どの漫画のパロディ？ | エースをねらえ / ピースをねらえ / ブースをねらえ / ベースをねらえ
+; R
+Q: Which manga does "Gunbuster" (Aim for the Top!) parody?
+A: Aim for the Ace | Aim for Peace | Aim for a Booth | Aim for Base
+
+#0774
+; JP: 漫画「逮捕しちゃうぞ」の夏美と、美幸が乗るミニパトの車種は？ | トゥデイ / ミラ / ミニカ / アルト
+; R - Honda Today
+Q: In "You're Under Arrest", what model is the girls' patrol car?
+A: Today | Mira | Minica | Alto
+
+#0775
+; JP: 「幽☆遊☆白書」で幽助のツッパリ仲間の名前は？ | 桑原 / 大原 / 江原 / 大江原
+; R
+Q: In "Yu Yu Hakusho", who is Yusuke's delinquent buddy?
+A: Kuwabara | Ohara | Ehara | Oebara
+
+#0776
+; JP: アニメ「装甲騎兵ボトムズ」の　　主人公のＡＴ乗りといえば？ | キリコ / ピノコ / パルコ / グリコ
+; R
+Q: In "Armored Trooper Votoms", who is the AT pilot hero?
+A: Chirico | Pinoko | Parco | Glico
+
+#0777
+; JP: アニメ「ふしぎの海のナディア」のナディアが持つ、宝石の名前は？ | ブルーウォーター / ブルーピーター / ブルーファイヤー / ブルーコメッツ
+; K
+Q: In the anime "Nadia", what is Nadia's jewel called?
+A: Blue Water | Blue Peter | Blue Fire | Blue Comets
+
+#0778
+; JP: 漫画「ＮＩＮＥＴＥＥＮ・１９」、藤崎雅菜がなっていた職業は？ | モデル / デザイナー / 女優 / 画家
+; R
+Q: In "Nineteen 19", what job did Masana Fujisaki have?
+A: Model | Designer | Actress | Painter
+
+#0779
+; JP: 「仮面ライダー」シリーズで、１号からＪまで全部でライダーは何人？ | １４人 / １２人 / ２８人 / １０人
+; R - 1 to J; 14 with Black and Black RX counted as one
+Q: How many Kamen Riders were there, from No. 1 to J?
+A: 14 | 12 | 28 | 10
+
+#0780
+; JP: 「恐竜戦隊ジュウレンジャー」の　海外タイトルは？ | パワーレンジャー / ザウルスメン / テンレンジャー / バトラーズ
+; K
+Q: What is "Zyuranger" called outside Japan?
+A: Power Rangers | Saurus Men | Ten Rangers | Battlers
+
+#0781
+; JP: 漫画「ダイの大冒険」でダイが弟子入りしたのは誰？ | アバン / ギャバン / ジバン / ガバン
+; R
+Q: In "Dai's Great Adventure", who does Dai train under?
+A: Avan | Gavan | Jiban | Gaban
+
+#0782
+; JP: 未来都市「オリュンポス」が舞台のアクションコミックは？ | アップルシード / オレンジロード / レモンエンジェル / チェリーボーイズ
+; K
+Q: Which action comic is set in the future city of Olympus?
+A: Appleseed | Orange Road | Lemon Angel | Cherry Boys
+
+#0783
+; JP: アニメ「聖戦士ダンバイン」の舞台となった異世界の名前は？ | バイストンウェル / レミントンウェル / アイルトンウェル / クレイトンウェル
+; R
+Q: In "Aura Battler Dunbine", what is the other world called?
+A: Byston Well | Remington Well | Ayrton Well | Clayton Well
+
+#0784
+; JP: 特撮「忍者戦隊カクレンジャー」のカクレンジャーの使う刀は？ | カクレマル / カクレンボ / カクチカコ / カツサンド
+; R - Katsu sando = cutlet sandwich (joke)
+Q: In "Kakuranger", what sword do the Kakurangers use?
+A: Kakuremaru | Kakurenbo | Kakuchikako | Katsu Sando
+
+#0785
+; JP: 漫画「のぞみウィッチイズ」で、望が日本に来る前にいた国は？ | ニュージーランド / アイスランド / イングランド / アイルランド
+; R
+Q: In "Nozomi Witches", where did Nozomi live before Japan?
+A: New Zealand | Iceland | England | Ireland
+
+#0786
+; JP: 「バオー来訪者」で育郎に生物兵器バオーを寄生させた組織の名は？ | ドレス / トレース / バイアス / ウェイトレス
+; R
+Q: In "Baoh", which group put the Baoh parasite in Ikuro?
+A: Dress | Trace | Bias | Waitress
+
+#0787
+; JP: 「サイバーフォーミュラ」でハヤトの乗るマシンは？ | アスラーダ / キョウラーダ / キノウラーダ / バケラッダ
+; R
+Q: In "Cyber Formula", what is Hayato's car called?
+A: Asurada | Kyourada | Kinourada | Bakeratta
+
+#0788
+; JP: 真田広之が主役・次郎の声を演じた角川アニメのタイトルは？ | カムイの剣 / カムイ外伝 / カムイ / カムサハムニダ
+; R
+Q: Which Kadokawa anime starred Hiroyuki Sanada as Jiro?
+A: Kamui no Ken | Kamui Gaiden | Kamui | Kamsahamnida
+
+#0789
+; JP: アニメ「樫の木モック」のモデルとなった童話は？ | ピノキオ / シンデレラ / アリとキリギリス / 花咲かじいさん
+; K
+Q: Which fairy tale is the anime "Kashi no Ki Mokku" based on?
+A: Pinocchio | Cinderella | Grasshopper | Hanasaka Jiisan
+
+#0790
+; JP: アニメ「がんばれ！キッカーズ」の主題歌を歌ったアイドル歌手は？ | 西村知美 / 長山洋子 / 島田奈美 / 成清加奈子
+; R - not verified
+Q: Which idol sang the theme of "Ganbare! Kickers"?
+A: T. Nishimura | Yoko Nagayama | Nami Shimada | K. Narikiyo
+
+#0791
+; JP: 漫画「キャプテン翼」の大空翼が、所属したチームは？ | 南葛ＦＣ / 明和ＳＣ / 修哲ＳＣ / ふらのＦＣ
+; R
+Q: In "Captain Tsubasa", which team did Tsubasa join?
+A: Nankatsu FC | Meiwa SC | Shutetsu SC | Furano FC
+
+#0792
+; JP: 東映動画のマスコットキャラクターの猫の名前は？ | ペロ / ハロ / ミロ / ネロ
+; K - Pero from "Puss 'n Boots"
+Q: What is the name of Toei Animation's cat mascot?
+A: Pero | Haro | Miro | Nero
+
+#0793
+; JP: アニメ「ベルサイユのばら」に登場するフランス王妃の名前は？ | アントワネット / ミルフィーユ / アントラーレッド / シカティック
+; K - a snack and two medicines (joke)
+Q: In "The Rose of Versailles", what is the French queen called?
+A: Antoinette | Mille-feuille | Antler Red | Sikatic
+
+#0794
+; JP: サンリオのキャラクター「キティ」がモデルにした動物は？ | ネコ / イヌ / サル / タヌキ
+; K
+Q: Which animal is Sanrio's Hello Kitty modeled on?
+A: A cat | A dog | A monkey | A raccoon dog
+
+#0795
+; JP: 漫画「パタリロ」で、パタリロが　国王を務める国の名前は？ | マリネラ / マライヒ / マライア / マリファナ
+; R
+Q: In "Patalliro!", what is the country Patalliro rules?
+A: Malynera | Maraihi | Mariah | Marijuana
+
+#0796
+; JP: 鉄腕アトムを作った博士は誰？ | 天馬博士 / 南部博士 / お茶の水博士 / 則巻博士
+; K - Dr. Boynton in the US
+Q: Who built Astro Boy?
+A: Dr. Tenma | Dr. Nambu | Dr. Ochanomizu | Dr. Norimaki
+
+#0797
+; JP: 特撮「人造人間キカイダー」で、　ジローがでてくる時に使う楽器は？ | ギター / ウクレレ / トランペット / ハープ
+; R
+Q: In "Kikaider", what does Jiro play when he appears?
+A: Guitar | Ukulele | Trumpet | Harp
+
+#0798
+; JP: 「有言実行三姉妹シュシュトリアン」は女の子何人組だった？ | ３人 / ５人 / ２人 / ７人
+; R
+Q: How many girls are there in "Shushutrian"?
+A: 3 | 5 | 2 | 7
+
+#0799
+; JP: アニメ「サイボーグ００９」で、　女性サイボーグは[?][?]号？ | ００３ / ００７ / ００１ / ００５
+; K
+Q: In "Cyborg 009", the female cyborg is number ____.
+A: 003 | 007 | 001 | 005
+
+#0800
+; JP: アニメ「サイバーフォーミュラ」で菅生あすかの兄といえば次の誰？ | シューマッハ / ランドル / グーデリアン / ハイネル
+; R
+Q: In "Cyber Formula", who is Asuka Sugo's brother?
+A: Schumacher | Randoll | Guderian | Heinel
+
+#0801
+; JP: 「サイレントメビウス」のＡＭＰのメンバーでサイボーグなのは誰？ | キディ / 那魅 / 由貴 / レビア
+; R
+Q: In "Silent Mobius", which AMP member is a cyborg?
+A: Kiddy | Nami | Yuki | Lebia
+
+#0802
+; JP: 次の中で、ＣＬＡＭＰの原作でないマンガはどれ？ | 精霊使い / Ｘ / 聖伝 / レイアース
+; K - Elementalers is by Takeshi Okazaki
+Q: Which of these manga is NOT by CLAMP?
+A: Elementalers | X | RG Veda | Rayearth
+
+#0803
+; JP: アニメ「聖戦士ダンバイン」の　　主題歌を歌ったのは、次のうち誰？ | ＭＩＯ / 串田アキラ / 鮎川摩弥 / 水木一郎
+; R
+Q: Who sang the theme song of "Aura Battler Dunbine"?
+A: MIO | Akira Kushida | Maya Ayukawa | Ichiro Mizuki
+
+#0804
+; JP: 「覇王大系リューナイト」で世界の中心に立つ巨大な剣の名前は？ | アースブレード / アースソード / アースセイバー / アースレイピア
+; R
+Q: In "Ryu Knight", which huge sword marks the world's center?
+A: Earth Blade | Earth Sword | Earth Saber | Earth Rapier
+
+#0805
+; JP: 漫画「逮捕しちゃうぞ」で、　　　美幸と夏実が勤務しているのは？ | 墨東署 / 墨西署 / 墨南署 / 墨北署
+; R
+Q: In "You're Under Arrest", where do Miyuki and Natsumi work?
+A: Bokuto Station | Bokusei Station | Bokunan Station | Bokuhoku Stn.
+
+#0806
+; JP: アニメ「無責任艦長タイラー」で、タイラーの指揮する宇宙船の名は？ | そよかぜ / うずしお / すずかぜ / おやしお
+; K
+Q: In "Irresponsible Captain Tylor", what is Tylor's ship?
+A: Soyokaze | Uzushio | Suzukaze | Oyashio
+
+#0807
+; JP: アニメ「勇者警察ジェイデッカー」のブレイブポリスではないのは？ | ホーンボンバー / ドリルボーイ / シャドウ丸 / ガンマックス
+; R - Horn Bomber is from Might Gaine
+Q: In "J-Decker", which is NOT one of the Brave Police?
+A: Horn Bomber | Drill Boy | Shadowmaru | Gunmax
+
+#0808
+; JP: 次の中で「勇者特急マイトガイン」の舞人の敵ではないのは？ | ビクティム / ミフネ / パープル / エグゼブ
+; R
+Q: In "Might Gaine", which is NOT one of Maito's enemies?
+A: Victim | Mifune | Purple | Exeve
+
+#0809
+; JP: 「蒼き伝説シュート！」で清水学苑のフィールドの魔術師といえば？ | 芹沢直茂 / 斉木　誠 / 加納隆次 / 馬堀圭吾
+; R
+Q: In "Shoot!", who is Shimizu High's "field magician"?
+A: N. Serizawa | Makoto Saiki | Ryuji Kano | Keigo Mabori
+
+#0810
+; JP: アニメ「機動戦士Ｖガンダム」で、Ｖガンダムのパイロットは誰？ | ウッソ / カミーユ / ドモン / ジュドー
+; K
+Q: In "Victory Gundam", who pilots the V Gundam?
+A: Usso | Kamille | Domon | Judau
+
+#0811
+; JP: 「ＹＡＩＢＡ」で、クロガネヤイバの持つ剣はどれ？ | 雷神の剣 / 邪神の剣 / 魔神の剣 / 風神の剣
+; R
+Q: In "Yaiba", which god's sword does Yaiba Kurogane wield?
+A: Thunder God | Evil God | Demon God | Wind God
+
+#0812
+; JP: アニメ「勇者特急マイトガイン」でガインの列車時のモデルはどれ？ | のぞみ / つばさ / ＭＡＸ / スーパーひたち
+; R
+Q: In "Might Gaine", which train does Gaine turn into?
+A: Nozomi | Tsubasa | MAX | Super Hitachi
+
+#0813
+; JP: 「銀河英雄伝説」で、ラインハルトの親友で副官でもあるのは誰？ | キルヒアイス / ロイエンタール / ヤン / ユリアン
+; R
+Q: In "Galactic Heroes", who is Reinhard's best friend and aide?
+A: Kircheis | Reuenthal | Yang | Julian
+
+#0814
+; JP: 映画「ファイブスター物語」の　　主題歌を歌った歌手は誰？ | 長山洋子 / 荻野目洋子 / 小幡洋子 / キャロライン洋子
+; R
+Q: Who sang the theme of the film "The Five Star Stories"?
+A: Yoko Nagayama | Yoko Oginome | Yoko Obata | Caroline Yoko
+
+#0815
+; JP: 南、あかね、ジャン、しいね、　　これらキャラの声を演じるのは？ | 日高のり子 / 三石琴乃 / <d9a>府田マリ子 / 井上喜久子
+; R - from Touch, Ranma 1/2, Nadia and Akazukin Chacha
+Q: Who voices Minami, Akane, Jean and Shiine?
+A: Noriko Hidaka | K. Mitsuishi | Mariko Kouda | Kikuko Inoue
+
 ; ---- Anime & manga, tier 3 ----
 #0832
+; JP: 「銀河英雄伝説」の銀河帝国軍の　若き天才軍人の名は？ | ラインハルト / ヤン / アンネローゼ / キルヒアイス
+; K
 Q: In "Legend of Galactic Heroes", who is the Empire's genius?
 A: Reinhard | Yang | Annerose | Kircheis
 
+#0833
+; JP: 「サンタクロースつかまえた」の　主題歌を歌ったのは誰？ | 平松愛理 / 谷村有美 / 岡村孝子 / 森高千里
+; R - Eri Hiramatsu, "Yuki ni Naritai"
+Q: Who sang the theme of the anime "I Caught Santa Claus"?
+A: Eri Hiramatsu | Yumi Tanimura | Takako Okamura | C. Moritaka
+
+#0834
+; JP: アニメ「侍ジャイアンツ」に、　　登場する、番場蛮の背番号は？ | ４ / １ / １３ / ４４
+; R
+Q: In "Samurai Giants", what is Ban Banba's uniform number?
+A: 4 | 1 | 13 | 44
+
 #0835
+; JP: アニメ「太陽の牙ダグラム」で、　独立戦争の舞台となった植民星は？ | デロイヤ / サンサ / ククト / 地球
+; R
 Q: In "Dougram", which colony planet fights for independence?
 A: Deloyer | Sansa | Kukto | Earth
 
+#0836
+; JP: 「太陽の勇者ファイバード」で最後の決戦が行われた場所は？ | ギアナ / デカン / パミール / 神鍋高原
+; R - the Guiana Highlands; Kannabe is a ski resort (joke)
+Q: In "Fighbird", where does the final showdown take place?
+A: Guiana | The Deccan | The Pamirs | Kannabe Heights
+
 #0837
+; JP: アニメ「超時空要塞マクロス」で、地球に侵攻してきた異星人の名は？ | ゼントラーディ / ククトニアン / バッフクラン / マルドゥーク
+; K
 Q: In "Macross", what are the invading aliens called?
 A: Zentradi | Kuktonians | Buff Clan | Marduk
 
+#0838
+; JP: アニメ「超時空世紀オーガス」で、特異点となったのは桂木桂と誰？ | オルソン / アテナ / スレイ / ミーム
+; R
+Q: In "Orguss", which of these is a singularity point like Kei?
+A: Olson | Athena | Sley | Mome
+
+#0839
+; JP: アニメ「テクノポリス２１Ｃ」で、暴走した戦車の名前は？ | テムジン / ティーゲル / ガレオン / モスピーダ
+; R
+Q: In "Techno Police 21C", what is the runaway tank called?
+A: Temjin | Tiger | Galleon | Mospeada
+
+#0840
+; JP: 「ウゴウゴ・ルーガ」に登場する、メカのデザインをした人は？ | 出<d86>裕 / 永野護 / 宮崎駿 / 鳥山明
+; R - not verified
+Q: Who designed the mecha for TV's "Ugo Ugo Lhuga"?
+A: Y. Izubuchi | Mamoru Nagano | Hayao Miyazaki | Akira Toriyama
+
 #0841
+; JP: アニメのセル画とセル画を重ねる時に位置を合わせる金具の名前は？ | タップ / ピン / ホルダー / クリップ
+; K
 Q: In animation, what holds cels in register when they're stacked?
 A: Peg bar | Pin | Holder | Clip
 
 #0842
+; JP: 平面のセル画に奥行きを出す、　　撮影方法を何という？ | マルチプレーン / 多重露光 / ハレーション / エフェクト
+; K
 Q: What camera technique gives flat animation cels a sense of depth?
 A: Multiplane | Double exposure | Halation | Effects
+
+#0843
+; JP: アニメ「風の大陸」のキャラクターデザイナーは？ | 結城信輝 / いのまたむつみ / 菊地通隆 / 高田明美
+; R
+Q: Who designed the characters of "The Weathering Continent"?
+A: Nobuteru Yuki | Mutsumi Inomata | M. Kikuchi | Akemi Takada
+
+#0844
+; JP: アナハイム・エレクトロニクス社製でないガンダムは、次のうちどれ？ | Ｚガンダム / ニューガンダム / ガンダムＦ９１ / ガンダム
+; K - FIXED: the original's answer was Z Gundam, which Anaheim did build; F91 is by SNRI. The 4th answer was the first Gundam (also not Anaheim), now ZZ
+Q: Which of these was NOT built by Anaheim Electronics?
+A: Gundam F91 | Z Gundam | Nu Gundam | ZZ Gundam
+
+#0845
+; JP: 正式には警視庁警備部特殊車両二課と呼ばれるチームはどれ？ | パトレイバー / ウインスペクター / ブルースワット / ブレイブポリス
+; K
+Q: Which team is officially called Special Vehicles Section 2?
+A: Patlabor | Winspector | Blue Swat | Brave Police
+
+#0846
+; JP: アニメ「バブルガム・クライシス」に登場する巨大複合企業は？ | ゲノム / ベノム / ゼノン / ベノン
+; K
+Q: In "Bubblegum Crisis", what is the giant corporation?
+A: Genom | Venom | Xenon | Benon
+
+#0847
+; JP: ポピーの超合金で初めて変形機能を有したロボットは？ | ライディーン / ガイキング / ダンガードＡ / ダイモス
+; R
+Q: Which was Popy's first Chogokin robot that could transform?
+A: Raideen | Gaiking | Danguard A | Daimos
+
+#0848
+; JP: 「電光超人グリッドマン」のパワーの源であるコンピュータの名前は？ | ジャンク / ぴゅー太 / パピコン / グリッドシーカー
+; R - the two wrong computers are real 1980s machines
+Q: In "Gridman", which computer is the source of his power?
+A: Junk | Pyuta | Papicom | Grid Seeker
+
+#0849
+; JP: 「科学戦隊ダイナマン」に登場したメキド王子が幽閉された場所は？ | 千年洞窟 / 暗黒洞窟 / 永遠洞窟 / 無限洞窟
+; R
+Q: In "Dynaman", where was Prince Megid locked up?
+A: 1000-Year Cave | Dark Cave | Eternal Cave | Infinite Cave
+
+#0850
+; JP: 「銀河漂流バイファム」の最終回にカチュアとジミーは何星に残った？ | ククト / サンサ / 天王星 / 地球
+; R
+Q: At the end of "Vifam", where do Katue and Jimmy stay behind?
+A: Kukto | Sansa | Uranus | Earth
+
+#0851
+; JP: アニメ「銀河漂流バイファム」の　主人公達が乗る宇宙船の名前は？ | ジェイナス / ゼラーナ / ガレオン / サラミス
+; R
+Q: In "Vifam", what is the heroes' spaceship called?
+A: Janus | Zelana | Galleon | Salamis
+
+#0852
+; JP: 日本初のオリジナル３Ｄアニメ　　となった作品は？ | デッドヒート / オーディーン / ガデュリン / ピンクショック
+; R
+Q: What was Japan's first original 3-D anime?
+A: Dead Heat | Odin | Gadurin | Pink Shock
+
+#0853
+; JP: 「メガゾーン２３」で、街を支配　していたコンピューターの名前は？ | バハムート / オーディン / ゴーレム / イフリート
+; K
+Q: In "Megazone 23", which computer secretly ran the city?
+A: Bahamut | Odin | Golem | Ifrit
+
+#0854
+; JP: 「鎧伝サムライトルーパー」で、　リョウが連れていた霊虎の名前は？ | ビャクエン / ビャッコ / ビャクオウ / コホウ
+; R
+Q: In "Samurai Troopers", what is Ryo's white tiger called?
+A: Byakuen | Byakko | Byakuo | Koho
+
+#0855
+; JP: 「戦闘メカザブングル」に登場するウォーカーマシンの燃料は？ | ガソリン / ポリマーリンゲル / プルトニウム / 太陽電池
+; R
+Q: In "Xabungle", what do the Walker Machines run on?
+A: Gasoline | Polymer Ringer | Plutonium | Solar cells
 
 ; ---- Anime & manga, tier 4 ----
 #0915
