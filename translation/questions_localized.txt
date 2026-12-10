@@ -3721,7 +3721,7 @@ Status: ok
 Q: In "Saved by the Bell", which high school do they attend?
 A: Bayside | West Beverly | Ridgemont | Rydell
 Src: https://en.wikipedia.org/wiki/Saved_by_the_Bell
-Status: draft
+Status: ok
 
 #0563
 ; WAS: In "The Laughing Salesman", what is the hero's name? | Fukuzo Moguro
@@ -4603,7 +4603,7 @@ Status: ok
 Q: In the sitcom "ALF", which planet does ALF come from?
 A: Melmac | Ork | Vulcan | Cybertron
 Src: https://en.wikipedia.org/wiki/ALF_(TV_series)
-Status: draft
+Status: ok
 
 #0781
 ; WAS: In "Dai's Great Adventure", who does Dai train under? | Avan
@@ -5086,6 +5086,279 @@ Status: ok
 Q: Which "G.I. Joe" villain is an arms dealer in a metal mask?
 A: Destro | Zartan | Serpentor | Firefly
 Src: https://en.wikipedia.org/wiki/Destro
+Status: ok
+
+#0913
+; WAS: In "Tsurikichi Sanpei", where did Sanpei catch a blue marlin? | Hawaii
+Q: In "TaleSpin", what is Baloo's seaplane called?
+A: Sea Duck | Iron Vulture | Sky Pirate | Spruce Goose
+Src: https://en.wikipedia.org/wiki/TaleSpin
+Status: ok
+
+#0914
+; WAS: In "Orguss", what year was it on Kei's Earth? | 2062
+Q: In what year is the anime film "Akira" set?
+A: 2019 | 1999 | 2035 | 2050
+Src: https://en.wikipedia.org/wiki/Akira_(1988_film)
+Status: ok
+
+#0919
+; WAS: What was the top TV rating of 1958's "Moonlight Mask"? | 68%
+Q: What is Donald Duck's middle name?
+A: Fauntleroy | Fitzgerald | Frederick | Ferdinand
+Src: https://en.wikipedia.org/wiki/Donald_Duck
+Status: ok
+
+#0920
+; WAS: Which of these anime heroines was on TV first? | Heidi
+Q: Which of these cartoon stars came first?
+A: Felix the Cat | Mickey Mouse | Popeye | Bugs Bunny
+Src: https://en.wikipedia.org/wiki/Felix_the_Cat
+Status: ok
+
+#0921
+; WAS: What was the first "House Masterpiece Theater" anime? | Princess Sara
+Q: Who is the villain of Disney's "Sleeping Beauty"?
+A: Maleficent | Cruella | Ursula | Lady Tremaine
+Src: https://en.wikipedia.org/wiki/Maleficent
+Status: ok
+
+#0922
+; WAS: In the last "Moomin" episode, who does NOT hibernate? | Snufkin
+Q: In "Winnie the Pooh", what kind of animal is Eeyore?
+A: Donkey | Kangaroo | Rabbit | Pig
+Src: https://en.wikipedia.org/wiki/Eeyore
+Status: ok
+
+#0923
+; WAS: In "Zeiram", what is bounty hunter Iria's number? | 9799-5
+Q: In "The Tick", who is the Tick's sidekick?
+A: Arthur | American Maid | Die Fledermaus | Chairface
+Src: https://en.wikipedia.org/wiki/The_Tick_(1994_TV_series)
+Status: ok
+
+#0924
+; WAS: In "Akazukin Chacha", which unknown creature did she summon? | Gabagobogebe
+Q: Which cartoon hero pulls gadgets out of his body hair?
+A: Captain Caveman | Alley Oop | Magilla Gorilla | Grape Ape
+Src: https://en.wikipedia.org/wiki/Captain_Caveman_and_the_Teen_Angels
+Status: ok
+
+#0926
+; WAS: In "Little Women II", when did Nan become a doctor? | 1892
+Q: What was Marvel's Doctor Strange before he learned magic?
+A: A surgeon | A dentist | A lawyer | A pilot
+Src: https://en.wikipedia.org/wiki/Doctor_Strange
+Status: ok
+
+#0927
+; WAS: In "G Gundam", what date is on Domon's family photo? | 048-7-24
+Q: In "Doug", what is Doug's dog called?
+A: Porkchop | Skeeter | Spike | Roger
+Src: https://en.wikipedia.org/wiki/Doug_(TV_series)
+Status: ok
+
+#0928
+; WAS: In "Kakuranger", Tsuruhime is the ____ head of her clan. | 24th
+Q: In "Rocko's Modern Life", what kind of animal is Rocko?
+A: Wallaby | Koala | Kangaroo | Beaver
+Src: https://en.wikipedia.org/wiki/Rocko's_Modern_Life
+Status: ok
+
+#0929
+; WAS: In "Kakuranger", who is NOT one of the Flower Kunoichi? | Kaede
+Q: Who is NOT in the band "Josie and the Pussycats"?
+A: Alexandra | Josie | Valerie | Melody
+Src: https://en.wikipedia.org/wiki/Josie_and_the_Pussycats_(TV_series)
+Status: ok
+
+#0930
+; WAS: Where did the "G Gundam" opening song debut on the Oricon chart? | 47th
+Q: Who was the voice of King Louie in "The Jungle Book"?
+A: Louis Prima | L. Armstrong | Dean Martin | Cab Calloway
+Src: https://en.wikipedia.org/wiki/The_Jungle_Book_(1967_film)
+Status: ok
+
+#0931
+; WAS: In "Slam Dunk", how tall is Hisashi Mitsui? | 184 cm
+Q: What breed of dog is Scooby-Doo?
+A: Great Dane | Bloodhound | Boxer | Greyhound
+Src: https://en.wikipedia.org/wiki/Scooby-Doo
+Status: ok
+
+#0932
+; WAS: Whose birthday is latest in the year in "Sailor Moon"? | Makoto Kino
+Q: Which of these Disney films came out first?
+A: Dumbo | Bambi | Cinderella | Peter Pan
+Src: https://en.wikipedia.org/wiki/Dumbo
+Status: ok
+
+#0933
+; WAS: In "Sailor Moon", what is Sailor Pluto's staff called? | Garnet Rod
+Q: What does the X-Man Gambit like to throw at his enemies?
+A: Playing cards | Boomerangs | Knives | Coins
+Src: https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)
+Status: ok
+
+#0934
+; WAS: In "3000 Leagues", how many km did Marco really travel? | 14,400
+Q: What is Carmen Sandiego's gang of thieves called?
+A: VILE | ACME | COBRA | SPECTRE
+Src: https://en.wikipedia.org/wiki/Carmen_Sandiego
+Status: ok
+
+#0936
+; WAS: In "Tico and Friends", how many meters deep can Nanami dive? | 100
+Q: What was the real name of the whale in "Free Willy"?
+A: Keiko | Shamu | Corky | Namu
+Src: https://en.wikipedia.org/wiki/Keiko_(orca)
+Status: ok
+
+#0937
+; WAS: Which of these classic anime characters is the richest? | Perrine
+Q: In "Richie Rich", what is the butler called?
+A: Cadbury | Hudson | Jeeves | Belvedere
+Src: https://en.wikipedia.org/wiki/Richie_Rich_(comics)
+Status: ok
+
+#0938
+; WAS: How many heroes died on duty in the first 17 Sentai shows? | 4
+Q: How many Fraggles are the main heroes of "Fraggle Rock"?
+A: 5 | 4 | 6 | 7
+Src: https://en.wikipedia.org/wiki/Fraggle_Rock
+Status: ok
+
+#0939
+; WAS: How often does Matthew say "I suppose" in the "Anne" anime? | 169 times
+Q: In "Scooby-Doo", who is known for saying "Jinkies!"?
+A: Velma | Daphne | Shaggy | Fred
+Src: https://en.wikipedia.org/wiki/Velma_Dinkley
+Status: ok
+
+#0940
+; WAS: In "Jetman", what was Gai's last bet at roulette? | Black 15
+Q: Who directed the anime film "The Castle of Cagliostro"?
+A: Hayao Miyazaki | Osamu Tezuka | Katsuhiro Otomo | Go Nagai
+Src: https://en.wikipedia.org/wiki/The_Castle_of_Cagliostro
+Status: ok
+
+#0942
+; WAS: What was the top TV rating of "Chibi Maruko-chan"? | 39.9%
+Q: Which show's 1983 finale set a US TV viewing record?
+A: MASH | Cheers | Dallas | Happy Days
+Src: https://en.wikipedia.org/wiki/Goodbye,_Farewell_and_Amen
+Status: ok
+
+#0943
+; WAS: How many shots a second does the "Blue SWAT" Dictator fire? | 10
+Q: In "G.I. Joe", knowing is half the ____.
+A: battle | victory | fun | war
+Src: https://en.wikipedia.org/wiki/G.I._Joe:_A_Real_American_Hero_(1983_TV_series)
+Status: ok
+
+#0944
+; WAS: Which toy line was first named "Mini Mini Rocket Punch"? | Chogokin
+Q: Which cartoon stars began on American Greetings cards?
+A: Care Bears | The Smurfs | Gummi Bears | The Snorks
+Src: https://en.wikipedia.org/wiki/Care_Bears
+Status: ok
+
+#0945
+; WAS: Ten years of "Nakayoshi" stacked up equal how many Mt. Fujis? | 867
+Q: Who first published the "Teenage Mutant Ninja Turtles" comic?
+A: Mirage | Image | Marvel | Dark Horse
+Src: https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)
+Status: ok
+
+#0946
+; WAS: Which magazine first had "Sailor Moon" on its cover? | B-Club
+Q: In which comic book did Spider-Man first appear?
+A: Amazing Fantasy | Action Comics | Strange Tales | Marvel Mystery
+Src: https://en.wikipedia.org/wiki/Amazing_Fantasy
+Status: ok
+
+#0947
+; WAS: In "J-Decker", what did Urunyan weigh at two months old? | 800 g
+Q: In "Garfield", what is the name of Jon's dog?
+A: Odie | Nermal | Arlene | Pooky
+Src: https://en.wikipedia.org/wiki/Garfield
+Status: ok
+
+#0948
+; WAS: In "Tico and Friends", how many meters long is Tico the orca? | 8
+Q: In Disney's "Pinocchio", what is the giant whale called?
+A: Monstro | Moby Dick | Figaro | Cleo
+Src: https://en.wikipedia.org/wiki/Pinocchio_(1940_film)
+Status: ok
+
+#0949
+; WAS: In "Ultraseven", which field is Soga an expert in? | Astrology
+Q: Which field is the Hulk's alter ego, Bruce Banner, an expert in?
+A: Nuclear physics | Biology | Geology | Astronomy
+Src: https://en.wikipedia.org/wiki/Hulk
+Status: ok
+
+#0950
+; WAS: In "Rayearth", which spring holds the mineral Escudo? | Eterna
+Q: Which rare metal comes from the Black Panther's homeland?
+A: Vibranium | Adamantium | Mithril | Kryptonite
+Src: https://en.wikipedia.org/wiki/Vibranium
+Status: ok
+
+#0951
+; WAS: In "Our Field of Dreams", who is the Antlers' foreign player? | Zida
+Q: In "A Goofy Movie", what is Goofy's son called?
+A: Max | PJ | Bobby | Pete
+Src: https://en.wikipedia.org/wiki/A_Goofy_Movie
+Status: ok
+
+#0952
+; WAS: In "H2", how many schools played in 1994's North Tokyo event? | 118
+Q: In Marvel comics, how many Infinity Gems are there?
+A: 6 | 5 | 7 | 8
+Src: https://en.wikipedia.org/wiki/Infinity_Gems
+Status: ok
+
+#0953
+; WAS: Which 1993 issue of "Newtype" was its 100th? | July
+Q: Which TV channel launched "Rugrats" and "Ren & Stimpy"?
+A: Nickelodeon | MTV | Cartoon Network | Disney Channel
+Src: https://en.wikipedia.org/wiki/Nicktoons
+Status: ok
+
+#0954
+; WAS: In "Star of the Giants", which sound did Hyuma's arm make? | Bishi
+Q: What sound does the Road Runner make?
+A: Beep beep | Honk honk | Vroom vroom | Ding ding
+Src: https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner
+Status: ok
+
+#0955
+; WAS: In "Akazukin Chacha", what is the caveman boy called? | Cheetah
+Q: In "The Flintstones", who is Barney and Betty's son?
+A: Bamm-Bamm | Dino | Hoppy | Arnold
+Src: https://en.wikipedia.org/wiki/The_Flintstones
+Status: ok
+
+#0956
+; WAS: In "Macross Plus", how much equipment can the VF-21 carry? | 35 tons
+Q: In "Robotech", what is the giant space fortress called?
+A: SDF-1 | VF-1 | Argo | Galactica
+Src: https://en.wikipedia.org/wiki/Robotech_(TV_series)
+Status: ok
+
+#0957
+; WAS: In "Macross", what does the first Valkyrie weigh empty? | 13,250 kg
+Q: What is special about Wonder Woman's plane?
+A: It's invisible | It can talk | It's solid gold | It has no wings
+Src: https://en.wikipedia.org/wiki/Wonder_Woman
+Status: ok
+
+#0959
+; WAS: What is episode 23 of "Hime-chan's Ribbon" called? | Bye, First Love
+Q: Which 1940 cartoon is seen as Bugs Bunny's official debut?
+A: A Wild Hare | Hare Tonic | Rabbit Fire | Hare Trigger
+Src: https://en.wikipedia.org/wiki/A_Wild_Hare
 Status: ok
 
 ; ---- Showbiz & music

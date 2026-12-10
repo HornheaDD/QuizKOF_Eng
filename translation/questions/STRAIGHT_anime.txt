@@ -1762,7 +1762,7 @@ A: Devil Gundam | Dragon Gundam | Michelo Gundam | God Gundam
 
 #0868
 ; JP: アニメ「Ｇガンダム」のドモンは　何代目のキング・オブ・ハートか？ | １３代 / １６代 / ２９代 / １０８代
-; K - not verified
+; K - original answer kept by choice (ja.wikipedia says 4711th)
 Q: In "G Gundam", Domon is the ____ King of Hearts.
 A: 13th | 16th | 29th | 108th
 
@@ -1929,22 +1929,290 @@ Q: In "Giant Robo", who belongs to the Big Fire group?
 A: Genya | Ginrei | Taiso | Tetsugyu
 
 ; ---- Anime & manga, tier 4 ----
+#0912
+; JP: 次のうち、漫画「ゴルゴ１３」が、連載開始された年は？ | １９６９年 / １９６７年 / １９６４年 / １９７１年
+; K - January 1969 issue
+Q: In what year did the manga "Golgo 13" begin?
+A: 1969 | 1967 | 1964 | 1971
+
+#0913
+; JP: 漫画「釣りキチ三平」で、三平が　ブルーマーリンを釣り上げた所は？ | ハワイ / カナダ / マイアミ / オーストラリア
+; R
+Q: In "Tsurikichi Sanpei", where did Sanpei catch a blue marlin?
+A: Hawaii | Canada | Miami | Australia
+
+#0914
+; JP: アニメ「超時空世紀オーガス」で、桂木桂のいた地球は西暦何年？ | ２０６２年 / ２０７８年 / ２０５４年 / ２０８３年
+; R
+Q: In "Orguss", what year was it on Kei's Earth?
+A: 2062 | 2078 | 2054 | 2083
+
 #0915
+; JP: アニメ版「鉄腕アトム」の　　　　第一作目は、全[?][?]話？ | １９３ / １７６ / ２０１ / １８５
+; K
 Q: How many episodes did the first "Astro Boy" anime series have?
 A: 193 | 176 | 201 | 185
 
 #0916
-Q: When did "Steamboat Willie", the first sound cartoon, come out?
+; JP: 史上初のトーキー・アニメ「蒸気船ウィリー」が公開されたのは何年？ | １９２８年 / １９３０年 / １９４１年 / １９４８年
+; K - FIXED: the original calls it the first sound cartoon ever; it was not
+Q: In what year did Disney's "Steamboat Willie" come out?
 A: 1928 | 1930 | 1941 | 1948
 
+#0917
+; JP: ウォルト・ディズニーが得た、　　アカデミー賞の数は？ | ３２ / ２８ / ５１ / ４４
+; K - FIXED: the original's answer was 32; it is 22 competitive + 4 honorary. Options were 32/28/51/44
+Q: How many Oscars did Walt Disney win, honorary ones included?
+A: 26 | 18 | 51 | 44
+
 #0918
+; JP: ウォルト・ディズニーに自由勲章を与えた当時の大統領は？ | ジョンソン / ケネディ / ニクソン / アイゼンハワー
+; K
 Q: Which president gave Walt Disney the Medal of Freedom?
 A: Johnson | Kennedy | Nixon | Eisenhower
 
+#0919
+; JP: １９５８年に放映開始された、　　「月光仮面」の最高視聴率は？ | ６８％ / ５９％ / ７３％ / ４６％
+; R - 67.8%
+Q: What was the top TV rating of 1958's "Moonlight Mask"?
+A: 68% | 59% | 73% | 46%
+
 #0920
+; JP: 次の主人公のうち、　　　　　　　最も古く放映されたのは誰？ | ハイジ / セーラ / アン / ポリアンナ
+; R
 Q: Which of these anime heroines was on TV first?
 A: Heidi | Sara | Anne | Pollyanna
 
 #0921
+; JP: 次のうち、「ハウス食品名作劇場」になった最初の作品はどれ？ | 小公女セーラ / フランダースの犬 / 赤毛のアン / 若草物語
+; R - not verified
 Q: What was the first "House Masterpiece Theater" anime?
 A: Princess Sara | Dog of Flanders | Anne | Little Women
+
+#0922
+; JP: アニメ「ムーミン」の最終回、　　一人だけ冬眠しなかったのは？ | スナフキン / ノンノン / ミー / ムーミンパパ
+; R - not verified
+Q: In the last "Moomin" episode, who does NOT hibernate?
+A: Snufkin | Nonnon | Little My | Moominpappa
+
+#0923
+; JP: 「ゼイラム」の主人公イリアの　　バウンティハンター登録Ｎｏ．は？ | ９７９９−５ / ９９７９−５ / ７９９９−５ / ９７７９−５
+; R - not verified
+Q: In "Zeiram", what is bounty hunter Iria's number?
+A: 9799-5 | 9979-5 | 7999-5 | 9779-5
+
+#0924
+; JP: 「赤ずきんチャチャ」でチャチャが召還した正体不明の生物は？ | ガバゴボゲベ / ガゴベボゲバ / ガボゴゲベガ / ガバゲバボベ
+; R - not verified
+Q: In "Akazukin Chacha", which unknown creature did she summon?
+A: Gabagobogebe | Gagobebogeba | Gabogogebega | Gabagebabobe
+
+#0925
+; JP: 人形アニメ「ナイトメアー・ビフォア・クリスマス」の監督は？ | Ｈ・セリック / Ｔ・バートン / Ｗ・ビントン / Ｐ・ペリー
+; K
+Q: Who directed "The Nightmare Before Christmas"?
+A: Henry Selick | Tim Burton | Will Vinton | P. Perry
+
+#0926
+; JP: 「若草物語ナンとジョー先生」で、ナンが女医になったのは何年？ | １８９２年 / １８７６年 / １９０２年 / １９１５年
+; R - not verified
+Q: In "Little Women II", when did Nan become a doctor?
+A: 1892 | 1876 | 1902 | 1915
+
+#0927
+; JP: アニメ「Ｇガンダム」で、ドモンが持っていた家族の写真の日付は？ | ０４８−７−２４ / ０４９−９−２６ / ０４５−７−１０ / ０４３−４−８
+; R - not verified
+Q: In "G Gundam", what date is on Domon's family photo?
+A: 048-7-24 | 049-9-26 | 045-7-10 | 043-4-8
+
+#0928
+; JP: 特撮「カクレンジャー」の紅一点・鶴姫は世襲名だが何代目に当たる？ | ２４代目 / ２１代目 / ２７代目 / ２６代目
+; R
+Q: In "Kakuranger", Tsuruhime is the ____ head of her clan.
+A: 24th | 21st | 27th | 26th
+
+#0929
+; JP: 特撮「忍者戦隊カクレンジャー」の花のくノ一組に存在しないの誰？ | カエデ / アヤメ / サクラ / スイレン
+; R
+Q: In "Kakuranger", who is NOT one of the Flower Kunoichi?
+A: Kaede | Ayame | Sakura | Suiren
+
+#0930
+; JP: アニメ「Ｇガンダム」オープニング主題歌のオリコン初登場順位は？ | ４７位 / ５４位 / ３４位 / ８５位
+; R - not verified
+Q: Where did the "G Gundam" opening song debut on the Oricon chart?
+A: 47th | 54th | 34th | 85th
+
+#0931
+; JP: 漫画「ＳＬＡＭ　ＤＵＮＫ」の湘北バスケ部員、三井寿の身長は？ | １８４ｃｍ / １８６ｃｍ / １７９ｃｍ / １８２ｃｍ
+; R
+Q: In "Slam Dunk", how tall is Hisashi Mitsui?
+A: 184 cm | 186 cm | 179 cm | 182 cm
+
+#0932
+; JP: 漫画「セーラームーン」の登場人物で誕生日が一番遅いのは？ | 木野まこと / 愛野美奈子 / 水野亜美 / 火野レイ
+; R - December 5
+Q: Whose birthday is latest in the year in "Sailor Moon"?
+A: Makoto Kino | Minako Aino | Ami Mizuno | Rei Hino
+
+#0933
+; JP: 漫画「セーラームーン」でセーラープルートが持っている杖の名は？ | ガーネットロッド / プルーンロッド / ソネットロッド / マッハロッド
+; R
+Q: In "Sailor Moon", what is Sailor Pluto's staff called?
+A: Garnet Rod | Prune Rod | Sonnet Rod | Mach Rod
+
+#0934
+; JP: アニメ「母を訪ねて三千里」、　　実際は[?][?]ｋｍの旅？ | １４４００ / １２４５０ / １８８５０ / １５０００
+; R - not verified
+Q: In "3000 Leagues", how many km did Marco really travel?
+A: 14,400 | 12,450 | 18,850 | 15,000
+
+#0935
+; JP: 「Ｘ−ＭＥＮ」の女性戦士ローグのパワーは誰から奪ったもの？ | ミス・マーベル / ワンダーウーマン / ダークエンジェル / シーハル
+; K
+Q: In "X-Men", whose powers did Rogue steal?
+A: Ms. Marvel | Wonder Woman | Dark Angel | She-Hulk
+
+#0936
+; JP: 「七つの海のティコ」のナナミは、[?][?]ｍ潜ることができるか？ | １００ / ５０ / １５０ / ２００
+; R
+Q: In "Tico and Friends", how many meters deep can Nanami dive?
+A: 100 | 50 | 150 | 200
+
+#0937
+; JP: 次の名作アニメキャラクターの中で誰が一番金持ち？ | ペリーヌ / ケイト / フローネ / マルコ
+; R
+Q: Which of these classic anime characters is the richest?
+A: Perrine | Kate | Flone | Marco
+
+#0938
+; JP: 戦隊シリーズ１７作（ダイレンジャーまで）で殉死したのは何人？ | ４人 / ５人 / ２人 / ３人
+; R
+Q: How many heroes died on duty in the first 17 Sentai shows?
+A: 4 | 5 | 2 | 3
+
+#0939
+; JP: 「赤毛のアン」全話中、マシュウは“そうさのう”を何回言った？ | １６９回 / ２１４回 / ８６回 / ５１９回
+; R - not verified
+Q: How often does Matthew say "I suppose" in the "Anne" anime?
+A: 169 times | 214 times | 86 times | 519 times
+
+#0940
+; JP: 特撮「ジェットマン」ルーレット戦で凱が最後に賭けた数は？ | 黒１５ / 赤１８ / 黒７ / ０
+; R - not verified
+Q: In "Jetman", what was Gai's last bet at roulette?
+A: Black 15 | Red 18 | Black 7 | 0
+
+#0941
+; JP: Ｐ・キュリフォールが描いた　　　人気キャラクターは？ | スマーフ / スヌーピー / ウォーリー / ウッドペッカー
+; K - Peyo
+Q: Which popular characters did Pierre Culliford create?
+A: The Smurfs | Snoopy | Waldo | Woodpecker
+
+#0942
+; JP: アニメ「ちびまる子ちゃん」の　　最高視聴率は？ | ３９．９％ / ３６．９％ / ３２．４％ / ３３．８％
+; R
+Q: What was the top TV rating of "Chibi Maruko-chan"?
+A: 39.9% | 36.9% | 32.4% | 33.8%
+
+#0943
+; JP: 特撮「ブルースワット」の専用銃、ディクテイターの連射は毎秒何発？ | １０発 / １５発 / １２発 / ８発
+; R - not verified
+Q: How many shots a second does the "Blue SWAT" Dictator fire?
+A: 10 | 15 | 12 | 8
+
+#0944
+; JP: 初期の名称が「ミニミニ　ロケットパンチ」だった玩具シリーズは？ | 超合金 / ポピニカ / ミクロマン / マシンロボ
+; R - not verified
+Q: Which toy line was first named "Mini Mini Rocket Punch"?
+A: Chogokin | Popinica | Microman | Machine Robo
+
+#0945
+; JP: 雑誌「なかよし」を最近１０年間分平積みすると富士山何個分？ | ８６７ / ９３４ / ７６９ / ６２４
+; R - not verified
+Q: Ten years of "Nakayoshi" stacked up equal how many Mt. Fujis?
+A: 867 | 934 | 769 | 624
+
+#0946
+; JP: 人気アニメ「セーラームーン」が、初めて表紙に登場した雑誌は？ | Ｂ−ＣＬＵＢ / ＮｅｗＴｙｐｅ / ファンロード / パフ
+; R - not verified
+Q: Which magazine first had "Sailor Moon" on its cover?
+A: B-Club | Newtype | Fanroad | Puff
+
+#0947
+; JP: 「ジェイデッカー」で、うるにゃんの生後２カ月時の体重は？ | ８００ｇ / ６００ｇ / ７００ｇ / ９００ｇ
+; R - not verified
+Q: In "J-Decker", what did Urunyan weigh at two months old?
+A: 800 g | 600 g | 700 g | 900 g
+
+#0948
+; JP: アニメ「七つの海のティコ」の　　シャチのティコの体長は[?][?]ｍ？ | ８ / １０ / ６ / １２
+; R
+Q: In "Tico and Friends", how many meters long is Tico the orca?
+A: 8 | 10 | 6 | 12
+
+#0949
+; JP: 「ウルトラセブン」で、ソガ隊員が精通している学問は？ | 占星学 / 地質学 / 精神学 / 天文学
+; R - not verified
+Q: In "Ultraseven", which field is Soga an expert in?
+A: Astrology | Geology | Psychology | Astronomy
+
+#0950
+; JP: 漫画「魔法騎士レイアース」で、　伝説の鉱物エスクードのある泉は？ | エテルナ / エルテナ / エナルテ / エルナテ
+; R
+Q: In "Rayearth", which spring holds the mineral Escudo?
+A: Eterna | Elterna | Enalte | Elnate
+
+#0951
+; JP: 漫画「俺たちのフィールド」の　　アントラーズ外人選手は？ | ジーダ / ジーコ / ジーマ / シード
+; R - not verified
+Q: In "Our Field of Dreams", who is the Antlers' foreign player?
+A: Zida | Zico | Zima | Cid
+
+#0952
+; JP: 漫画「Ｈ２」で９４年夏の高校野球大会、北東京大会の参加校数は？ | １１８校 / １０９校 / １１２校 / １２１校
+; R - not verified
+Q: In "H2", how many schools played in 1994's North Tokyo event?
+A: 118 | 109 | 112 | 121
+
+#0953
+; JP: アニメ誌、「ＮｅｗＴｙｐｅ」の　通巻１００号は９３年の何月号か？ | ７ / ５ / ９ / １
+; R
+Q: Which 1993 issue of "Newtype" was its 100th?
+A: July | May | September | January
+
+#0954
+; JP: 漫画「巨人の星」で飛雄馬の左腕の伸筋と屈筋が切れた時の擬音は？ | ビシッ / キーン / ザンッ / スパニッシュ
+; R - not verified
+Q: In "Star of the Giants", which sound did Hyuma's arm make?
+A: Bishi | Kiin | Zan | Spanish
+
+#0955
+; JP: アニメ「赤ずきんチャチャ」に登場した原始人スタイルの少年の名は？ | チーター / チーボー / チーチャン / チーマー
+; R - not verified
+Q: In "Akazukin Chacha", what is the caveman boy called?
+A: Cheetah | Cheebo | Cheechan | Cheema
+
+#0956
+; JP: 「マクロス・プラス」でＶＦ−２１が搭載可能な装備の重量は？ | ３５トン / ６１トン / ４８トン / ２２トン
+; R - not verified
+Q: In "Macross Plus", how much equipment can the VF-21 carry?
+A: 35 tons | 61 tons | 48 tons | 22 tons
+
+#0957
+; JP: アニメ「マクロス」初代バルキリーの空虚重量は？ | １３２５０ｋｇ / １２４３５０ｋｇ / １９４３５０ｋｇ / １１６４５０ｋｇ
+; R
+Q: In "Macross", what does the first Valkyrie weigh empty?
+A: 13,250 kg | 124,350 kg | 194,350 kg | 116,450 kg
+
+#0958
+; JP: 「ライオン・キング」で、ハイエナ３匹組の名前にないものは？ | ガジャ / シェンジ / バンザイ / エド
+; K
+Q: Which is NOT one of the three hyenas in "The Lion King"?
+A: Gaja | Shenzi | Banzai | Ed
+
+#0959
+; JP: 姫ちゃんのリボンの第２３話の　　タイトルは何でしょう？ | 初恋にさようなら / 狙われたお母さん / リボンの約束 / プールでどっきり
+; R - not verified
+Q: What is episode 23 of "Hime-chan's Ribbon" called?
+A: Bye, First Love | Mom in Danger | Ribbon Promise | Pool Surprise
