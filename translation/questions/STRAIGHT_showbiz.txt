@@ -486,6 +486,246 @@ A: Rika Akana | Rika Aona | Rika Kurona | Rika Kinna
 Q: Who wrote the manga behind "Classmates" and "Asunaro"?
 A: Fumi Saimon | S. Uchida | F. Kuramochi | S. Ikenami
 
+#1056
+; JP: ドラマ「南くんの恋人」で、　　　南くんを演じたのは？ | 武田真治 / いしだ壱成 / 山口達也 / 吉岡秀隆
+; R
+Q: Who plays Minami in the drama "My Tiny Boyfriend Minami"?
+A: Shinji Takeda | Issei Ishida | T. Yamaguchi | H. Yoshioka
+
+#1057
+; JP: ドラマ「二十歳の約束」で佐野元春の歌った主題歌の題名は？ | 約束の橋 / ＳＯＭＥＤＡＹ / また逢う日まで / アンジェリーナ
+; R
+Q: What is Motoharu Sano's theme for "Promise at Twenty"?
+A: Promise Bridge | Someday | Until We Meet | Angelina
+
+#1058
+; JP: ドラマ「二十歳の約束」に出ていたＳＭＡＰのメンバーは？ | 稲垣吾郎 / 木村拓哉 / 中居正広 / 稲垣潤一
+; R
+Q: Which SMAP member was in the drama "Promise at Twenty"?
+A: Goro Inagaki | Takuya Kimura | M. Nakai | J. Inagaki
+
+#1059
+; JP: 俳優、吉岡秀隆の歌手としての、　デビュー曲は？ | ラストソング / ラブソング / テーマソング / ＣＭソング
+; R
+Q: What was actor Hidetaka Yoshioka's first single?
+A: Last Song | Love Song | Theme Song | CM Song
+
+#1060
+; JP: いま人気のナインティナインは、　矢部と誰？ | 岡村 / 松本 / 南原 / 松村
+; R
+Q: The comedy duo Ninety-Nine is Yabe and ____.
+A: Okamura | Matsumoto | Nanbara | Matsumura
+
+#1061
+; JP: バルセロナ五輪の体操・床で、　　銀をとり、芸能界入りしたのは？ | 池谷幸雄 / 西川大輔 / 森末慎二 / 具志堅幸司
+; R
+Q: Which Barcelona silver medal gymnast went into showbiz?
+A: Yukio Iketani | D. Nishikawa | S. Morisue | Koji Gushiken
+
+#1062
+; JP: ビートたけしが「Ｔ’ｓ」という名でデュオを組んだのは？ | 所ジョージ / 高田文夫 / タモリ / Ｔ・ハーディング
+; R
+Q: Who formed the duo T's with Beat Takeshi?
+A: George Tokoro | Fumio Takada | Tamori | T. Harding
+
+#1063
+; JP: 元フェアチャイルドのボーカルの、女性の名前は？ | ＹＯＵ / ＭＥ / ＬＥＥ / ゆうゆ
+; R
+Q: What is the name of the female singer of Fairchild?
+A: YOU | ME | LEE | Yuyu
+
+#1064
+; JP: フジテレビ系「銭形平次」の、　　平次の女房の名前は？ | おしず / まい / おゆき / おしん
+; R
+Q: In Fuji TV's "Zenigata Heiji", what is Heiji's wife called?
+A: Oshizu | Mai | Oyuki | Oshin
+
+#1065
+; JP: フジ系のドラマで和久井映見が演じた日本酒作りに励む女性の名前は？ | 夏子 / 冬子 / 酒美 / 夏美
+; R
+Q: Which sake brewer does Emi Wakui play in a Fuji TV drama?
+A: Natsuko | Fuyuko | Sakemi | Natsumi
+
+#1066
+; JP: フジ系のワイドショー「タイムアングル」は何に変わって始まった？ | タイムスリー / ３時のあなた / ３時のおやつ / タイムショック
+; R - not verified
+Q: Which Fuji TV show did "Time Angle" replace?
+A: Time Three | You at Three | Snack at Three | Time Shock
+
+#1067
+; JP: フジ系「スポーツＷＡＶＥ」で、　キャスターのプロレスラーは？ | 高田延彦 / 前田日明 / 大仁田厚 / アントニオ猪木
+; R
+Q: Which wrestler is a host of Fuji TV's "Sports Wave"?
+A: Nobuhiko Takada | Akira Maeda | Atsushi Onita | Antonio Inoki
+
+#1068
+; JP: プリンセス・プリンセスの、　　　デビュー当時の名前は？ | 赤坂小町 / 浅草小町 / 赤道小町 / 新宿小町
+; R
+Q: What was the band Princess Princess first called?
+A: Akasaka Komachi | Asakusa Komachi | Sekido Komachi | Ginza Komachi
+
+#1069
+; JP: ホイットニー・ヒューストンと、　結婚したのは？ | ボビー・ブラウン / Ｅ・マーフィー / ハマー / Ｍ・ジャクソン
+; K
+Q: Which star did Whitney Houston marry?
+A: Bobby Brown | Eddie Murphy | Hammer | Michael Jackson
+
+#1070
+; JP: ポールマッカートニーの、　　　　現在の奥さんの名前は？ | リンダ / ケリガン / マリア / ポーラ
+; K - the original asks for his current wife
+Q: Who did Paul McCartney marry in 1969?
+A: Linda | Kerrigan | Maria | Paula
+
+#1071
+; JP: マイケル・ジャクソンは、　　　　ジャクソン家の何男に生まれた？ | 五男 / 十一男 / 三男 / 次男
+; K - not counting Brandon, who died as a baby
+Q: Michael Jackson is the ____ of the Jackson brothers.
+A: 5th oldest | 11th oldest | 3rd oldest | 2nd oldest
+
+#1072
+; JP: 漫画「プロゴルファー織部金次郎」の原作を書いているタレントは？ | 武田鉄矢 / 明石家さんま / 織田裕二 / 中山秀征
+; R
+Q: Which star writes the manga "Pro Golfer Oribe Kinjiro"?
+A: Tetsuya Takeda | Sanma Akashiya | Yuji Oda | H. Nakayama
+
+#1073
+; JP: ミュージカル「ゴールデンボーイ」で主役を務めた少年隊の一人は？ | 錦織和清 / 木村拓哉 / 東山紀之 / ジミー大西
+; R - not verified
+Q: Which Shonentai member was the star of "Golden Boy"?
+A: K. Nishikiori | Takuya Kimura | N. Higashiyama | Jimmy Onishi
+
+#1074
+; JP: ミュージカル「ミスサイゴン」の、背景になっている戦争は？ | ベトナム戦争 / クリミア戦争 / 湾岸戦争 / 第二次世界大戦
+; K
+Q: Which war is the setting for the musical "Miss Saigon"?
+A: Vietnam War | Crimean War | Gulf War | World War II
+
+#1075
+; JP: 「屋根の上のバイオリン弾き」で、森繁久弥をついだのは？ | 西田敏行 / 西城秀樹 / 渡嘉敷勝男 / 尾崎紀世彦
+; R
+Q: Who followed Hisaya Morishige in "Fiddler on the Roof"?
+A: T. Nishida | Hideki Saijo | K. Tokashiki | K. Ozaki
+
+#1076
+; JP: 「屋根の上のバイオリン弾き」で、西田敏行演じる役名は？ | テビエ / カルメン / アマデウス / 猪八戒
+; K - the original names the actor, Toshiyuki Nishida
+Q: What is the hero of "Fiddler on the Roof" called?
+A: Tevye | Carmen | Amadeus | Pigsy
+
+#1077
+; JP: 親友の画家ハルトマンの遺作展を　見てムソルグスキーが作ったのは？ | 展覧会の絵 / はげ山の一夜 / カルスの奪回 / 旗手のポルカ
+; C - only the last words of the title are asked; the full title is too long for an answer
+Q: Mussorgsky composed "Pictures at ____".
+A: an Exhibition | Bald Mountain | the Museum | a Gallery
+
+#1078
+; JP: メンバー全てが札幌出身でボーカルが森若香織というバンドは？ | ゴーバンズ / Ｍｉ−ｋｅ / ＤＯ−ＲＡ / ドリカム
+; R
+Q: Which all-Sapporo band has Kaori Moriwaka as its singer?
+A: GO-BANG'S | Mi-Ke | DO-RA | Dorikamu
+
+#1079
+; JP: Ｍ・モンローが来日した時、　　　私のネグリジェは何といった？ | シャネルの５番 / ジャージ / ヤキソバン寝袋 / シルク
+; K
+Q: What did Marilyn Monroe say she wore to bed?
+A: Chanel No. 5 | A tracksuit | A sleeping bag | Silk
+
+#1080
+; JP: ヤキソバンとケトラーのＣＭが話題になった、カップ麺の商品名は？ | ＵＦＯ / アポロ / バゴーン / ラ王
+; R
+Q: Which cup noodles were in the Yakisoban and Kettler ads?
+A: U.F.O. | Apollo | Bagoon | Rao
+
+#1081
+; JP: ローリー寺西が、リードボーカルを務めるバンドは？ | すかんち / 電気ＧＲＯＯＶＥ / カブキロックス / 人間椅子
+; R
+Q: Which band is Rolly Teranishi the lead singer of?
+A: Scanch | Denki Groove | Kabuki Rocks | Ningen Isu
+
+#1082
+; JP: ロカビリー三羽ガラスといえば山下敬二郎、ミッキー・カーチスと？ | 平尾昌晃 / 阿久　悠 / 橋　幸夫 / 三波春夫
+; R
+Q: The rockabilly trio: Yamashita, Mickey Curtis and ____.
+A: Masaaki Hirao | Yu Aku | Yukio Hashi | Haruo Minami
+
+#1083
+; JP: ＢＡＫＵＦＵ−ＳＬＵＭＰの　　　リードボーカルは？ | サンプラザ中野 / パッパラー河合 / デーモン木暮 / ブドーカン山下
+; R
+Q: Who is the lead singer of Bakufu Slump?
+A: Sunplaza Nakano | Pappara Kawai | Demon Kogure | B. Yamashita
+
+#1084
+; JP: ブルーハーツのリードボーカルは？ | 甲本ヒロト / 宮沢和史 / 池田貴族 / Ｍｒ．オクレ
+; R
+Q: Who is the lead singer of The Blue Hearts?
+A: Hiroto Komoto | K. Miyazawa | Kizoku Ikeda | Mr. Okure
+
+#1085
+; JP: 伊藤エミ・ユミの双子の歌手　　　といえば？ | ザ・ピーナッツ / リリーズ / リンリンランラン / こまどり姉妹
+; R
+Q: Which singing duo are the twins Emi and Yumi Ito?
+A: The Peanuts | The Lilies | Rinrin & Ranran | Komadori
+
+#1086
+; JP: 逸見政孝の遺作となった、　　　　本の題名は？ | ガン再発す / ガンとの戦い / 闘病日記 / 息子へ
+; R
+Q: What was the last book by newscaster Masataka Itsumi?
+A: Cancer Returns | Fighting Cancer | A Sick Diary | To My Son
+
+#1087
+; JP: 岡村孝子が以前組んでいた、　　　デュオの名前は？ | あみん / あもん / あんみつ / アーメン
+; R
+Q: Which duo was Takako Okamura in?
+A: Aming | Amon | Anmitsu | Amen
+
+#1088
+; JP: 音楽用語で「Ｄ．Ｃ．」とは？ | ダ・カーポ / 紀元前 / ダンケシェーン / ダイナーズクラブ
+; K
+Q: In sheet music, what does "D.C." stand for?
+A: Da capo | Before Christ | Danke schoen | Diners Club
+
+#1089
+; JP: 音楽用語で「ＰＰ」とは？ | ピアニシモ / ピアノ / ポールポジション / ピロピロ
+; K
+Q: In sheet music, what does "pp" stand for?
+A: Pianissimo | Piano | Pole position | Piro-piro
+
+#1090
+; JP: 音楽用語「ｄｉｍ」とは？ | だんだん小さく / デミカップを手に / 思いきり派手に / どんどん高く
+; K
+Q: In sheet music, what does "dim." mean?
+A: Get softer | Hold a cup | Show off | Get higher
+
+#1091
+; JP: 音楽用語で「ｆ・フォルテ」の　　意味は？ | 強く / めちゃくちゃ強く / 大友康平の様に / じめっと
+; K
+Q: In sheet music, what does "f" or "forte" mean?
+A: Loud | Insanely loud | Like a rocker | Gloomy
+
+#1092
+; JP: 音楽用語で「ダ・カーポ」の　　　意味は？ | 初めにもどる / 終わりまで / 転調せよ / 繰り返す
+; K - 4th option changed: "repeat" is too close to the answer
+Q: In sheet music, what does "da capo" tell you to do?
+A: Go to the start | Go to the end | Change key | Play faster
+
+#1093
+; JP: 加山雄三が国体にも出た、　　　　得意なスポーツは？ | スキー / 体操 / 剣道 / サッカー
+; R
+Q: In which sport did Yuzo Kayama enter the National Games?
+A: Skiing | Gymnastics | Kendo | Soccer
+
+#1094
+; JP: 夏目雅子主演の「西遊記」で、　　初代の猪八戒といえば誰？ | 西田敏行 / 左とん平 / 小倉久寛 / 渡辺　徹
+; R
+Q: Who first played Pigsy in the TV series "Monkey"?
+A: T. Nishida | Tonpei Hidari | H. Ogura | Toru Watanabe
+
+#1095
+; JP: 歌手・千昌夫の　　　　　　　　　現在の夫人の名前は？ | アマンダ / シェパード / イメルダ / ダイアナ
+; R
+Q: What is the name of singer Masao Sen's wife?
+A: Amanda | Shepherd | Imelda | Diana
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?

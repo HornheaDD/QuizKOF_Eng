@@ -5818,3 +5818,199 @@ A: Alex Haley | James Baldwin | Alice Walker | Toni Morrison
 Src: https://en.wikipedia.org/wiki/Roots:_The_Saga_of_an_American_Family
 Status: ok
 
+#1056
+; WAS: Who plays Minami in the drama "My Tiny Boyfriend Minami"? | Shinji Takeda
+Q: What does TV hero MacGyver hate to use?
+A: Guns | Knives | Duct tape | Cars
+Src: https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)
+Status: ok
+
+#1057
+; WAS: What is Motoharu Sano's theme for "Promise at Twenty"? | Promise Bridge
+Q: Who sang "Girls Just Want to Have Fun"?
+A: Cyndi Lauper | Pat Benatar | Toni Basil | Debbie Gibson
+Src: https://en.wikipedia.org/wiki/Girls_Just_Want_to_Have_Fun
+Status: ok
+
+#1058
+; WAS: Which SMAP member was in the drama "Promise at Twenty"? | Goro Inagaki
+Q: Who was NOT one of New Kids on the Block?
+A: Robbie | Donnie | Jordan | Joey
+Src: https://en.wikipedia.org/wiki/New_Kids_on_the_Block
+Status: ok
+
+#1059
+; WAS: What was actor Hidetaka Yoshioka's first single? | Last Song
+Q: Which soap opera star sang "Jessie's Girl"?
+A: R. Springfield | John Stamos | Jack Wagner | David Cassidy
+Src: https://en.wikipedia.org/wiki/Jessie's_Girl
+Status: ok
+
+#1060
+; WAS: The comedy duo Ninety-Nine is Yabe and ____. | Okamura
+Q: Complete the name of the comedy duo: Abbott and ____.
+A: Costello | Hardy | Lewis | Martin
+Src: https://en.wikipedia.org/wiki/Abbott_and_Costello
+Status: ok
+
+#1061
+; WAS: Which Barcelona silver medal gymnast went into showbiz? | Yukio Iketani
+Q: Which instrument does Kenny G play?
+A: Saxophone | Trumpet | Piano | Violin
+Src: https://en.wikipedia.org/wiki/Kenny_G
+Status: ok
+
+#1062
+; WAS: Who formed the duo T's with Beat Takeshi? | George Tokoro
+Q: Who sang "Ebony and Ivory" with Paul McCartney?
+A: Stevie Wonder | Michael Jackson | Lionel Richie | Ray Charles
+Src: https://en.wikipedia.org/wiki/Ebony_and_Ivory
+Status: ok
+
+#1063
+; WAS: What is the name of the female singer of Fairchild? | YOU
+Q: Who is the lead singer of the band Blondie?
+A: Debbie Harry | Joan Jett | Chrissie Hynde | B. Carlisle
+Src: https://en.wikipedia.org/wiki/Blondie_(band)
+Status: ok
+
+#1064
+; WAS: In Fuji TV's "Zenigata Heiji", what is Heiji's wife called? | Oshizu
+Q: In "I Love Lucy", what is Lucy's husband called?
+A: Ricky | Fred | Ralph | Ernie
+Src: https://en.wikipedia.org/wiki/I_Love_Lucy
+Status: ok
+
+#1065
+; WAS: Which sake brewer does Emi Wakui play in a Fuji TV drama? | Natsuko
+Q: Which animal opens each episode of "Northern Exposure"?
+A: A moose | A bear | A wolf | A beaver
+Src: https://en.wikipedia.org/wiki/Northern_Exposure
+Status: ok
+
+#1066
+; WAS: Which Fuji TV show did "Time Angle" replace? | Time Three
+Q: Which radio star calls himself the "King of All Media"?
+A: Howard Stern | Larry King | Rush Limbaugh | Casey Kasem
+Src: https://en.wikipedia.org/wiki/Howard_Stern
+Status: ok
+
+#1067
+; WAS: Which wrestler is a host of Fuji TV's "Sports Wave"? | Nobuhiko Takada
+Q: Which wrestler stars in TV's "Thunder in Paradise"?
+A: Hulk Hogan | Randy Savage | Roddy Piper | Sgt. Slaughter
+Src: https://en.wikipedia.org/wiki/Thunder_in_Paradise
+Status: ok
+
+#1068
+; WAS: What was the band Princess Princess first called? | Akasaka Komachi
+Q: Which band was first called Mookie Blaylock?
+A: Pearl Jam | Soundgarden | Alice in Chains | Mudhoney
+Src: https://en.wikipedia.org/wiki/Pearl_Jam
+Status: ok
+
+#1072
+; WAS: Which star writes the manga "Pro Golfer Oribe Kinjiro"? | Tetsuya Takeda
+Q: Who created "Star Trek"?
+A: G. Roddenberry | Arthur C Clarke | Glen A. Larson | George Lucas
+Src: https://en.wikipedia.org/wiki/Gene_Roddenberry
+Status: ok
+
+#1073
+; WAS: Which Shonentai member was the star of "Golden Boy"? | K. Nishikiori
+Q: Who created and hosted TV's "The Twilight Zone"?
+A: Rod Serling | A. Hitchcock | Orson Welles | Vincent Price
+Src: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series)
+Status: ok
+
+#1075
+; WAS: Who followed Hisaya Morishige in "Fiddler on the Roof"? | T. Nishida
+Q: Who runs the station in "Star Trek: Deep Space Nine"?
+A: B. Sisko | J. Picard | K. Janeway | W. T. Riker
+Src: https://en.wikipedia.org/wiki/Benjamin_Sisko
+Status: ok
+
+#1078
+; WAS: Which all-Sapporo band has Kaori Moriwaka as its singer? | GO-BANG'S
+Q: Which band do sisters Ann and Nancy Wilson lead?
+A: Heart | The Bangles | The Go-Go's | Bananarama
+Src: https://en.wikipedia.org/wiki/Heart_(band)
+Status: ok
+
+#1080
+; WAS: Which cup noodles were in the Yakisoban and Kettler ads? | U.F.O.
+Q: Which candy "melts in your mouth, not in your hand"?
+A: M&M's | Skittles | Kit Kat | Milk Duds
+Src: https://en.wikipedia.org/wiki/M&M's
+Status: ok
+
+#1081
+; WAS: Which band is Rolly Teranishi the lead singer of? | Scanch
+Q: Who is the lead singer of Aerosmith?
+A: Steven Tyler | Joe Perry | Axl Rose | David Lee Roth
+Src: https://en.wikipedia.org/wiki/Aerosmith
+Status: ok
+
+#1082
+; WAS: The rockabilly trio: Yamashita, Mickey Curtis and ____. | Masaaki Hirao
+Q: Who died in a plane crash with Buddy Holly in 1959?
+A: Ritchie Valens | Eddie Cochran | Gene Vincent | Sam Cooke
+Src: https://en.wikipedia.org/wiki/The_Day_the_Music_Died
+Status: ok
+
+#1083
+; WAS: Who is the lead singer of Bakufu Slump? | Sunplaza Nakano
+Q: Who is the lead singer of the Red Hot Chili Peppers?
+A: Anthony Kiedis | Flea | Mike Patton | Eddie Vedder
+Src: https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers
+Status: ok
+
+#1084
+; WAS: Who is the lead singer of The Blue Hearts? | Hiroto Komoto
+Q: Which punk band was Johnny Rotten the singer of?
+A: Sex Pistols | The Clash | Ramones | The Damned
+Src: https://en.wikipedia.org/wiki/Sex_Pistols
+Status: ok
+
+#1085
+; WAS: Which singing duo are the twins Emi and Yumi Ito? | The Peanuts
+Q: Which brother and sister had a 1970s TV variety show?
+A: Donny & Marie | Sonny & Cher | Ike & Tina | Peaches & Herb
+Src: https://en.wikipedia.org/wiki/Donny_&_Marie_(1976_TV_series)
+Status: ok
+
+#1086
+; WAS: What was the last book by newscaster Masataka Itsumi? | Cancer Returns
+Q: What was Nirvana's last studio album?
+A: In Utero | Nevermind | Bleach | Incesticide
+Src: https://en.wikipedia.org/wiki/In_Utero_(album)
+Status: ok
+
+#1087
+; WAS: Which duo was Takako Okamura in? | Aming
+Q: Who was Art Garfunkel's singing partner?
+A: Paul Simon | John Oates | James Taylor | Neil Diamond
+Src: https://en.wikipedia.org/wiki/Simon_&_Garfunkel
+Status: ok
+
+#1093
+; WAS: In which sport did Yuzo Kayama enter the National Games? | Skiing
+Q: In the sitcom "Coach", which sport does Hayden Fox coach?
+A: Football | Basketball | Baseball | Hockey
+Src: https://en.wikipedia.org/wiki/Coach_(TV_series)
+Status: ok
+
+#1094
+; WAS: Who first played Pigsy in the TV series "Monkey"? | T. Nishida
+Q: Who played the Cowardly Lion in "The Wizard of Oz"?
+A: Bert Lahr | Jack Haley | Ray Bolger | Frank Morgan
+Src: https://en.wikipedia.org/wiki/Bert_Lahr
+Status: ok
+
+#1095
+; WAS: What is the name of singer Masao Sen's wife? | Amanda
+Q: Which actress married CNN founder Ted Turner in 1991?
+A: Jane Fonda | Sally Field | Raquel Welch | Joan Collins
+Src: https://en.wikipedia.org/wiki/Jane_Fonda
+Status: ok
+
