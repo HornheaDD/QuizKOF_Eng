@@ -7694,3 +7694,255 @@ A: 88 | 66 | 76 | 100
 Src: https://en.wikipedia.org/wiki/Piano
 Status: ok
 
+#1392
+; WAS: Who wrote the TV drama "Kita no Kuni kara"? | So Kuramoto
+Q: Who co-created "Hill Street Blues" and "L.A. Law"?
+A: Steven Bochco | Aaron Spelling | Stephen King | Dick Wolf
+Src: https://en.wikipedia.org/wiki/Steven_Bochco
+Status: ok
+
+#1393
+; WAS: Which star writes lyrics under the pen name "Runa Sukikage"? | Tomoyo Harada
+Q: Which singer's real name is Robert Zimmerman?
+A: Bob Dylan | Neil Young | Robert Plant | Bob Seger
+Src: https://en.wikipedia.org/wiki/Bob_Dylan
+Status: ok
+
+#1394
+; WAS: What was lyricist Takashi Matsumoto's old band called? | Happy End
+Q: Which band was Don Henley the drummer of?
+A: The Eagles | The Cars | The Kinks | The Yardbirds
+Src: https://en.wikipedia.org/wiki/Don_Henley
+Status: ok
+
+#1395
+; WAS: What is the basket hat worn by komuso monks called? | Tengai
+Q: Which hat is Slash of Guns N' Roses famous for?
+A: Top hat | Cowboy hat | Beret | Baseball cap
+Src: https://en.wikipedia.org/wiki/Slash_(musician)
+Status: ok
+
+#1396
+; WAS: What is the glue for samurai-drama wigs called? | Donpishan
+Q: Which shampoo ad said "Don't hate me because I'm beautiful"?
+A: Pantene | Prell | Suave | Clairol
+Src: https://en.wikipedia.org/wiki/Kelly_LeBrock
+Status: ok
+
+#1397
+; WAS: Who is the brother of "Onihei" star Kichiemon Nakamura? | K. Matsumoto
+Q: "Mission: Impossible" star Peter Graves is whose brother?
+A: James Arness | Lorne Greene | Clint Eastwood | Chuck Connors
+Src: https://en.wikipedia.org/wiki/Peter_Graves
+Status: ok
+
+#1398
+; WAS: Which of these actresses has twins? | Yoshiko Sakuma
+Q: Which band do the twins Kim and Kelley Deal play in?
+A: The Breeders | Hole | L7 | Veruca Salt
+Src: https://en.wikipedia.org/wiki/The_Breeders
+Status: ok
+
+#1399
+; WAS: Which of these idols uses a stage name? | Sae Isshiki
+Q: What is rapper Ice Cube's real name?
+A: O'Shea Jackson | Tracy Marrow | Andre Young | Calvin Broadus
+Src: https://en.wikipedia.org/wiki/Ice_Cube
+Status: ok
+
+#1400
+; WAS: Which of these idols uses a stage name? | H. Moriguchi
+Q: Which singer was born Anna Mae Bullock?
+A: Tina Turner | Donna Summer | Chaka Khan | Diana Ross
+Src: https://en.wikipedia.org/wiki/Tina_Turner
+Status: ok
+
+#1401
+; WAS: Which ex-Takarazuka star played female roles? | Hitomi Kuroki
+Q: Which actress played Peter Pan on Broadway in 1954?
+A: Mary Martin | Ethel Merman | Julie Andrews | Carol Channing
+Src: https://en.wikipedia.org/wiki/Peter_Pan_(1954_musical)
+Status: ok
+
+#1402
+; WAS: How old was actress Kinuyo Tanaka when she died? | 67
+Q: At what age did Hendrix, Joplin and Jim Morrison all die?
+A: 27 | 24 | 30 | 33
+Src: https://en.wikipedia.org/wiki/27_Club
+Status: ok
+
+#1403
+; WAS: Which show launched the comics Kosakai and Sekine? | Ginza NOW
+Q: Which comedy show made Goldie Hawn a star?
+A: Laugh-In | Hee Haw | SCTV | The Gong Show
+Src: https://en.wikipedia.org/wiki/Goldie_Hawn
+Status: ok
+
+#1404
+; WAS: Which comedy trio were Kamioka and Knock Yokoyama in? | Manga Trio
+Q: Who is NOT one of the Three Tenors?
+A: Enrico Caruso | L. Pavarotti | Placido Domingo | Jose Carreras
+Src: https://en.wikipedia.org/wiki/The_Three_Tenors
+Status: ok
+
+#1405
+; WAS: What is singers Shinichi and Masako Mori's eldest son called? | Takahiro
+Q: What is Bob Marley's eldest son, also a singer, called?
+A: Ziggy | Iggy | Zack | Marty
+Src: https://en.wikipedia.org/wiki/Ziggy_Marley
+Status: ok
+
+#1406
+; WAS: What was writer Shinji Nojima's first drama series? | You Told a Lie
+Q: Which sitcom is "Laverne & Shirley" a spin-off of?
+A: Happy Days | Good Times | Three's Company | Alice
+Src: https://en.wikipedia.org/wiki/Laverne_&_Shirley
+Status: ok
+
+#1407
+; WAS: Who was Sanshi Katsura's first partner on his newlyweds show? | Michiyo Azusa
+Q: Who was the first host of "The Newlywed Game"?
+A: Bob Eubanks | Chuck Woolery | Wink Martindale | Gene Rayburn
+Src: https://en.wikipedia.org/wiki/The_Newlywed_Game
+Status: ok
+
+#1409
+; WAS: Which song did lumber haulers sing to give them strength? | Kiyari-uta
+Q: Old folk song: "I've been working on the ____".
+A: railroad | highway | farm | bridge
+Src: https://en.wikipedia.org/wiki/I've_Been_Working_on_the_Railroad
+Status: ok
+
+#1410
+; WAS: Which music fills Ryu Murakami's "Love Is Always Unknown"? | Jazz
+Q: Which Anne Rice vampire becomes a rock star?
+A: Lestat | Louis | Armand | Dracula
+Src: https://en.wikipedia.org/wiki/The_Vampire_Lestat
+Status: ok
+
+#1411
+; WAS: Who won the first Japan Bishojo beauty contest? | Miki Fujitani
+Q: Who hosted the Miss America pageant on TV for 25 years?
+A: Bert Parks | Dick Clark | Bob Hope | Ed Sullivan
+Src: https://en.wikipedia.org/wiki/Bert_Parks
+Status: ok
+
+#1412
+; WAS: What was Akina Nakamori's first covers album called? | Utahime
+Q: Whose 1987 record of cover songs is called "Garage Days"?
+A: Metallica | Megadeth | Slayer | Anthrax
+Src: https://en.wikipedia.org/wiki/The_$5.98_E.P._-_Garage_Days_Re-Revisited
+Status: ok
+
+#1413
+; WAS: Whose swimsuits did Yuki Uchida model in 1993? | Unitika
+Q: Whose underwear did rapper Marky Mark model in 1992?
+A: Calvin Klein | Jockey | Hanes | BVD
+Src: https://en.wikipedia.org/wiki/Mark_Wahlberg
+Status: ok
+
+#1414
+; WAS: What was Hideaki Nitani's job before he was an actor? | Announcer
+Q: What job did talk show host Jerry Springer once have?
+A: Mayor | Priest | Boxer | Pilot
+Src: https://en.wikipedia.org/wiki/Jerry_Springer
+Status: ok
+
+#1415
+; WAS: Which Western artist won 4 Japan Gold Disc Awards? | Madonna
+Q: Which band beat Metallica to the 1989 hard rock/metal Grammy?
+A: Jethro Tull | AC/DC | Iron Maiden | Megadeth
+Src: https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Hard_Rock/Metal_Performance_Vocal_or_Instrumental
+Status: ok
+
+#1416
+; WAS: Who won Japan Gold Disc Awards two years in a row? | T. Hosokawa
+Q: Which star has won several Emmys for "Murphy Brown"?
+A: Candice Bergen | Kirstie Alley | Helen Hunt | Cybill Shepherd
+Src: https://en.wikipedia.org/wiki/Candice_Bergen
+Status: ok
+
+#1417
+; WAS: Who won the 1994 Japan Gold Disc Award for top sales? | ZARD
+Q: Which Sheryl Crow hit won the Record of the Year Grammy?
+A: All I Wanna Do | Strong Enough | Run, Baby, Run | Solidify
+Src: https://en.wikipedia.org/wiki/All_I_Wanna_Do_(Sheryl_Crow_song)
+Status: ok
+
+#1418
+; WAS: Noh has the tachikata, the hayashikata and which group? | Jiutai
+Q: An orchestra has strings, brass, percussion and ____.
+A: woodwinds | guitars | drum machines | bagpipes
+Src: https://en.wikipedia.org/wiki/Orchestra
+Status: ok
+
+#1419
+; WAS: What is actor Junichi Ishida's real first name? | Taro
+Q: What is rock star Sting's real name?
+A: Gordon Sumner | Declan McManus | Paul Hewson | William Broad
+Src: https://en.wikipedia.org/wiki/Sting_(musician)
+Status: ok
+
+#1420
+; WAS: Which Meiji statesman is Yuzo Kayama descended from? | Tomomi Iwakura
+Q: TV reporter Maria Shriver is the niece of which president?
+A: John F. Kennedy | Richard Nixon | Jimmy Carter | Ronald Reagan
+Src: https://en.wikipedia.org/wiki/Maria_Shriver
+Status: ok
+
+#1421
+; WAS: Who was Kenichi Hagiwara's first wife? | Hitomi Koizumi
+Q: Who was Tom Cruise's first wife?
+A: Mimi Rogers | Nicole Kidman | Kelly McGillis | Demi Moore
+Src: https://en.wikipedia.org/wiki/Tom_Cruise
+Status: ok
+
+#1423
+; WAS: What does the "Bow" in Takarazuka's Bow Hall mean? | A ship's bow
+Q: In which city is the Grand Ole Opry?
+A: Nashville | Memphis | Dallas | Atlanta
+Src: https://en.wikipedia.org/wiki/Grand_Ole_Opry
+Status: ok
+
+#1425
+; WAS: What is "Otemo" in the folk song "Otemoyan"? | A girl's name
+Q: In the song "Oh! Susanna", what is on the singer's knee?
+A: A banjo | A fiddle | A guitar | A cat
+Src: https://en.wikipedia.org/wiki/Oh!_Susanna
+Status: ok
+
+#1426
+; WAS: Which beach has a famous moon in the song "Yosakoi Bushi"? | Katsurahama
+Q: In which city did Tony Bennett leave his heart?
+A: San Francisco | New York | Los Angeles | Chicago
+Src: https://en.wikipedia.org/wiki/I_Left_My_Heart_in_San_Francisco
+Status: ok
+
+#1427
+; WAS: Where was the Meiji-era rakugo comic Kairakutei Black from? | Australia
+Q: Where was comedian Yakov Smirnoff born?
+A: Soviet Union | Poland | Hungary | East Germany
+Src: https://en.wikipedia.org/wiki/Yakov_Smirnoff
+Status: ok
+
+#1428
+; WAS: What is comic Naoko Nozawa's band called? | The Chimpanzees
+Q: Which joke metal band plays "Big Bottom"?
+A: Spinal Tap | GWAR | Dread Zeppelin | Green Jelly
+Src: https://en.wikipedia.org/wiki/Spinal_Tap_(band)
+Status: ok
+
+#1430
+; WAS: Which manga artist did Tamori play with as a child? | Kazuhiro Kiuchi
+Q: What were the kids on "The Mickey Mouse Club" called?
+A: Mouseketeers | The Rat Pack | Micronauts | The Brat Pack
+Src: https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club
+Status: ok
+
+#1431
+; WAS: Which children's song goes "Kite, kite, fly up to the sky"? | The Kite Song
+Q: The "Mary Poppins" song is "Let's Go Fly a ____".
+A: Kite | Plane | Balloon | Broom
+Src: https://en.wikipedia.org/wiki/Let's_Go_Fly_a_Kite
+Status: ok
+

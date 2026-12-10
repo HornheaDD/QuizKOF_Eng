@@ -2408,6 +2408,246 @@ A: Pearl | Rose | Pudding | Devil
 Q: What is Fumie Hosokawa's bra cup size?
 A: F | E | JAPAN | D
 
+#1392
+; JP: 「前略おふくろ様」「北の国から」「昨日、悲別で」の脚本家は誰？ | 倉本　<d84> / 山田太一 / 市川森一 / 鎌田敏夫
+; R
+Q: Who wrote the TV drama "Kita no Kuni kara"?
+A: So Kuramoto | Taichi Yamada | S. Ichikawa | Toshio Kamata
+
+#1393
+; JP: 作詞をしたりする時のペンネームを透影月奈というタレントは？ | 原田知代 / 中山美穂 / ダンプ松本 / 久本雅美
+; R
+Q: Which star writes lyrics under the pen name "Runa Sukikage"?
+A: Tomoyo Harada | Miho Nakayama | Dump Matsumoto | M. Kusumoto
+
+#1394
+; JP: 作詞家・松本隆が、昔やっていた　バンドの名前は？ | はっぴいえんど / グレープ / かぐや姫 / チューリップ
+; R
+Q: What was lyricist Takashi Matsumoto's old band called?
+A: Happy End | Grape | Kaguyahime | Tulip
+
+#1395
+; JP: 時代劇等で虚無僧が頭に被っているかさを何という？ | 天蓋 / みの笠 / 坊主笠 / 日笠
+; R
+Q: What is the basket hat worn by komuso monks called?
+A: Tengai | Minogasa | Bozu-gasa | Higasa
+
+#1396
+; JP: 時代劇用のかつらを頭に固定する、接着剤の商品名は？ | ドンピシャン / ズラノリ / せんたくのり / カブリンコ
+; R - not verified
+Q: What is the glue for samurai-drama wigs called?
+A: Donpishan | Zuranori | Laundry starch | Kaburinko
+
+#1397
+; JP: 「鬼平犯科帳」の鬼平を演じる、　中村吉右衛門の実兄は？ | 松本幸四郎 / 芦屋雁之助 / 北大路欣也 / 勝　新太郎
+; R
+Q: Who is the brother of "Onihei" star Kichiemon Nakamura?
+A: K. Matsumoto | G. Ashiya | Kinya Kitaoji | Shintaro Katsu
+
+#1398
+; JP: 次のうち、双子の子供がいるのは？ | 佐久間良子 / 三田佳子 / 十朱幸代 / 南田洋子
+; R
+Q: Which of these actresses has twins?
+A: Yoshiko Sakuma | Yoshiko Mita | Yukiyo Toake | Yoko Minamida
+
+#1399
+; JP: 次のアイドルのうち、芸名なのは？ | 一色紗英 / 牧瀬里穂 / 観月ありさ / 内田有紀
+; R - not verified
+Q: Which of these idols uses a stage name?
+A: Sae Isshiki | Riho Makise | Alisa Mizuki | Yuki Uchida
+
+#1400
+; JP: 次のアイドルのうち、芸名なのは？ | 森口博子 / 菊池桃子 / 後藤久美子 / 中山美穂
+; R
+Q: Which of these idols uses a stage name?
+A: H. Moriguchi | Momoko Kikuchi | Kumiko Goto | Miho Nakayama
+
+#1401
+; JP: 次の元タカラヅカスターのうち、　娘役だったのは誰？ | 黒木　瞳 / 大地真央 / 麻美れい / 安奈　淳
+; R
+Q: Which ex-Takarazuka star played female roles?
+A: Hitomi Kuroki | Mao Daichi | Rei Asami | Jun Anna
+
+#1402
+; JP: 女優・田中絹代は[?][?]歳で、　　　この世を去った？ | ６７ / ２９ / ５６ / １０８
+; R
+Q: How old was actress Kinuyo Tanaka when she died?
+A: 67 | 29 | 56 | 108
+
+#1403
+; JP: 小堺一機や関根勤がプロとなる、　きっかけとなった番組は？ | ギンザＮＯＷ / スター誕生 / ヤングＯＨＯＨ / 笑っていいとも！
+; R - not verified
+Q: Which show launched the comics Kosakai and Sekine?
+A: Ginza NOW | Star Tanjo! | Young Oh! Oh! | Waratte Iitomo!
+
+#1404
+; JP: 上岡龍太郎、横山ノックらが組んでいた、お笑いトリオの名前は？ | 漫画トリオ / トリオザパンチ / コント赤信号 / ノックダウン
+; R
+Q: Which comedy trio were Kamioka and Knock Yokoyama in?
+A: Manga Trio | Trio the Punch | Conte Akashingo | Knockdown
+
+#1405
+; JP: 森進一と森昌子の長男の名前は？ | 貴寛 / 進 / 昌夫 / 昌一
+; R
+Q: What is singers Shinichi and Masako Mori's eldest son called?
+A: Takahiro | Susumu | Masao | Shoichi
+
+#1406
+; JP: 人気脚本家・野島伸司の連続ドラマデビュー作は？ | 君が嘘をついた / ぴあの / ひとつ屋根の下 / 地の果て
+; R
+Q: What was writer Shinji Nojima's first drama series?
+A: You Told a Lie | Piano | Under One Roof | World's End
+
+#1407
+; JP: 「新婚さんいらっしゃい！」の　　桂三枝の最初のパートナーは？ | 梓みちよ / Ｊ・シェパード / 岡本夏生 / 山田邦子
+; R
+Q: Who was Sanshi Katsura's first partner on his newlyweds show?
+A: Michiyo Azusa | J. Shepherd | Natsuki Okamoto | Kuniko Yamada
+
+#1408
+; JP: 声と美貌に恵まれたマリア・カラスは「オペラの[?][?]」といわれる？ | 歌姫 / 申し子 / 番人 / 虹
+; K
+Q: Soprano Maria Callas was called the ____ of the opera world.
+A: Diva | Child | Watchman | Rainbow
+
+#1409
+; JP: 昔から木場等で材木を運ぶ時に、　力をつける為に歌った歌は？ | 木やり唄 / 水やり唄 / 舟やり唄 / 木こり唄
+; R
+Q: Which song did lumber haulers sing to give them strength?
+A: Kiyari-uta | Mizuyari-uta | Funayari-uta | Kikori-uta
+
+#1410
+; JP: 村上龍の小説「恋はいつも未知な　もの」でモチーフになったのは？ | ジャズ / ロック / ラップ / 民謡
+; R
+Q: Which music fills Ryu Murakami's "Love Is Always Unknown"?
+A: Jazz | Rock | Rap | Folk songs
+
+#1411
+; JP: 第１回国民的美少女コンテストで、大賞に輝いたのは？ | 藤谷美紀 / 後藤久美子 / 沢口靖子 / 坂上香織
+; R
+Q: Who won the first Japan Bishojo beauty contest?
+A: Miki Fujitani | Kumiko Goto | Y. Sawaguchi | Kaori Sakagami
+
+#1412
+; JP: 中森明菜が初めてリリースした、　カヴァーアルバムのタイトルは？ | 歌姫 / かぐや姫 / 舞姫 / あんみつ姫
+; R
+Q: What was Akina Nakamori's first covers album called?
+A: Utahime | Kaguyahime | Maihime | Anmitsu-hime
+
+#1413
+; JP: 内田有紀が１９９３年に水着の　　キャンペーンガールになったのは？ | ユニチカ / 旭化成 / クラリオン / アシックス
+; R
+Q: Whose swimsuits did Yuki Uchida model in 1993?
+A: Unitika | Asahi Kasei | Clarion | Asics
+
+#1414
+; JP: 二谷英明が俳優になる前の職業は？ | アナウンサー / 銀行員 / トラック野郎 / ＡＤ
+; R
+Q: What was Hideaki Nitani's job before he was an actor?
+A: Announcer | Banker | Truck driver | TV assistant
+
+#1415
+; JP: 日本ゴールドディスク大賞・洋楽　アーティストに４回輝いたのは？ | マドンナ / ボビー・ブラウン / ビートルズ / ハマー
+; R - not verified
+Q: Which Western artist won 4 Japan Gold Disc Awards?
+A: Madonna | Bobby Brown | The Beatles | Hammer
+
+#1416
+; JP: 日本ゴールドディスク大賞で、　　二年連続で受賞したのは？ | 細川たかし / とんねるず / 中森明菜 / 中山美穂
+; R - not verified
+Q: Who won Japan Gold Disc Awards two years in a row?
+A: T. Hosokawa | Tunnels | Akina Nakamori | Miho Nakayama
+
+#1417
+; JP: 年間売上数で決まる日本ゴールド　ディスク大賞の９４年度受賞者は？ | ＺＡＲＤ / ＴＭＮ / 米米クラブ / 香西かおり
+; R - not verified
+Q: Who won the 1994 Japan Gold Disc Award for top sales?
+A: ZARD | TMN | Kome Kome Club | Kaori Kozai
+
+#1418
+; JP: 能の舞台に登場する人物は大きく分けると、「立方」「<d8a>子方」と何？ | 地揺 / 小唄 / コーラス / 長唄
+; R - the JP wrong answer "chorus" also describes the jiutai, so it became "Backup singers"
+Q: Noh has the tachikata, the hayashikata and which group?
+A: Jiutai | Kouta | Backup singers | Nagauta
+
+#1419
+; JP: 俳優石田純一の本名は？ | 石田太郎 / 石田一郎 / 石田仁五郎 / 石田栄太郎
+; R
+Q: What is actor Junichi Ishida's real first name?
+A: Taro | Ichiro | Nigoro | Eitaro
+
+#1420
+; JP: 俳優の加山雄三は明治の元勲の子孫にあたりますが、その元勲とは誰？ | 岩倉具視 / 伊藤博文 / 大久保利通 / 上原　謙
+; R
+Q: Which Meiji statesman is Yuzo Kayama descended from?
+A: Tomomi Iwakura | Hirobumi Ito | T. Okubo | Ken Uehara
+
+#1421
+; JP: 萩原健一が最初に結婚した、相手の名前は？ | 小泉一十三 / 倍賞美津子 / 伊藤エミ / いしだあゆみ
+; R
+Q: Who was Kenichi Hagiwara's first wife?
+A: Hitomi Koizumi | M. Baisho | Emi Ito | Ayumi Ishida
+
+#1422
+; JP: 舞台にいる俳優に、歌詞や台詞を影から小声で教える役目を何という？ | プロンプター / オペレーター / プロデューサー / クロコ
+; K
+Q: Who whispers forgotten lines to the actors on stage?
+A: Prompter | Operator | Producer | Stagehand
+
+#1423
+; JP: 宝塚バウホールの「バウ」は、　　英語だがその意味は？ | 船のへさき / 弓 / 犬の吠える声 / 松村邦洋
+; R
+Q: What does the "Bow" in Takarazuka's Bow Hall mean?
+A: A ship's bow | Bow and arrow | A dog's bow-wow | K. Matsumura
+
+#1424
+; JP: 民族舞踏音楽・ルンバ発祥の地の　社会主義国家は？ | キューバ / ベトナム / 北朝鮮 / ペルー
+; K
+Q: Which socialist country is the home of the rumba?
+A: Cuba | Vietnam | North Korea | Peru
+
+#1425
+; JP: 民謡「おてもやん」の「おても」は何の事？ | 娘の名前 / 土地の名前 / お箸の事 / お手伝い
+; R
+Q: What is "Otemo" in the folk song "Otemoyan"?
+A: A girl's name | A place name | Chopsticks | A housemaid
+
+#1426
+; JP: 民謡「よさこい節」で、月の名所とうたわれる高知県の海岸は？ | 桂浜 / 九十九里浜 / 舞浜 / よさこい浜
+; R
+Q: Which beach has a famous moon in the song "Yosakoi Bushi"?
+A: Katsurahama | Kujukurihama | Maihama | Yosakoihama
+
+#1427
+; JP: 明治十年頃、横浜で活躍した外国人落語家・快楽亭ブラックの故郷は？ | オーストラリア / インド / イギリス / 韓国
+; R
+Q: Where was the Meiji-era rakugo comic Kairakutei Black from?
+A: Australia | India | England | Korea
+
+#1428
+; JP: 野沢直子が世界制覇をたくらむ、　バンドの名前は？ | チンパンジーズ / ゴリラーズ / モンキーズ / オラウータンズ
+; R - not verified
+Q: What is comic Naoko Nozawa's band called?
+A: The Chimpanzees | The Gorillas | The Monkeys | The Orangutans
+
+#1429
+; JP: 有名な店の名前にもなっている　　ブルース・ジャズの特徴的な音は？ | ブルーノート / ホワイトノート / ブラックノート / グリーンノート
+; K
+Q: Which notes, also a famous club, give the blues its sound?
+A: Blue notes | White notes | Black notes | Green notes
+
+#1430
+; JP: 幼い頃、タモリに遊んでもらった事のある漫画家は？ | きうちかずひろ / 鳥山　明 / 小山田いく / のむらしんぼ
+; R - not verified
+Q: Which manga artist did Tamori play with as a child?
+A: Kazuhiro Kiuchi | Akira Toriyama | Iku Oyamada | Shinbo Nomura
+
+#1431
+; JP: 「凧、凧あがれ、天まであがれ」、この童謡の題名は？ | たこのうた / たこさん / たこあげのうた / 空
+; R
+Q: Which children's song goes "Kite, kite, fly up to the sky"?
+A: The Kite Song | Mr. Kite | Flying a Kite | Sky
+
 ; ---- Showbiz & music, tier 3 ----
 #1478
 Q: Which famous composer had as many as 20 children?
