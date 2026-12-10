@@ -1206,6 +1206,246 @@ A: Hiroko Shino | Yoko Shimada | Ayumi Ishida | Masako Natsume
 Q: How did guitar genius Jimi Hendrix die?
 A: Drug overdose | Overeating | AIDS | Overwork
 
+#1176
+; JP: 田村高<d87>・田村正和・田村亮の　　父親といえば？ | 坂東妻三郎 / 海老一染之助 / 中村勘九郎 / 坂東玉三郎
+; R
+Q: Who is the father of actors Takahiro and Masakazu Tamura?
+A: T. Bando | S. Ebiichi | K. Nakamura | Tamasaburo
+
+#1177
+; JP: 代官山に「ダイヤモンド・リング」というブティックを出したのは？ | 宮沢りえ / 松田聖子 / 西田ひかる / 泉ピン子
+; R - not verified
+Q: Who opened the Daikanyama boutique "Diamond Ring"?
+A: Rie Miyazawa | Seiko Matsuda | Hikaru Nishida | Pinko Izumi
+
+#1178
+; JP: 藤井フミヤのソロ第１弾のアルバムのタイトルは？ | エンジェル / 涙のリクエスト / レディー / ソフィア
+; R
+Q: What is the title of Fumiya Fujii's first solo album?
+A: Angel | Tears' Request | Lady | Sophia
+
+#1179
+; JP: 童謡「さっちゃん」で、さっちゃんの好きな食べ物は？ | バナナ / リンゴ / パンケーキ / オレンジ
+; R
+Q: What does Sacchan love in the song "Sacchan"?
+A: Bananas | Apples | Pancakes | Oranges
+
+#1180
+; JP: 童謡「黄金虫」でお金持ちの黄金虫は子供の為に何を買ってきた？ | 水飴 / ぼた餅 / プリン / カステラ
+; R
+Q: In the song "Golden Bug", what does the rich bug buy?
+A: Syrup candy | Rice cake | Pudding | Sponge cake
+
+#1181
+; JP: 徳光和夫、古舘伊知郎らが卒業した東京・池袋にある大学は？ | 立教大学 / 慶応大学 / 東京大学 / 青山学院大学
+; R
+Q: Which Ikebukuro university did Ichiro Furutachi attend?
+A: Rikkyo | Keio | Tokyo | Aoyama Gakuin
+
+#1182
+; JP: 独特のＯＬネタで人気のお笑い　　コンビで美子、都子といえば？ | ピンクの電話 / ハイヒール / デンジャラス / トミーズ
+; R
+Q: Which comedy duo are Yoshiko and Miyako?
+A: Pink Telephone | High Heel | Dangerous | Tommy's
+
+#1183
+; JP: フジ系「スケバン刑事２」で、　　南野陽子の武器は？ | ヨーヨー / ヌンチャク / 扇子 / ビー玉
+; R
+Q: What is Yoko Minamino's weapon in "Sukeban Deka II"?
+A: Yo-yo | Nunchaku | Folding fan | Marbles
+
+#1184
+; JP: 日本の古典芸能である、能や狂言を専門に上演する劇場の事を？ | 能楽堂 / 殿堂 / 絵馬堂 / 御堂
+; R
+Q: What is a theater for Noh and kyogen plays called?
+A: Nogakudo | Dendo | Emado | Mido
+
+#1185
+; JP: 日テレの女子アナ、永井、米森、　薮本が組んでいたトリオの名前は？ | ドラ / ミケ / ドラゴン / ドラマ
+; R - not verified
+Q: What was the trio of Nippon TV announcers called?
+A: Dora | Mike | Dragon | Drama
+
+#1186
+; JP: 日本テレビ系人気番組「とんねるずの生で[?][?]いかせて！！」？ | ダラダラ / デレデレ / バンバン / 元気で
+; R
+Q: The Tunnels' show is "Let Us Go ____ Live!!"
+A: Lazily | Lovingly | Full Speed | Cheerfully
+
+#1187
+; JP: 派手な衣装で人気の直木賞作家は？ | 志茂田景樹 / ピーコ / 伊集院静 / 安部譲二
+; R
+Q: Which Naoki Prize author is known for flashy clothes?
+A: Kageki Shimoda | Piko | Shizuka Ijuin | Joji Abe
+
+#1188
+; JP: 俳優・緒方直人と結婚した女優は？ | 仙道敦子 / 千堂あきほ / 小泉今日子 / 安田成美
+; R
+Q: Which actress married the actor Naoto Ogata?
+A: Nobuko Sendo | Akiho Sendo | Kyoko Koizumi | Narumi Yasuda
+
+#1189
+; JP: 俳優中井貴一・中井貴恵の父親で、今は亡き、往年の二枚目スターは？ | 佐田啓二 / 上原　謙 / 鶴田浩二 / 石原裕次郎
+; R
+Q: Which late film star was the father of Kiichi Nakai?
+A: Keiji Sada | Ken Uehara | Koji Tsuruta | Y. Ishihara
+
+#1190
+; JP: 萩原健一、水谷豊のコンビで今も、人気のドラマ「傷だらけの[?][?]」？ | 天使 / ローラ / 探偵 / 青春
+; R
+Q: Kenichi Hagiwara's classic drama is "Wounded ____".
+A: Angels | Lola | Detectives | Youth
+
+#1191
+; JP: 畑正憲が北海道の動物王国から送る人気番組は「ムツゴロウと[?][?]」？ | ゆかいな仲間たち / 凶暴野獣大死闘 / くるった猛獣たち / 犬の人生相談
+; R
+Q: Masanori Hata's animal show is "Mutsugoro and ____".
+A: Happy Friends | Wild Beasts | Crazy Animals | Dog Advice
+
+#1192
+; JP: 尾崎豊、渡辺美里、斉藤由貴、　　菊池桃子に共通するヒット曲は？ | 卒業 / 青春 / 熱愛 / 挫折
+; R
+Q: Yutaka Ozaki, Yuki Saito and Momoko Kikuchi all sang what?
+A: Graduation | Youth | Passion | Setback
+
+#1193
+; JP: 尾崎豊の遺作となったアルバムの　タイトルは？ | 放熱への証 / １５の夜 / １７才の地図 / ＩＬＯＶＥＹＯＵ
+; R
+Q: What was Yutaka Ozaki's last album?
+A: Proof of Heat | Night at 15 | Map at 17 | I Love You
+
+#1194
+; JP: 美空ひばりは[?][?]人兄弟だった？ | ４ / ２０ / １０ / ひとりっこ
+; R
+Q: How many children were there in Hibari Misora's family?
+A: 4 | 20 | 10 | 1
+
+#1195
+; JP: 武田鉄矢を中心に活躍したフォークグループの名前は？ | 海援隊 / 特効隊 / テツヤーズ / かゆい変態
+; R
+Q: Which folk group was led by Tetsuya Takeda?
+A: Kaientai | Tokkotai | The Tetsuyas | Itchy Creeps
+
+#1196
+; JP: 平松愛里のヒット曲、　　　　　　「部屋と[?][?]と私」？ | Ｙシャツ / Ｔシャツ / パジャマ / わいせつ
+; R
+Q: Eri Hiramatsu's hit is "The Room, the ____ and Me".
+A: Dress Shirt | T-Shirt | Pajamas | Naughtiness
+
+#1197
+; JP: 柄本明、高田純次、ベンガル等の　個性的な俳優を送り出した劇団は？ | 東京乾電池 / 東京乾燥器 / 東京乾燥芋 / 東京乾物屋
+; R
+Q: Which theater troupe are Akira Emoto and Bengal from?
+A: Dry Battery | Dry Machine | Dry Potato | Dry Goods
+
+#1198
+; JP: 米米ＣＬＵＢのヒット曲は、　　　次のうちどれ？ | 君がいるだけで / 涙のキッス / ロマンスの神様 / 最後の雨
+; R
+Q: Which of these is a hit by Kome Kome Club?
+A: Just Having You | Kiss of Tears | Romance God | The Last Rain
+
+#1199
+; JP: 次のうち、宝塚音楽学校の授業に　ないものは？ | 英会話 / タップダンス / ピアノ / 茶道
+; R - not verified
+Q: Which is NOT taught at the Takarazuka Music School?
+A: English | Tap dancing | Piano | Tea ceremony
+
+#1200
+; JP: 牧瀬里穂のデビューＣＭは？ | ハイシー / クノールスープ / 三井のリハウス / 紳士服の青山
+; R - not verified
+Q: What was Riho Makise's first TV commercial for?
+A: Hi-C vitamins | Knorr soup | Mitsui Rehouse | Aoyama suits
+
+#1201
+; JP: 次のうち、槙原敬之のヒット曲は？ | どんなときも / それが大事 / 決戦は金曜日 / ＷＯＭＡＮ
+; R
+Q: Which of these is a hit by Noriyuki Makihara?
+A: Donna Toki mo | Sore ga Daiji | Kessen Kinyobi | Woman
+
+#1202
+; JP: 漫才師・トミーズの雅が、　　　　昔、やっていたプロスポーツは？ | ボクシング / 野球 / 競輪 / テニス
+; R
+Q: Which pro sport did Masa of the comedy duo Tommy's do?
+A: Boxing | Baseball | Cycling | Tennis
+
+#1203
+; JP: 民謡「あんたがたどこさ」で、　　狸が住んでいる山は[?][?]山？ | せんば / まんば / おくば / さんば
+; R
+Q: In the song "Antagata Doko sa", the tanuki is on Mt. ____.
+A: Senba | Manba | Okuba | Sanba
+
+#1204
+; JP: 民謡「ソーラン節」は、何の漁の時に歌うもの？ | にしん / いか / うに / さけ
+; R
+Q: The folk song "Soran Bushi" is about fishing for what?
+A: Herring | Squid | Sea urchins | Salmon
+
+#1205
+; JP: 落語で本題に入る前に話す、短い話を何という？ | まくら / ふとん / 毛布 / ネグリジェ
+; R
+Q: In rakugo, what is the short talk before the story called?
+A: The pillow | The futon | The blanket | The negligee
+
+#1206
+; JP: 木梨憲武・安田成美が披露宴をした船の名前は？ | シンフォニー２ / たか号 / メイフラワー / すみだ２
+; R
+Q: On which ship was Noritake Kinashi's wedding party?
+A: Symphony 2 | Taka | Mayflower | Sumida 2
+
+#1207
+; JP: 木梨憲武が「生でダラダラいかせて」でサッカーをする時のチームは？ | ＦＣのりの / ＦＣのりのり / ＦＣなるみ / のりっくＦＣ
+; R - not verified
+Q: What is the name of Noritake Kinashi's TV soccer team?
+A: FC Norino | FC Norinori | FC Narumi | Norick FC
+
+#1208
+; JP: 矢沢永吉が以前、組んでいたロックバンドの名前は？ | キャロル / ボス / 成り上がり / ロッカーズ
+; R
+Q: Which rock band was Eikichi Yazawa once in?
+A: Carol | Boss | Nariagari | The Rockers
+
+#1209
+; JP: 薬師丸ひろ子が卒業した大学は？ | 玉川大学 / ＵＣＬＡ / 多摩川大学 / 東京大学
+; R
+Q: Which university did Hiroko Yakushimaru graduate from?
+A: Tamagawa | UCLA | Tama River | Tokyo
+
+#1210
+; JP: 鈴木雅之、田代まさしらが所属していたラッツ＆スターの前の名前は？ | シャネルズ / キャロル / ゴダイゴ / 横浜銀蝿
+; R
+Q: What was the band Rats & Star called before?
+A: The Chanels | Carol | Godiego | Y. Ginbae
+
+#1211
+; JP: 和田アキ子がデビュー前に歌って　いた、ジャズ喫茶の名前は？ | ナンバ一番 / 北浜一番 / 札幌一番 / 梅田一番
+; R - not verified
+Q: At which jazz cafe did Akiko Wada sing before her debut?
+A: Nanba Ichi | Kitahama Ichi | Sapporo Ichi | Umeda Ichi
+
+#1212
+; JP: 「明石屋さんま殺人事件」「ビートたけし殺人事件」の著者は？ | そのまんま東 / ダンカン / なべやかん / かとうかずこ
+; R
+Q: Who wrote "The Beat Takeshi Murder Case"?
+A: S. Higashi | Dankan | Nabe Yakan | Kazuko Kato
+
+#1213
+; JP: 「Ｃｈｏｏ　Ｃｈｏｏ　Ｔｒａｉｎ」を歌って踊る人気グループは？ | ＺＯＯ / ズール一族 / 電気ＧＲＯＯＶＥ / ザ・ドリフターズ
+; R
+Q: Which popular group sings and dances "Choo Choo Train"?
+A: ZOO | The Zulus | Denki Groove | The Drifters
+
+#1214
+; JP: 「くいしん坊バンザイ！」で、　　辰巳琢郎の後を継いだタレントは？ | 山下真司 / 村野武憲 / 勝俣州和 / 梅宮辰夫
+; R
+Q: Who followed Takuro Tatsumi on "Hooray for Gluttons!"?
+A: S. Yamashita | Takenori Murano | K. Katsumata | Tatsuo Umemiya
+
+#1215
+; JP: 「さよなら人類」等のヒットで知られる「イカ天」出身のバンドは？ | たま / ＢＥＧＩＮ / えび / ぽち
+; R
+Q: Which "Ika-ten" band had the hit "Goodbye, Mankind"?
+A: Tama | BEGIN | Ebi | Pochi
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?

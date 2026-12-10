@@ -6539,3 +6539,283 @@ A: Jimi Hendrix | Carlos Santana | Joe Cocker | Neil Young
 Src: https://en.wikipedia.org/wiki/Jimi_Hendrix
 Status: ok
 
+#1176
+; WAS: Who is the father of actors Takahiro and Masakazu Tamura? | T. Bando
+Q: Which film star is Shirley MacLaine's brother?
+A: Warren Beatty | Robert Redford | Ryan O'Neal | Jack Nicholson
+Src: https://en.wikipedia.org/wiki/Shirley_MacLaine
+Status: ok
+
+#1177
+; WAS: Who opened the Daikanyama boutique "Diamond Ring"? | Rie Miyazawa
+Q: Which perfume did Elizabeth Taylor launch in 1991?
+A: White Diamonds | Chanel No. 5 | Obsession | Poison
+Src: https://en.wikipedia.org/wiki/White_Diamonds
+Status: ok
+
+#1178
+; WAS: What is the title of Fumiya Fujii's first solo album? | Angel
+Q: What was George Michael's first solo album called?
+A: Faith | Make It Big | Fantastic | Bad
+Src: https://en.wikipedia.org/wiki/Faith_(George_Michael_album)
+Status: ok
+
+#1179
+; WAS: What does Sacchan love in the song "Sacchan"? | Bananas
+Q: In "Twin Peaks", Agent Cooper loves coffee and ____ pie.
+A: cherry | apple | pumpkin | lemon
+Src: https://en.wikipedia.org/wiki/Dale_Cooper
+Status: ok
+
+#1180
+; WAS: In the song "Golden Bug", what does the rich bug buy? | Syrup candy
+Q: In the song "American Pie", he drove his Chevy to the ____.
+A: levee | river | beach | diner
+Src: https://en.wikipedia.org/wiki/American_Pie_(song)
+Status: ok
+
+#1181
+; WAS: Which Ikebukuro university did Ichiro Furutachi attend? | Rikkyo
+Q: In which city is the TV show "Fame" set?
+A: New York | Los Angeles | Chicago | Detroit
+Src: https://en.wikipedia.org/wiki/Fame_(1982_TV_series)
+Status: ok
+
+#1182
+; WAS: Which comedy duo are Yoshiko and Miyako? | Pink Telephone
+Q: Who plays the bumbling Mr. Bean?
+A: Rowan Atkinson | Benny Hill | John Cleese | Hugh Laurie
+Src: https://en.wikipedia.org/wiki/Mr._Bean
+Status: ok
+
+#1183
+; WAS: What is Yoko Minamino's weapon in "Sukeban Deka II"? | Yo-yo
+Q: Who starred in the 1970s TV western "Kung Fu"?
+A: David Carradine | Bruce Lee | Chuck Norris | James Arness
+Src: https://en.wikipedia.org/wiki/Kung_Fu_(1972_TV_series)
+Status: ok
+
+#1184
+; WAS: What is a theater for Noh and kyogen plays called? | Nogakudo
+Q: Which New York street is famous for its theaters?
+A: Broadway | Wall Street | Fifth Avenue | Park Avenue
+Src: https://en.wikipedia.org/wiki/Broadway_theatre
+Status: ok
+
+#1185
+; WAS: What was the trio of Nippon TV announcers called? | Dora
+Q: Which trio had a 1986 hit with "Venus"?
+A: Bananarama | Wilson Phillips | Expose | The Supremes
+Src: https://en.wikipedia.org/wiki/Venus_(Shocking_Blue_song)
+Status: ok
+
+#1186
+; WAS: The Tunnels' show is "Let Us Go ____ Live!!" | Lazily
+Q: Complete the name of the comedy show: "In Living ____".
+A: Color | Rooms | Memory | Daylight
+Src: https://en.wikipedia.org/wiki/In_Living_Color
+Status: ok
+
+#1187
+; WAS: Which Naoki Prize author is known for flashy clothes? | Kageki Shimoda
+Q: Which flashy pianist always had a candelabra on his piano?
+A: Liberace | Barry Manilow | Van Cliburn | Victor Borge
+Src: https://en.wikipedia.org/wiki/Liberace
+Status: ok
+
+#1188
+; WAS: Which actress married the actor Naoto Ogata? | Nobuko Sendo
+Q: Which TV star did Melanie Griffith marry twice?
+A: Don Johnson | Lee Majors | John Stamos | Tom Selleck
+Src: https://en.wikipedia.org/wiki/Don_Johnson
+Status: ok
+
+#1189
+; WAS: Which late film star was the father of Kiichi Nakai? | Keiji Sada
+Q: Which "Bonanza" star was in "Little House on the Prairie"?
+A: Michael Landon | Lorne Greene | Dan Blocker | Pernell Roberts
+Src: https://en.wikipedia.org/wiki/Michael_Landon
+Status: ok
+
+#1190
+; WAS: Kenichi Hagiwara's classic drama is "Wounded ____". | Angels
+Q: Complete the name of the cop show: "Starsky & ____".
+A: Hutch | Hooker | Hunter | Hooch
+Src: https://en.wikipedia.org/wiki/Starsky_&_Hutch
+Status: ok
+
+#1191
+; WAS: Masanori Hata's animal show is "Mutsugoro and ____". | Happy Friends
+Q: What kind of animal is TV's Mister Ed?
+A: A horse | A dog | A pig | A chimp
+Src: https://en.wikipedia.org/wiki/Mister_Ed
+Status: ok
+
+#1192
+; WAS: Yutaka Ozaki, Yuki Saito and Momoko Kikuchi all sang what? | Graduation
+Q: Huey Lewis and Celine Dion both sang "The ____ of Love".
+A: Power | Look | Glory | House
+Src: https://en.wikipedia.org/wiki/The_Power_of_Love_(Jennifer_Rush_song)
+Status: ok
+
+#1193
+; WAS: What was Yutaka Ozaki's last album? | Proof of Heat
+Q: Which album did John Lennon release just before his death?
+A: Double Fantasy | Imagine | Mind Games | Rock 'n' Roll
+Src: https://en.wikipedia.org/wiki/Double_Fantasy
+Status: ok
+
+#1194
+; WAS: How many children were there in Hibari Misora's family? | 4
+Q: How many kids are there in "The Brady Bunch"?
+A: 6 | 5 | 7 | 8
+Src: https://en.wikipedia.org/wiki/The_Brady_Bunch
+Status: ok
+
+#1195
+; WAS: Which folk group was led by Tetsuya Takeda? | Kaientai
+Q: Who led the band CCR (Creedence Clearwater Revival)?
+A: John Fogerty | Tom Petty | Don Henley | Bob Seger
+Src: https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival
+Status: ok
+
+#1196
+; WAS: Eri Hiramatsu's hit is "The Room, the ____ and Me". | Dress Shirt
+Q: Paul Simon's 1975 hit is "50 Ways to Leave Your ____".
+A: Lover | Mother | House | Job
+Src: https://en.wikipedia.org/wiki/50_Ways_to_Leave_Your_Lover
+Status: ok
+
+#1197
+; WAS: Which theater troupe are Akira Emoto and Bengal from? | Dry Battery
+Q: Which Canadian comedy show made John Candy famous?
+A: SCTV | Hee Haw | Laugh-In | Fridays
+Src: https://en.wikipedia.org/wiki/Second_City_Television
+Status: ok
+
+#1198
+; WAS: Which of these is a hit by Kome Kome Club? | Just Having You
+Q: Which of these is a hit by The Bangles?
+A: Manic Monday | Vacation | Cruel Summer | Barracuda
+Src: https://en.wikipedia.org/wiki/Manic_Monday
+Status: ok
+
+#1199
+; WAS: Which is NOT taught at the Takarazuka Music School? | English
+Q: Which instrument is NOT in a string quartet?
+A: Guitar | Violin | Viola | Cello
+Src: https://en.wikipedia.org/wiki/String_quartet
+Status: ok
+
+#1200
+; WAS: What was Riho Makise's first TV commercial for? | Hi-C vitamins
+Q: Which beer did Spuds MacKenzie the dog advertise?
+A: Bud Light | Miller Lite | Coors | Pabst
+Src: https://en.wikipedia.org/wiki/Spuds_MacKenzie
+Status: ok
+
+#1201
+; WAS: Which of these is a hit by Noriyuki Makihara? | Donna Toki mo
+Q: Which of these is a hit by R.E.M.?
+A: Everybody Hurts | Creep | Jeremy | Black Hole Sun
+Src: https://en.wikipedia.org/wiki/Everybody_Hurts
+Status: ok
+
+#1202
+; WAS: Which pro sport did Masa of the comedy duo Tommy's do? | Boxing
+Q: Which sport did Tony Danza do before he became an actor?
+A: Boxing | Wrestling | Football | Tennis
+Src: https://en.wikipedia.org/wiki/Tony_Danza
+Status: ok
+
+#1203
+; WAS: In the song "Antagata Doko sa", the tanuki is on Mt. ____. | Senba
+Q: In which town is "The Andy Griffith Show" set?
+A: Mayberry | Hooterville | Hazzard | Walnut Grove
+Src: https://en.wikipedia.org/wiki/The_Andy_Griffith_Show
+Status: ok
+
+#1204
+; WAS: The folk song "Soran Bushi" is about fishing for what? | Herring
+Q: What was the Edmund Fitzgerald in Gordon Lightfoot's song?
+A: A ship | A train | An airplane | A truck
+Src: https://en.wikipedia.org/wiki/The_Wreck_of_the_Edmund_Fitzgerald
+Status: ok
+
+#1205
+; WAS: In rakugo, what is the short talk before the story called? | The pillow
+Q: What is the funny last line of a joke called?
+A: The punch line | The knockout | The tagline | The headline
+Src: https://en.wikipedia.org/wiki/Punch_line
+Status: ok
+
+#1206
+; WAS: On which ship was Noritake Kinashi's wedding party? | Symphony 2
+Q: What is the boat called in "Gilligan's Island"?
+A: Minnow | Orca | Bounty | Mermaid
+Src: https://en.wikipedia.org/wiki/Gilligan's_Island
+Status: ok
+
+#1207
+; WAS: What is the name of Noritake Kinashi's TV soccer team? | FC Norino
+Q: In "Happy Days", what is the gang's favorite hangout?
+A: Arnold's | Mel's Diner | Monk's Cafe | Regal Beagle
+Src: https://en.wikipedia.org/wiki/Happy_Days
+Status: ok
+
+#1208
+; WAS: Which rock band was Eikichi Yazawa once in? | Carol
+Q: Which band did Eric Clapton form with Ginger Baker?
+A: Cream | The Byrds | Traffic | Free
+Src: https://en.wikipedia.org/wiki/Cream_(band)
+Status: ok
+
+#1209
+; WAS: Which university did Hiroko Yakushimaru graduate from? | Tamagawa
+Q: Which university did Jodie Foster graduate from?
+A: Yale | Harvard | Stanford | UCLA
+Src: https://en.wikipedia.org/wiki/Jodie_Foster
+Status: ok
+
+#1210
+; WAS: What was the band Rats & Star called before? | The Chanels
+Q: Jefferson Airplane later became Jefferson ____.
+A: Starship | Submarine | Rocket | Express
+Src: https://en.wikipedia.org/wiki/Jefferson_Starship
+Status: ok
+
+#1211
+; WAS: At which jazz cafe did Akiko Wada sing before her debut? | Nanba Ichi
+Q: In which Liverpool club did the Beatles start out?
+A: The Cavern | The Marquee | The Roxy | CBGB
+Src: https://en.wikipedia.org/wiki/The_Cavern_Club
+Status: ok
+
+#1212
+; WAS: Who wrote "The Beat Takeshi Murder Case"? | S. Higashi
+Q: Which sitcom star wrote the book "Couplehood"?
+A: Paul Reiser | Tim Allen | Bob Saget | Garry Shandling
+Src: https://en.wikipedia.org/wiki/Paul_Reiser
+Status: ok
+
+#1213
+; WAS: Which popular group sings and dances "Choo Choo Train"? | ZOO
+Q: Who had a 1988 hit with "The Loco-Motion"?
+A: Kylie Minogue | Tiffany | Samantha Fox | Paula Abdul
+Src: https://en.wikipedia.org/wiki/The_Loco-Motion
+Status: ok
+
+#1214
+; WAS: Who followed Takuro Tatsumi on "Hooray for Gluttons!"? | S. Yamashita
+Q: Who replaced David Lee Roth as Van Halen's singer?
+A: Sammy Hagar | Vince Neil | Ozzy Osbourne | Bret Michaels
+Src: https://en.wikipedia.org/wiki/Sammy_Hagar
+Status: ok
+
+#1215
+; WAS: Which "Ika-ten" band had the hit "Goodbye, Mankind"? | Tama
+Q: Which band had a hit with "99 Luftballons"?
+A: Nena | Falco | Scorpions | Kraftwerk
+Src: https://en.wikipedia.org/wiki/99_Luftballons
+Status: ok
+
