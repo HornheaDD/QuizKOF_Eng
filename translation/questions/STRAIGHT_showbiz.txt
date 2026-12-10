@@ -1686,6 +1686,246 @@ A: NOA | NAO | NO2 | N&A
 Q: Who sang the hit "Road"?
 A: The Tora-Bu-Ryu | Gen Takayama | Marcia | The Blue Hearts
 
+#1256
+; JP: 稲垣吾郎、木村拓哉はＳＭＡＰ、　では、松岡昌宏、山口達也は？ | ＴＯＫＩＯ / ＮＩＮＪＹＡ / ＳＡＭＵＲＡＩ / ＰＫＯ
+; R
+Q: Which group are M. Matsuoka and T. Yamaguchi in?
+A: TOKIO | NINJA | SAMURAI | PKO
+
+#1257
+; JP: 尾崎豊「ＯＨ　ＭＹ　ＬＩＴＴＬＥＧＩＲＬ」の最初の文句は？ | こんなにも / ＯＨ　ＭＹ / とても小さく / 泣き虫の女の子
+; R
+Q: What are the first words of Ozaki's "Oh My Little Girl"?
+A: Konna ni mo | Oh my | So very small | Crybaby girl
+
+#1258
+; JP: 中西保志の「最後の雨」の最初の　フレーズは？ | さよなら / 雨は〜 / 最後の〜 / おばんです〜
+; R
+Q: What is the first word of Yasushi Nakanishi's "Last Rain"?
+A: Goodbye | The rain | The last | Good evening
+
+#1259
+; JP: 日テレ系のドラマ「家なき子」で、安達祐美が演じた少女の名前は？ | すず / くず / しず / ゆず
+; R
+Q: Which girl does Yumi Adachi play in "The Homeless Child"?
+A: Suzu | Kuzu | Shizu | Yuzu
+
+#1260
+; JP: タレントがプロダクションを通さず直接手にするお金を業界では？ | とっぱらい / よっぱらい / かっぱらい / おっぱらい
+; R
+Q: What is showbiz slang for pay that bypasses the agency?
+A: Toppa-rai | Yoppa-rai | Kappa-rai | Oppa-rai
+
+#1261
+; JP: 日本テレビ「おもいっきりテレビ」の司会でオバサンに人気なのは？ | みのもんた / 徳光和夫 / 杉良太郎 / ビートたけし
+; R
+Q: Which host of "Omoikkiri TV" do housewives love?
+A: Mino Monta | K. Tokumitsu | Ryotaro Sugi | Beat Takeshi
+
+#1262
+; JP: 森高千里の歌で洋食の名前のついている曲名は「ロックン[?][?]」？ | オムレツ / ロールキャベツ / トンカツ / ハヤシライス
+; R
+Q: Which food is in a Chisato Moritaka song: "Rock'n ____"?
+A: Omelet | Cabbage Roll | Pork Cutlet | Hashed Beef
+
+#1263
+; JP: 「朝日のあたる道」等のヒットの　あるグループは？ | オリジナル・ラブ / Ｗｉｎｋ / アリス / ｔｒｆ
+; R
+Q: Which group had a hit with "The Road in the Morning Sun"?
+A: Original Love | Wink | Alice | trf
+
+#1264
+; JP: 音楽で強弱の位置をずらして、　　リズムに変化をつけるのは？ | シンコペーション / フォルテシモ / スタッカート / シャープ
+; K
+Q: What is it called when a rhythm stresses the off-beats?
+A: Syncopation | Fortissimo | Staccato | Sharp
+
+#1265
+; JP: 細川ふみえのデビューシングルの　タイトルは？ | スキスキスー / クソクソクー / ダメダメダー / ゲロゲロゲー
+; R
+Q: What is the title of Fumie Hosokawa's first single?
+A: Suki Suki Soo | Kuso Kuso Koo | Dame Dame Daa | Gero Gero Gay
+
+#1266
+; JP: 「夏だね」「夏を抱きしめて」等のヒット曲があるグループといえば？ | チューブ / ブルーハーツ / ｔｒｆ / ＢＯＯＭ
+; R
+Q: Which group is known for its hit songs about summer?
+A: TUBE | The Blue Hearts | trf | THE BOOM
+
+#1267
+; JP: 「新・オバケのＱ太郎」等を歌う　グループの名前は、モダン[?][?]？ | チョキチョキズ / ギコギコズ / ドキドキズ / キュンキュンズ
+; R
+Q: Which group sings "New Obake no Q-taro"? Modern ____.
+A: Choki Chokies | Giko Gikos | Doki Dokis | Kyun Kyuns
+
+#1268
+; JP: 「ｃｒｏｓｓ　ｒｏａｄ」をヒットさせた４人グループはミスター何？ | チルドレン / ちん / Ｘ / レディ
+; R
+Q: Which group had a hit with "Cross Road"? Mr. ____.
+A: Children | Chin | X | Lady
+
+#1269
+; JP: ロックグループ「聖飢魔{II}」の　　閣下といえば？ | デーモン小暮 / ラサール石井 / サンプラザ中野 / デビル佐藤
+; R
+Q: Who is "His Excellency" of the rock group Seikima-II?
+A: Demon Kogure | La Salle Ishii | Sunplaza Nakano | Devil Sato
+
+#1270
+; JP: 「振り返ると〜」で始まる、　　　藤井フミヤのヒット曲は？ | トゥルーラブ / マザーズタッチ / 島唄 / 時の扉
+; R
+Q: Which Fumiya Fujii hit starts with "When I look back"?
+A: True Love | Mother's Touch | Shima Uta | Door of Time
+
+#1271
+; JP: 「草津よいとこ一度はおいで〜」の後に入るあいのては？ | ドッコイショ / ヨサホイ / ア、ヨイショ / チョイナチョイナ
+; R
+Q: Which shout follows the first line of "Kusatsu Bushi"?
+A: Dokkoisho | Yosahoi | A, yoisho | Choina-choina
+
+#1272
+; JP: 俳優が台詞を使わず、身振りや表情だけで気持ちを表す劇は？ | パントマイム / タップダンス / 新国劇 / レビュー
+; K
+Q: What is acting with gestures and no words called?
+A: Pantomime | Tap dancing | New drama | Revue
+
+#1273
+; JP: ブーニン、キーシンといえば、　　どんな楽器の名演奏家？ | ピアノ / エレキギーター / ドラム / 三味線
+; K
+Q: Bunin and Kissin are masters of which instrument?
+A: Piano | Electric guitar | Drums | Shamisen
+
+#1274
+; JP: 日テレ系ドラマ「家なき子」の主役の少女・すずの相棒の犬の名前は？ | リュウ / 金太郎 / ジョー / ネコ
+; R
+Q: In "The Homeless Child", what is Suzu's dog called?
+A: Ryu | Kintaro | Joe | Cat
+
+#1275
+; JP: 藤谷美和子と大内義昭のデュエット曲は「[?][?]が生まれた日」？ | 愛 / 恋 / 夢 / 馬
+; R
+Q: Miwako Fujitani's duet hit is "The Day ____ Was Born".
+A: Love | Romance | A Dream | A Horse
+
+#1276
+; JP: 人気グループ「Ｂ，ｚ」のメンバーは松本孝弘と、あと一人は誰？ | 稲葉浩志 / 飛鳥涼 / ＹＯＳＨＩＫＩ / 藤井フミヤ
+; R
+Q: Who is in the group B'z with Takahiro Matsumoto?
+A: Koshi Inaba | Ryo Asuka | YOSHIKI | Fumiya Fujii
+
+#1277
+; JP: 中西保志が飛ばしたヒット曲の題名は「最後の[?][?]」？ | 雨 / 決闘 / 手段 / バッター
+; R
+Q: Yasushi Nakanishi's hit song is "The Last ____".
+A: Rain | Duel | Resort | Batter
+
+#1278
+; JP: Ｃｌａｓｓの最初のヒット曲と　　なったタイトルは？ | 夏の日の１９９３ / 夏の思い出 / 夏は暑いね / 夏だね
+; R
+Q: What was the first hit by the duo class?
+A: Summer Day 1993 | Summer Memories | Summer Is Hot | It's Summer
+
+#1279
+; JP: 人気の漫才コンビ・トミーズ、　　健と、もう一人は？ | 雅 / 優 / 正 / 昌
+; R
+Q: The comedy duo Tommy's is Ken and who else?
+A: Masa | Yu | Tadashi | Akira
+
+#1280
+; JP: 鈴木雅之の「渋谷で５時」のなかで一緒に歌っているのは？ | 菊池桃子 / ゴン中山 / 中森明奈 / 松田聖子
+; R
+Q: Who sings on Masayuki Suzuki's "Five O'Clock in Shibuya"?
+A: Momoko Kikuchi | Gon Nakayama | Akina Nakamori | Seiko Matsuda
+
+#1281
+; JP: ドラマ「この愛に生きて」の主題歌「永遠のパズル」を歌ったのは？ | 橘いずみ / 永井真理子 / 裕木奈江 / 千堂あきほ
+; R
+Q: Who sang "Eternal Puzzle", a TV drama theme?
+A: Izumi Tachibana | Mariko Nagai | Kie Yuki | Akiho Sendo
+
+#1282
+; JP: 中山美穂のヒット曲は、　　　　　「ただ[?][?]なるの」？ | 泣きたく / 蹴りたく / うさぎ跳びしたく / 走りたく
+; R
+Q: Miho Nakayama's hit is "I Just Feel Like ____".
+A: Crying | Kicking | Bunny-hopping | Running
+
+#1283
+; JP: 「おどま盆ぎり盆ぎり盆からさきゃおらんと〜」で始まる民謡は？ | 五木の子守歌 / 高木の子守歌 / 松木の子守歌 / 鈴木の子守歌
+; R
+Q: Which lullaby starts "Odoma bon-giri, bon-giri"?
+A: Itsuki's | Takagi's | Matsuki's | Suzuki's
+
+#1284
+; JP: ロックグループ、アルフィーの三人とは桜井賢、坂崎幸之助と誰？ | 高見沢俊彦 / 谷村新司 / 小田和正 / 小室哲哉
+; R
+Q: Who is in THE ALFEE with Sakurai and Sakazaki?
+A: T. Takamizawa | S. Tanimura | Kazumasa Oda | Tetsuya Komuro
+
+#1285
+; JP: 松村邦宏の「バウバウ」は放送作家の　誰の真似？ | 高田文夫 / 高田純次 / 大橋巨泉 / 秋元康
+; R
+Q: Who does Matsumura impersonate with "Bow wow"?
+A: Fumio Takada | Junji Takada | Kyosen Ohashi | Y. Akimoto
+
+#1286
+; JP: ドラマ「北の国から」シリーズの主役、五郎、純、蛍の名字は？ | 黒板 / 吉岡 / 田中 / 中嶋
+; R
+Q: In "From the Northern Country", what is the family name?
+A: Kuroita | Yoshioka | Tanaka | Nakajima
+
+#1287
+; JP: 漫才コンビ・ダウンタウンといえば浜ちゃんと、後もう一人は？ | 松ちゃん / 抹ちゃん / 末ちゃん / うっちゃん
+; R
+Q: Who is in the comedy duo Downtown with Hama-chan?
+A: Matchan | Machchan | Suechan | Utchan
+
+#1288
+; JP: 本名は森内一寛、「襟裳岬」などで知られる演歌歌手は？ | 森進一 / 千昌夫 / 美川憲一 / 松山千春
+; R
+Q: Which enka star's real name is Kazuhiro Moriuchi?
+A: Shinichi Mori | Masao Sen | Kenichi Mikawa | C. Matsuyama
+
+#1289
+; JP: ＪＲ東海クリスマスエキスプレスのテレビＣＭ、初代ヒロインは？ | 深津絵里 / 瀬戸朝香 / 牧瀬里穂 / かとうれいこ
+; R
+Q: Who starred in the first "Christmas Express" train ad?
+A: Eri Fukatsu | Asaka Seto | Riho Makise | Reiko Kato
+
+#1290
+; JP: コーヒーのＣＭにも使われた桑田佳祐のヒット曲は「何ダンディー」？ | 真夜中の / 風呂上がりの / エッチな / おかまの
+; R
+Q: Keisuke Kuwata's hit is "____ Dandy".
+A: Midnight | After-Bath | Naughty | Drag Queen
+
+#1291
+; JP: 「松島〜のさ〜よ〜瑞厳寺・・・」で始まる宮城県の民謡は？ | 斉太郎節 / 安木節 / 炭坑節 / かつお節
+; R
+Q: Which folk song starts "The temple at Matsushima"?
+A: Saitara-bushi | Yasugi-bushi | Tanko-bushi | Katsuo-bushi
+
+#1292
+; JP: 日テレ系のドラマ「静かなるドン」で近藤静也総長を演じるのは？ | 中山秀征 / 武田鉄矢 / 石田純一 / 陣内孝則
+; R
+Q: Who plays gang boss Shizuya in "The Quiet Don"?
+A: H. Nakayama | Tetsuya Takeda | Junichi Ishida | T. Jinnai
+
+#1293
+; JP: 「私の運命」でドラマ初主演する、ハイチュウのＣＭで人気の女優は？ | 坂井真紀 / 石田ゆり子 / 葉月里緒菜 / 裕木奈江
+; R - not verified
+Q: Which Hi-Chew ad star leads the drama "My Destiny"?
+A: Maki Sakai | Yuriko Ishida | Riona Hazuki | Kie Yuki
+
+#1294
+; JP: 帰ってきた「オールナイトフジ」のタイトルに加わった文字は？ | Ｒ / ＡＧＡＩＮ / 再び / 続
+; R - not verified
+Q: What was added to the title when "All Night Fuji" returned?
+A: R | Again | Once More | Continued
+
+#1295
+; JP: 「ギルガメッシュないと！」で人気のＡＶ出身タレントは？ | 飯島愛 / 飯島哀 / 飯島藍 / 飯島魅衣
+; R
+Q: Which former adult star is popular on "Gilgamesh Night"?
+A: Ai Iijima | Ai Ijima | Ay Iijima | Mei Iijima
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?

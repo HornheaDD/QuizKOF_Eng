@@ -7050,3 +7050,262 @@ A: Tracy Chapman | Suzanne Vega | Edie Brickell | Sade
 Src: https://en.wikipedia.org/wiki/Fast_Car
 Status: ok
 
+#1256
+; WAS: Which group are M. Matsuoka and T. Yamaguchi in? | TOKIO
+Q: Which boy band made Robbie Williams a star?
+A: Take That | East 17 | Boyzone | Bros
+Src: https://en.wikipedia.org/wiki/Take_That
+Status: ok
+
+#1257
+; WAS: What are the first words of Ozaki's "Oh My Little Girl"? | Konna ni mo
+Q: Elvis sang: "You ain't ____ but a hound dog."
+A: nothin' | somethin' | no one | never
+Src: https://en.wikipedia.org/wiki/Hound_Dog_(song)
+Status: ok
+
+#1258
+; WAS: What is the first word of Yasushi Nakanishi's "Last Rain"? | Goodbye
+Q: Bill Withers's 1971 hit is "Ain't No ____".
+A: Sunshine | Mountain | Moonlight | Money
+Src: https://en.wikipedia.org/wiki/Ain't_No_Sunshine
+Status: ok
+
+#1259
+; WAS: Which girl does Yumi Adachi play in "The Homeless Child"? | Suzu
+Q: In the sitcom "Blossom", what is Blossom's best friend called?
+A: Six | Seven | Joey | Rose
+Src: https://en.wikipedia.org/wiki/Blossom_(American_TV_series)
+Status: ok
+
+#1260
+; WAS: What is showbiz slang for pay that bypasses the agency? | Toppa-rai
+Q: What are secret payments to DJs for playing records called?
+A: Payola | Royalties | Residuals | Kickstarts
+Src: https://en.wikipedia.org/wiki/Payola
+Status: ok
+
+#1261
+; WAS: Which host of "Omoikkiri TV" do housewives love? | Mino Monta
+Q: What is the last name of talk show queen Oprah?
+A: Winfrey | Donahue | Raphael | Lake
+Src: https://en.wikipedia.org/wiki/Oprah_Winfrey
+Status: ok
+
+#1262
+; WAS: Which food is in a Chisato Moritaka song: "Rock'n ____"? | Omelet
+Q: Warrant's 1990 hit is "Cherry ____".
+A: Pie | Cola | Tree | Jam
+Src: https://en.wikipedia.org/wiki/Cherry_Pie_(Warrant_song)
+Status: ok
+
+#1263
+; WAS: Which group had a hit with "The Road in the Morning Sun"? | Original Love
+Q: Who had a 1981 hit with "Morning Train (Nine to Five)"?
+A: Sheena Easton | Dolly Parton | Kim Wilde | Juice Newton
+Src: https://en.wikipedia.org/wiki/9_to_5_(Sheena_Easton_song)
+Status: ok
+
+#1265
+; WAS: What is the title of Fumie Hosokawa's first single? | Suki Suki Soo
+Q: Billy Idol's 1987 No. 1 hit is "Mony ____".
+A: Mony | Honey | Baby | Lisa
+Src: https://en.wikipedia.org/wiki/Mony_Mony
+Status: ok
+
+#1266
+; WAS: Which group is known for its hit songs about summer? | TUBE
+Q: Who had a hit with "Summer of '69"?
+A: Bryan Adams | John Mellencamp | Eddie Money | Corey Hart
+Src: https://en.wikipedia.org/wiki/Summer_of_'69
+Status: ok
+
+#1267
+; WAS: Which group sings "New Obake no Q-taro"? Modern ____. | Choki Chokies
+Q: Which band had a 1983 hit with "Too Shy"?
+A: Kajagoogoo | Oingo Boingo | Bow Wow Wow | Bananarama
+Src: https://en.wikipedia.org/wiki/Too_Shy
+Status: ok
+
+#1268
+; WAS: Which group had a hit with "Cross Road"? Mr. ____. | Children
+Q: Which band had hits with "Kyrie" and "Broken Wings"?
+A: Mr. Mister | Mr. Big | Toto | Cutting Crew
+Src: https://en.wikipedia.org/wiki/Mr._Mister
+Status: ok
+
+#1269
+; WAS: Who is "His Excellency" of the rock group Seikima-II? | Demon Kogure
+Q: Which member of KISS breathes fire on stage?
+A: Gene Simmons | Ace Frehley | Peter Criss | Paul Stanley
+Src: https://en.wikipedia.org/wiki/Gene_Simmons
+Status: ok
+
+#1270
+; WAS: Which Fumiya Fujii hit starts with "When I look back"? | True Love
+Q: In "Purple Rain", what was Prince's character's name?
+A: The Kid | Prince | Boy | Simon Dupree
+Src: https://en.wikipedia.org/wiki/Purple_Rain_(film)
+Status: ok
+
+#1271
+; WAS: Which shout follows the first line of "Kusatsu Bushi"? | Dokkoisho
+Q: Old MacDonald had a farm, E-I-E-I-____.
+A: O | U | A | Y
+Src: https://en.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm
+Status: ok
+
+#1274
+; WAS: In "The Homeless Child", what is Suzu's dog called? | Ryu
+Q: In "Married... with Children", what is the Bundys' dog called?
+A: Buck | Eddie | Bud | Comet
+Src: https://en.wikipedia.org/wiki/Married..._with_Children
+Status: ok
+
+#1275
+; WAS: Miwako Fujitani's duet hit is "The Day ____ Was Born". | Love
+Q: UB40's No. 1 hit is "Red Red ____".
+A: Wine | Rose | Sun | Lips
+Src: https://en.wikipedia.org/wiki/Red_Red_Wine
+Status: ok
+
+#1276
+; WAS: Who is in the group B'z with Takahiro Matsumoto? | Koshi Inaba
+Q: Who sings with John Oates?
+A: Daryl Hall | Jerry Hall | Monty Hall | Arsenio Hall
+Src: https://en.wikipedia.org/wiki/Hall_&_Oates
+Status: ok
+
+#1277
+; WAS: Yasushi Nakanishi's hit song is "The Last ____". | Rain
+Q: The band Europe's 1986 hit is "The Final ____".
+A: Countdown | Frontier | Answer | Cut
+Src: https://en.wikipedia.org/wiki/The_Final_Countdown_(song)
+Status: ok
+
+#1278
+; WAS: What was the first hit by the duo class? | Summer Day 1993
+Q: Which year is the title of a Prince hit?
+A: 1999 | 1984 | 2001 | 1969
+Src: https://en.wikipedia.org/wiki/1999_(Prince_song)
+Status: ok
+
+#1279
+; WAS: The comedy duo Tommy's is Ken and who else? | Masa
+Q: George Burns's wife and comedy partner was ____ Allen.
+A: Gracie | Woody | Joan | Debbie
+Src: https://en.wikipedia.org/wiki/Burns_and_Allen
+Status: ok
+
+#1280
+; WAS: Who sings on Masayuki Suzuki's "Five O'Clock in Shibuya"? | Momoko Kikuchi
+Q: Complete the title of Chicago's 1970 hit: "25 or 6 to ____".
+A: 4 | 5 | 9 | 12
+Src: https://en.wikipedia.org/wiki/25_or_6_to_4
+Status: ok
+
+#1281
+; WAS: Who sang "Eternal Puzzle", a TV drama theme? | Izumi Tachibana
+Q: Who sang the theme song of "The Dukes of Hazzard"?
+A: Waylon Jennings | Willie Nelson | Merle Haggard | Hank Williams
+Src: https://en.wikipedia.org/wiki/Theme_from_The_Dukes_of_Hazzard_(Good_Ol'_Boys)
+Status: ok
+
+#1282
+; WAS: Miho Nakayama's hit is "I Just Feel Like ____". | Crying
+Q: The Cure's song is "Pictures of ____".
+A: You | To Prove It | Don't Lie | Show me
+Src: https://en.wikipedia.org/wiki/Pictures_of_You_(The_Cure_song)
+Status: ok
+
+#1283
+; WAS: Which lullaby starts "Odoma bon-giri, bon-giri"? | Itsuki's
+Q: Who composed the world's most famous lullaby?
+A: Brahms | Bach | Mozart | Chopin
+Src: https://en.wikipedia.org/wiki/Wiegenlied_(Brahms)
+Status: ok
+
+#1284
+; WAS: Who is in THE ALFEE with Sakurai and Sakazaki? | T. Takamizawa
+Q: Complete the name of the rock trio: Emerson, Lake & ____.
+A: Palmer | Nash | Young | Baker
+Src: https://en.wikipedia.org/wiki/Emerson,_Lake_&_Palmer
+Status: ok
+
+#1285
+; WAS: Who does Matsumura impersonate with "Bow wow"? | Fumio Takada
+Q: Which "SNL" star plays the Church Lady?
+A: Dana Carvey | Mike Myers | Phil Hartman | Jon Lovitz
+Src: https://en.wikipedia.org/wiki/Dana_Carvey
+Status: ok
+
+#1286
+; WAS: In "From the Northern Country", what is the family name? | Kuroita
+Q: What is the family's name in "Growing Pains"?
+A: Seaver | Huxtable | Tanner | Winslow
+Src: https://en.wikipedia.org/wiki/Growing_Pains
+Status: ok
+
+#1287
+; WAS: Who is in the comedy duo Downtown with Hama-chan? | Matchan
+Q: Dan Rowan and Dick ____ hosted "Laugh-In".
+A: Martin | Van Dyke | Clark | Cavett
+Src: https://en.wikipedia.org/wiki/Rowan_&_Martin's_Laugh-In
+Status: ok
+
+#1288
+; WAS: Which enka star's real name is Kazuhiro Moriuchi? | Shinichi Mori
+Q: Which country star was born Virginia Hensley?
+A: Patsy Cline | Loretta Lynn | Tammy Wynette | Crystal Gayle
+Src: https://en.wikipedia.org/wiki/Patsy_Cline
+Status: ok
+
+#1289
+; WAS: Who starred in the first "Christmas Express" train ad? | Eri Fukatsu
+Q: Who was on the first cover of "People" magazine in 1974?
+A: Mia Farrow | Farrah Fawcett | Cher | Liz Taylor
+Src: https://en.wikipedia.org/wiki/People_(magazine)
+Status: ok
+
+#1290
+; WAS: Keisuke Kuwata's hit is "____ Dandy". | Midnight
+Q: Stevie Nicks's hit is "Edge of ____".
+A: Seventeen | Midnight | Heaven | Town
+Src: https://en.wikipedia.org/wiki/Edge_of_Seventeen
+Status: ok
+
+#1291
+; WAS: Which folk song starts "The temple at Matsushima"? | Saitara-bushi
+Q: Which state is in an old song about a "Yellow Rose"?
+A: Texas | Kansas | Georgia | Virginia
+Src: https://en.wikipedia.org/wiki/The_Yellow_Rose_of_Texas_(song)
+Status: ok
+
+#1292
+; WAS: Who plays gang boss Shizuya in "The Quiet Don"? | H. Nakayama
+Q: Who plays Dr. Doug Ross in "ER"?
+A: George Clooney | Anthony Edwards | Noah Wyle | Eriq La Salle
+Src: https://en.wikipedia.org/wiki/Doug_Ross
+Status: ok
+
+#1293
+; WAS: Which Hi-Chew ad star leads the drama "My Destiny"? | Maki Sakai
+Q: Who plays teenager Angela in "My So-Called Life"?
+A: Claire Danes | Winona Ryder | Mayim Bialik | Tori Spelling
+Src: https://en.wikipedia.org/wiki/My_So-Called_Life
+Status: ok
+
+#1294
+; WAS: What was added to the title when "All Night Fuji" returned? | R
+Q: Which channel airs "Pop-up-Video"?
+A: VH1 | MuchMusic | MTV | MTV2
+Src: https://en.wikipedia.org/wiki/Pop-Up_Video
+Status: ok
+
+#1295
+; WAS: Which former adult star is popular on "Gilgamesh Night"? | Ai Iijima
+Q: Who plays lifeguard C.J. Parker in "Baywatch"?
+A: Pamela Anderson | Nicole Eggert | Yasmine Bleeth | Erika Eleniak
+Src: https://en.wikipedia.org/wiki/C._J._Parker
+Status: ok
+
