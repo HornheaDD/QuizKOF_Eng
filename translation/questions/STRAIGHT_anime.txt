@@ -1329,7 +1329,7 @@ A: 14 | 12 | 28 | 10
 
 #0780
 ; JP: 「恐竜戦隊ジュウレンジャー」の　海外タイトルは？ | パワーレンジャー / ザウルスメン / テンレンジャー / バトラーズ
-; K
+; R
 Q: What is "Zyuranger" called outside Japan?
 A: Power Rangers | Saurus Men | Ten Rangers | Battlers
 
@@ -1687,6 +1687,246 @@ A: Byakuen | Byakko | Byakuo | Koho
 ; R
 Q: In "Xabungle", what do the Walker Machines run on?
 A: Gasoline | Polymer Ringer | Plutonium | Solar cells
+
+#0856
+; JP: 特撮「五星戦隊ダイレンジャー」　最終回大五は何歳の老人になった？ | ７４歳 / ７９歳 / ６９歳 / ７１歳
+; R - the reunion 50 years later
+Q: In "Dairanger", how old is Daigo at the end of the finale?
+A: 74 | 79 | 69 | 71
+
+#0857
+; JP: 「ギンガイザー」必殺技は、何台のロボットが合体して攻撃する？ | ４台 / １５台 / ６台 / ３台
+; R
+Q: In "Ginguiser", how many robots combine for the finisher?
+A: 4 | 15 | 6 | 3
+
+#0858
+; JP: アニメ「ぐるぐるメダマン」の　　キャラクターデザインは誰？ | 吾妻ひでお / あさりよしとお / 江口寿史 / 川原正敏
+; R
+Q: Who designed the characters of "Guru Guru Medaman"?
+A: Hideo Azuma | Yoshito Asari | Hisashi Eguchi | M. Kawahara
+
+#0859
+; JP: 「世界忍者戦ジライヤ」でジライヤスーツを発明した博士の名は？ | スミス / 鉄山 / 戸隠 / 川津
+; R
+Q: In "Jiraiya", which doctor invented the Jiraiya suit?
+A: Smith | Tetsuzan | Togakure | Kawazu
+
+#0860
+; JP: 次のうち、「機動刑事ジバン」に　登場しない乗り物はどれ？ | ライドロン / レゾン / スパイラス / バイカン
+; R - Ridoron is from Kamen Rider Black RX
+Q: In "Jiban", which of these vehicles does NOT appear?
+A: Ridoron | Reson | Spylas | Vaican
+
+#0861
+; JP: 「高速戦隊ターボレンジャー」に　登場する、妖精シーロンの身長は？ | １８ｃｍ / １５ｃｍ / ３０ｃｍ / ２４ｃｍ
+; R - not verified
+Q: In "Turboranger", how tall is the fairy Shiron?
+A: 18 cm | 15 cm | 30 cm | 24 cm
+
+#0862
+; JP: 「アンパンマン」が、２０年前から連載されていた幼稚園教材誌は？ | キンダーブック / よいこ / おともだち / たのしい幼稚園
+; R - "20 years ago" from 1995
+Q: Which kindergarten magazine ran "Anpanman" 20 years ago?
+A: Kinder Book | Yoiko | Otomodachi | Fun Kinder
+
+#0863
+; JP: アニメ「アンパンマン」の頭の中のあんは何あん？ | つぶあん / こしあん / しろあん / クリームあん
+; R
+Q: What kind of bean paste fills Anpanman's head?
+A: Chunky | Smooth | White | Cream
+
+#0864
+; JP: 次のうち、講談社が商品化権を　　持っていないキャラクターは？ | セーラームーン / クッキングパパ / あしたのジョー / えくぼおうじ
+; R - not verified
+Q: Kodansha does NOT hold the merchandise rights to which?
+A: Sailor Moon | Cooking Papa | Ashita no Joe | Ekubo Oji
+
+#0865
+; JP: アニメ「Ｘ−ＭＥＮ」で突然変異により特殊な能力を持つ人々を？ | ミュータント / ニュータイプ / ノウショクシャ / 異能者
+; K
+Q: In "X-Men", what are people born with special powers called?
+A: Mutants | Newtypes | Noshokusha | Inosha
+
+#0866
+; JP: 漫画「幽☆遊☆白書」で元霊界探偵仙水は何人の人格を持っている？ | ７人 / ８人 / ５人 / ３人
+; R
+Q: In "Yu Yu Hakusho", how many personalities does Sensui have?
+A: 7 | 8 | 5 | 3
+
+#0867
+; JP: アニメ「Ｇガンダム」で、主人公　ドモンが狙うガンダムの名は？ | デビルガンダム / ドラゴンガンダム / ミケロガンダム / ゴッドガンダム
+; K
+Q: In "G Gundam", which Gundam is Domon hunting?
+A: Devil Gundam | Dragon Gundam | Michelo Gundam | God Gundam
+
+#0868
+; JP: アニメ「Ｇガンダム」のドモンは　何代目のキング・オブ・ハートか？ | １３代 / １６代 / ２９代 / １０８代
+; K - not verified
+Q: In "G Gundam", Domon is the ____ King of Hearts.
+A: 13th | 16th | 29th | 108th
+
+#0869
+; JP: アニメ「Ｇガンダム」のガンダム　ファイトは何年に１度開催される？ | ４年 / ２年 / １６年 / １０年
+; K
+Q: In "G Gundam", the Gundam Fight is held every ____ years.
+A: 4 | 2 | 16 | 10
+
+#0870
+; JP: 漫画「Ｘ」「魔法騎士レイアース」「聖伝」が人気の作家ユニットは？ | ＣＬＡＭＰ / ＫＬＡＭＰ / ＴＬＡＭＰ / ＳＬＡＭＰ
+; K
+Q: Which artist team made "X", "RG Veda" and "Rayearth"?
+A: CLAMP | KLAMP | TLAMP | SLAMP
+
+#0871
+; JP: アニメ「モンタナ・ジョーンズ」の主題歌を歌う人気女性声優は？ | 井上喜久子 / 林原めぐみ / 久川綾 / 三石琴乃
+; R - she sings the ending
+Q: Which voice actress sang a theme song of "Montana Jones"?
+A: Kikuko Inoue | M. Hayashibara | Aya Hisakawa | K. Mitsuishi
+
+#0872
+; JP: アニメ「新・宇宙戦艦ヤマト」で、主人公が生活していた惑星の名は？ | リンボス / メンボス / ランボス / コンボス
+; R
+Q: In "Yamato 2520", which planet does the hero live on?
+A: Linbos | Menbos | Ranbos | Conbos
+
+#0873
+; JP: Ｘ−ＭＥＮのメンバーで「一つ目　巨人」の意味を持つ戦士の名は？ | サイクロップス / ウルヴァリアン / ガンビット / ビショップ
+; K
+Q: Which X-Man is named after a one-eyed giant?
+A: Cyclops | Wolverine | Gambit | Bishop
+
+#0874
+; JP: 漫画「Ｄｒ．スランプ」でマシリトのモデルとなった実在の人物は？ | とりしまかずひこ / とりしままさひこ / とりましみつひこ / ましりとさだひこ
+; R - Kazuhiko Torishima, Toriyama's editor
+Q: Who was the model for Dr. Mashirito in "Dr. Slump"?
+A: K. Torishima | M. Torishima | M. Torimashi | S. Mashirito
+
+#0875
+; JP: 「覇王大系リューナイト」でリューを召還するためのアイテムは？ | ミストロット / アストロット / デストロット / テストロット
+; R
+Q: In "Ryu Knight", which item is used to summon the Ryu?
+A: Mistlot | Astlot | Destlot | Testlot
+
+#0876
+; JP: 「Ｘ−ＭＥＮ」で、サイクロップスと結婚する女性メンバーは？ | ジーン・グレイ / ローグ / ストーム / ジュピリー
+; K
+Q: In "X-Men", which member does Cyclops marry?
+A: Jean Grey | Rogue | Storm | Jubilee
+
+#0877
+; JP: 「平成狸合戦ぽんぽこ」で、正吉とおキヨの２匹が実行した作戦名は？ | ふたごのほし / ふたごのやま / ふたごのかわ / ふたごのしま
+; R
+Q: In "Pom Poko", which operation do Shokichi and Okiyo run?
+A: Twin Stars | Twin Mountains | Twin Rivers | Twin Islands
+
+#0878
+; JP: 特撮「忍者戦隊カクレンジャー」が操る巨大ロボットの名は？ | 無敵将軍 / 武者将軍 / 轟将軍 / 戦国大将軍
+; R
+Q: In "Kakuranger", what is the giant robot called?
+A: Muteki Shogun | Musha Shogun | Todoroki Shogun | Sengoku Shogun
+
+#0879
+; JP: アニメ「機動戦士Ｚガンダム」の　ＬＤボックス上下巻合わせて何枚？ | １３枚 / １２枚 / １５枚 / ９枚
+; R - not verified
+Q: How many LDs are in the two "Zeta Gundam" box sets?
+A: 13 | 12 | 15 | 9
+
+#0880
+; JP: アニメ「勇者警察ジェイデッカー」のロボット警察組織を何と言う？ | ブレイブポリス / ブレイブコップ / ブレイブバイス / アンタッチャブル
+; R
+Q: In "J-Decker", what is the robot police force called?
+A: Brave Police | Brave Cops | Brave Vice | Untouchables
+
+#0881
+; JP: 赤ずきんチャチャが、マジカル・　プリンセスに変身することを？ | ホーリーアップ / チャーミーアップ / メイクアップ / マジカルアップ
+; R
+Q: In "Akazukin Chacha", what does Chacha call to transform?
+A: Holy Up | Charmy Up | Make Up | Magical Up
+
+#0882
+; JP: アニメ「ママレード・ボーイ」で、キャラクターでないのは誰？ | <d9a>府田マリ子 / 佐久間すず / 鈴木亜梨実 / 小石川光希
+; R - Mariko Kouda is a voice actress
+Q: Which of these is NOT a "Marmalade Boy" character?
+A: Mariko Kouda | Suzu Sakuma | Arimi Suzuki | Miki Koishikawa
+
+#0883
+; JP: 「Ｇガンダム」で“ジャック・イン・ダイア”の称号を得たのは？ | ジョルジュ / チボデー / サイ / アルゴ
+; K
+Q: In "G Gundam", who holds the title "Jack in Diamond"?
+A: George | Chibodee | Sai | Argo
+
+#0884
+; JP: アニメ「覇王大系リューナイト」で主人公が乗るリューの名は？ | ゼファー / ドファー / ジファー / ゾファー
+; R
+Q: In "Ryu Knight", what is the hero's Ryu called?
+A: Zephyr | Dophyr | Ziphyr | Zophyr
+
+#0885
+; JP: 劇場版「餓狼伝説」で、ゴーダマス闘衣は何分割されていた？ | ６つ / ５つ / ７つ / ８つ
+; K
+Q: In the "Fatal Fury" movie, the Armor of Mars is in ____ parts.
+A: 6 | 5 | 7 | 8
+
+#0886
+; JP: 人気作家ＣＬＡＭＰ初のＴＶアニメ作品は？ | レイアース / ダブルエックス / リグ・ヴェーダ / Ｘ
+; K
+Q: What was the first TV anime based on a CLAMP manga?
+A: Rayearth | Double X | RG Veda | X
+
+#0887
+; JP: アニメ「トランスフォーマー」の、元になった日本のヒット玩具は？ | ダイアクロン / マシンロボ / ポピニカ / トミカ
+; K
+Q: Which Japanese toy line was the basis of "Transformers"?
+A: Diaclone | Machine Robo | Popinica | Tomica
+
+#0888
+; JP: アニメ「宇宙魔神ダイケンゴー」、主人公の名前は？ | ケンゴー / ダイケン / ケンゴ / ダイ
+; R - FIXED: the original's answer was "Kengo"; the hero is Ryger
+Q: In "Daikengo", what is the name of the hero?
+A: Ryger | Daiken | Kengo | Dai
+
+#0889
+; JP: 漫画「生徒諸君！」で、ナッキー達６人が結成した、グループは？ | 悪たれ団 / 悪ガキ団 / いたずら団 / 仲良し団
+; R
+Q: In "Seito Shokun!", what is Nakky's group of six called?
+A: Rascal Gang | Brat Gang | Prank Gang | Buddy Gang
+
+#0890
+; JP: アニメ「サイレントメビウス」の　ＡＭＰの課長ラリーの名字は？ | シャイアン / スチュアート / シャーマン / チャーチル
+; R
+Q: In "Silent Mobius", what is AMP chief Rally's surname?
+A: Cheyenne | Stuart | Sherman | Churchill
+
+#0891
+; JP: 「ファイブスター物語」で、ＭＨ　バッシュのファティマといえば誰？ | エスト / ウリクル / ティータ / アレクトー
+; R
+Q: In "The Five Star Stories", who is the Bashu's Fatima?
+A: Est | Uricul | Tita | Alecto
+
+#0892
+; JP: 次の中で、「エルドランシリーズ」でないものは？ | バクシンガー / ライジンオー / ガンバルガー / ゴウザウラー
+; R - Baxinger is from the J9 series
+Q: Which of these is NOT part of the "Eldran" series?
+A: Baxinger | Raijin-Oh | Ganbaruger | Gosaurer
+
+#0893
+; JP: アニメ「聖戦士ダンバイン」の登場人物の中で、地上人は次のうち誰？ | マーベル / シーラ / ガラリア / リムル
+; R
+Q: In "Dunbine", which of these characters is from Earth?
+A: Marvel | Sheila | Garalia | Rimul
+
+#0894
+; JP: アニメ「覇王大系リューナイト」でガルデンの操るダークナイトは？ | シュテル / シャインバラム / バウルス / マジドーラ
+; R
+Q: In "Ryu Knight", what is Galden's Dark Knight called?
+A: Schutel | Shineballam | Baurus | Magidora
+
+#0895
+; JP: アニメ「ジャイアントロボ」の登場人物の中で、ＢＦ団は次のうち誰？ | 幻夜 / 銀鈴 / 戴宗 / 鉄牛
+; K
+Q: In "Giant Robo", who belongs to the Big Fire group?
+A: Genya | Ginrei | Taiso | Tetsugyu
 
 ; ---- Anime & manga, tier 4 ----
 #0915

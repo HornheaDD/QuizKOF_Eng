@@ -3718,10 +3718,10 @@ Status: ok
 
 #0561
 ; WAS: In "Juspion", what is the female assistant android called? | Anri
-Q: In "Power Rangers", what color is Kimberly's suit?
-A: Pink | Yellow | Blue | White
-Src: https://en.wikipedia.org/wiki/Kimberly_Hart
-Status: ok
+Q: In "Saved by the Bell", which high school do they attend?
+A: Bayside | West Beverly | Ridgemont | Rydell
+Src: https://en.wikipedia.org/wiki/Saved_by_the_Bell
+Status: draft
 
 #0563
 ; WAS: In "The Laughing Salesman", what is the hero's name? | Fukuzo Moguro
@@ -4598,6 +4598,13 @@ A: 5 | 4 | 6 | 3
 Src: https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers
 Status: ok
 
+#0780
+; WAS: What is "Zyuranger" called outside Japan? | Power Rangers
+Q: In the sitcom "ALF", which planet does ALF come from?
+A: Melmac | Ork | Vulcan | Cybertron
+Src: https://en.wikipedia.org/wiki/ALF_(TV_series)
+Status: draft
+
 #0781
 ; WAS: In "Dai's Great Adventure", who does Dai train under? | Avan
 Q: In "The Sword in the Stone", which wizard teaches Arthur?
@@ -4883,6 +4890,202 @@ Status: ok
 Q: What can Disney's Gummi Bears do after drinking their juice?
 A: Bounce | Fly | Shrink | Explode
 Src: https://en.wikipedia.org/wiki/Disney's_Adventures_of_the_Gummi_Bears
+Status: ok
+
+#0856
+; WAS: In "Dairanger", how old is Daigo at the end of the finale? | 74
+Q: In "Dennis the Menace", how old is Dennis?
+A: 5 | 7 | 9 | 11
+Src: https://en.wikipedia.org/wiki/Dennis_the_Menace_(U.S._comics)
+Status: ok
+
+#0857
+; WAS: In "Ginguiser", how many robots combine for the finisher? | 4
+Q: Who started Neo-Geo.com?
+A: Shawn | Wasabi | Dolphinlord | DEVIL_GUI
+Src: https://www.neo-geo.com/
+Status: ok
+
+#0858
+; WAS: Who designed the characters of "Guru Guru Medaman"? | Hideo Azuma
+Q: Who created the comic strip "Dick Tracy"?
+A: Chester Gould | Al Capp | Hal Foster | Milton Caniff
+Src: https://en.wikipedia.org/wiki/Dick_Tracy
+Status: ok
+
+#0859
+; WAS: In "Jiraiya", which doctor invented the Jiraiya suit? | Smith
+Q: In "Jonny Quest", what is the family dog called?
+A: Bandit | Hadji | Race | Astro
+Src: https://en.wikipedia.org/wiki/Jonny_Quest
+Status: ok
+
+#0860
+; WAS: In "Jiban", which of these vehicles does NOT appear? | Ridoron
+Q: Which of these did NOT race in "Wacky Races"?
+A: Speed Buggy | Dick Dastardly | Peter Perfect | P. Pitstop
+Src: https://en.wikipedia.org/wiki/Wacky_Races_(1968_TV_series)
+Status: ok
+
+#0861
+; WAS: In "Turboranger", how tall is the fairy Shiron? | 18 cm
+Q: How many apples high is a Smurf?
+A: 3 | 2 | 5 | 10
+Src: https://en.wikipedia.org/wiki/The_Smurfs
+Status: ok
+
+#0862
+; WAS: Which kindergarten magazine ran "Anpanman" 20 years ago? | Kinder Book
+Q: Which magazine first ran the "Addams Family" cartoons?
+A: The New Yorker | MAD | Life | Esquire
+Src: https://en.wikipedia.org/wiki/The_Addams_Family
+Status: ok
+
+#0863
+; WAS: What kind of bean paste fills Anpanman's head? | Chunky
+Q: Where does Underdog keep his super energy pill?
+A: In his ring | In his hat | In his belt | In his shoe
+Src: https://en.wikipedia.org/wiki/Underdog_(TV_series)
+Status: ok
+
+#0864
+; WAS: Kodansha does NOT hold the merchandise rights to which? | Sailor Moon
+Q: Which company publishes the comic book "Spawn"?
+A: Image | Marvel | DC | Dark Horse
+Src: https://en.wikipedia.org/wiki/Spawn_(character)
+Status: ok
+
+#0866
+; WAS: In "Yu Yu Hakusho", how many personalities does Sensui have? | 7
+Q: How many metal arms does Doctor Octopus wear?
+A: 4 | 6 | 8 | 2
+Src: https://en.wikipedia.org/wiki/Doctor_Octopus
+Status: ok
+
+#0871
+; WAS: Which voice actress sang a theme song of "Montana Jones"? | Kikuko Inoue
+Q: Who sang "Somewhere Out There" with James Ingram?
+A: Linda Ronstadt | Celine Dion | Regina Belle | Bette Midler
+Src: https://en.wikipedia.org/wiki/Somewhere_Out_There_(An_American_Tail_song)
+Status: ok
+
+#0872
+; WAS: In "Yamato 2520", which planet does the hero live on? | Linbos
+Q: Which planet is DC's J'onn J'onzz from?
+A: Mars | Saturn | Krypton | Venus
+Src: https://en.wikipedia.org/wiki/Martian_Manhunter
+Status: ok
+
+#0874
+; WAS: Who was the model for Dr. Mashirito in "Dr. Slump"? | K. Torishima
+Q: Which film star helped inspire the look of Disney's Aladdin?
+A: Tom Cruise | Brad Pitt | Johnny Depp | Rob Lowe
+Src: https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)
+Status: ok
+
+#0875
+; WAS: In "Ryu Knight", which item is used to summon the Ryu? | Mistlot
+Q: Green Lantern's ring was once useless against the color ____.
+A: Yellow | Red | Blue | Purple
+Src: https://en.wikipedia.org/wiki/Power_ring_(DC_Comics)
+Status: ok
+
+#0877
+; WAS: In "Pom Poko", which operation do Shokichi and Okiyo run? | Twin Stars
+Q: In "The Rescuers", what are Bernard and Bianca?
+A: Mice | Rabbits | Squirrels | Owls
+Src: https://en.wikipedia.org/wiki/The_Rescuers
+Status: ok
+
+#0878
+; WAS: In "Kakuranger", what is the giant robot called? | Muteki Shogun
+Q: What are the giant robots that hunt the X-Men called?
+A: Sentinels | Cybermen | Doombots | Centurions
+Src: https://en.wikipedia.org/wiki/Sentinel_(comics)
+Status: ok
+
+#0879
+; WAS: How many LDs are in the two "Zeta Gundam" box sets? | 13
+Q: In what year did Superman debut in "Action Comics" No. 1?
+A: 1938 | 1929 | 1945 | 1952
+Src: https://en.wikipedia.org/wiki/Action_Comics_1
+Status: ok
+
+#0880
+; WAS: In "J-Decker", what is the robot police force called? | Brave Police
+Q: What is the heroes' headquarters in "Super Friends"?
+A: Hall of Justice | Hall of Doom | The Batcave | The Watchtower
+Src: https://en.wikipedia.org/wiki/Hall_of_Justice_(comics)
+Status: ok
+
+#0881
+; WAS: In "Akazukin Chacha", what does Chacha call to transform? | Holy Up
+Q: Finish the Thing's battle cry: "It's ____ time!"
+A: Clobberin' | Smashin' | Punchin' | Poundin'
+Src: https://en.wikipedia.org/wiki/Thing_(comics)
+Status: ok
+
+#0882
+; WAS: Which of these is NOT a "Marmalade Boy" character? | Mariko Kouda
+Q: Which of these is NOT one of the babies in "Rugrats"?
+A: Doug | Tommy | Chuckie | Lil
+Src: https://en.wikipedia.org/wiki/Rugrats
+Status: ok
+
+#0884
+; WAS: In "Ryu Knight", what is the hero's Ryu called? | Zephyr
+Q: Who is Quick Draw McGraw's burro sidekick?
+A: Baba Looey | Boo-Boo | Augie Doggie | Hokey Wolf
+Src: https://en.wikipedia.org/wiki/Quick_Draw_McGraw
+Status: ok
+
+#0888
+; WAS: In "Daikengo", what is the name of the hero? | Ryger
+Q: In "Jem", what is Jem's real name?
+A: Jerrica | Pizzazz | Kimber | Synergy
+Src: https://en.wikipedia.org/wiki/Jem_(TV_series)
+Status: ok
+
+#0889
+; WAS: In "Seito Shokun!", what is Nakky's group of six called? | Rascal Gang
+Q: In "Fat Albert", where does the gang play its music?
+A: A junkyard | A garage | A subway | A gym
+Src: https://en.wikipedia.org/wiki/Fat_Albert_and_the_Cosby_Kids
+Status: ok
+
+#0890
+; WAS: In "Silent Mobius", what is AMP chief Rally's surname? | Cheyenne
+Q: In "The Jetsons", who is George's boss?
+A: Mr. Spacely | Mr. Cogswell | Mr. Slate | Mr. Dithers
+Src: https://en.wikipedia.org/wiki/The_Jetsons
+Status: ok
+
+#0891
+; WAS: In "The Five Star Stories", who is the Bashu's Fatima? | Est
+Q: Who was Captain America's young partner in World War II?
+A: Bucky Barnes | Dick Grayson | Jason Todd | Rick Jones
+Src: https://en.wikipedia.org/wiki/Bucky_Barnes
+Status: ok
+
+#0892
+; WAS: Which of these is NOT part of the "Eldran" series? | Baxinger
+Q: Which of these is NOT a Hanna-Barbera cartoon?
+A: Bullwinkle | The Flintstones | Yogi Bear | Top Cat
+Src: https://en.wikipedia.org/wiki/The_Adventures_of_Rocky_and_Bullwinkle_and_Friends
+Status: ok
+
+#0893
+; WAS: In "Dunbine", which of these characters is from Earth? | Marvel
+Q: In "The Jungle Book", which of these is a human?
+A: Mowgli | Baloo | Bagheera | Kaa
+Src: https://en.wikipedia.org/wiki/The_Jungle_Book_(1967_film)
+Status: ok
+
+#0894
+; WAS: In "Ryu Knight", what is Galden's Dark Knight called? | Schutel
+Q: Which "G.I. Joe" villain is an arms dealer in a metal mask?
+A: Destro | Zartan | Serpentor | Firefly
+Src: https://en.wikipedia.org/wiki/Destro
 Status: ok
 
 ; ---- Showbiz & music
