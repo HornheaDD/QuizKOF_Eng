@@ -217,8 +217,12 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
 
 ## English text: pair tiles (proof of concept working, 2026-12-04)
 
-English is drawn with **pair tiles**: each 16x16 font tile holds two 8x16 characters (glyphs from
-`font/font8x12.txt`, drawn 2 rows down, colour 1 ink + colour 3 shadow one pixel below, like the original).
+English is drawn with **pair tiles**: each 16x16 font tile holds two 8x16 characters (book-serif glyphs from
+`font/font_serif.txt`, drawn 2 rows down: colour 1 ink, colour 2 mid-tone for edge smoothing, colour 3 shadow
+one pixel below). In every text palette seen so far colour 2 lies between ink and box (16: white / lavender / navy;
+17: red answer highlight; 240: grey chapter subtitle). Every letter keeps its own 8-px cell (`pairfont.KERN`,
+closing up loose pairs inside a tile, is off: it made spacing uneven across tile edges). `font/font8x12.txt` (the earlier plain font) is still
+used by the crawl.
 Every distinct character pair used by the translation gets its own font code (`tools/entext.py: PairAlloc`),
 and `tools/pairfont.py` writes the tiles into `080-c1/c2`. No 68000 code changes are needed: the game draws
 whatever tile the code names, typewriter effect, answer shuffle and `＊` number substitution all work.
