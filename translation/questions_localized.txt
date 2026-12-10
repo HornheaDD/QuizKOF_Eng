@@ -6266,3 +6266,276 @@ A: Mick Jagger | Keith Richards | Roger Daltrey | Robert Plant
 Src: https://en.wikipedia.org/wiki/The_Rolling_Stones
 Status: ok
 
+#1136
+; WAS: Ichiro Wakahara's hit and catchphrase was "Hey, ____!" | Nakamura
+Q: Toni Basil's hit goes "Oh ____, you're so fine!"
+A: Mickey | Ricky | Johnny | Bobby
+Src: https://en.wikipedia.org/wiki/Mickey_(Toni_Basil_song)
+Status: ok
+
+#1137
+; WAS: Which star was the matchmaker at George Tokoro's wedding? | Tamori
+Q: Who hosts TV's "New Year's Rockin' Eve"?
+A: Dick Clark | Ed McMahon | Regis Philbin | Merv Griffin
+Src: https://en.wikipedia.org/wiki/Dick_Clark's_New_Year's_Rockin'_Eve
+Status: ok
+
+#1138
+; WAS: The duo Wink is Shoko Aida and which other singer? | Sachiko Suzuki
+Q: Complete the name of the rap group: Salt-N-____.
+A: Pepa | Suga | Vinega | Butta
+Src: https://en.wikipedia.org/wiki/Salt-N-Pepa
+Status: ok
+
+#1139
+; WAS: Which film director is actress Shima Iwashita's husband? | M. Shinoda
+Q: Which guitarist did actress Valerie Bertinelli marry?
+A: Eddie Van Halen | Eric Johnson | Joe Satriani | Steve Vai
+Src: https://en.wikipedia.org/wiki/Valerie_Bertinelli
+Status: ok
+
+#1140
+; WAS: Who wrote the words of the children's song "Soap Bubbles"? | Ujo Noguchi
+Q: Who wrote the song "White Christmas"?
+A: Irving Berlin | Cole Porter | Bing Crosby | George Gershwin
+Src: https://en.wikipedia.org/wiki/White_Christmas_(song)
+Status: ok
+
+#1141
+; WAS: On which show did Rumiko Koyanagi dance as she cooked? | Youth Table
+Q: Who was TV's "The French Chef"?
+A: Julia Child | Martha Stewart | Graham Kerr | Betty Crocker
+Src: https://en.wikipedia.org/wiki/The_French_Chef
+Status: ok
+
+#1142
+; WAS: Asei Kobayashi's famous ad song for Renown is "____ Girl". | Yeah-Yeah
+Q: Van Morrison's classic hit is "Brown Eyed ____".
+A: Girl | Boy | Lady | Baby
+Src: https://en.wikipedia.org/wiki/Brown_Eyed_Girl
+Status: ok
+
+#1143
+; WAS: What was enka singer Sachiko Kobayashi's first single? | Lying Seagull
+Q: What was A-Ha's first worldwide hit?
+A: Take On Me | Tainted Love | Sweet Dreams | Safety Dance
+Src: https://en.wikipedia.org/wiki/Take_On_Me
+Status: ok
+
+#1144
+; WAS: Who was comedian Entatsu Yokoyama's famous partner? | A. Hanabishi
+Q: Who was Dean Martin's comedy partner?
+A: Jerry Lewis | Lou Costello | Oliver Hardy | Bob Hope
+Src: https://en.wikipedia.org/wiki/Martin_and_Lewis
+Status: ok
+
+#1145
+; WAS: Which magazine did Yasuko Matsuyuki model for? | Men's Non-no
+Q: Dr. Hook sang about being on the cover of which magazine?
+A: Rolling Stone | Time | Life | Playboy
+Src: https://en.wikipedia.org/wiki/The_Cover_of_"Rolling_Stone"
+Status: ok
+
+#1146
+; WAS: Which "Daisuki!" host had a debut single about kissing? | A. Matsumoto
+Q: Who is the host of "The Price Is Right"?
+A: Bob Barker | Monty Hall | Chuck Woolery | Gene Rayburn
+Src: https://en.wikipedia.org/wiki/The_Price_Is_Right_(American_game_show)
+Status: ok
+
+#1147
+; WAS: What was Jeff's tell-all book about Seiko Matsuda called? | True Love
+Q: Which actress wrote the book "Postcards from the Edge"?
+A: Carrie Fisher | Meryl Streep | Mia Farrow | Diane Keaton
+Src: https://en.wikipedia.org/wiki/Postcards_from_the_Edge
+Status: ok
+
+#1148
+; WAS: On which show do Matsumoto and Matsumura drop in on stars? | Denpa Shonen
+Q: Which TV show plays pranks with hidden cameras?
+A: Candid Camera | Real People | Star Search | 20/20
+Src: https://en.wikipedia.org/wiki/Candid_Camera
+Status: ok
+
+#1149
+; WAS: Ryutaro Kamioka hosts the hit show "____! Knight Scoop". | Detective
+Q: Robert Stack is the host of "Unsolved ____".
+A: Mysteries | Crimes | Murders | Puzzles
+Src: https://en.wikipedia.org/wiki/Unsolved_Mysteries
+Status: ok
+
+#1150
+; WAS: What is Shinichi Mori's charity group named after? | Potatoes
+Q: Which country star helped to start the Farm Aid concerts?
+A: Willie Nelson | Johnny Cash | Garth Brooks | Kenny Rogers
+Src: https://en.wikipedia.org/wiki/Farm_Aid
+Status: ok
+
+#1151
+; WAS: What did Seiko Matsuda and Masaki Kanda advertise together? | Fried noodles
+Q: Which star said nothing came between her and her Calvins?
+A: Brooke Shields | Bo Derek | Farrah Fawcett | Cindy Crawford
+Src: https://en.wikipedia.org/wiki/Brooke_Shields
+Status: ok
+
+#1152
+; WAS: What does the "S" in the name of the group SMAP stand for? | Sports
+Q: What does the "B.B." in B.B. King stand for?
+A: Blues Boy | Big Boss | Bad Boy | Billy Bob
+Src: https://en.wikipedia.org/wiki/B.B._King
+Status: ok
+
+#1153
+; WAS: Who is the host of "Magical Brain Power!!"? | Eiji Bando
+Q: Who is the host of the quiz show "Jeopardy!"?
+A: Alex Trebek | Regis Philbin | Wink Martindale | Bert Convy
+Src: https://en.wikipedia.org/wiki/Jeopardy!
+Status: ok
+
+#1154
+; WAS: What is Mondo Nakamura's wife called in "Hissatsu"? | Ritsu
+Q: Who is Lieutenant Columbo always talking about?
+A: His wife | His mother | His boss | His barber
+Src: https://en.wikipedia.org/wiki/Columbo
+Status: ok
+
+#1155
+; WAS: Which rock band was actor Takanori Jinnai in? | The Rockers
+Q: Which band was Belinda Carlisle the singer of?
+A: The Go-Go's | The Bangles | The Pretenders | Berlin
+Src: https://en.wikipedia.org/wiki/The_Go-Go's
+Status: ok
+
+#1156
+; WAS: Which group was Teruhiko Aoi of "Mito Komon" once in? | Johnnys
+Q: Which boy band was Ricky Martin in?
+A: Menudo | Take That | New Edition | The Osmonds
+Src: https://en.wikipedia.org/wiki/Menudo_(group)
+Status: ok
+
+#1157
+; WAS: What was Hideki Saijo's slogan when he made his debut? | Wild Nobleman
+Q: Which singer is "the Godfather of Soul"?
+A: James Brown | Otis Redding | Barry White | Marvin Gaye
+Src: https://en.wikipedia.org/wiki/James_Brown
+Status: ok
+
+#1158
+; WAS: Hideki Saijo's hit song is "____ Covered in Scars". | Lola
+Q: Eric Clapton's 1992 hit is "Tears in ____".
+A: Heaven | Paris | My Eyes | The Rain
+Src: https://en.wikipedia.org/wiki/Tears_in_Heaven
+Status: ok
+
+#1159
+; WAS: In which city did Hikaru Nishida live for 12 years? | Los Angeles
+Q: In which city does Frasier Crane host his radio show?
+A: Seattle | Portland | Denver | San Francisco
+Src: https://en.wikipedia.org/wiki/Frasier
+Status: ok
+
+#1160
+; WAS: What was Yujiro Ishihara's wife's name as an actress? | Mie Kitahara
+Q: What was the name of Elvis Presley's wife?
+A: Priscilla | Gladys | Lisa Marie | Loretta
+Src: https://en.wikipedia.org/wiki/Priscilla_Presley
+Status: ok
+
+#1161
+; WAS: In which sport was Ken Ishiguro's father Osamu a pro? | Tennis
+Q: On TV: "The thrill of victory... the ____ of defeat."
+A: agony | fear | smell | shame
+Src: https://en.wikipedia.org/wiki/Wide_World_of_Sports_(American_TV_program)
+Status: ok
+
+#1162
+; WAS: Which comedy duo are Hidehiko Ishizuka and Toshiaki Megumi? | Honjamaka
+Q: Which comedy duo made "Up in Smoke"?
+A: Cheech & Chong | Penn & Teller | Laurel & Hardy | Bob & Doug
+Src: https://en.wikipedia.org/wiki/Cheech_&_Chong
+Status: ok
+
+#1163
+; WAS: Which sport did sisters Yuriko and Hikari Ishida do? | Swimming
+Q: What pet does Sonny Crockett keep in "Miami Vice"?
+A: An alligator | A parrot | A monkey | A python
+Src: https://en.wikipedia.org/wiki/Miami_Vice
+Status: ok
+
+#1165
+; WAS: Which theater leader is Gitan Otsuru's father? | Juro Kara
+Q: Who created the Muppets?
+A: Jim Henson | Dr. Seuss | Fred Rogers | Walt Disney
+Src: https://en.wikipedia.org/wiki/Jim_Henson
+Status: ok
+
+#1166
+; WAS: Which fantasy musical did Yu Hayami star in? | Wizard of Oz
+Q: Which musical has street gangs called the Jets and the Sharks?
+A: West Side Story | Guys and Dolls | Grease | Chicago
+Src: https://en.wikipedia.org/wiki/West_Side_Story
+Status: ok
+
+#1167
+; WAS: Which actress won the first "Toho Cinderella" contest? | Y. Sawaguchi
+Q: Which contest made ABBA famous in 1974?
+A: Eurovision | Star Search | Miss World | The Gong Show
+Src: https://en.wikipedia.org/wiki/ABBA
+Status: ok
+
+#1168
+; WAS: "Hakone's hills are the steepest of all" opens which song? | Hakone Hachiri
+Q: Who recorded "Stairway to Heaven"?
+A: Led Zeppelin | Deep Purple | The Doors | Lynyrd Skynyrd
+Src: https://en.wikipedia.org/wiki/Stairway_to_Heaven
+Status: ok
+
+#1169
+; WAS: Which drama has lady detectives led by Tamaki Sawa? | Playgirl
+Q: Who plays detective David Addison in "Moonlighting"?
+A: Bruce Willis | Tom Selleck | Don Johnson | Pierce Brosnan
+Src: https://en.wikipedia.org/wiki/Moonlighting_(TV_series)
+Status: ok
+
+#1170
+; WAS: Keiko Takeshita was "Queen of Three Choices" on which show? | Quiz Derby
+Q: Who was the first host of "Family Feud"?
+A: Richard Dawson | Bob Eubanks | Monty Hall | Bert Parks
+Src: https://en.wikipedia.org/wiki/Family_Feud
+Status: ok
+
+#1171
+; WAS: Which duo was Hideyuki Nakayama once in? | AB Brothers
+Q: Which brothers had a hit with "Wake Up Little Susie"?
+A: Everly Brothers | Isley Brothers | Doobie Brothers | The Osmonds
+Src: https://en.wikipedia.org/wiki/Wake_Up_Little_Susie
+Status: ok
+
+#1172
+; WAS: Who sang a duet with Miho Nakayama on her 1992 hit? | WANDS
+Q: Who remade "Walk This Way" with Aerosmith?
+A: Run-D.M.C. | LL Cool J | Beastie Boys | Public Enemy
+Src: https://en.wikipedia.org/wiki/Walk_This_Way
+Status: ok
+
+#1173
+; WAS: What do M. Nakamura, A. Nakamura and Yuki Kudo advertise? | English lessons
+Q: Which animal keeps going and going in Energizer ads?
+A: A bunny | A duck | A tiger | A turtle
+Src: https://en.wikipedia.org/wiki/Energizer_Bunny
+Status: ok
+
+#1174
+; WAS: Which actress married author Shizuka Ijuin in 1992? | Hiroko Shino
+Q: Which TV star married Tom Arnold in 1990?
+A: Roseanne Barr | Delta Burke | Kirstie Alley | Candice Bergen
+Src: https://en.wikipedia.org/wiki/Roseanne_Barr
+Status: ok
+
+#1175
+; WAS: How did guitar genius Jimi Hendrix die? | Drug overdose
+Q: Who played "The Star-Spangled Banner" at Woodstock?
+A: Jimi Hendrix | Carlos Santana | Joe Cocker | Neil Young
+Src: https://en.wikipedia.org/wiki/Jimi_Hendrix
+Status: ok
+

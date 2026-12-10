@@ -966,6 +966,246 @@ A: Misato Watanabe | Akiko Matsumoto | Jun Togawa | Naomi Matsui
 Q: Who is the lead singer of the band Jun Sky Walker(s)?
 A: Kazuya Miyata | Keisuke Kuwata | Ayumi Junku | Kizoku Ikeda
 
+#1136
+; JP: 若原一郎のヒット曲で、流行語にもなったのは「おーい[?][?]君」？ | 中村 / 田中 / 木村 / 佐藤
+; R
+Q: Ichiro Wakahara's hit and catchphrase was "Hey, ____!"
+A: Nakamura | Tanaka | Kimura | Sato
+
+#1137
+; JP: 所ジョージが結婚した時に、　　　仲人をしたタレントは？ | タモリ / ビートたけし / 明石家さんま / ポール牧
+; R - not verified
+Q: Which star was the matchmaker at George Tokoro's wedding?
+A: Tamori | Beat Takeshi | Sanma Akashiya | Maki Paul
+
+#1138
+; JP: 女性デュオ・Ｗｉｎｋのメンバーは相田<d60>子と誰？ | 鈴木早智子 / 鈴木杏樹 / 鈴木彩子 / 鈴木保奈美
+; R
+Q: The duo Wink is Shoko Aida and which other singer?
+A: Sachiko Suzuki | Anju Suzuki | Saiko Suzuki | Honami Suzuki
+
+#1139
+; JP: 女優・岩下志麻の御主人でもある、映画監督は誰？ | 篠田正浩 / Ｊ・ルーカス / 市川　昆 / 大島　渚
+; R
+Q: Which film director is actress Shima Iwashita's husband?
+A: M. Shinoda | George Lucas | Kon Ichikawa | Nagisa Oshima
+
+#1140
+; JP: 唱歌「しゃぼん玉」の作詞者は？ | 野口雨情 / 作詞者不明 / 北原白秋 / 吉川栄治
+; R
+Q: Who wrote the words of the children's song "Soap Bubbles"?
+A: Ujo Noguchi | Nobody knows | H. Kitahara | Eiji Yoshikawa
+
+#1141
+; JP: 小柳ルミ子夫妻が、踊りながら料理を作るので話題になった番組名は？ | セイシュンの食卓 / ギルガメッシュ / 超ラブラブ大作戦 / 殿様のフェロモン
+; R - not verified
+Q: On which show did Rumiko Koyanagi dance as she cooked?
+A: Youth Table | Gilgamesh | Lovey-Dovey | Lord Pheromone
+
+#1142
+; JP: 小林亜星が作曲したＣＭソングの　代表作は、レナウンの「[?][?]娘」？ | イエイエ / イケイケ / ヤアヤア / ムレムレ
+; R
+Q: Asei Kobayashi's famous ad song for Renown is "____ Girl".
+A: Yeah-Yeah | Go-Go | Ya-Ya | Steamy
+
+#1143
+; JP: 演歌歌手・小林幸子の　　　　　　デビュー曲は？ | うそつきかもめ / 狐の嫁入り / 白い海峡 / 男惚れ
+; R
+Q: What was enka singer Sachiko Kobayashi's first single?
+A: Lying Seagull | Fox's Wedding | White Strait | Man in Love
+
+#1144
+; JP: 昭和初期、横山エンタツとの漫才で一世を風<d95>したのは誰？ | 花菱アチャコ / ビートたけし / 林家三平 / 中田ダイマル
+; R
+Q: Who was comedian Entatsu Yokoyama's famous partner?
+A: A. Hanabishi | Beat Takeshi | S. Hayashiya | D. Nakata
+
+#1145
+; JP: 松雪泰子が女優になる前、モデルをしていた雑誌は？ | メンズノンノ / ａｎａｎ / ＪＪ / 平凡パンチ
+; R - not verified
+Q: Which magazine did Yasuko Matsuyuki model for?
+A: Men's Non-no | an an | JJ | Heibon Punch
+
+#1146
+; JP: 「♂・♀・ＫＩＳＳ」で、デビューした「ダイスキ」の司会者は誰？ | 松本明子 / 飯島直子 / 中山秀征 / 電波子
+; R
+Q: Which "Daisuki!" host had a debut single about kissing?
+A: A. Matsumoto | Naoko Iijima | H. Nakayama | Denpako
+
+#1147
+; JP: 松田聖子との不倫で騒がれたジェフが書いた暴露本のタイトルは？ | 真実の愛 / 偽りの愛 / ジェフと聖子 / 遠距離恋愛
+; R
+Q: What was Jeff's tell-all book about Seiko Matsuda called?
+A: True Love | False Love | Jeff and Seiko | Love From Afar
+
+#1148
+; JP: 松本明子＆松村邦洋がアポ無し取材を敢行する日テレ系の番組は？ | 進め！電波少年 / ダウンタウンＤＸ / 突撃！アポ無し / テレビの王様
+; R
+Q: On which show do Matsumoto and Matsumura drop in on stars?
+A: Denpa Shonen | Downtown DX | Surprise Visit | King of TV
+
+#1149
+; JP: 上岡龍太郎司会の高視聴率番組は、「[?][?]ナイトスクープ」？ | 探偵 / 刑事 / 便利屋 / 捜索
+; R
+Q: Ryutaro Kamioka hosts the hit show "____! Knight Scoop".
+A: Detective | Policeman | Handyman | Search
+
+#1150
+; JP: 森進一が始めたチャリティー活動を行う、会の名前は？ | じゃがいもの会 / たまねぎの会 / キャロットの会 / ピーマンの会
+; R
+Q: What is Shinichi Mori's charity group named after?
+A: Potatoes | Onions | Carrots | Green peppers
+
+#1151
+; JP: 神田正輝、松田聖子が夫婦で　　　登場したＣＭは？ | 家族のやきそば / ごはんですよ！ / 浅漬の素 / 焼肉のたれ
+; R - not verified
+Q: What did Seiko Matsuda and Masaki Kanda advertise together?
+A: Fried noodles | Seaweed paste | Pickle mix | BBQ sauce
+
+#1152
+; JP: 人気アイドルグループ・ＳＭＡＰの「Ｓ」は何という言葉の頭文字？ | スポーツ / スマッシュ / スカット / スキップ
+; R
+Q: What does the "S" in the name of the group SMAP stand for?
+A: Sports | Smash | Scat | Skip
+
+#1153
+; JP: 「マジカル頭脳パワー！！」の　　司会者と言えば？ | 板東英二 / 所ジョージ / 福留功男 / 間寛平
+; R
+Q: Who is the host of "Magical Brain Power!!"?
+A: Eiji Bando | George Tokoro | Norio Fukutome | Kanpei Hazama
+
+#1154
+; JP: 時代劇「必殺」シリーズに登場する中村主水の奥さんの名前は？ | りつ / せん / ぎん / かめ
+; R
+Q: What is Mondo Nakamura's wife called in "Hissatsu"?
+A: Ritsu | Sen | Gin | Kame
+
+#1155
+; JP: 陣内孝則が、以前組んでいた　　　ロックバンドは？ | ロッカーズ / ハンダース / キャロル / 横浜銀蝿
+; R
+Q: Which rock band was actor Takanori Jinnai in?
+A: The Rockers | The Handers | Carol | Y. Ginbae
+
+#1156
+; JP: 水戸黄門の助さんを演じる、　　　あおい輝彦が昔いたグループは？ | ジャニーズ / フォーリーブス / ワイルド・ワンズ / 助さんず
+; R
+Q: Which group was Teruhiko Aoi of "Mito Komon" once in?
+A: Johnnys | Four Leaves | The Wild Ones | The Sukesans
+
+#1157
+; JP: 西城秀樹のデビュー当時の　　　　キャッチフレーズは？ | ワイルドな貴公子 / 超ヒデキー！ / ヒデキーな奴！ / ヒデキカンゲキー
+; R - not verified
+Q: What was Hideki Saijo's slogan when he made his debut?
+A: Wild Nobleman | Super Hideki! | Such a Hideki! | Hideki Thrilled
+
+#1158
+; JP: 西城秀樹のヒット曲は、　　　　　「傷だらけの[?][?]」？ | ローラ / 天使 / 人生 / マリリン
+; R
+Q: Hideki Saijo's hit song is "____ Covered in Scars".
+A: Lola | Angel | Life | Marilyn
+
+#1159
+; JP: 西田ひかるが１２年間住んでいた、外国の都市は？ | ロサンゼルス / サンパウロ / ニューデリー / 香港
+; R
+Q: In which city did Hikaru Nishida live for 12 years?
+A: Los Angeles | Sao Paulo | New Delhi | Hong Kong
+
+#1160
+; JP: 石原裕次郎夫人の　　　　　　　　女優時代の名前は？ | 北原三枝 / 北原美佐子 / 北原ゆう子 / 北原也美
+; R
+Q: What was Yujiro Ishihara's wife's name as an actress?
+A: Mie Kitahara | Misako Kitahara | Yuko Kitahara | Nami Kitahara
+
+#1161
+; JP: 石黒賢の父親・石黒修がプロとして活躍したスポーツは？ | テニス / 競輪 / 野球 / プロレス
+; R
+Q: In which sport was Ken Ishiguro's father Osamu a pro?
+A: Tennis | Cycling | Baseball | Wrestling
+
+#1162
+; JP: 石塚英彦と恵俊彰のお笑いコンビ　といえば？ | ホンジャマカ / バラライカ / テンション / ポップコーン
+; R
+Q: Which comedy duo are Hidehiko Ishizuka and Toshiaki Megumi?
+A: Honjamaka | Balalaika | Tension | Popcorn
+
+#1163
+; JP: 石田ゆり子、ひかりの姉妹が　　　していたスポーツは？ | 水泳 / 女相撲 / 卓球 / テニス
+; R
+Q: Which sport did sisters Yuriko and Hikari Ishida do?
+A: Swimming | Women's sumo | Table tennis | Tennis
+
+#1164
+; JP: 裏声に特徴のある、ヨーロッパの　アルプス地方で歌われる民謡は？ | ヨーデル / フォルクローレ / サンバ / 小唄
+; K
+Q: What is the falsetto singing of the Alps called?
+A: Yodeling | Folklore | Samba | Kouta
+
+#1165
+; JP: 前衛劇団、状況劇場の主宰者で、　大鶴義丹の父親といえば？ | 唐　十郎 / 鴻上尚史 / 堀切和夫 / つかこうへい
+; R
+Q: Which theater leader is Gitan Otsuru's father?
+A: Juro Kara | Shoji Kokami | K. Horikiri | Kohei Tsuka
+
+#1166
+; JP: 早見優主演のファンタジー・　　　ミュージカルといえば？ | オズの魔法使い / ピーターパン / ヤマトタケル / アリス
+; R - not verified
+Q: Which fantasy musical did Yu Hayami star in?
+A: Wizard of Oz | Peter Pan | Yamato Takeru | Alice
+
+#1167
+; JP: 第１回東宝シンデレラでグランプリに輝き、デビューした女優は？ | 沢口靖子 / 斉藤由貴 / 南野陽子 / 後藤久美子
+; R
+Q: Which actress won the first "Toho Cinderella" contest?
+A: Y. Sawaguchi | Yuki Saito | Yoko Minamino | Kumiko Goto
+
+#1168
+; JP: 「はこねのやまはてんかのけん〜」で始まる歌の題名は？ | 箱根八里 / 箱根のお山 / 天城越え / 天下のけん
+; R
+Q: "Hakone's hills are the steepest of all" opens which song?
+A: Hakone Hachiri | Hakone Hills | Amagi Pass | Steepest Hill
+
+#1169
+; JP: 沢たまきをリーダーとする、　　　女私立探偵が活躍したドラマは？ | プレイガール / 探偵物語 / キーハンター / Ｇメン’７５
+; R
+Q: Which drama has lady detectives led by Tamaki Sawa?
+A: Playgirl | Detective Story | Key Hunter | G-Men '75
+
+#1170
+; JP: 竹下景子が三択の女王と呼ばれた、クイズ番組は？ | クイズダービー / クイズグランプリ / タイムショック / 目方でドン
+; R
+Q: Keiko Takeshita was "Queen of Three Choices" on which show?
+A: Quiz Derby | Quiz Grand Prix | Time Shock | Mekata de Don
+
+#1171
+; JP: 中山秀征が前に組んでいた、　　　コンビの名前は？ | ＡＢブラザーズ / ＡＤブラザーズ / ホットブラザーズ / ぴんから兄弟
+; R
+Q: Which duo was Hideyuki Nakayama once in?
+A: AB Brothers | AD Brothers | Hot Brothers | Pinkara Bros.
+
+#1172
+; JP: 中山美穂「世界中の誰よりきっと」でデュエットしたグループは？ | ＷＡＮＤＳ / ＺＡＲＤ / たけし軍団 / ＺＯＯ
+; R
+Q: Who sang a duet with Miho Nakayama on her 1992 hit?
+A: WANDS | ZARD | Takeshi's Army | ZOO
+
+#1173
+; JP: 中村雅俊、中村敦夫、工藤夕貴　　の共通するＣＭは？ | 英会話学校 / ダイエット食品 / ビール / 奈良の粕漬け
+; R - not verified
+Q: What do M. Nakamura, A. Nakamura and Yuki Kudo advertise?
+A: English lessons | Diet food | Beer | Nara pickles
+
+#1174
+; JP: 直木賞作家・伊集院静と１９９２年に結婚した女優は？ | 篠ひろ子 / 島田陽子 / いしだあゆみ / 夏目雅子
+; R
+Q: Which actress married author Shizuka Ijuin in 1992?
+A: Hiroko Shino | Yoko Shimada | Ayumi Ishida | Masako Natsume
+
+#1175
+; JP: 天才ギタリスト、ジミ・ヘンの　　死因は？ | 麻薬中毒 / 食べ過ぎ / エイズ / 過労死
+; R
+Q: How did guitar genius Jimi Hendrix die?
+A: Drug overdose | Overeating | AIDS | Overwork
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?
