@@ -6819,3 +6819,234 @@ A: Nena | Falco | Scorpions | Kraftwerk
 Src: https://en.wikipedia.org/wiki/99_Luftballons
 Status: ok
 
+#1216
+; WAS: Who sang "Run, Honest Man"? | Hideki Saijo
+Q: Which band had a 1982 hit with "Eye of the Tiger"?
+A: Survivor | Foreigner | Toto | Asia
+Src: https://en.wikipedia.org/wiki/Eye_of_the_Tiger
+Status: ok
+
+#1217
+; WAS: Which "Queen of the Blues" sang "Farewell Blues"? | Noriko Awaya
+Q: Which singer is "the Queen of Soul"?
+A: Aretha Franklin | Tina Turner | Etta James | Donna Summer
+Src: https://en.wikipedia.org/wiki/Aretha_Franklin
+Status: ok
+
+#1218
+; WAS: Who does card magic on the show "Naruhodo! The World"? | Trump Man
+Q: Which Las Vegas magic duo performs with white tigers?
+A: Siegfried & Roy | Penn & Teller | Hall & Oates | Simon & Simon
+Src: https://en.wikipedia.org/wiki/Siegfried_&_Roy
+Status: ok
+
+#1219
+; WAS: Which "Naruhodo! The World" host is Midori Utsumi's husband? | Kinya Aikawa
+Q: Which "Taxi" star is Rhea Perlman's husband?
+A: Danny DeVito | Judd Hirsch | Tony Danza | Andy Kaufman
+Src: https://en.wikipedia.org/wiki/Rhea_Perlman
+Status: ok
+
+#1220
+; WAS: Which children's song starts with "Yuyake koyake no..."? | Red Dragonfly
+Q: In "Row, Row, Row Your Boat", life is but a ____.
+A: dream | game | song | stream
+Src: https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat
+Status: ok
+
+#1224
+; WAS: Which Yoshimoto comic is known for the gag "Ecstasy!"? | Jimmy Onishi
+Q: Which comic smashes watermelons with the "Sledge-o-matic"?
+A: Gallagher | Carrot Top | Sinbad | Andy Kaufman
+Src: https://en.wikipedia.org/wiki/Gallagher_(comedian)
+Status: ok
+
+#1225
+; WAS: What does Kyoko Koizumi say to a groper in a soup ad? | Yamete-cho
+Q: Famous TV ad line: "I've fallen, and I can't ____!"
+A: get up | reach it | stop | see
+Src: https://en.wikipedia.org/wiki/I've_fallen,_and_I_can't_get_up!
+Status: ok
+
+#1226
+; WAS: What is Andean folk music like "El Condor Pasa" called? | Folklore
+Q: Which kind of music made Harry Belafonte famous?
+A: Calypso | Reggae | Salsa | Tango
+Src: https://en.wikipedia.org/wiki/Harry_Belafonte
+Status: ok
+
+#1228
+; WAS: Which husky-voiced woman had a hit with "Sayonara"? | GAO
+Q: Who sang "Total Eclipse of the Heart"?
+A: Bonnie Tyler | Kim Carnes | Stevie Nicks | Laura Branigan
+Src: https://en.wikipedia.org/wiki/Total_Eclipse_of_the_Heart
+Status: ok
+
+#1229
+; WAS: "Super Jockey" is known for its "____ Commercials". | Hot Water
+Q: What falls on kids in "You Can't Do That on Television"?
+A: Green slime | Jell-O | Pies | Confetti
+Src: https://en.wikipedia.org/wiki/You_Can't_Do_That_on_Television
+Status: ok
+
+#1232
+; WAS: Who plays Kirin Kiki's mother-in-law in the Pip ads? | Haruko Kato
+Q: Who plays Mama in the sitcom "Mama's Family"?
+A: Vicki Lawrence | Carol Burnett | Betty White | Rue McClanahan
+Src: https://en.wikipedia.org/wiki/Mama's_Family
+Status: ok
+
+#1233
+; WAS: Four Leaves was Orimo, Kita, Aoyama and who else? | Toshio Egi
+Q: The Monkees are Davy, Micky, Mike and ____.
+A: Peter | Paul | Keith | Robin
+Src: https://en.wikipedia.org/wiki/The_Monkees
+Status: ok
+
+#1234
+; WAS: Which group had a hit with "Hotel California"? | Eagles
+Q: Which band had a 1981 hit with "Don't Stop Believin'"?
+A: Journey | Boston | Styx | Kansas
+Src: https://en.wikipedia.org/wiki/Don't_Stop_Believin'
+Status: ok
+
+#1235
+; WAS: Which agency is the comedy trio Dachou Club with? | Ota Pro
+Q: Which TV talent contest does Ed McMahon host?
+A: Star Search | The Gong Show | Soul Train | Puttin' on Hits
+Src: https://en.wikipedia.org/wiki/Star_Search
+Status: ok
+
+#1237
+; WAS: Which foreign band wrote "Kyoto Bojo"? | The Ventures
+Q: Which band is famous for the guitar hit "Walk, Don't Run"?
+A: The Ventures | The Surfaris | The Shadows | The Chantays
+Src: https://en.wikipedia.org/wiki/Walk,_Don't_Run_(instrumental)
+Status: ok
+
+#1238
+; WAS: Which country is singer Cho Yong-pil from? | South Korea
+Q: Which country is the singer Bjork from?
+A: Iceland | Sweden | Norway | Finland
+Src: https://en.wikipedia.org/wiki/Björk
+Status: ok
+
+#1239
+; WAS: Who wrote the drama "Seven Men and Women: Summer"? | Toshio Kamata
+Q: Who created "Seinfeld" together with Jerry Seinfeld?
+A: Larry David | Norman Lear | Chuck Lorre | Garry Marshall
+Src: https://en.wikipedia.org/wiki/Larry_David
+Status: ok
+
+#1240
+; WAS: Which song starts "The road you walk is endlessly long"? | Wakamonotachi
+Q: Which sitcom's theme song starts "Come and knock on our door"?
+A: Three's Company | The Jeffersons | Good Times | Happy Days
+Src: https://en.wikipedia.org/wiki/Three's_Company
+Status: ok
+
+#1241
+; WAS: Who sang "Ima Sugu Kiss Me"? | LINDBERG
+Q: Which rocker had a 1988 hit with "Kiss Me Deadly"?
+A: Lita Ford | Joan Jett | Pat Benatar | Doro Pesch
+Src: https://en.wikipedia.org/wiki/Lita_Ford
+Status: ok
+
+#1242
+; WAS: TV host Tamori's real name is ____ Morita. | Kazuyoshi
+Q: What is the real name of rapper Vanilla Ice?
+A: Rob Van Winkle | Stanley Burrell | Tracy Marrow | James T. Smith
+Src: https://en.wikipedia.org/wiki/Vanilla_Ice
+Status: ok
+
+#1243
+; WAS: Who plays the second of four sisters in "Soft-Boiled Egg"? | Yuki Uchida
+Q: Who plays big sister D.J. in "Full House"?
+A: Candace Cameron | Jodie Sweetin | Lori Loughlin | Tracey Gold
+Src: https://en.wikipedia.org/wiki/Candace_Cameron_Bure
+Status: ok
+
+#1244
+; WAS: Who made his debut as "The New Taishu Kase"? | Kazuo Sakamoto
+Q: In the sitcom "Bewitched", what is the witch's name?
+A: Samantha | Sabrina | Jeannie | Morticia
+Src: https://en.wikipedia.org/wiki/Bewitched
+Status: ok
+
+#1245
+; WAS: Where is the Yujiro Ishihara Museum? | Otaru
+Q: In which city is Elvis Presley's home, Graceland?
+A: Memphis | Nashville | New Orleans | Las Vegas
+Src: https://en.wikipedia.org/wiki/Graceland
+Status: ok
+
+#1246
+; WAS: Which duo did a parody of "Memories of Kujukuri Beach"? | Clam & Conch
+Q: Who turned "Like a Virgin" into "Like a Surgeon"?
+A: Weird Al | Spike Jones | Adam Sandler | Ray Stevens
+Src: https://en.wikipedia.org/wiki/Like_a_Surgeon_(song)
+Status: ok
+
+#1247
+; WAS: Whose gag is slapping his chest, "a famous Osaka sight"? | Joji Shimaki
+Q: Which "SNL" star kept falling over as President Ford?
+A: Chevy Chase | Dan Aykroyd | John Belushi | Bill Murray
+Src: https://en.wikipedia.org/wiki/Chevy_Chase
+Status: ok
+
+#1248
+; WAS: Who does Shinobu Otake play in "Seven Men and Women"? | Momoko
+Q: Who plays the title role in "Remington Steele"?
+A: Pierce Brosnan | Timothy Dalton | Robert Wagner | Lee Horsley
+Src: https://en.wikipedia.org/wiki/Remington_Steele
+Status: ok
+
+#1249
+; WAS: Who played mama's boy Fuyuhiko in a hit TV drama? | Shiro Sano
+Q: Who plays the scheming J.R. Ewing in "Dallas"?
+A: Larry Hagman | Patrick Duffy | John Forsythe | Ken Kercheval
+Src: https://en.wikipedia.org/wiki/J._R._Ewing
+Status: ok
+
+#1250
+; WAS: In CHAGE & ASKA, how is the second name spelled? | ASKA
+Q: Which metal band has umlauts over both the "o" and the "u"?
+A: Motley Crue | Motorhead | Def Leppard | Poison
+Src: https://en.wikipedia.org/wiki/Mötley_Crüe
+Status: ok
+
+#1251
+; WAS: Which group sang "Eien o Azukete Kure"? | DEEN
+Q: Which band recorded "Every Breath You Take"?
+A: The Police | The Cars | Genesis | U2
+Src: https://en.wikipedia.org/wiki/Every_Breath_You_Take
+Status: ok
+
+#1252
+; WAS: Which group sang "Nani mo Ienakute... Natsu"? | J-WALK
+Q: Which group had a 1992 hit with "End of the Road"?
+A: Boyz II Men | Jodeci | Color Me Badd | Shai
+Src: https://en.wikipedia.org/wiki/End_of_the_Road_(Boyz_II_Men_song)
+Status: ok
+
+#1253
+; WAS: Yosui Inoue's hit is "____ Shadow". | Make-up
+Q: ZZ Top's 1983 hit is "Sharp Dressed ____".
+A: Man | Boy | Girl | Dog
+Src: https://en.wikipedia.org/wiki/Sharp_Dressed_Man
+Status: ok
+
+#1254
+; WAS: What is the duo of Eisaku Yoshida and Nobuko Sendo called? | NOA
+Q: Which couple recorded "I Got You Babe"?
+A: Sonny & Cher | Ike & Tina | Donny & Marie | Ashford&Simpson
+Src: https://en.wikipedia.org/wiki/I_Got_You_Babe
+Status: ok
+
+#1255
+; WAS: Who sang the hit "Road"? | The Tora-Bu-Ryu
+Q: Who had a 1988 hit with "Fast Car"?
+A: Tracy Chapman | Suzanne Vega | Edie Brickell | Sade
+Src: https://en.wikipedia.org/wiki/Fast_Car
+Status: ok
+

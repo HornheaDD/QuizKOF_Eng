@@ -1446,6 +1446,246 @@ A: S. Yamashita | Takenori Murano | K. Katsumata | Tatsuo Umemiya
 Q: Which "Ika-ten" band had the hit "Goodbye, Mankind"?
 A: Tama | BEGIN | Ebi | Pochi
 
+#1216
+; JP: 「走れ正直者」を歌ったのは？ | 西城秀樹 / 郷ひろみ / チェッカーズ / 沢田研二
+; R
+Q: Who sang "Run, Honest Man"?
+A: Hideki Saijo | Hiromi Go | The Checkers | Kenji Sawada
+
+#1217
+; JP: 「別れのブルース」歌った　　　　ブルースの女王は？ | 淡谷のり子 / 和田アキ子 / 笠置シヅ子 / 阿川泰子
+; R
+Q: Which "Queen of the Blues" sang "Farewell Blues"?
+A: Noriko Awaya | Akiko Wada | Shizuko Kasagi | Y. Agawa
+
+#1218
+; JP: 「なるほど・ザ・ワールド」で、　カード等でマジックをする人は？ | トランプマン / マジックマン / なるほどマン / ガードマン
+; R
+Q: Who does card magic on the show "Naruhodo! The World"?
+A: Trump Man | Magic Man | Naruhodo Man | Guard Man
+
+#1219
+; JP: 「なるほど・ザ・ワールド」の　　司会者でうつみ宮土里のご主人は？ | 愛川欽也 / 萩本欽一 / 高島忠夫 / みのもんた
+; R
+Q: Which "Naruhodo! The World" host is Midori Utsumi's husband?
+A: Kinya Aikawa | K. Hagimoto | Tadao Takashima | Mino Monta
+
+#1220
+; JP: 「ゆうやけこやけ〜」で始まる唱歌のタイトルは、次のうちどれ？ | 赤とんぼ / 夕焼けこやけ / 夕焼け / 虫とりのうた
+; R - another song, "Yuyake Koyake", starts the same way
+Q: Which children's song starts with "Yuyake koyake no..."?
+A: Red Dragonfly | Sunset Glow | Sunset | Bug Hunting
+
+#1221
+; JP: 「イエスタデイ」をヒットさせた、グループは？ | ビートルズ / アニマルズ / ＹＭＯ / ガンズ
+; K
+Q: Which group had a hit with "Yesterday"?
+A: The Beatles | The Animals | YMO | Guns N' Roses
+
+#1222
+; JP: 「エンドレス・ラブ」でライオネル・リッチーとデュエットしたのは？ | ダイアナ・ロス / マドンナ / ティファニー / プリンス
+; K
+Q: Who sang "Endless Love" with Lionel Richie?
+A: Diana Ross | Madonna | Tiffany | Prince
+
+#1223
+; JP: オペラが生まれた国は？ | イタリア / オランダ / スペイン / パキスタン
+; K
+Q: In which country was opera born?
+A: Italy | Netherlands | Spain | Pakistan
+
+#1224
+; JP: 「えくすたしー！」等のギャグで、人気の吉本のタレントは？ | ジミー大西 / 笑福亭笑瓶 / 松村邦洋 / ビートたけし
+; R
+Q: Which Yoshimoto comic is known for the gag "Ecstasy!"?
+A: Jimmy Onishi | S. Shohei | K. Matsumura | Beat Takeshi
+
+#1225
+; JP: 小泉今日子が「クノールスープ」のＣＭで痴漢にあって言った言葉は？ | やめてちょ / やめてーな / もっとして / やめなさい
+; R - not verified
+Q: What does Kyoko Koizumi say to a groper in a soup ad?
+A: Yamete-cho | Yamete-na | Motto shite | Yamenasai
+
+#1226
+; JP: 「コンドルは飛んでいく」等の南米アンデス地方の民族音楽は何？ | フォルクローレ / タンゴ / カリプソ / ドドイツ
+; R
+Q: What is Andean folk music like "El Condor Pasa" called?
+A: Folklore | Tango | Calypso | Dodoitsu
+
+#1227
+; JP: 「サーフィンＵＳＡ」「ココモ」等のヒット曲で知られるグループは？ | ビーチ・ボーイズ / サンタナ / ベンチャーズ / エアロスミス
+; K
+Q: Which group had hits with "Surfin' U.S.A." and "Kokomo"?
+A: The Beach Boys | Santana | The Ventures | Aerosmith
+
+#1228
+; JP: 「サヨナラ」のヒットで知られる、ハスキーボイスな女性歌手は？ | ＧＡＯ / 橘いずみ / 内田有紀 / オフコース
+; R
+Q: Which husky-voiced woman had a hit with "Sayonara"?
+A: GAO | Izumi Tachibana | Yuki Uchida | Off Course
+
+#1229
+; JP: 「スーパーＪＯＣＫＥＹ」の名物　コーナーは「[?][?]コマーシャル」？ | 熱湯 / 早食い / 水着 / 素裸
+; R
+Q: "Super Jockey" is known for its "____ Commercials".
+A: Hot Water | Fast Eating | Swimsuit | Naked
+
+#1230
+; JP: 「ダンシング・クィーン」等の　　ヒット曲を持つグループは？ | アバ / ノーランズ / ビージーズ / アスワド
+; K
+Q: Which group had a hit with "Dancing Queen"?
+A: ABBA | The Nolans | Bee Gees | Aswad
+
+#1231
+; JP: 「ニューヨーク５２番街」等の　　ヒットで知られる歌手は誰？ | Ｂ・ジョエル / Ｂ・アイドル / Ｂ・アダムス / Ｂ・シーガー
+; K
+Q: Which singer made the hit album "52nd Street"?
+A: Billy Joel | Billy Idol | Bryan Adams | Bob Seger
+
+#1232
+; JP: 「ピップエレキバン」のＣＭで、　樹木希林の姑役を演じているのは？ | 加藤治子 / 淡谷のり子 / 菅井きん / 小森和子
+; R - not verified
+Q: Who plays Kirin Kiki's mother-in-law in the Pip ads?
+A: Haruko Kato | Noriko Awaya | Kin Sugai | Kazuko Komori
+
+#1233
+; JP: 「フォーリーブス」といえば、　　おりも政夫、北公次、青山孝と誰？ | 江木俊夫 / あおい輝彦 / 森田健作 / 高田延彦
+; R
+Q: Four Leaves was Orimo, Kita, Aoyama and who else?
+A: Toshio Egi | Teruhiko Aoi | Kensaku Morita | N. Takada
+
+#1234
+; JP: 「ホテルカリフォルニア」をヒットさせたグループは？ | イーグルス / アリス / ビートルズ / ベンチャーズ
+; R - same subject as #1019, so the localized edition replaces it
+Q: Which group had a hit with "Hotel California"?
+A: Eagles | Alice | The Beatles | The Ventures
+
+#1235
+; JP: 「聞いてないよー」で人気の　　　ダチョウ倶楽部の所属事務所は？ | 太田プロ / 吉本興業 / 大川興業 / 人力車
+; R
+Q: Which agency is the comedy trio Dachou Club with?
+A: Ota Pro | Yoshimoto | Okawa Kogyo | Jinrikisha
+
+#1236
+; JP: 「一頭の馬のそり」という題名を　改題して有名になった曲は？ | ジングルベル / きよし、この夜 / メリークリスマス / 聖闘士星矢
+; K
+Q: Which famous song was first called "One Horse Open Sleigh"?
+A: Jingle Bells | Silent Night | Merry Christmas | Saint Seiya
+
+#1237
+; JP: 「雨の御堂筋」「京都慕情」等を　作曲した外国人グループは？ | ベンチャーズ / ビートルズ / デュランデュラン / ボン・ジョヴィ
+; R
+Q: Which foreign band wrote "Kyoto Bojo"?
+A: The Ventures | The Beatles | Duran Duran | Bon Jovi
+
+#1238
+; JP: 「釜山港へ帰れ」で有名な、チョー・ヨンピルはどこの国の歌手？ | 韓国 / インドネシア / タイワン / カメルーン
+; R
+Q: Which country is singer Cho Yong-pil from?
+A: South Korea | Indonesia | Taiwan | Cameroon
+
+#1239
+; JP: 「金曜日の妻たちへ」「男女七人夏物語」のシナリオ作家は？ | 鎌田敏夫 / 野田秀樹 / ジェームス三木 / 大竹しのぶ
+; R
+Q: Who wrote the drama "Seven Men and Women: Summer"?
+A: Toshio Kamata | Hideki Noda | James Miki | Shinobu Otake
+
+#1240
+; JP: 「君のゆく道は果てしなく遠い〜」この歌い出しで始まる曲は？ | 若者たち / 悲しい遠足 / 遠い夜明け / 水戸黄門
+; R
+Q: Which song starts "The road you walk is endlessly long"?
+A: Wakamonotachi | Sad Field Trip | Cry Freedom | Mito Komon
+
+#1241
+; JP: 「今すぐ　ｋｉｓｓ　ｍｅ」を　　歌ったのは？ | ＬＩＮＤＢＡＲＧ / ＺＡＲＤ / Ｔ−ＢＯＬＡＮ / ミス・ハワイ
+; R
+Q: Who sang "Ima Sugu Kiss Me"?
+A: LINDBERG | ZARD | T-BOLAN | Miss Hawaii
+
+#1242
+; JP: 「笑っていいとも！」でおなじみのタモリの本名はどれ？ | 森田一義 / 森田数義 / 森田和義 / 森田和吉
+; R - in Japanese the wrong answers differ mostly in spelling, so two are changed
+Q: TV host Tamori's real name is ____ Morita.
+A: Kazuyoshi | Kazukichi | Kazuhiko | Kazumasa
+
+#1243
+; JP: ドラマ「半熟卵」で、女ばかり４人家族の次女役を演じたのは？ | 内田有紀 / 坂井真紀 / 常盤貴子 / 葉月里緒菜
+; R - not verified
+Q: Who plays the second of four sisters in "Soft-Boiled Egg"?
+A: Yuki Uchida | Maki Sakai | Takako Tokiwa | Riona Hazuki
+
+#1244
+; JP: 「新加勢大周」としてデビューしてすぐに改名したのは誰？ | 坂本一生 / 岡村隆史 / 今田耕司 / なべやかん
+; R
+Q: Who made his debut as "The New Taishu Kase"?
+A: Kazuo Sakamoto | T. Okamura | Koji Imada | Nabe Yakan
+
+#1245
+; JP: 石原裕次郎記念館が開館した町は？ | 小樽 / 葉山 / 成城 / ハワイ
+; R
+Q: Where is the Yujiro Ishihara Museum?
+A: Otaru | Hayama | Seijo | Hawaii
+
+#1246
+; JP: 「思い出の九十九里浜」を物真似でカバーした二人組の名前は？ | しじみとさざえ / あさりとたたみ / かれいとひらめ / かもとねぎ
+; R - not verified
+Q: Which duo did a parody of "Memories of Kujukuri Beach"?
+A: Clam & Conch | Clam & Tatami | Sole & Flounder | Duck & Leek
+
+#1247
+; JP: 「大阪名物パチパチパンチ」　　　といえば、吉本興業の誰？ | 島木譲二 / 池乃めだか / 坂田利夫 / チャーリー浜
+; R
+Q: Whose gag is slapping his chest, "a famous Osaka sight"?
+A: Joji Shimaki | Medaka Ikeno | Toshio Sakata | Charlie Hama
+
+#1248
+; JP: 「男女七人夏物語」の明石家さんまの役名は良介、では大竹しのぶは？ | ももこ / ゆうこ / たかこ / けいこ
+; R
+Q: Who does Shinobu Otake play in "Seven Men and Women"?
+A: Momoko | Yuko | Takako | Keiko
+
+#1249
+; JP: 「ずっとあなたが好きだった」の　冬彦さんを演じた俳優は？ | 佐野史郎 / 真田広之 / 高嶋政宏 / 柄本　明
+; R
+Q: Who played mama's boy Fuyuhiko in a hit TV drama?
+A: Shiro Sano | Hiroyuki Sanada | M. Takashima | Akira Emoto
+
+#1250
+; JP: 人気グループ「チャゲ＆飛鳥」の　チャゲはＣＨＡＧＥ、アスカは？ | ＡＳＫＡ / ＡＳＵＫＡ / ＡＳＫ / ＡＳＣＡ
+; R
+Q: In CHAGE & ASKA, how is the second name spelled?
+A: ASKA | ASUKA | ASK | ASCA
+
+#1251
+; JP: 「永遠をあずけてくれ」等のヒットのあるグループ？ | ＤＥＥＮ / ＴＵＢＥ / ドリカム / ビートルズ
+; R
+Q: Which group sang "Eien o Azukete Kure"?
+A: DEEN | TUBE | DoriKamu | The Beatles
+
+#1252
+; JP: 「何も言えなくて・・・夏」を　　歌ったグループは？ | Ｊ−ＷＡＬＫ / ＺＯＯ / ＴＭＮ / Ｗｉｎｋ
+; R
+Q: Which group sang "Nani mo Ienakute... Natsu"?
+A: J-WALK | ZOO | TMN | Wink
+
+#1253
+; JP: 「初めての口紅の色に〜」で始まる陽水の曲は「[?][?]ＳＨＡＤＯＷ」？ | ＭＡＫＥ−ＵＰ / ＥＹＥ / ＢＬＡＣＫ / ＰＯＷＤＥＲ
+; R
+Q: Yosui Inoue's hit is "____ Shadow".
+A: Make-up | Eye | Black | Powder
+
+#1254
+; JP: ヒット曲「今を抱きしめて」で吉田栄作と仙道敦子が組んだデュオは？ | ＮＯＡ / ＮＡＯ / ＮＯ２ / Ｎ＆Ａ
+; R
+Q: What is the duo of Eisaku Yoshida and Nobuko Sendo called?
+A: NOA | NAO | NO2 | N&A
+
+#1255
+; JP: 有線から火がついた「ロード」を　歌ったのは？ | ＴＨＥ虎舞竜 / 高山厳 / マルシア / ブルーハーツ
+; R
+Q: Who sang the hit "Road"?
+A: The Tora-Bu-Ryu | Gen Takayama | Marcia | The Blue Hearts
+
 ; ---- Showbiz & music, tier 2 ----
 #1313
 Q: In kabuki, men play every part. What are male roles called?
