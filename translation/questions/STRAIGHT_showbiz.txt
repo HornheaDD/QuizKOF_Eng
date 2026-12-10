@@ -7,24 +7,244 @@
 
 ; ---- Showbiz & music, tier 1 ----
 #0976
+; JP: １９６０年代に、ジャマイカから　発生した軽音楽は？ | レゲエ / サルサ / ヘビーメタル / ジャズ
+; K
 Q: Which kind of music came from Jamaica in the 1960s?
 A: Reggae | Salsa | Heavy metal | Jazz
 
 #0977
+; JP: １９７８年ピンクレディが、　　　日本レコード大賞をとった曲は？ | ＵＦＯ / ウォンテッド / ペッパー部長 / サウスポー
+; R
 Q: Which Pink Lady song won the 1978 Japan Record Award?
 A: UFO | Wanted | Pepper Keibu | Southpaw
 
+#0978
+; JP: ＮＨＫ大河ドラマ「独眼竜政宗」の脚本を書いたのは？ | ジェームス三木 / 鎌田敏夫 / 和田　勉 / 渡辺　謙
+; R
+Q: Who wrote the NHK drama "One-Eyed Dragon Masamune"?
+A: James Miki | Toshio Kamata | Ben Wada | Ken Watanabe
+
+#0979
+; JP: １９８７年に瀬川瑛子が、　　　　日本有線大賞で大賞をとった曲は？ | 命くれない / いつでも夢を / 北酒場 / 女のみち
+; R - not verified
+Q: Which Eiko Segawa song won a 1987 cable radio award?
+A: Inochi Kurenai | Itsudemo Yume o | Kita Sakaba | Onna no Michi
+
 #0980
+; JP: １９９１年にエイズ死したフレディ・マーキュリーがいたグループは？ | クイーン / キッス / イーグルス / ポリス
+; R
 Q: Freddie Mercury died of AIDS in 1991. Which band was he in?
 A: Queen | Kiss | Eagles | The Police
 
+#0981
+; JP: １９９１年、三井のリハウスのＣＭでデビューしたのは？ | 一色紗英 / 宮沢りえ / 松雪泰子 / 牧瀬里穂
+; R - not verified
+Q: Who debuted in 1991 in a Mitsui Rehouse commercial?
+A: Sae Isshiki | Rie Miyazawa | Y. Matsuyuki | Riho Makise
+
+#0982
+; JP: １９９２年の公演を最後に解散した野田秀樹の主宰する劇団は？ | 夢の遊眠社 / 第七病棟 / 第三舞台 / 月夜果実店
+; R
+Q: Which Hideki Noda theater troupe broke up in 1992?
+A: Yumeno Yuminsha | Daishichi Byoto | Daisan Butai | Tsukiyo Kajitsu
+
 #0983
+; JP: ２４時間ロックビデオを流しているアメリカの有線テレビ局は？ | ＭＴＶ / ＡＢＣ / ＣＮＮ / 朝まで生テレビ
+; K - 4th option was a Japanese talk show
 Q: Which US cable channel plays rock videos 24 hours a day?
 A: MTV | ABC | CNN | C-SPAN
 
+#0984
+; JP: ４９０万枚のヒット曲「およげ！　たいやきくん」の歌手は？ | 子門真人 / 田中星児 / 尾崎紀世彦 / ささきいさお
+; R
+Q: Who sang the giant hit "Oyoge! Taiyaki-kun"?
+A: Masato Shimon | Seiji Tanaka | Kiyohiko Ozaki | Isao Sasaki
+
+#0985
+; JP: ９３年秋から「平成教育委員会」の学級委員長になった女子アナは誰？ | 中井美穂 / 八木亜紀子 / 大坪千夏 / 中山美穂
+; R - Japanese Wikipedia has Miho Nakai as acting president from December 1993
+Q: Who became "Heisei Board of Education" class head in 1993?
+A: Miho Nakai | Akiko Yagi | Chika Otsubo | Miho Nakayama
+
+#0986
+; JP: １９９４年３月に亡くなった、　　安井かずみの夫は？ | 加藤和彦 / ばんばひろふみ / 坂本龍一 / 喜太郎
+; R
+Q: Who was the husband of Kazumi Yasui, who died in March 1994?
+A: Kazuhiko Kato | H. Banba | R. Sakamoto | Kitaro
+
 #0987
+; JP: カナダのサーカス「シルク・ドゥ・ソレイユ」が上演したのは？ | サルティンバンコ / キャッツ / アニー / オクラホマ！
+; K
 Q: Which show did Canada's Cirque du Soleil perform?
 A: Saltimbanco | Cats | Annie | Oklahoma!
+
+#0988
+; JP: Ｂ２１スペシャルのヒロミと、　　結婚したタレントは？ | 松本伊代 / 松本典子 / 松本明子 / 松本人志
+; R
+Q: Which star married Hiromi of the trio B21 Special?
+A: Iyo Matsumoto | N. Matsumoto | A. Matsumoto | H. Matsumoto
+
+#0989
+; JP: ＣＭから火がついた、広瀬香美の　ヒット曲は「[?][?]の神様」？ | ロマンス / 情熱 / ときめき / ワタシの
+; R
+Q: Kohmi Hirose's hit from a TV ad is "God of ____".
+A: Romance | Passion | Heartbeats | Mine
+
+#0990
+; JP: ＫＡＮのヒット曲「[?][?]は勝つ」？ | 愛 / 変 / 受 / 恋
+; R
+Q: Complete the title of KAN's hit song: "____ Wins".
+A: Love | Weird | Accepting | Romance
+
+#0991
+; JP: Ｍ・ジャクソンが、「スリラー」の次にリリースしたアルバムは？ | バッド / エロチカ / アンプラグド / イン・ザ・ミラー
+; K
+Q: Which album did Michael Jackson release after "Thriller"?
+A: Bad | Erotica | Unplugged | In the Mirror
+
+#0992
+; JP: ＮＨＫの連続ドラマ、「ひらり」の舞台となったのは？ | 相撲部屋 / 豆腐屋 / 魚市場 / 銭湯
+; R
+Q: Where is the NHK drama series "Hirari" set?
+A: Sumo stable | Tofu shop | Fish market | Bathhouse
+
+#0993
+; JP: ＮＯＫＫＯが所属したグループは？ | レベッカ / パール / バービーボーイズ / オメガドライブ
+; R
+Q: Which group was the singer NOKKO in?
+A: Rebecca | Pearl | Barbee Boys | Omega Drive
+
+#0994
+; JP: ＴＢＳで、山田邦子司会の人気番組「もぎたて！[?][?]大使」？ | バナナ / マグマ / 地獄 / バハマ
+; R
+Q: TBS's Kuniko Yamada show is "Fresh! ____ Ambassador".
+A: Banana | Magma | Hell | Bahama
+
+#0995
+; JP: ＴＢＳ系ドラマ、矢沢永吉初主演の「[?][?]よさらば」？ | アリ / 武器 / セミ / トンボ
+; R
+Q: Eikichi Yazawa's first starring TV drama is "Farewell, ____".
+A: Ants | Arms | Cicadas | Dragonflies
+
+#0996
+; JP: ＴＢＳ系の時代劇「大岡越前」の、榊原伊織の職業は？ | 医者 / 町娘 / 遊び人 / 芸者
+; R
+Q: In "Ooka Echizen", what is Iori Sakakibara's job?
+A: Doctor | Town girl | Playboy | Geisha
+
+#0997
+; JP: ＴＢＳ系の時代劇「水戸黄門」で、初代黄門様を演じたのは？ | 東野英次郎 / 東野英心 / 西村　晃 / 佐野浅夫
+; R
+Q: Who was the first star of the TBS drama "Mito Komon"?
+A: Eijiro Tono | Eishin Tono | Ko Nishimura | Asao Sano
+
+#0998
+; JP: ＴＨＥ　ＢＯＯＭのボーカル、　　宮沢和史と結婚したのは？ | 光岡ディオン / 奥山佳恵 / 山口美江 / 西田ひかる
+; R
+Q: Who married Kazufumi Miyazawa, singer of THE BOOM?
+A: Dionne Mitsuoka | Yoshie Okuyama | M. Yamaguchi | H. Nishida
+
+#0999
+; JP: ＺＡＲＤのボーカリストは？ | 坂井泉水 / 中山美穂 / 浦江アキコ / 近藤サト
+; R
+Q: Who is the vocalist of ZARD?
+A: Izumi Sakai | Miho Nakayama | Akiko Urae | Sato Kondo
+
+#1000
+; JP: 稲妻落し、Ｘ攻撃などの技が、　　登場したバレーボールドラマは？ | サインはＶ / スワンの涙 / エースをねらえ / レシーブ一直線
+; R
+Q: Which volleyball drama had the "X Attack"?
+A: Sign Is V | Swan's Tears | Aim for the Ace | Receive!
+
+#1001
+; JP: うじきつよしのいた、　　　　　　ロックグループは？ | 子供ばんど / Ｃ−Ｃ−Ｂ / ＲＣサクセション / イモ欽トリオ
+; R
+Q: Which rock group was Tsuyoshi Ujiki in?
+A: Kodomo Band | C-C-B | RC Succession | Imokin Trio
+
+#1002
+; JP: うつみ宮土理が、二代目みどり先生をしていた人気幼児番組は？ | ロンパールーム / こどもショー / 時間ですよ！ / 三匹のこぶた
+; R
+Q: Midori Utsumi was the second Miss Midori on which kids' show?
+A: Romper Room | Kodomo Show | It's Time! | 3 Little Pigs
+
+#1003
+; JP: おなじみの唱歌「たきび」に、　　歌われている冬の花は？ | さざんか / チューリップ / ハイビスカス / ひまわり
+; R
+Q: Which winter flower is in the children's song "Takibi"?
+A: Sasanqua | Tulip | Hibiscus | Sunflower
+
+#1004
+; JP: さくらももこの、初めてのエッセーのタイトルは？ | もものかんづめ / ももこの部屋 / おしゃべりももこ / もも図鑑
+; R
+Q: What was Momoko Sakura's first book of essays?
+A: Momo Kanzume | Momoko's Room | Chatty Momoko | Momo Pictures
+
+#1005
+; JP: たけし軍団の中で、立川談志の弟子だったのは？ | ダンカン / なべやかん / ラッシャー板前 / つまみ枝豆
+; R
+Q: Who in Takeshi's Army was a pupil of Danshi Tatekawa?
+A: Dankan | Nabe Yakan | R. Itamae | T. Edamame
+
+#1006
+; JP: たのきんトリオといえば、田原俊彦近藤真彦と誰？ | 野村義男 / 野々村真 / 野村宏伸 / 野口五郎
+; R
+Q: The Tanokin Trio was Toshihiko Tahara, Masahiko Kondo and?
+A: Yoshio Nomura | Makoto Nonomura | H. Nomura | Goro Noguchi
+
+#1007
+; JP: とんねるずが発表した、アルバムのタイトルは？ | みのもんたの逆襲 / なべおさみの上陸 / かとうれいこの魂 / つみきみほの世界
+; R
+Q: What is the title of an album by the Tunnels?
+A: Mino Monta | Osami Nabe | Reiko Kato | Miho Tsumiki
+
+#1008
+; JP: とんねるずの二人が、名誉初段を　もらった競技は？ | 卓球 / 華道 / 茶道 / バトミントン
+; R - not verified
+Q: In which sport did the Tunnels get honorary black belts?
+A: Table tennis | Flower art | Tea ceremony | Badminton
+
+#1009
+; JP: とんねるずの木梨憲武の　　　　　実家の家業は？ | 自転車屋 / おもちゃ屋 / 駄菓子屋 / デパート経営
+; R
+Q: What is the family business of Noritake of the Tunnels?
+A: Bicycle shop | Toy shop | Candy shop | Dept. store
+
+#1010
+; JP: 元フリッパーズ・ギターの　　　　小山田圭吾の新しいユニット名は？ | コーネリアス / カステラ / ｃｌａｓｓ / ｔｒｆ
+; R
+Q: What is ex-Flipper's Guitar Keigo Oyamada's new act called?
+A: Cornelius | Castella | class | trf
+
+#1011
+; JP: ものまねで人気の清水アキラがいたグループといえば？ | ハンダース / オフコース / あのねのね / ツーツーレロレロ
+; R
+Q: Which group was the impressionist Akira Shimizu in?
+A: The Handers | Off Course | Anone no Ne | Tsu-Tsu-Rero
+
+#1012
+; JP: ものまね四天王のうち、スキーで、国体に出場した経験をもつのは？ | 清水アキラ / コロッケ / 栗田貫一 / モト冬樹
+; R
+Q: Which of the 4 impression kings skied at the National Games?
+A: Akira Shimizu | Korokke | Kanichi Kurita | Fuyuki Moto
+
+#1013
+; JP: アイドルのあだ名で「ミポリン」は中山美穂、では「エリリン」は誰？ | 田村英里子 / 新田恵利 / 平松愛理 / 渡辺えり子
+; R
+Q: "Miporin" is Miho Nakayama. Who is "Eririn"?
+A: Eriko Tamura | Eri Nitta | Eri Hiramatsu | Eriko Watanabe
+
+#1014
+; JP: アイドル歌手の時は小原靖子、　　「イカ天」で人気になったのは？ | 相原　勇 / 森口博子 / 山瀬まみ / 井森美幸
+; R
+Q: Which "Ika-ten" star was once the idol Yasuko Ohara?
+A: Yu Aihara | H. Moriguchi | Mami Yamase | Miyuki Imori
+
+#1015
+; JP: 俳優のクリント・イーストウッドやアニメのルパン三世の声といえば？ | 山田康雄 / 野沢那智 / 水島　裕 / 常田富士雄
+; R
+Q: Who is the Japanese voice of Lupin III and Clint Eastwood?
+A: Yasuo Yamada | Nachi Nozawa | Yu Mizushima | F. Tokita
 
 ; ---- Showbiz & music, tier 2 ----
 #1313

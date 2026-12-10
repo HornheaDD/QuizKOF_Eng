@@ -5362,6 +5362,27 @@ Src: https://en.wikipedia.org/wiki/A_Wild_Hare
 Status: ok
 
 ; ---- Showbiz & music
+#0977
+; WAS: Which Pink Lady song won the 1978 Japan Record Award? | UFO
+Q: Which group had the 1978 disco hit "Y.M.C.A."?
+A: Village People | Bee Gees | Chic | ABBA
+Src: https://en.wikipedia.org/wiki/Y.M.C.A._(song)
+Status: ok
+
+#0978
+; WAS: Who wrote the NHK drama "One-Eyed Dragon Masamune"? | James Miki
+Q: Who produced "Beverly Hills, 90210" and "Dynasty"?
+A: Aaron Spelling | Steven Bochco | Norman Lear | Dick Wolf
+Src: https://en.wikipedia.org/wiki/Aaron_Spelling
+Status: ok
+
+#0979
+; WAS: Which Eiko Segawa song won a 1987 cable radio award? | Inochi Kurenai
+Q: Who sang the 1987 hit "Never Gonna Give You Up"?
+A: Rick Astley | George Michael | Jason Donovan | Billy Ocean
+Src: https://en.wikipedia.org/wiki/Never_Gonna_Give_You_Up
+Status: ok
+
 #0980
 ; WAS: Freddie Mercury died of AIDS in 1991. Which band was he in? | Queen / Kiss / Eagles / The Police
 ; (user, 2026-12-07: the straight edition keeps the original question; this one asks his birth name)
@@ -5369,3 +5390,228 @@ Q: What was Freddie Mercury's name at birth?
 A: Farrokh Bulsara | Reginald Dwight | Gordon Sumner | David Jones
 Src: https://en.wikipedia.org/wiki/Freddie_Mercury
 Status: ok
+
+#0981
+; WAS: Who debuted in 1991 in a Mitsui Rehouse commercial? | Sae Isshiki
+Q: Which twins share the role of Michelle on "Full House"?
+A: The Olsens | The Nelsons | The Landers | The Lawrences
+Src: https://en.wikipedia.org/wiki/Full_House
+Status: ok
+
+#0982
+; WAS: Which Hideki Noda theater troupe broke up in 1992? | Yumeno Yuminsha
+Q: Which comedy group made "Flying Circus"?
+A: Monty Python | The Goons | The Goodies | The Young Ones
+Src: https://en.wikipedia.org/wiki/Monty_Python
+Status: ok
+
+#0984
+; WAS: Who sang the giant hit "Oyoge! Taiyaki-kun"? | Masato Shimon
+Q: Who had a 1992 hit with "Achy Breaky Heart"?
+A: Billy Ray Cyrus | Garth Brooks | Alan Jackson | Clint Black
+Src: https://en.wikipedia.org/wiki/Achy_Breaky_Heart
+Status: ok
+
+#0985
+; WAS: Who became "Heisei Board of Education" class head in 1993? | Miho Nakai
+Q: Who took over "The Tonight Show" from Johnny Carson?
+A: Jay Leno | D. Letterman | Conan O'Brien | Arsenio Hall
+Src: https://en.wikipedia.org/wiki/The_Tonight_Show_with_Jay_Leno
+Status: ok
+
+#0986
+; WAS: Who was the husband of Kazumi Yasui, who died in March 1994? | Kazuhiko Kato
+Q: Which singer was married to Nirvana's Kurt Cobain?
+A: Courtney Love | Kim Gordon | Kim Deal | Liz Phair
+Src: https://en.wikipedia.org/wiki/Courtney_Love
+Status: ok
+
+#0988
+; WAS: Which star married Hiromi of the trio B21 Special? | Iyo Matsumoto
+Q: Which star did Lisa Marie Presley marry in 1994?
+A: Michael Jackson | Prince | George Michael | Billy Idol
+Src: https://en.wikipedia.org/wiki/Lisa_Marie_Presley
+Status: ok
+
+#0989
+; WAS: Kohmi Hirose's hit from a TV ad is "God of ____". | Romance
+Q: Nirvana's 1991 hit is "Smells Like ____".
+A: Teen Spirit | Body Odor | The Wind | Nirvana
+Src: https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit
+Status: ok
+
+#0990
+; WAS: Complete the title of KAN's hit song: "____ Wins". | Love
+Q: Meat Loaf's 1993 hit is "I'd Do Anything for ____".
+A: Love | Money | Fame | You
+Src: https://en.wikipedia.org/wiki/I'd_Do_Anything_for_Love_(But_I_Won't_Do_That)
+Status: ok
+
+#0992
+; WAS: Where is the NHK drama series "Hirari" set? | Sumo stable
+Q: In which city is the sitcom "Cheers" set?
+A: Boston | New York | Chicago | Philadelphia
+Src: https://en.wikipedia.org/wiki/Cheers
+Status: ok
+
+#0993
+; WAS: Which group was the singer NOKKO in? | Rebecca
+Q: Which group was Bobby Brown in before he went solo?
+A: New Edition | Boyz II Men | Jodeci | The Jacksons
+Src: https://en.wikipedia.org/wiki/New_Edition
+Status: ok
+
+#0994
+; WAS: TBS's Kuniko Yamada show is "Fresh! ____ Ambassador". | Banana
+Q: Who hosts "Wheel of Fortune" with Vanna White?
+A: Pat Sajak | Alex Trebek | Bob Barker | Wink Martindale
+Src: https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)
+Status: ok
+
+#0995
+; WAS: Eikichi Yazawa's first starring TV drama is "Farewell, ____". | Ants
+Q: Which sitcom opens with the song "I'll Be There for You"?
+A: Friends | Seinfeld | Norm | Ellen
+Src: https://en.wikipedia.org/wiki/I'll_Be_There_for_You_(The_Rembrandts_song)
+Status: ok
+
+#0996
+; WAS: In "Ooka Echizen", what is Iori Sakakibara's job? | Doctor
+Q: What is Dr. Frasier Crane's job?
+A: Psychiatrist | Dentist | Surgeon | Veterinarian
+Src: https://en.wikipedia.org/wiki/Frasier
+Status: ok
+
+#0997
+; WAS: Who was the first star of the TBS drama "Mito Komon"? | Eijiro Tono
+Q: Who played Captain Kirk in the original "Star Trek"?
+A: William Shatner | Leonard Nimoy | Patrick Stewart | DeForest Kelley
+Src: https://en.wikipedia.org/wiki/James_T._Kirk
+Status: ok
+
+#0998
+; WAS: Who married Kazufumi Miyazawa, singer of THE BOOM? | Dionne Mitsuoka
+Q: Which supermodel did Billy Joel marry in 1985?
+A: C. Brinkley | C. Crawford | C. Schiffer | C. Turlington
+Src: https://en.wikipedia.org/wiki/Christie_Brinkley
+Status: ok
+
+#0999
+; WAS: Who is the vocalist of ZARD? | Izumi Sakai
+Q: Who is the lead singer of U2?
+A: Bono | The Edge | Sting | Slash
+Src: https://en.wikipedia.org/wiki/U2
+Status: ok
+
+#1000
+; WAS: Which volleyball drama had the "X Attack"? | Sign Is V
+Q: Which TV show is about lifeguards in California?
+A: Baywatch | Melrose Place | Miami Vice | CHiPs
+Src: https://en.wikipedia.org/wiki/Baywatch
+Status: ok
+
+#1001
+; WAS: Which rock group was Tsuyoshi Ujiki in? | Kodomo Band
+Q: Which heavy metal band did Ozzy Osbourne first sing for?
+A: Black Sabbath | Judas Priest | Iron Maiden | Led Zeppelin
+Src: https://en.wikipedia.org/wiki/Ozzy_Osbourne
+Status: ok
+
+#1002
+; WAS: Midori Utsumi was the second Miss Midori on which kids' show? | Romper Room
+Q: Which kids' TV host always puts on a cardigan and sneakers?
+A: Mister Rogers | Pee-wee Herman | Bozo | Captain Noah
+Src: https://en.wikipedia.org/wiki/Mister_Rogers'_Neighborhood
+Status: ok
+
+#1003
+; WAS: Which winter flower is in the children's song "Takibi"? | Sasanqua
+Q: Poison's 1988 hit is "Every Rose Has Its ____".
+A: Thorn | Day | Name | Bud
+Src: https://en.wikipedia.org/wiki/Every_Rose_Has_Its_Thorn
+Status: ok
+
+#1004
+; WAS: What was Momoko Sakura's first book of essays? | Momo Kanzume
+Q: What is Jerry Seinfeld's 1993 book called?
+A: SeinLanguage | Couplehood | Private Parts | Fatherhood
+Src: https://en.wikipedia.org/wiki/SeinLanguage
+Status: ok
+
+#1005
+; WAS: Who in Takeshi's Army was a pupil of Danshi Tatekawa? | Dankan
+Q: Who was NOT a "Saturday Night Live" cast member?
+A: Jim Carrey | Eddie Murphy | Bill Murray | Mike Myers
+Src: https://en.wikipedia.org/wiki/Jim_Carrey
+Status: ok
+
+#1006
+; WAS: The Tanokin Trio was Toshihiko Tahara, Masahiko Kondo and? | Yoshio Nomura
+Q: The Bee Gees are the brothers Barry, Robin and ____.
+A: Maurice | Andy | Morris | Marvin
+Src: https://en.wikipedia.org/wiki/Bee_Gees
+Status: ok
+
+#1007
+; WAS: What is the title of an album by the Tunnels? | Mino Monta
+Q: What was the Beastie Boys' first album?
+A: Licensed to Ill | Paul's Boutique | Check Your Head | Raising Hell
+Src: https://en.wikipedia.org/wiki/Licensed_to_Ill
+Status: ok
+
+#1008
+; WAS: In which sport did the Tunnels get honorary black belts? | Table tennis
+Q: In "Happy Days", what did the Fonz jump over on water skis?
+A: A shark | A whale | A speedboat | A pier
+Src: https://en.wikipedia.org/wiki/Jumping_the_shark
+Status: ok
+
+#1009
+; WAS: What is the family business of Noritake of the Tunnels? | Bicycle shop
+Q: In "Sanford and Son", what is the family business?
+A: Junkyard | Barbershop | Bakery | Dry cleaning
+Src: https://en.wikipedia.org/wiki/Sanford_and_Son
+Status: ok
+
+#1010
+; WAS: What is ex-Flipper's Guitar Keigo Oyamada's new act called? | Cornelius
+Q: What did Prince change his name to in 1993?
+A: A symbol | A number | Duke | The King
+Src: https://en.wikipedia.org/wiki/Prince_(musician)
+Status: ok
+
+#1011
+; WAS: Which group was the impressionist Akira Shimizu in? | The Handers
+Q: Which band did Peter Gabriel leave in 1975?
+A: Genesis | Yes | Pink Floyd | King Crimson
+Src: https://en.wikipedia.org/wiki/Peter_Gabriel
+Status: ok
+
+#1012
+; WAS: Which of the 4 impression kings skied at the National Games? | Akira Shimizu
+Q: Which bodybuilder played TV's "The Incredible Hulk"?
+A: Lou Ferrigno | Hulk Hogan | Sly Stallone | Dolph Lundgren
+Src: https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1978_TV_series)
+Status: ok
+
+#1013
+; WAS: "Miporin" is Miho Nakayama. Who is "Eririn"? | Eriko Tamura
+Q: Which rock star is nicknamed "The Boss"?
+A: B. Springsteen | Tom Petty | Bob Seger | John Mellencamp
+Src: https://en.wikipedia.org/wiki/Bruce_Springsteen
+Status: ok
+
+#1014
+; WAS: Which "Ika-ten" star was once the idol Yasuko Ohara? | Yu Aihara
+Q: Which rapper stars in "The Fresh Prince of Bel-Air"?
+A: Will Smith | LL Cool J | Ice Cube | MC Hammer
+Src: https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air
+Status: ok
+
+#1015
+; WAS: Who is the Japanese voice of Lupin III and Clint Eastwood? | Yasuo Yamada
+Q: Whose spooky voice is heard in "Thriller"?
+A: Vincent Price | Boris Karloff | Christopher Lee | Peter Cushing
+Src: https://en.wikipedia.org/wiki/Thriller_(song)
+Status: ok
+
