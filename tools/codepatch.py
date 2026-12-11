@@ -40,6 +40,11 @@ def card_routine():
 # Mode select: ストーリー is drawn from the list `b5 01 80 81 82 83 82 ff` (high byte, ?, low bytes) = tiles
 # 0xB580.. with the ー tile used twice. STORY needs 5 distinct tiles: point the list at 0xFF80-0xFF84 (menugfx.py)
 STORY_LIST = 0x69AE8
+# Level select (home mode): EASY / NORMAL / HARD / MVS share letter tiles 0xB58E-0xB599. Each list gets its own
+# tiles on page 0xFF (menugfx.py draws the words proportionally there); list lengths and ff bytes are kept, as
+# some lists have no end marker (the length comes from the caller).
+LEVEL_LISTS = [(0x69B00, 'b5018e8f909177ff', 0xFF56), (0x69B08, 'b501929394958f96', 0xFF5B),
+               (0x69B10, 'b501978f949877ff', 0xFF61), (0x69B18, 'b501959990ff', 0xFF66)]
 
 
 # Attract story crawl: scroll speed in its sprite object (0x26792: sprite 0x15D, 20 wide, map 0x34113, ...),
@@ -56,6 +61,12 @@ def apply(d):
     d[CRAWL_SPEED:CRAWL_SPEED + 2] = CRAWL_SPEED_NEW.to_bytes(2, 'big')
     assert d[STORY_LIST:STORY_LIST + 8].hex() == 'b5018081828382ff', 'mode select list moved?'
     d[STORY_LIST:STORY_LIST + 8] = bytes.fromhex('ff018081828384ff')
+    for a, orig, first in LEVEL_LISTS:
+        n = len(orig) // 2
+        assert d[a:a + n].hex() == orig, 'level select list moved? 0x%X' % a
+        tiles = [b for b in d[a + 2:a + n] if b != 0xFF]
+        d[a] = 0xFF
+        d[a + 2:a + 2 + len(tiles)] = bytes(range(first & 0xFF, (first & 0xFF) + len(tiles)))
     code = card_routine()
     assert d[CARD_ROUTINE:CARD_ROUTINE + len(code)] == b'\xff' * len(code), 'card routine space not free'
     d[CARD_ROUTINE:CARD_ROUTINE + len(code)] = code

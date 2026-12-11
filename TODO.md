@@ -42,6 +42,13 @@
 - [x] VS tie banner: DRAW (drawgfx.py); full audit of sprites and backgrounds for leftover Japanese — 2026-12-11
 - [x] Tournament table and banners: MATCH 1 / MATCH 2 / SEMIFINAL / FINAL (tourneygfx.py) — 2026-12-10
 
+## Ideas for later (user, 2026-12-11)
+- [ ] Credits scroll: add translation credits after the original staff ("Translated by HornHeaDD", thanks to the
+      testers). Names to come from the user, best once testing is finished. First find how the scroll is stored (text
+      list or graphics), which characters its lettering has, and whether its length is timed.
+- [x] Flashier menu text: MODE SELECT (STORY / VS QUIZ / PROFILES) and LEVEL SELECT (EASY / NORMAL / HARD / MVS)
+      now bold; the user chose bold over italic, outlined and brush from a mockup.
+
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
 - [ ] README with patching instructions; test on other emulators / hardware

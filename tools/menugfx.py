@@ -6,8 +6,13 @@ Mode select items (sprite strips drawn from byte lists at 0x69AE8: `b5 01 <low b
               (Not "blank" tiles inside the art: 0xB59A looks unused but is filler in the win animation.)
   対戦クイズ  0xB584-0xB588
   キャラ紹介  0xB589-0xB58D  (third item, only shown in home/AES mode; leads to the character profiles)
+Level select (home mode; English in the original): the next lists, one letter per tile, letters shared between
+words (0xB58E-0xB599 = E A S Y N O R M L H D V, 0xB577 blank). EASY / NORMAL / HARD / MVS are repointed to their
+own tiles 0xFF56-0xFF68 (codepatch.LEVEL_LISTS) so they can be set proportionally; the shared letter tiles stay
+in use by the YES / NO lists after them and are redrawn one bold letter per tile.
 Style of the originals: 1-pixel strokes on tile rows 1-14, colour by row (3 at the top, 4..D on rows 5..14 —
-the item palettes turn that into the gradient), colour 2 shadow on the pixel to the right.
+the item palettes turn that into the gradient), colour 2 shadow on the pixel to the right. Ours: the same, with
+the strokes doubled to the right (bold), left-aligned at column 1 like the originals.
 Glyphs: font/menu_glyphs.txt. usage (preview): menugfx.py out.png
 """
 import os, sys
@@ -15,15 +20,19 @@ sys.path.insert(0, os.path.dirname(__file__))
 import pairfont, joingfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAP = 3                  # columns between letters (1 is taken by the shadow)
-SPACE = 6
+GAP = 1                  # blank columns between bold letters; the shadow sits in the first one
+SPACE = 5
 
-# (text, tiles, layout[, gap]): 'tile' = one letter centred per tile (like the Japanese), 'prop' = proportional,
-# centred. PROFILES needs gap 2 to fit 80 px (82 px at the default 3).
+# (text, tiles, layout): 'left' = proportional from column 1, 'tile' = one letter centred per tile.
 ITEMS = [
-    ('STORY',    [0xFF80, 0xFF81, 0xFF82, 0xFF83, 0xFF84], 'tile'),
-    ('VS QUIZ',  [0xB584, 0xB585, 0xB586, 0xB587, 0xB588], 'prop'),
-    ('PROFILES', [0xB589, 0xB58A, 0xB58B, 0xB58C, 0xB58D], 'prop', 2),
+    ('STORY',    [0xFF80, 0xFF81, 0xFF82, 0xFF83, 0xFF84], 'left'),
+    ('VS QUIZ',  [0xB584, 0xB585, 0xB586, 0xB587, 0xB588], 'left'),
+    ('PROFILES', [0xB589, 0xB58A, 0xB58B, 0xB58C, 0xB58D], 'left'),
+    ('EASY',     list(range(0xFF56, 0xFF5B)), 'left'),
+    ('NORMAL',   list(range(0xFF5B, 0xFF61)), 'left'),
+    ('HARD',     list(range(0xFF61, 0xFF66)), 'left'),
+    ('MVS',      list(range(0xFF66, 0xFF69)), 'left'),
+    ('EASYNORMLHDV', list(range(0xB58E, 0xB59A)), 'tile'),     # shared letters (YES / NO)
 ]
 
 
@@ -41,24 +50,24 @@ def colour(row):
     return 3 if row <= 4 else row - 1
 
 
-def render(text, ntiles, layout, gap=GAP):
+def render(text, ntiles, layout):
     g = load(); W = ntiles * 16
     ink = [[0] * W for _ in range(16)]
     def put(ch, x0):
         for y, r in enumerate(g[ch]):
             for x, c in enumerate(r):
-                if c == '#': ink[1 + y][x0 + x] = 1
+                if c == '#': ink[1 + y][x0 + x] = ink[1 + y][x0 + x + 1] = 1      # bold: doubled to the right
     if layout == 'tile':
         for i, ch in enumerate(text):
-            w = len(g[ch][0]); put(ch, i * 16 + (15 - w) // 2)
+            w = len(g[ch][0]); put(ch, i * 16 + (14 - w) // 2)
     else:
-        widths = [SPACE if ch == ' ' else len(g[ch][0]) for ch in text]
-        total = sum(widths) + gap * (len(text) - 1) + 1
+        widths = [SPACE if ch == ' ' else len(g[ch][0]) + 1 for ch in text]
+        total = 1 + sum(widths) + GAP * (len(text) - 1) + 1          # left margin, letters, gaps, last shadow
         if total > W: raise SystemExit('menu text too wide: %r (%d > %d px)' % (text, total, W))
-        x = (W - total) // 2
+        x = 1
         for ch, w in zip(text, widths):
             if ch != ' ': put(ch, x)
-            x += w + gap
+            x += w + GAP
     px = [[colour(y) if ink[y][x] else 0 for x in range(W)] for y in range(16)]
     for y in range(16):
         for x in range(1, W):
@@ -127,8 +136,8 @@ def apply_banner(c3, c4, d):
 def apply(c3, c4, d=None):
     """c3/c4: bytearrays of the C ROM pair holding tiles 0x8000-0xFFFF; d: P ROM (big-endian) for the banner layout."""
     if d is not None: apply_banner(c3, c4, d)
-    for text, tiles, layout, *gap in ITEMS:
-        for t, px in zip(tiles, render(text, len(tiles), layout, *gap)):
+    for text, tiles, layout in ITEMS:
+        for t, px in zip(tiles, render(text, len(tiles), layout)):
             if t >= 0xFB39:     # padding area: must still be empty
                 o = (t - 0x8000) * 64
                 assert not any(c3[o:o + 64]) and not any(c4[o:o + 64]), 'tile 0x%X not free' % t
@@ -138,10 +147,11 @@ def apply(c3, c4, d=None):
 if __name__ == '__main__':
     from PIL import Image
     pal = [(0, 0, 80), (0, 0, 0), (60, 30, 0)] + [(255, 255 - i * 14, 40) for i in range(13)]
-    im = Image.new('RGB', (80, 20 * len(ITEMS)), pal[0])
-    for k, (text, tiles, layout, *gap) in enumerate(ITEMS):
-        for i, px in enumerate(render(text, len(tiles), layout, *gap)):
+    W = 16 * max(len(t) for _, t, _ in ITEMS)
+    im = Image.new('RGB', (W, 20 * len(ITEMS)), pal[0])
+    for k, (text, tiles, layout) in enumerate(ITEMS):
+        for i, px in enumerate(render(text, len(tiles), layout)):
             for y in range(16):
                 for x in range(16):
                     if px[y][x]: im.putpixel((i * 16 + x, k * 20 + y), pal[px[y][x]])
-    im.resize((480, 120 * len(ITEMS)), Image.NEAREST).save(sys.argv[1])
+    im.resize((W * 4, 80 * len(ITEMS)), Image.NEAREST).save(sys.argv[1])

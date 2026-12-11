@@ -194,8 +194,14 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
   itself is on a timer (closing line at ~frame 2920 from power-on), so the crawl speed only changes how much empty
   screen follows: patched 0xA000 -> 0x8000 (0.625 -> 0.5 px/frame, codepatch.py), text clears just in time.
 - Mode-select items: tiles 0xB580-0xB588 (C3/C4), drawn from byte lists at 0x69AE8 (`b5 01 <low bytes> ff`, more
-  lists follow for other menus). Redrawn in English by `tools/menugfx.py` (glyphs `font/menu_glyphs.txt`); the repeated
-  ー of ストーリー (5th byte, 0x69AEE) is repointed to blank tile 0xB59A.
+  lists follow for other menus; the first byte is the tile page, the length comes from the caller, as some lists have
+  no `ff`). Redrawn in English by `tools/menugfx.py` (glyphs `font/menu_glyphs.txt`), bold: the 1-pixel strokes
+  doubled to the right, colour by row, shadow colour 2. ストーリー repeats its ー tile, so STORY is repointed to page
+  0xFF (0xFF80-0xFF84, codepatch.py).
+- Level select (home mode, already English): lists at 0x69B00 EASY, 0x69B08 NORMAL, 0x69B10 HARD, 0x69B18 MVS, then
+  0x69B1E YES (Y E S) and 0x69B24 NO (N, blank, O); one letter per tile, letters shared (0xB58E-0xB599 = E A S Y N
+  O R M L H D V, 0xB577 blank). The four level words are repointed to their own tiles 0xFF56-0xFF68 and set
+  proportionally in bold; the shared letters (still used by YES / NO) are redrawn bold, one per tile.
 - Quota-clear banner ノルマクリア + 万歳: sprite def at 0x673DE (`0600`, then 12 columns x 4 tile words), tiles
   0xB4F9-0xB512, palette 22; 0xB411 = shared blank cell (also filler elsewhere — keep empty). Fill colours run in
   2-row bands 7,6,5,4,3,2,1,8, outline F, drop shadow D; 万歳 is A with outline 9. Redrawn by `menugfx.py` from
