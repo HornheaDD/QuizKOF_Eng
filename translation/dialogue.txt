@@ -157,10 +157,10 @@ Quota -2!{page}For one quota quiz, your quota is cut by two.
 Time Slow!{page}For one quiz, the countdown runs more slowly.
 
 #0051
-Double Count!{page}For one quota quiz, each right answer counts as two.
+Double Points!{page}For one quota quiz, each right answer counts as two.
 
 #0052
-A real bargain, sir!{page}Full heal, Time Slow and Double Count, all in one!
+A real bargain, sir!{page}Full heal, Time Slow and Double Points, all in one!
 
 #0053
 Speed Up! You can spin the counter twice on the board.
@@ -211,7 +211,7 @@ Quota -2, then.
 Time Slow, then.
 
 #0069
-Double Count, then.
+Double Points, then.
 
 #0070
 ?=Bargain, then.
@@ -289,7 +289,7 @@ Quota -2
 Time Slow
 
 #0095
-Double Count
+Double Points
 
 #0096
 ?=Bargain
@@ -358,7 +358,7 @@ It's Quota -2!{page}Use it in a quota quiz to cut the quota by two!
 It's Time Slow!{page}Use it in a quota quiz to slow down the countdown!
 
 #0118
-It's Double Count!{page}Use it in a quota quiz and each answer clears two!
+It's Double Points!{page}Use it in a quota quiz and each answer clears two!
 
 #0119
 It's ?=Bargain!{page}Use it in a quota quiz. It's a real bargain!
@@ -397,7 +397,7 @@ It's Quota -2!{page}Use it in a quota quiz to cut the quota by two!
 It's Time Slow!{page}Use it in a quota quiz to slow down the countdown!
 
 #0131
-It's Double Count!{page}Use it in a quota quiz and each answer clears two!
+It's Double Points!{page}Use it in a quota quiz and each answer clears two!
 
 #0132
 It's ?=Bargain!{page}Use it in a quota quiz. It's a real bargain!
@@ -436,7 +436,7 @@ It's Quota -2!{page}Use it in a quota quiz to cut the quota by two!
 It's Time Slow!{page}Use it in a quota quiz to slow down the countdown!
 
 #0144
-It's Double Count!{page}Use it in a quota quiz and each answer clears two!
+It's Double Points!{page}Use it in a quota quiz and each answer clears two!
 
 #0145
 It's ?=Bargain!{page}Use it in a quota quiz. It's a real bargain!
@@ -3934,10 +3934,10 @@ Got the item "Quota -2"!{page}For one quota quiz, your quota is cut by two.
 Got the item "Time Slow"!{page}For one quiz, the countdown runs more slowly.
 
 #1310
-Got the item "Double Count"!{page}For one quota quiz, each right answer counts as two.
+Got the item "Double Points"!{page}For one quota quiz, each right answer counts as two.
 
 #1311
-Got the item "?=Bargain"!{page}Full heal, Time Slow and Double Count, all in one!
+Got the item "?=Bargain"!{page}Full heal, Time Slow and Double Points, all in one!
 
 #1312
 Got the item "Speed Up"!{page}You can spin the counter twice on the board.

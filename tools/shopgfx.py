@@ -92,7 +92,7 @@ ONE = [(9, 14)]
 # frame -> (lines, layout)   layout: list of (top, height); a line is text, or (text, x0) to pin it
 PLATES = {
     12: (['FULL', 'HEAL'], TWO),
-    13: (['DOUBLE', 'COUNT'], TWO),
+    13: (['DOUBLE', 'POINTS'], TWO),
     15: (['SPEED', 'UP'], TWO),
     16: None, 17: None,          # 2 / 3 CHOICES: special layout below
     18: (['TIME', 'SLOW'], TWO),

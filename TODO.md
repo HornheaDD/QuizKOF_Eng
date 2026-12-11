@@ -35,6 +35,9 @@
 
 ## Graphics (pre-drawn text)
 - [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
+- [ ] Find where the small leftover texts appear (leftovergfx.py: boss names in the fighter-name bar, sprite CONTINUE?,
+      CONTINUE / START OVER / RETURNING TO STORY) and check them on screen
+- [x] Tournament table and banners: MATCH 1 / MATCH 2 / SEMIFINAL / FINAL (tourneygfx.py) — 2026-12-10
 
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)

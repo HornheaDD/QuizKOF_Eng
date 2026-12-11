@@ -80,6 +80,11 @@ STUB = 0x20BE0                   # unread 0xFF run (titletext.py uses 0x20B40-0x
 # spawn (jsr at 0x5848) goes through TENS_STUB, which moves a tens 1 five more pixels right.
 TENS_JSR = 0x5848
 TENS_STUB = 0x3BF00              # 0xFF run after attractgfx.py's code/data
+# Slot Quiz: the machine's front panel is sprites 241-260, above the normal object list (81-240), so the gold reel
+# frames cut through the banner (in the original too). In that mode only (quiz mode word -$43DA(A5) = 0x10) every
+# banner object moves to the game's front object list (priority >= 0xF0, sprites 301-348). All four spawns end here.
+ONES_JSR = 0x588C
+FRONT_STUB = 0x3BF20
 
 
 def load_word():
@@ -125,7 +130,7 @@ def stub():
                          '0c6d0020bc30'      # cmpi.w #$20,-$43d0(a5)   tens digit 2+ (wider than a 1)?
                          '6502'              # bcs.s done
                          '5941'              # subq.w #4,d1             4 px more
-                         '4ef9') + SPAWN.to_bytes(4, 'big')   # done: jmp $120C2.l
+                         '4ef9') + FRONT_STUB.to_bytes(4, 'big')   # done: jmp FRONT_STUB
 
 
 def tens_stub():
@@ -136,7 +141,23 @@ def tens_stub():
                          '6602'            # bne.s +2
                          '5a41'            # addq.w #5,d1
                          '301f'            # move.w (sp)+,d0
-                         '4ef9') + SPAWN.to_bytes(4, 'big')   # jmp $120C2.l
+                         '4ef9') + FRONT_STUB.to_bytes(4, 'big')   # jmp FRONT_STUB
+
+
+def front_stub():
+    return (bytes.fromhex('4eb9') + SPAWN.to_bytes(4, 'big')   # jsr $120C2.l   (queues the object, last in the list)
+            + bytes.fromhex('0c6d0010bc26'      # cmpi.w #$10,-$43da(a5)   Slot Quiz?
+                            '6620'              # bne.s done
+                            '536d9a36'          # subq.w #1,-$65ca(a5)     take it back off the normal queue
+                            '117c00f00001'      # move.b #$f0,1(a0)        front priority
+                            '526d9ada'          # addq.w #1,-$6526(a5)     and queue it for the front list, as $12166
+                            '302d9ada'          # move.w -$6526(a5),d0
+                            'd040'              # add.w d0,d0
+                            '2f09'              # move.l a1,-(sp)
+                            '43ed9a8a'          # lea -$6576(a5),a1
+                            '33900000'          # move.w (a0),(a1,d0.w)
+                            '225f'              # movea.l (sp)+,a1
+                            '4e75'))            # done: rts
 
 
 def apply_banner(d, c3, c4):
@@ -160,6 +181,11 @@ def apply_banner(d, c3, c4):
     d[TENS_STUB:TENS_STUB + len(code)] = code
     assert d[TENS_JSR:TENS_JSR + 6] == bytes.fromhex('4eb9') + SPAWN.to_bytes(4, 'big')
     d[TENS_JSR + 2:TENS_JSR + 6] = TENS_STUB.to_bytes(4, 'big')
+    assert d[ONES_JSR:ONES_JSR + 6] == bytes.fromhex('4eb9') + SPAWN.to_bytes(4, 'big')
+    d[ONES_JSR + 2:ONES_JSR + 6] = FRONT_STUB.to_bytes(4, 'big')
+    code = front_stub()
+    assert d[FRONT_STUB:FRONT_STUB + len(code)] == b'\xff' * len(code), 'front stub space not free'
+    d[FRONT_STUB:FRONT_STUB + len(code)] = code
     assert d[DELAY_AT:DELAY_AT + 8].hex() == DELAY_OLD
     d[DELAY_AT:DELAY_AT + 8] = bytes.fromhex(DELAY_NEW)
 

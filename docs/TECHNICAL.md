@@ -137,6 +137,16 @@ the option labels are read from the ROM each time.
   -> BOUT 1 / BOUT 2 / FINAL BOUT in brush (new tiles 0xFD60..); fight-start 始め (`B4 02` at 0x6734C / 0x6735E) -> READY / GO!
   in place, brush lettering sized by joingfx.brush_fit to keep off GO!'s blank cell (same for YOU / WIN, wingfx.py).
   VS mode reached in MAME: 3 coins, 2 Players Start, one Down on MODE SELECT, then A on both sides.
+- Colosseum tournament (`tools/tourneygfx.py`): table rows 第一試合 / 第二試合 / 準決勝 / 決勝 (`E2 pp` + 16 low bytes at
+  0x774C4 + 18n, 128x32) and the banner before each fight (0x7750C, 0x7753C: `E2 03` + 45 low bytes, 240x48; 0x7756C,
+  0x775EE: `04 00` + 64 / 56 tile words, 256x64 / 224x64) -> MATCH 1 / MATCH 2 / SEMIFINAL / FINAL in brush lettering.
+  New tiles 0xFD93.. and 0xFB9C.., the rest reuses the old lettering tiles. Checked in MAME, all four rounds.
+- Small leftovers (`tools/leftovergfx.py`): boss names GEESE / KRAUSER / TAKUMA / AMAKUSA for the fighter-name bar
+  (0x85D4-0x85E3), sprite CONTINUE? (0x8163-0x8166), and the lists CONTINUE / START OVER / RETURNING TO STORY at
+  0x76022-0x76043 (page 0xDF). Found by tile scan; where they appear in the game is not confirmed.
+- Round banner on the Slot Quiz: the machine's front panel is sprites 241-260 and the banner's normal object list is
+  81-240, so the reel frames covered it (also in the original). `hudgfx.front_stub()` (0x3BF20) moves the banner's
+  objects to the front object list (priority 0xF0, sprites 301-348) when the quiz mode word at 0x103C26 is 0x10.
 - Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
   nudges a tens "1" right so 11 doesn't read as "1 1".
 
