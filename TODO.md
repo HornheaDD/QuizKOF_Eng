@@ -54,6 +54,9 @@
 - [ ] README with patching instructions; test on other emulators / hardware
 
 ## Done
+- [x] Console mode: up to 8 s of black screen before the attract sequence (warning page timer restored from
+      backup RAM mid-count); the page now redraws itself (attractgfx.py)
+- [x] Right-answer jingle (sound 0x68) about 24% quieter, same notes and fade (soundpatch.py)
 - [x] Chapter card headings "Chapter One:" .. "Final Chapter:" (chaptergfx.py), how-to-play STICK label
       (howtogfx.py), title-screen text line (titletext.py),
       quiz HUD 正解率 -> CORRECT and question banner 第N問 -> "ROUND N", continue countdown -> CONTINUE? (hudgfx.py);

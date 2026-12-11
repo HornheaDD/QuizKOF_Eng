@@ -6,14 +6,19 @@ attract (0x4E8), whose sub-state -$43E8(A5) starts at 0 each time the BIOS hands
 
   sub-state != 0           -> STATE = 0, run the original handler
   request != 2 or STATE=-1 -> run the original handler
-  STATE = 0                -> queue the page record (clears rows 2-29 and draws the text, fix print queue 0x13244)
+  STATE % REDRAW = 0       -> queue the page record (clears rows 2-29 and draws the text, fix print queue 0x13244)
   every frame              -> palette 15 = white text / black shadow; STATE += 1; skip the original handler
-  STATE = FRAMES           -> queue the clear record, STATE = -1, the attract sequence starts as before
+  STATE >= FRAMES          -> queue the clear record, STATE = -1, the attract sequence starts as before
 
 Text: the game's fix font, bank 3 (upper case and digits at their ASCII codes, - = 0x36B as in LEVEL-4), attribute
 0xF3 = palette 15, bank 3. Bank 3 has no . or , (0x32C-0x32E are graphics), so they are drawn into empty fix tiles
 0x3EE / 0x3EF in the font's style (colour 7 at the bottom, colour E shadow); titletext.py uses 0x3E1-0x3EB.
 Code + records live in the unread 0xFF run 0x3B002-0x3BFFF. STATE is a RAM word that is zero in all dumps.
+STATE (0x10EE00) lies inside the game's backup RAM block (header: 0x10E000, 0xF00 bytes), which the MVS BIOS saves
+and restores when it hands over to the game: a run stopped mid-page comes back with STATE = 1..479. Drawing the
+page only at STATE = 0 then gave up to 8 s of black screen (seen in console mode, 2026-12-11), hence the redraw
+every REDRAW frames: the text shows within about a second from any starting value. (0x10EF00+ is not free either:
+it's the memory-card save buffer.)
 """
 import os, sys
 
@@ -23,6 +28,7 @@ PRINT = 0x13244
 BASE, END = 0x3B010, 0x3C000
 STATE = 0x10EE00
 FRAMES = 480                     # 8 seconds
+REDRAW = 64                      # the page is (re)queued whenever STATE is a multiple of this, see below
 PAL = 15
 ATTR = (PAL << 4) | 3            # palette 15, tile bank 3
 COL0, COLS = 1, 38               # visible fix columns 1-38
@@ -103,8 +109,9 @@ def code(page, clear, pal):
     c += w(0x0C40, 0xFFFF)                          # cmpi.w #-1,d0
     c += w(0x6700, 0)                               # beq.w orig
     j_orig2 = len(c) - 2
-    c += w(0x4A40)                                  # tst.w d0
-    c += w(0x6600, 0)                               # bne.w count
+    c += w(0x3200)                                  # move.w d0,d1
+    c += w(0x0241, REDRAW - 1)                      # andi.w #REDRAW-1,d1
+    c += w(0x6600, 0)                               # bne.w count               (draw at 0, REDRAW, 2*REDRAW..)
     j_count = len(c) - 2
     c += w(0x4DF9) + L(page) + w(0x4EB9) + L(PRINT)  # lea page,a6 ; jsr PRINT
     l_count = len(c)

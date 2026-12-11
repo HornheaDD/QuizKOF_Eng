@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -218,6 +218,9 @@ def main():
     open(os.path.join(OUT, mame_name('080-c3.bin')), 'wb').write(c3)
     open(os.path.join(OUT, mame_name('080-c4.bin')), 'wb').write(c4)
     open(os.path.join(OUT, mame_name('080-s1.bin')), 'wb').write(s1)
+    m1 = bytearray(open(os.path.join(ORIG, '080-m1.bin'), 'rb').read())
+    soundpatch.apply(m1)                    # quieter right-answer jingle
+    open(os.path.join(OUT, mame_name('080-m1.bin')), 'wb').write(m1)
 
     print('%s edition: questions translated %d (%d localized replacements%s), dialogue %d'
           % (edition.upper(), len(tq), len(loc) if edition == 'localized' else 0,

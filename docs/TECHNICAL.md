@@ -157,6 +157,17 @@ the option labels are read from the ROM each time.
 - Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
   nudges a tens "1" right so 11 doesn't read as "1 1".
 
+## Sound driver (M1, Z80): quieter right-answer jingle (`tools/soundpatch.py`)
+- The 68k sends sound commands by writing 0x320000; the Z80 NMI handler (0x0066) queues them, the main loop (0x0133)
+  looks each up in the type table 0x6087 + command (1-5; handlers 0x0C6D, 0x01EC music, 0x0299, 0x05D6, 0x09DC).
+- Right answer = command 0x68 (also sent: 0x1C, 0x20 each time). Type 5 = SSG jingle: header pointer 0x3C90 +
+  2 * (command - 0x60) -> 0x3DD4; tracks SSG A 0x3DE2, SSG B 0x3DFB, SSG C 0x3E13 (empty, off), control 0x3E14.
+  Track format and volume byte: see soundpatch.py. The YM2610 ports carry the data byte in the high address byte
+  (`out (c),a`), so a MAME io tap must cover 0x0000-0xFFFF and filter on the low byte.
+- The original jingle uses envelope mode (peak level, two voices) and was ~50% louder than the wrong-answer sound.
+  Now fixed level 14 with a 5-step fade copying the envelope decay: 24% quieter measured (jingle alone, MAME
+  recording minus a copy with the jingle silenced). LEVEL 15 with the same fade measured within 4% of the original.
+
 ## Space budget (measured 2026-12-04)
 
 Pool 0x89CEA-0xFFFFF = 484,118 bytes for both banks + tables. Original Japanese repacked: 18,333 bytes free.
@@ -233,7 +244,9 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
 - Attract mode: scene table slot 0x488 (scene 0 = attract, 0x4E8) points at a wrapper (`tools/attractgfx.py`) that
   holds the attract start (sub-state -$43E8(A5) = 0, BIOS request $7DAE(A5) = 2) for 480 frames with a fix-layer
   page (palette 15 set to white); timer word 0x10EE00. Fix font bank 3 has no . or ,: drawn into 0x3EE/0x3EF; - is
-  0x36B.
+  0x36B. The timer word is inside the game's backup RAM block (0x10E000, 0xF00 bytes, from the ROM header), which the
+  BIOS restores when it hands over to the game, so the page can start mid-count: it's redrawn every 64 frames
+  (drawing only at 0 gave up to 8 s of black screen in console mode). 0x10EF00+ is the memory-card save buffer.
 - Continue countdown コンティニュー?: fix tiles 0x362-0x369 / 0x372-0x379 (bank 3, palette 7, 64x16), redrawn as
   CONTINUE? by `tools/hudgfx.py`.
 - OK/途中参加, slot reels, shop menu — graphics, to be inventoried.
