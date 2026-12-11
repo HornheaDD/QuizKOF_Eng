@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -171,6 +171,7 @@ def main():
     attractgfx.apply(d, s1)
     tourneygfx.apply(d, c3, c4)
     leftovergfx.apply(d, c3, c4)
+    drawgfx.apply(d, c3, c4)                # VS tie banner -> DRAW
 
     if errors:
         print('\n'.join(errors)); sys.exit(1)

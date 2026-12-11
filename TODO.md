@@ -34,9 +34,12 @@
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 
 ## Graphics (pre-drawn text)
+- [ ] Old Japanese graphics still in the ROM but with no known use (title logo, story text, VS names, slot reels, attack
+      bar, genre plates, bouts, chapter headings, fonts; tile ranges in docs/TECHNICAL.md): watch for them in play
 - [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
 - [ ] Find where the small leftover texts appear (leftovergfx.py: boss names in the fighter-name bar, sprite CONTINUE?,
       CONTINUE / START OVER / RETURNING TO STORY) and check them on screen
+- [x] VS tie banner: DRAW (drawgfx.py); full audit of sprites and backgrounds for leftover Japanese — 2026-12-11
 - [x] Tournament table and banners: MATCH 1 / MATCH 2 / SEMIFINAL / FINAL (tourneygfx.py) — 2026-12-10
 
 ## Release

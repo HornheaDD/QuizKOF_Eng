@@ -147,6 +147,13 @@ the option labels are read from the ROM each time.
 - Round banner on the Slot Quiz: the machine's front panel is sprites 241-260 and the banner's normal object list is
   81-240, so the reel frames covered it (also in the original). `hudgfx.front_stub()` (0x3BF20) moves the banner's
   objects to the front object list (priority 0xF0, sprites 301-348) when the quiz mode word at 0x103C26 is 0x10.
+- VS tie banner 引き分け (`tools/drawgfx.py`): sprite part 1278, object shape 0xC0 spawned at 0x1700C -> DRAW. Checked in
+  MAME (VS mode, both players' "lost" bit 7 at 0x101504 / 0x101584 set when the round result is decided).
+- Leftover-Japanese audit (2026-12-11): every sprite part (2808 records at 0x45008: byte 0 = format << 5 | height - 1,
+  high nibble of byte 1 = width - 1, low 20 bits = data pointer; formats decoded at 0x11C64-0x11FE2) and every packed
+  background map (202, back to back from 0x2CF4A to 0x39887) was drawn assembled and the unchanged ones looked through.
+  DRAW was the only text left; the rest is scenery (Chinatown signs, dojo scrolls). Japanese tiles still in the C ROMs
+  (0x5652.., 0xB3E1.., 0xB53E.., 0xB72C.., 0xB827.., 0xDFAF.., 0xE2E7..) have no sprite part or map pointing at them.
 - Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
   nudges a tens "1" right so 11 doesn't read as "1 1".
 
