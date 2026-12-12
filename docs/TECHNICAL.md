@@ -247,6 +247,11 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
   0x36B. The timer word is inside the game's backup RAM block (0x10E000, 0xF00 bytes, from the ROM header), which the
   BIOS restores when it hands over to the game, so the page can start mid-count: it's redrawn every 64 frames
   (drawing only at 0 gave up to 8 s of black screen in console mode). 0x10EF00+ is the memory-card save buffer.
+- Ending credits (scene 92): fix-layer records queued via 0x13244 (`lea rec(pc),a6 ; nop ; jsr $13244` in the page
+  routines 0x1F400-0x1FB10, records 0x1FB8A-0x20167), already in English. Font: 8x16, two bank-4 fix tiles per
+  letter (0x420/0x430 + code, P-Z 0x440/0x450, digits 0x400/0x410); headings palette 15, names palette 14.
+  `tools/creditgfx.py` points the 43 name records (not THANK YOU / PRESENTED) at brush-lettered copies of the 28
+  letters they use, in empty bank-4 tiles 0x46A-0x4FE; the original font is untouched.
 - Continue countdown コンティニュー?: fix tiles 0x362-0x369 / 0x372-0x379 (bank 3, palette 7, 64x16), redrawn as
   CONTINUE? by `tools/hudgfx.py`.
 - OK/途中参加, slot reels, shop menu — graphics, to be inventoried.

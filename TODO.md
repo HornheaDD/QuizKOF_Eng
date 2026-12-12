@@ -44,8 +44,9 @@
 
 ## Ideas for later (user, 2026-12-11)
 - [ ] Credits scroll: add translation credits after the original staff ("Translated by HornHeaDD", thanks to the
-      testers). Names to come from the user, best once testing is finished. First find how the scroll is stored (text
-      list or graphics), which characters its lettering has, and whether its length is timed.
+      testers). Names to come from the user, best once testing is finished. Found: not a scroll but timed pages of
+      fix-layer records, each page its own routine (0x1F400-0x1FB10, see TECHNICAL.md); a new page means a new
+      routine + records. The font has A-Z, digits, ! and a middle dot.
 - [x] Flashier menu text: MODE SELECT (STORY / VS QUIZ / PROFILES) and LEVEL SELECT (EASY / NORMAL / HARD / MVS)
       now bold; the user chose bold over italic, outlined and brush from a mockup.
 
@@ -54,6 +55,7 @@
 - [ ] README with patching instructions; test on other emulators / hardware
 
 ## Done
+- [x] Ending credits: the names in brush lettering, headings in the original font (creditgfx.py)
 - [x] Console mode: up to 8 s of black screen before the attract sequence (warning page timer restored from
       backup RAM mid-count); the page now redraws itself (attractgfx.py)
 - [x] Right-answer jingle (sound 0x68) about 24% quieter, same notes and fade (soundpatch.py)
