@@ -10,7 +10,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import entext
 
-FREE_START, FREE_END = 0x21000, 0x25F00      # 0xFF-filled, verified unread during play (0x25F00+: codepatch.py)
+FREE_START, FREE_END = 0x21000, 0x25C00      # 0xFF-filled, verified unread during play (0x25C00+: jinglevol.py, 0x25F00+: codepatch.py)
 
 SPEC = {
     # chapter title cards (「...」 drawn after the 第N章 graphic)

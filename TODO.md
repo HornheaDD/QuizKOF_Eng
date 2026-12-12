@@ -55,6 +55,7 @@
 - [ ] README with patching instructions; test on other emulators / hardware
 
 ## Done
+- [x] Answer-jingle volume OFF / QUIET / NORMAL / ORIGINAL with left / right on MODE SELECT, saved (jinglevol.py)
 - [x] Ending credits: the names in brush lettering, headings in the original font (creditgfx.py)
 - [x] Console mode: up to 8 s of black screen before the attract sequence (warning page timer restored from
       backup RAM mid-count); the page now redraws itself (attractgfx.py)

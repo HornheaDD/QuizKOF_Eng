@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, jinglevol
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -170,6 +170,7 @@ def main():
     p2modegfx.apply_card(d, c3, c4)
     attractgfx.apply(d, s1)
     creditgfx.apply(d, s1)                  # ending credits: names in brush lettering
+    jinglevol.apply(d)                      # answer-jingle volume on MODE SELECT (left / right)
     tourneygfx.apply(d, c3, c4)
     leftovergfx.apply(d, c3, c4)
     drawgfx.apply(d, c3, c4)                # VS tie banner -> DRAW
@@ -221,6 +222,7 @@ def main():
     open(os.path.join(OUT, mame_name('080-s1.bin')), 'wb').write(s1)
     m1 = bytearray(open(os.path.join(ORIG, '080-m1.bin'), 'rb').read())
     soundpatch.apply(m1)                    # quieter right-answer jingle
+    jinglevol.apply_m1(m1)                  # QUIET / ORIGINAL copies of the jingle
     open(os.path.join(OUT, mame_name('080-m1.bin')), 'wb').write(m1)
 
     print('%s edition: questions translated %d (%d localized replacements%s), dialogue %d'

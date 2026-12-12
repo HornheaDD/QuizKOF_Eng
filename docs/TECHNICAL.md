@@ -157,7 +157,7 @@ the option labels are read from the ROM each time.
 - Round banner digits: two-digit rounds use 24 px boxes (0x583C/0x5872); a stub at 0x3BF00 (jsr from 0x5848)
   nudges a tens "1" right so 11 doesn't read as "1 1".
 
-## Sound driver (M1, Z80): quieter right-answer jingle (`tools/soundpatch.py`)
+## Sound driver (M1, Z80): right-answer jingle volume (`tools/soundpatch.py`, `tools/jinglevol.py`)
 - The 68k sends sound commands by writing 0x320000; the Z80 NMI handler (0x0066) queues them, the main loop (0x0133)
   looks each up in the type table 0x6087 + command (1-5; handlers 0x0C6D, 0x01EC music, 0x0299, 0x05D6, 0x09DC).
 - Right answer = command 0x68 (also sent: 0x1C, 0x20 each time). Type 5 = SSG jingle: header pointer 0x3C90 +
@@ -167,6 +167,14 @@ the option labels are read from the ROM each time.
 - The original jingle uses envelope mode (peak level, two voices) and was ~50% louder than the wrong-answer sound.
   Now fixed level 14 with a 5-step fade copying the envelope decay: 24% quieter measured (jingle alone, MAME
   recording minus a copy with the jingle silenced). LEVEL 15 with the same fade measured within 4% of the original.
+- Volume setting (`tools/jinglevol.py`): left / right on MODE SELECT picks OFF / QUIET / NORMAL / ORIGINAL (fix-layer
+  line on row 19, saved in backup RAM byte 0x10EE02; the BIOS stores the block when the game returns to attract).
+  QUIET (level 12, ~50% of NORMAL) and ORIGINAL (the original bytes) are new type-5 commands 0x71 / 0x72 at
+  0x2D60+, in the unused gap between the per-command tables 0x2C54 + cmd and 0x2E00 + cmd. On the 68k side every
+  sound goes through 0x132E2 (D0 = id, table 0x13384 -> command, queue 0x10160E); 0x13300 calls a stub that swaps
+  0x68 for the chosen command or drops it. Scene numbers (-$43EC(A5)) are byte offsets into the table at 0x488;
+  MODE SELECT = scene 8 (handler 0x478C), sub-scene 12 (0x103C16), waiting in sub-state 8 (0x103C18).
+  Game-written backup bytes (MAME write watch, game code only): 0x10E002-0x10E0B0, plus 0x10EE00 (attractgfx.py).
 
 ## Space budget (measured 2026-12-04)
 
