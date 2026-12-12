@@ -2648,26 +2648,438 @@ A: Kazuhiro Kiuchi | Akira Toriyama | Iku Oyamada | Shinbo Nomura
 Q: Which children's song goes "Kite, kite, fly up to the sky"?
 A: The Kite Song | Mr. Kite | Flying a Kite | Sky
 
+#1432
+; JP: 「アルジャーノンに花束を」をＣＤタイトルに使った歌手は？ | 氷室京介 / ｈｉｄｅ / 徳永英明 / 武田鉄矢
+; R
+Q: Which singer named a CD "Flowers for Algernon"?
+A: Kyosuke Himuro | hide | H. Tokunaga | Tetsuya Takeda
+
+#1433
+; JP: 「ジョニー・Ｂ・グッド」等で、　知られるロックンロールの神様は？ | チャック・ベリー / ボブ・ディラン / Ｆ・シナトラ / Ｅ・プレスリー
+; K
+Q: Which rock 'n' roll legend is known for "Johnny B. Goode"?
+A: Chuck Berry | Bob Dylan | F. Sinatra | E. Presley
+
+#1434
+; JP: 「北の国から」や「もしもピアノが弾けたなら」の作詞者は誰？ | 阿久悠 / 西田敏行 / 中村泰士 / 都はるみ
+; R - FIXED: JP names "Kita no Kuni kara" (Kuramoto drama); Yu Aku wrote "Kita no Yado kara" (also "Moshimo Piano ga Hiketanara")
+Q: Who wrote the lyrics of "Kita no Yado kara"?
+A: Yu Aku | T. Nishida | Taiji Nakamura | Harumi Miyako
+
+#1435
+; JP: 「五木の子守唄」は、どこの地方の民謡？ | 熊本 / 愛媛 / 新潟 / 栃木
+; R
+Q: Which region is the folk song "Itsuki Lullaby" from?
+A: Kumamoto | Ehime | Niigata | Tochigi
+
+#1436
+; JP: ラーメンのＣＭに使われヒットした近藤真彦の曲は？ | 北街角 / 北の宿から / 北酒場 / 北の国から
+; R - not verified
+Q: Which Masahiko Kondo song became a hit in a ramen ad?
+A: Kita Machikado | Kita no Yado | Kita Sakaba | Kita no Kuni
+
+#1437
+; JP: 広瀬香美の「ロマンスの神様」の　最初のフレーズは？ | 勇気と愛が / ルックスと愛が / お金と愛が / スタイルと愛が
+; R
+Q: "Romance no Kamisama" opens "____ and love...".
+A: Courage | Looks | Money | Style
+
+#1438
+; JP: 小泉今日子の「ＭＹ　ＳＷＥＥＴ　ＨＯＭＥ」の最初のフレーズは？ | 夕暮れの街を / 朝焼けの街を / 暗黒の街を / 商店街を
+; R - not verified
+Q: How does Kyoko Koizumi's "My Sweet Home" begin?
+A: Evening street | Dawn street | Dark street | Shopping street
+
+#1439
+; JP: ドジョウすくいで、おなじみの　　「安来節」は、[?][?]県の民謡？ | 島根 / 新潟 / 福岡 / 山形
+; R
+Q: Which prefecture is the "Yasugi-bushi" folk song from?
+A: Shimane | Niigata | Fukuoka | Yamagata
+
+#1440
+; JP: 「ノーモアティアーズ」でＢ・ストライサンドとデュエットしたのは？ | ドナ・サマー / ダイアナ・ロス / プリンス / 坂本龍一
+; K
+Q: Who sang "No More Tears" as a duet with Barbra Streisand?
+A: Donna Summer | Diana Ross | Prince | R. Sakamoto
+
+#1441
+; JP: 「ヴァニティ・フェア」の表紙で、妊娠７カ月のヌードを出したのは？ | デミ・ムーア / Ｍ・ストリープ / 内田春菊 / Ｓ・ストーン
+; K
+Q: Who posed nude and 7 months pregnant on Vanity Fair's cover?
+A: Demi Moore | M. Streep | Shungiku Uchida | S. Stone
+
+#1442
+; JP: 初代水戸黄門を演じ、’９４年９月に８６歳でこの世を去った俳優は？ | 東野英次郎 / 佐野浅夫 / 西村晃 / 月形竜之介
+; R
+Q: Which first "Mito Komon" star died in September 1994, aged 86?
+A: Eijiro Tono | Asao Sano | Ko Nishimura | R. Tsukigata
+
+#1443
+; JP: ＮＨＫ連続テレビ小説「春よ、来い」の主題歌を歌うのは？ | 松任谷由美 / 中島みゆき / 竹内まりや / 安田成美
+; R
+Q: Who sings the theme of the NHK drama "Haru yo, Koi"?
+A: Yumi Matsutoya | Miyuki Nakajima | Mariya Takeuchi | Narumi Yasuda
+
+#1444
+; JP: 日清食品「出前一丁」のＣＭに登場した、元アリスのメンバーは？ | 谷村新司 / 和田勉 / 堀内孝雄 / 矢沢透
+; R - not verified
+Q: Which ex-Alice member appeared in the "Demae Itcho" ramen ad?
+A: Shinji Tanimura | Ben Wada | Takao Horiuchi | Toru Yazawa
+
+#1445
+; JP: 日清食品「出前一丁」のＣＭに登場した、演出家といえば？ | 和田勉 / 谷村新司 / 大山勝美 / 鎌田敏夫
+; R
+Q: Which TV director appeared in the "Demae Itcho" ramen ad?
+A: Ben Wada | Shinji Tanimura | Katsumi Oyama | Toshio Kamata
+
+#1446
+; JP: スティーブン・セガールの娘は誰？ | 藤谷文子 / 藤谷美紀 / 藤谷美和子 / 藤谷しおり
+; R
+Q: Who is Steven Seagal's daughter?
+A: Ayako Fujitani | Miki Fujitani | Miwako Fujitani | Shiori Fujitani
+
+#1447
+; JP: ドラマ「ぴあの」で主人公ぴあのを演じたのは？ | 純名里沙 / 国生さゆり / 竹下景子 / 間寛平
+; R
+Q: Who played the heroine Piano in the drama "Piano"?
+A: Risa Junna | Sayuri Kokusho | Keiko Takeshita | Kanpei Hazama
+
+#1448
+; JP: 次のうち、日テレ系「西遊記」で、三蔵法師を演じた事がないのは誰？ | 裕木奈江 / 夏目雅子 / 牧瀬里穂 / 宮沢りえ
+; R
+Q: Who has NOT played Sanzo in NTV's "Saiyuki"?
+A: Nae Yuki | Masako Natsume | Riho Makise | Rie Miyazawa
+
+#1449
+; JP: 中井美穂がレフェリーを務める公開夫婦喧嘩番組は「ケンカの[?][?]」？ | 花道 / 王道 / 始末 / 横やり
+; R - not verified
+Q: Miho Nakai referees the couples' fight show "Kenka no ____".
+A: Hanamichi | Odo | Shimatsu | Yokoyari
+
+#1450
+; JP: 人気のフィリピン女優でこの度、　ヘアヌードも発表したのは誰？ | ルビー・モレノ / ロベルト・モレノ / 石原真理絵 / メグ・ライアン
+; R
+Q: Which popular Filipina actress released a nude photo book?
+A: Ruby Moreno | Roberto Moreno | Marie Ishihara | Meg Ryan
+
+#1451
+; JP: キューバで人気のＮＨＫ朝の　　　連続テレビ小説は何？ | おしん / ノンちゃんの夢 / マー姉ちゃん / 雲のじゅうたん
+; R
+Q: Which NHK morning drama is popular in Cuba?
+A: Oshin | Nonchan no Yume | Ma-neechan | Kumo no Jutan
+
+#1452
+; JP: 大河ドラマ「花の乱」で日野富子役を演じる女優は？ | 三田佳子 / 佐久間良子 / 坂口良子 / 三田寛子
+; R
+Q: Who plays Hino Tomiko in the period drama "Hana no Ran"?
+A: Yoshiko Mita | Yoshiko Sakuma | Y. Sakaguchi | Hiroko Mita
+
+#1453
+; JP: 「遠山金志郎美容室」で、銀平役を演じたダチョウ倶楽部の一員は？ | 上島竜兵 / 寺門ジモン / 肥後克弘 / 西田敏行
+; R - not verified
+Q: Which Dacho Club member played Ginpei in "Kinshiro Salon"?
+A: Ryuhei Ueshima | Jimon Terakado | Katsuhiro Higo | T. Nishida
+
+#1454
+; JP: ドラマに歌手にと大活躍の　　　　いしだ壱成の父親は誰？ | 石田純一 / 石田光成 / いない / 石田ひかりの父
+; R
+Q: Who is the father of singer and actor Issei Ishida?
+A: Junichi Ishida | M. Ishida | He has none | Hikari's father
+
+#1455
+; JP: 高田延彦と共にスポーツＷＡＶＥをしている元バドミントンの女王は？ | 陣内貴美子 / 陣内美貴子 / 中井美穂 / 陣乃内貴美子
+; R
+Q: Which ex-badminton star co-hosts "Sports WAVE" with Takada?
+A: K. Jinnouchi | M. Jinnouchi | Miho Nakai | K. Jinnonouchi
+
 ; ---- Showbiz & music, tier 3 ----
+#1472
+; JP: 「笑っていいとも」のテレフォン　ショッキングの第一回のゲストは？ | 桜田淳子 / 山口百恵 / タモリ / 山田邦子
+; R
+Q: Who was the first guest on Tamori's "Telephone Shocking"?
+A: Junko Sakurada | Momoe Yamaguchi | Tamori | Kuniko Yamada
+
+#1473
+; JP: 「替え歌メドレー」で知られる、　嘉門達夫の芸名の名付け親は？ | 桑田佳祐 / 所ジョージ / タモリ / 植木等
+; R - not verified
+Q: Who gave parody singer Tatsuo Kamon his stage name?
+A: Keisuke Kuwata | George Tokoro | Tamori | Hitoshi Ueki
+
+#1474
+; JP: ドラマ「プロゴルファー祈子」に　当時１８歳で出演していたのは？ | 織田裕二 / 石黒賢 / 江口洋介 / 的場浩司
+; R - not verified
+Q: Who acted in the drama "Pro Golfer Inoriko" at about 18?
+A: Yuji Oda | Ken Ishiguro | Yosuke Eguchi | Koji Matoba
+
+#1475
+; JP: 藤山一郎が、国民栄誉賞表彰式後に披露した歌は？ | 歓喜の歌 / 君が代 / 蛍の光 / 長崎の鐘
+; R - not verified
+Q: What did Ichiro Fujiyama sing after his People's Honor Award?
+A: Ode to Joy | Kimigayo | Auld Lang Syne | Nagasaki Bells
+
+#1476
+; JP: １９９３年末の日本レコード大賞でベストシングルになった歌の題は？ | 島唄 / ＴＲＵＥＬＯＶＥ / ロマンスの神様 / ロード
+; R - not verified
+Q: Which song was Best Single at the 1993 Japan Record Awards?
+A: Shima Uta | True Love | Romance no Kami | Road
+
+#1477
+; JP: １９９４年に出産した桜田淳子の　子供の名前は？ | 功武 / 勇 / 文子 / 桜子
+; R - not verified (reading of the name)
+Q: What did Junko Sakurada name the child she had in 1994?
+A: Kobu | Isamu | Fumiko | Sakurako
+
 #1478
+; JP: ２０人もの子だくさんだった有名な作曲家は？ | バッハ / ベートーベン / モーツァルト / 服部良一
+; K
 Q: Which famous composer had as many as 20 children?
 A: Bach | Beethoven | Mozart | Ryoichi Hattori
 
 #1479
+; JP: ＣＤの最大演奏時間の基準となったベートーベンの曲は？ | 交響曲第９番 / エリーゼのために / 田園 / 月光
+; K
 Q: Which Beethoven work set the maximum length of a CD?
 A: Symphony No. 9 | Fur Elise | Pastoral | Moonlight
 
+#1480
+; JP: ＣＨＡＧＥ＆ＡＳＫＡの二人は、　[?][?]県の出身？ | 福岡 / 大分 / 宮崎 / 熊本
+; R
+Q: Which prefecture are both members of Chage & Aska from?
+A: Fukuoka | Oita | Miyazaki | Kumamoto
+
+#1481
+; JP: ＮＨＫ朝の連続小説「ノンちゃんの夢」でヒロインを演じたのは？ | 藤田朋子 / 山口智子 / 清水美砂 / 星野知子
+; R
+Q: Who played the heroine of the NHK drama "Non-chan no Yume"?
+A: Tomoko Fujita | T. Yamaguchi | Misa Shimizu | Tomoko Hoshino
+
+#1482
+; JP: ＴＢＳ系「大岡越前」の忠相の妻、初代雪絵は宇都宮雅代。２代目は？ | 酒井和歌子 / 市毛良枝 / 竹下景子 / 美空ひばり
+; R - not verified
+Q: Who played the 2nd Yukie in "Ooka Echizen"?
+A: Wakako Sakai | Yoshie Ichige | Keiko Takeshita | Hibari Misora
+
+#1483
+; JP: 宅麻伸、賀来千香子の仲人は誰？ | 中畑清 / 小林繁 / ガッツ石松 / 中野浩一
+; R - not verified
+Q: Who was go-between at Shin Takuma's wedding?
+A: K. Nakahata | S. Kobayashi | Guts Ishimatsu | Koichi Nakano
+
+#1484
+; JP: 鳥取県の民謡「貝殻節」に歌われている貝は？ | ほたて貝 / はまぐり / あこや貝 / ばか貝
+; R
+Q: Which shell is in the Tottori folk song "Kaigara-bushi"?
+A: Scallop | Clam | Pearl oyster | Surf clam
+
 #1485
+; JP: もとは「小さなオペラ」の意で「喜歌劇」「軽歌劇」と訳されるのは？ | オペレッタ / オペロペロン / オペラセリア / オペラブッファ
+; K
 Q: Which word, meaning "little opera", is a light comic opera?
 A: Operetta | Operoperon | Opera seria | Opera buffa
 
+#1486
+; JP: アメリカのプレイボーイ誌・創刊号の表紙を飾ったのは？ | Ｍ・モンロー / Ｉ・バーグマン / Ｏ・ヘップバーン / Ｊ・ジョプリン
+; K
+Q: Who was on the cover of the first issue of Playboy?
+A: M. Monroe | I. Bergman | A. Hepburn | J. Joplin
+
+#1487
+; JP: アメリカドラマ「ララミー牧場」のジェスを演じた俳優は？ | Ｒ・フラー / Ｍ・ランドン / Ｄ・ウィーバー / Ｗ・シャトナー
+; K
+Q: Who played Jess in the US western series "Laramie"?
+A: Robert Fuller | Michael Landon | Dennis Weaver | W. Shatner
+
+#1488
+; JP: キャスターの安藤優子がエレベーターガールをしていたデパートは？ | パルコ / 西武 / 高島屋 / ダイエー
+; R - not verified
+Q: At which store was newscaster Yuko Ando an elevator girl?
+A: Parco | Seibu | Takashimaya | Daiei
+
+#1489
+; JP: 渡辺美里の「Ｍｙ　Ｒｅｖｏｌｕｔｉｏｎ」の作曲者は？ | 小室哲哉 / 高見沢俊彦 / 大江千里 / 佐野元春
+; R
+Q: Who composed Misato Watanabe's "My Revolution"?
+A: Tetsuya Komuro | T. Takamizawa | Senri Oe | Motoharu Sano
+
+#1490
+; JP: クラシックの名曲、スメタナ作曲の「我が祖国」。この祖国とはどこ？ | チェコスロバキア / ポーランド / フィンランド / オーストリア
+; K - FIXED: JP answer "Czechoslovakia" (did not exist in 1870s); Smetana's homeland was Bohemia
+Q: Smetana wrote "Ma Vlast" ("My Country"). Which country?
+A: Bohemia | Poland | Finland | Austria
+
+#1491
+; JP: コンチェルトは協奏曲、　　　　　ではプレリュードといえば何？ | 前奏曲 / 奏鳴曲 / 円舞曲 / 交響曲
+; C - JP asks the Japanese word for "prelude"
+Q: A concerto features a soloist. What is a prelude?
+A: Intro piece | Sonata | Waltz | Symphony
+
+#1492
+; JP: ジェームス・ディーンが母親から　与えられたセカンドネームは？ | バイロン / ランボー / ハイネ / ジーザス
+; K
+Q: What middle name did James Dean's mother give him?
+A: Byron | Rimbaud | Heine | Jesus
+
 #1493
+; JP: ジャズシンガーのビリー・ホリディが人種差別を歌った曲は？ | 奇妙な果実 / 奇妙な人々 / 奇妙な動物 / 奇妙な国
+; K
 Q: Which Billie Holiday song is about racism?
 A: Strange Fruit | Strange People | Strange Animals | Strange Land
 
+#1494
+; JP: ジャズがヨーロッパに広がる発端となったダンスミュージックは？ | チャールストン / サルサ / タンゴ / ジルバ
+; K
+Q: Which dance music first spread jazz across Europe?
+A: Charleston | Salsa | Tango | Jitterbug
+
 #1495
+; JP: ジャズの名プレイヤー、キース・　ジャレットはどんな楽器の名手？ | ピアノ / ギター / トランペット / テナーサックス
+; K
 Q: Jazz great Keith Jarrett is a master of which instrument?
 A: Piano | Guitar | Trumpet | Tenor sax
+
+#1496
+; JP: タカラヅカのスターが退団する時、千秋楽の挨拶で着る衣装は？ | 紋付袴 / 燕尾服 / 振袖 / ドレス
+; R
+Q: What does a retiring Takarazuka star wear for her farewell?
+A: Montsuki hakama | Tailcoat | Furisode | Dress
+
+#1497
+; JP: ＴＶの「水戸黄門」の初代格さんは横内正。では、初代助さんは？ | 杉良太郎 / 里見浩太郎 / あおい輝彦 / 伊吹吾朗
+; R
+Q: Who was the first Suke-san in TV's "Mito Komon"?
+A: Ryotaro Sugi | Kotaro Satomi | Teruhiko Aoi | Goro Ibuki
+
+#1498
+; JP: テレビ時代劇「遠山の金さん」で、初代遠山金四郎を演じたのは？ | 中村梅之助 / 橋幸夫 / 高橋英樹 / 市川段四郎
+; R
+Q: Who was the first Kinshiro in TV's "Toyama no Kin-san"?
+A: U. Nakamura | Yukio Hashi | H. Takahashi | D. Ichikawa
+
+#1499
+; JP: 時代劇「暴れん坊将軍」の松平健が演じる徳川吉宗は何代将軍？ | ８代 / ３代 / ５代 / ７代
+; R
+Q: In "Abarenbo Shogun", which shogun is Yoshimune?
+A: 8th | 3rd | 5th | 7th
+
+#1500
+; JP: デキシーランド・ジャズを演奏していたのは？ | 白人 / 黒人 / インディアン / プエルトリカン
+; K - FIXED: JP says Dixieland was played by "white people"; too sweeping. Asked about the Original Dixieland Jass Band instead
+Q: What race were the Original Dixieland Jass Band's members?
+A: White | Black | Native American | Puerto Rican
+
+#1501
+; JP: ドラマ「素晴らしきかな人生」の　最終回のサブタイトルは？ | 女の一生 / 旅立ち / 別れの時 / ブラボー人生
+; R - not verified
+Q: What is the final episode of "Subarashiki kana Jinsei"?
+A: Onna no Issho | Tabidachi | Wakare no Toki | Bravo Jinsei
+
+#1502
+; JP: ドラマ「太陽にほえろ！」で、沖縄出身の刑事、五代潤を演じたのは？ | 山下真司 / 渡辺徹 / 世良公則 / 竜雷太
+; R
+Q: Who played Okinawan detective Jun Godai in "Taiyo ni Hoero!"?
+A: S. Yamashita | Toru Watanabe | Masaki Sera | Raita Ryu
+
+#1503
+; JP: 「太陽にほえろ！」で内田伸子刑事の父親役を演じたのは？ | ハナ肇 / 宍戸錠 / 渥美清 / 成田三樹夫
+; R - not verified
+Q: Who played detective Nobuko's dad in "Taiyo ni Hoero!"?
+A: Hajime Hana | Jo Shishido | Kiyoshi Atsumi | Mikio Narita
+
+#1504
+; JP: 「太陽にほえろ！」で、萩原健一　演じるマカロニ刑事の役名は？ | 早見淳 / 春日部一 / 竹本淳二 / 柴田純
+; R
+Q: In "Taiyo ni Hoero!", what is Macaroni's real name?
+A: Jun Hayami | Hajime Kasukabe | Junji Takemoto | Jun Shibata
+
+#1505
+; JP: ニューオリンズ・ジャズでは使われず、シカゴでは使われた楽器は？ | サックス / ハーモニカ / コルネット / バンジョー
+; K
+Q: Which instrument did Chicago jazz add to New Orleans jazz?
+A: Saxophone | Harmonica | Cornet | Banjo
+
+#1506
+; JP: 「金子信雄の楽しい夕食」初代アシスタントは東ちづる、２代目は？ | 大桃美千代 / 大梅美千代 / 大桜美千代 / 大竹美千代
+; R
+Q: Who was Nobuo Kaneko's 2nd cooking show assistant?
+A: Michiyo Omomo | Michiyo Oume | Michiyo Ozakura | Michiyo Otake
+
+#1507
+; JP: ニューオリンズ・ジャズの最盛期、最も多く歌われたテーマは？ | 失恋 / お金 / 自由 / 自然
+; K
+Q: In New Orleans jazz's heyday, what was the most common theme?
+A: Lost love | Money | Freedom | Nature
+
+#1508
+; JP: 「チゴイネルワイゼン」の　　　　作曲者は？ | サラサーテ / ヴィヴァルディ / サンサーンス / バルトーク
+; K
+Q: Who composed "Zigeunerweisen"?
+A: Sarasate | Vivaldi | Saint-Saens | Bartok
+
+#1509
+; JP: パリの「オルセー美術館」は、　　もともとはどんな建物？ | 駅 / 教会 / 刑務所 / 城
+; K
+Q: What was the Musee d'Orsay in Paris originally?
+A: Station | Church | Prison | Castle
+
+#1510
+; JP: ビンセント・エドワーズ主演の、　脳神経外科医が主人公のドラマは？ | ベン・ケーシー / 外科医ギャノン / 逃亡者 / 白い巨塔
+; K
+Q: Which drama starred Vince Edwards as a neurosurgeon?
+A: Ben Casey | Medical Center | The Fugitive | The White Tower
+
+#1511
+; JP: ピアノの魔術師と呼ばれた、　　　ハンガリーの作曲家は？ | リスト / ショパン / モーツアルト / ベートーベン
+; K
+Q: Which Hungarian composer was called the wizard of the piano?
+A: Liszt | Chopin | Mozart | Beethoven
+
+#1512
+; JP: フジテレビ系「鬼平犯科帳」の　　主人公鬼平の名前は？ | 長谷川平蔵 / 鬼山田平蔵 / 高橋平蔵 / 中村平蔵
+; R
+Q: What is Onihei's full name in "Onihei Hankacho"?
+A: Heizo Hasegawa | Heizo Oniyamada | Heizo Takahashi | Heizo Nakamura
+
+#1513
+; JP: ベートーベンが作曲した唯一の歌劇の題名は？ | フィデリオ / 椿姫 / カルメン / フィガロの結婚
+; K
+Q: What was the only opera Beethoven wrote?
+A: Fidelio | La Traviata | Carmen | Figaro
+
+#1514
+; JP: ベートーベンのファーストネームは？ | ルードリッヒ / アマデウス / ヨハン / フランツ
+; K
+Q: What was Beethoven's first name?
+A: Ludwig | Amadeus | Johann | Franz
+
+#1515
+; JP: ベートーベンの唯一の歌劇、　　　「フィデリオ」の別名は？ | 夫婦愛 / 母子愛 / 師弟愛 / 同性愛
+; K
+Q: What is the subtitle of Beethoven's "Fidelio"?
+A: Conjugal Love | Mother's Love | Pupil's Love | Same-sex Love
+
+#1516
+; JP: ベイ・シティ・ローラーズの　　　メンバーの出身地は？ | スコットランド / イングランド / アイルランド / ネザーランド
+; K
+Q: Where do the members of the Bay City Rollers come from?
+A: Scotland | England | Ireland | Netherlands
+
+#1517
+; JP: ヤクルト応援歌で、おなじみの　　東京音頭の発売当初のタイトルは？ | 丸の内音頭 / 渋谷音頭 / 上野音頭 / 新宿音頭
+; R
+Q: What was the Yakult fans' "Tokyo Ondo" first released as?
+A: Marunouchi Ondo | Shibuya Ondo | Ueno Ondo | Shinjuku Ondo
+
+#1518
+; JP: レゲエの親といえる、　　　　　　音楽のジャンルは？ | スカ / サルサ / カリプソ / タンゴ
+; K
+Q: Which music genre could be called the parent of reggae?
+A: Ska | Salsa | Calypso | Tango
+
+#1519
+; JP: 次のレコード大賞受賞曲のうち、　最も古いのはどれ？ | ＵＦＯ / 魅せられて / ルビーの指輪 / 矢切りの渡し
+; R
+Q: Which of these Japan Record Award winners is the oldest?
+A: UFO | Miserarete | Ruby no Yubiwa | Yagiri Watashi
 
 ; ---- Showbiz & music, tier 4 ----
 #1602
