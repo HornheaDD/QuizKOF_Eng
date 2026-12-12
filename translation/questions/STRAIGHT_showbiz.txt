@@ -3081,6 +3081,390 @@ A: Ska | Salsa | Calypso | Tango
 Q: Which of these Japan Record Award winners is the oldest?
 A: UFO | Miserarete | Ruby no Yubiwa | Yagiri Watashi
 
+#1520
+; JP: ロカビリーとはロックと何という　音楽の合成語？ | ヒルビリー / アサビリー / バンビリー / ヨルビリー
+; C - JP distractors pun on "hiru" (noon): asa/ban/yoru = morning/evening/night
+Q: Rockabilly blends rock with which kind of music?
+A: Hillbilly | Morningbilly | Eveningbilly | Nightbilly
+
+#1521
+; JP: ロックンロールを「馬鹿な不良に　ふさわしい」といった大御所は？ | Ｆ・シナトラ / Ｅ・プレスリー / パット・ブーン / ペリー・コモ
+; K
+Q: Which star called rock 'n' roll music "for cretinous goons"?
+A: F. Sinatra | E. Presley | Pat Boone | Perry Como
+
+#1522
+; JP: 永遠の名曲「青い山脈」の　　　　作曲者は誰？ | 服部良一 / 猪俣公章 / 古賀政男 / 中村八大
+; R
+Q: Who composed the timeless song "Aoi Sanmyaku"?
+A: Ryoichi Hattori | Kosho Inomata | Masao Koga | H. Nakamura
+
+#1523
+; JP: 歌手の音域に合わせ曲全体を高くしたり低くしたりする事を何という？ | 移調 / 変調 / 転調 / 動調
+; C
+Q: Moving a whole song up or down to suit a singer is called what?
+A: Transposing | Inflecting | Modulating | Shifting
+
+#1524
+; JP: テレビ時代劇「銭形平次」で、　　大川橋蔵の後を継いだ２代目は？ | 風間杜夫 / 北大路欣也 / 高橋英樹 / 京本政樹
+; R - not verified
+Q: Who followed Hashizo Okawa as TV's Zenigata Heiji?
+A: Morio Kazama | Kinya Kitaoji | H. Takahashi | Masaki Kyomoto
+
+#1525
+; JP: 歌舞伎の世界で楽屋の雑務や進行係を務める人の事を何という？ | 頭取 / 総裁 / 組長 / 番頭
+; R
+Q: In kabuki, who handles backstage chores and runs the show?
+A: Todori | Sosai | Kumicho | Banto
+
+#1526
+; JP: 歌舞伎の創始者といわれる女性は？ | 出雲阿国 / 春日阿国 / 駿河阿国 / 日向阿国
+; K
+Q: Which woman is said to have founded kabuki?
+A: Izumo no Okuni | Kasuga no Okuni | Suruga no Okuni | Hyuga no Okuni
+
+#1527
+; JP: 歌舞伎の舞台化粧の「隅取」で正義の味方、勇者を表す色は？ | 紅 / 藍 / 黒 / 茶
+; K
+Q: In kabuki "kumadori" make-up, which color marks a hero?
+A: Red | Indigo | Black | Brown
+
+#1528
+; JP: 歌舞伎や能の作品の「判官物」とは誰を主人公にした語り物？ | 源義径 / 弁慶 / 光源氏 / 平清盛
+; R
+Q: Kabuki and Noh "hogan-mono" plays are about whom?
+A: Yoshitsune | Benkei | Hikaru Genji | Taira Kiyomori
+
+#1529
+; JP: 歌舞伎用語でその日の最終上演の事を何という？ | 大切 / 千秋楽 / 大団円 / 大局
+; R
+Q: In kabuki, what is the day's final piece called?
+A: Ogiri | Senshuraku | Daidanen | Taikyoku
+
+#1530
+; JP: 間寛平が八寸のへろ松という役で、出演した必殺シリーズは？ | 必殺からくり人 / 必殺商売人 / 必殺まっしぐら / 必殺仕業人
+; R - not verified
+Q: In which "Hissatsu" series did Kanpei Hazama play Heromatsu?
+A: Karakurinin | Shobainin | Masshigura | Shiwazanin
+
+#1531
+; JP: 吉永小百合が通っていた大学は？ | 早稲田大学 / 慶応大学 / 上智大学 / 成城大学
+; R
+Q: Which university did Sayuri Yoshinaga attend?
+A: Waseda | Keio | Sophia | Seijo
+
+#1532
+; JP: 橋幸夫、吉永小百合のデュエットで’６２年のレコード大賞受賞曲は？ | いつでも夢を / 霧氷 / 君といつまでも / 潮来笠
+; R
+Q: Which Hashi-Yoshinaga duet won the 1962 Record Award?
+A: Itsudemo Yume o | Muhyo | Kimi Itsumademo | Itako-gasa
+
+#1533
+; JP: 狂言には２つの流派がありますが、大蔵流ともう一つは何？ | 和泉流 / 多摩流 / 習志野流 / 尾張小牧流
+; R
+Q: Kyogen has two schools: Okura and which other?
+A: Izumi | Tama | Narashino | Owari-Komaki
+
+#1534
+; JP: 金春流、観世流といえば、　どんな芸能の流派？ | 能楽 / 狂言 / 歌舞伎 / 日本舞踊
+; K
+Q: The Komparu and Kanze schools belong to which art?
+A: Noh | Kyogen | Kabuki | Nihon buyo
+
+#1535
+; JP: 黒沢明監督の「七人の侍」の翻訳権を買い取ったのは？ | ユル・ブリンナー / Ｓ・スピルバーグ / Ｊ・ルーカス / Ｃ・ブロンソン
+; K
+Q: Who bought the remake rights to Kurosawa's "Seven Samurai"?
+A: Yul Brynner | S. Spielberg | George Lucas | C. Bronson
+
+#1536
+; JP: 三浦友和がデビューした昭和４７年放送のＴＢＳのドラマは？ | シークレット部隊 / キイ・ハンター / バス通り裏 / 赤い迷路
+; R - not verified
+Q: In which 1972 TBS drama did Tomokazu Miura debut?
+A: Secret Butai | Key Hunter | Basu-dori Ura | Akai Meiro
+
+#1537
+; JP: 山口百恵主演の赤いシリーズの　　シリーズ第１作は「赤い[?][?]」？ | 迷路 / 運命 / 衝撃 / リボン
+; R
+Q: Momoe Yamaguchi's "Akai" series began with "Akai ____".
+A: Meiro | Unmei | Shogeki | Ribbon
+
+#1538
+; JP: 時代劇必殺シリーズで、最も長く　続いたシリーズは？ | 必殺仕事人 / 新必殺仕事人 / 必殺仕業人 / 新必殺仕置人
+; R
+Q: Which "Hissatsu" period drama series ran the longest?
+A: Shigotonin | Shin Shigotonin | Shiwazanin | Shin Shiokinin
+
+#1539
+; JP: 時代劇必殺シリーズに登場する　　中村主水の唯一の趣味は？ | へそくり / 女遊び / 辻斬り / 料理
+; R - not verified
+Q: In the "Hissatsu" series, what is Mondo Nakamura's only hobby?
+A: Secret savings | Womanizing | Street killing | Cooking
+
+#1540
+; JP: 時代劇「子連れ狼」で拝一刀が復讐に燃える相手は誰？ | 柳生烈堂 / 柳生十兵衛 / 柳生石舟斎 / 柳生博
+; K
+Q: In "Lone Wolf and Cub", whom does Ogami Itto seek revenge on?
+A: Yagyu Retsudo | Yagyu Jubei | Y. Sekishusai | Hiroshi Yagyu
+
+#1541
+; JP: 時代劇「銭形平次」で、平次の　　ライバルの岡っ引きは三ノ輪の誰？ | 万七 / 亀吉 / 安次 / 六蔵
+; R
+Q: In "Zenigata Heiji", Heiji's rival is Minowa no who?
+A: Manshichi | Kamekichi | Yasuji | Rokuzo
+
+#1542
+; JP: 時代劇必殺シリーズに登場する、　中村主水は[?][?]流の剣の達人？ | 奥山神影 / 北辰一刀 / 水鴎 / 鏡心明智
+; R - not verified
+Q: Which sword school has the "Hissatsu" hero Mondo mastered?
+A: Okuyamashinkage | Hokushin Itto | Suio | Kyoshin Meichi
+
+#1543
+; JP: 時代劇「暴れん坊将軍」の松平健が町人に扮している時の名前は？ | 徳田新之助 / 徳田新太郎 / 徳田新吾 / 徳田新之丞
+; R
+Q: What is Yoshimune's alias in "Abarenbo Shogun"?
+A: Shinnosuke T. | Shintaro T. | Shingo T. | Shinnojo T.
+
+#1544
+; JP: 次のアイドルのうち、芸名なのは？ | 裕木奈江 / 坂井真紀 / 渡辺満里奈 / 宮沢りえ
+; R
+Q: Which of these idols uses a stage name?
+A: Nae Yuki | Maki Sakai | Marina Watanabe | Rie Miyazawa
+
+#1545
+; JP: 主題歌「トゥモロー」はなんというミュージカルの中で歌われる？ | アニー / オズの魔法使い / キャッツ / 三匹のこぶた
+; K
+Q: Which musical features the song "Tomorrow"?
+A: Annie | Wizard of Oz | Cats | Three Pigs
+
+#1546
+; JP: 小野やすしが「ドンキーカルテット」を結成する前にいたのは？ | ザ・ドリフターズ / てんぷくトリオ / チャンバラトリオ / 脱線トリオ
+; R
+Q: Which group was Yasushi Ono in before Donkey Quartet?
+A: The Drifters | Tenpuku Trio | Chanbara Trio | Dassen Trio
+
+#1547
+; JP: 小柳ルミ子の「星の砂」の　　　　作詞者は？ | 関口宏 / 大橋巨泉 / 野坂昭如 / 加山雄三
+; R
+Q: Who wrote the lyrics of Rumiko Koyanagi's "Hoshi no Suna"?
+A: H. Sekiguchi | Kyosen Ohashi | Akiyuki Nosaka | Yuzo Kayama
+
+#1548
+; JP: 上岡龍太郎の主宰する劇団の　　　名前は？ | 変化座 / 劇団龍 / アホバカ団 / 上方座
+; R - not verified
+Q: What is Ryutaro Kamioka's theater troupe called?
+A: Hengeza | Gekidan Ryu | Ahobakadan | Kamigataza
+
+#1549
+; JP: 新劇の３大劇団といえば、俳優座、文学座と後一つは何？ | 民芸座 / 劇団四季 / 木馬座 / 無名塾
+; R
+Q: The big three shingeki troupes: Haiyuza, Bungakuza and what?
+A: Mingei | Shiki | Mokubaza | Mumeijuku
+
+#1550
+; JP: 神津はづきと杉本哲太の仲人をしたトランペッターは？ | 日野<d96>正 / 近藤等則 / 伊東たけし / 高中正義
+; R - not verified
+Q: Which trumpeter was go-between at Tetta Sugimoto's wedding?
+A: Terumasa Hino | Toshinori Kondo | Takeshi Ito | M. Takanaka
+
+#1551
+; JP: 人気映画「愛染かつら」の主題歌で霧島昇が歌ってヒットしたのは？ | 旅の夜風 / 君よいとしき人よ / 影を慕いて / 愛染草
+; R
+Q: Which "Aizen Katsura" theme was a hit for Noboru Kirishima?
+A: Tabi no Yokaze | Kimi Itoshiki | Kage o Shitaite | Aizengusa
+
+#1552
+; JP: 水前寺清子は「涙を抱いた渡り鳥」で何の日の翌日にデビューした？ | 東京五輪閉会式 / 東京駅完成 / 東京タワー開業 / 沖縄海洋博開幕
+; R - not verified
+Q: Kiyoko Suizenji debuted the day after which event?
+A: Olympics close | Tokyo Station | Tokyo Tower | Okinawa Expo
+
+#1553
+; JP: 石原裕次郎が生まれた街は？ | 神戸 / 京都 / 横浜 / 金沢
+; R
+Q: In which city was Yujiro Ishihara born?
+A: Kobe | Kyoto | Yokohama | Kanazawa
+
+#1554
+; JP: 次のうち、石田ゆり子・ひかり姉妹が子供の頃に住んでいたのはどこ？ | 台湾 / アメリカ / インド / イギリス
+; R - not verified
+Q: Where did sisters Yuriko and Hikari Ishida live as children?
+A: Taiwan | America | India | England
+
+#1555
+; JP: 浅野ゆう子主演「都合のいい女」の脚本を書いたのは？ | 内館牧子 / 平岩弓枝 / 橋田寿賀子 / 秋元康
+; R
+Q: Who wrote Yuko Asano's drama "Tsugo no Ii Onna"?
+A: Makiko Uchidate | Yumie Hiraiwa | Sugako Hashida | Yasushi Akimoto
+
+#1556
+; JP: 全作品にケッヘル番号がつけられている作曲者は誰？ | モーツァルト / バッハ / ハイドン / ベートーベン
+; K
+Q: All of whose works carry Kochel numbers?
+A: Mozart | Bach | Haydn | Beethoven
+
+#1557
+; JP: 大原麗子、加賀まりこらもいた、　「野獣会」を組織した作家は？ | 三島由起夫 / 石原慎太郎 / 志茂田景樹 / 村上龍
+; R - not verified
+Q: Which writer formed the "Yajukai" youth club?
+A: Yukio Mishima | S. Ishihara | Kageki Shimoda | Ryu Murakami
+
+#1558
+; JP: ドラマ「家なき子」に出演していた犬のリュウ。彼の名前は？ | ピュンピュン / パトラッシュ / イギー / ケンケン
+; R - not verified
+Q: What is the real name of Ryu, the dog in "Ie Naki Ko"?
+A: Pyunpyun | Patrasche | Iggy | Kenken
+
+#1559
+; JP: 童謡「てるてるぼうず」は晴れたら何をあげると歌っている？ | 金の鈴 / 銀の鈴 / 銅の鈴 / 猫の鈴
+; R
+Q: In "Teru Teru Bozu", what will you get if it's sunny?
+A: Golden bell | Silver bell | Bronze bell | Cat's bell
+
+#1560
+; JP: 童謡「赤とんぼ」の作曲者は？ | 三木露風 / 北原白秋 / 楠トシエ / 山田耕作
+; R - FIXED: JP answer Rofu Miki wrote the lyrics; the composer is Kosaku Yamada
+Q: Who composed the children's song "Aka Tombo"?
+A: Kosaku Yamada | Rofu Miki | H. Kitahara | Toshie Kusunoki
+
+#1561
+; JP: 南北朝時代の観阿弥清次、世阿弥　元清といえば、何の役者？ | 能 / 歌舞伎 / 文楽 / 浄瑠璃
+; K
+Q: Kan'ami and Zeami of the 1300s were actors of which art?
+A: Noh | Kabuki | Bunraku | Joruri
+
+#1562
+; JP: 日光猿軍団がリリースした、ＣＤのタイトルは？ | 猿は勝つ / 猿が大事 / どんな猿も / 猿芝居
+; R - not verified
+Q: What is the CD by the Nikko Monkey Troupe called?
+A: Saru wa Katsu | Saru ga Daiji | Donna Saru mo | Saru Shibai
+
+#1563
+; JP: 日本の伝統芸能・能で、面をつけ　ないで演じる事を？ | 直面 / 素面 / 無面 / 白面
+; R
+Q: In Noh, what is it called when you perform without a mask?
+A: Hitamen | Sumen | Mumen | Hakumen
+
+#1564
+; JP: 日本ジャズ界の草分けの一人で、　「ダイアナ」等を歌ったのは？ | ディック・ミネ / アイ・ジョージ / フランク永井 / 東海林太郎
+; R - FIXED: JP writes "Diana"; Dick Mine's 1934 hit was "Dinah"
+Q: Which Japanese jazz pioneer sang "Dinah"?
+A: Dick Mine | I. George | Frank Nagai | Taro Shoji
+
+#1565
+; JP: 能楽の殿堂・国立能楽堂で、　　　上演されたのは、次の誰の狂言？ | シェークスピア / ゲーテ / モリエール / カフカ
+; K
+Q: Whose play was staged as kyogen at the National Noh Theatre?
+A: Shakespeare | Goethe | Moliere | Kafka
+
+#1566
+; JP: 浜田省吾がソロになる前、’７２年に結成したグループの名前は？ | 愛奴 / 愛想 / 愛姫 / 毎度
+; R
+Q: Which group did Shogo Hamada form in 1972, before going solo?
+A: Aido | Aiso | Aiki | Maido
+
+#1567
+; JP: 片岡孝夫の父親で１９９４年３月に亡くなった歌舞伎役者は？ | 片岡仁左衛門 / 片岡仁五郎 / 片岡仁六 / 片岡仁右衛門
+; R
+Q: Which kabuki star, father of Takao Kataoka, died in 1994?
+A: K. Nizaemon | K. Nigoro | K. Niroku | K. Niemon
+
+#1568
+; JP: 宝塚音楽学校で冬季に着用する　　グレーのソックスの別名は？ | 団結ソックス / ヅカソックス / 青春ソックス / 防臭ソックス
+; R - not verified
+Q: What are the gray winter socks at Takarazuka school called?
+A: Unity socks | Zuka socks | Youth socks | No-odor socks
+
+#1569
+; JP: 宝塚音楽学校の卒業の日、主席生徒に贈られる賞は？ | 社長賞 / すみれ賞 / ジェンヌ賞 / 一等賞
+; R - not verified
+Q: At Takarazuka school graduation, what does the top student get?
+A: President Prize | Sumire Prize | Jenne Prize | First Prize
+
+#1570
+; JP: 本名レジナルド・ケネス・ドワイト、このイギリス生まれの歌手は？ | エルトン・ジョン / リンゴ・スター / ボーイ・ジョージ / ダリル・ホール
+; K
+Q: Which British singer was born Reginald Kenneth Dwight?
+A: Elton John | Ringo Starr | Boy George | Daryl Hall
+
+#1571
+; JP: 民謡「デカンショ節」は、[?][?]県の民謡？ | 兵庫 / 長崎 / 秋田 / 島根
+; R
+Q: Which prefecture is the folk song "Dekansho-bushi" from?
+A: Hyogo | Nagasaki | Akita | Shimane
+
+#1572
+; JP: 「サラリーマンは気楽な稼業〜」と植木等が歌った曲は？ | ドント節 / スーダラ節 / ハイそれまでよ / お気楽節
+; R
+Q: Which Hitoshi Ueki song goes "Salarymen have it easy"?
+A: Dondo-bushi | Sudara-bushi | Hai Soremadeyo | Okiraku-bushi
+
+#1573
+; JP: 「ピンキーとキラーズ」の　　　　メンバー中、男性は何人？ | ４人 / ２人 / ５人 / ３人
+; R
+Q: How many men were in Pinky and Killers?
+A: 4 | 2 | 5 | 3
+
+#1574
+; JP: 「伊東に行くならハトヤ。電話は　ヨイフロ」この文句の考案者は？ | 野坂昭如 / 青島幸男 / 糸井重里 / 大橋巨泉
+; R
+Q: Who came up with the Hatoya hotel's famous ad jingle?
+A: Akiyuki Nosaka | Yukio Aoshima | Shigesato Itoi | Kyosen Ohashi
+
+#1575
+; JP: 「英雄ポロネーズ」の作曲者は？ | ショパン / ベートーベン / ビバルディ / バッハ
+; K
+Q: Who composed the "Heroic" Polonaise?
+A: Chopin | Beethoven | Vivaldi | Bach
+
+#1576
+; JP: 「私の芸術は貧しい人々の幸福な　生活の為に捧げる」といったのは？ | ベートーベン / ヘッセ / ピカソ / 岡本太郎
+; K
+Q: Who said "My art shall serve the happiness of the poor"?
+A: Beethoven | Hesse | Picasso | Taro Okamoto
+
+#1577
+; JP: 「笑っていいとも」の始まりの歌、「お昼休みは〜」を作曲したのは？ | 伊藤銀次 / 小林亜星 / 井上陽水 / 玉置浩二
+; R
+Q: Who composed the opening song of "Waratte Iitomo!"?
+A: Ginji Ito | Asei Kobayashi | Yosui Inoue | Koji Tamaki
+
+#1578
+; JP: 「責任者出てこい」等のぼやき漫才で人気だった、今は亡き漫才師は？ | 人生幸朗 / 林家三平 / 横山エンタツ / 笑福亭松鶴
+; R
+Q: Which late manzai star grumbled "Who's in charge here?!"
+A: Jinsei Koro | S. Hayashiya | E. Yokoyama | Shokaku
+
+#1579
+; JP: 「赤いリンゴに唇よせて〜」と唄う「リンゴの唄」の作詞者は？ | サトウハチロー / 阿久悠 / 野口雨情 / 北原白秋
+; R
+Q: Who wrote the lyrics of "Ringo no Uta"?
+A: Hachiro Sato | Yu Aku | Ujo Noguchi | H. Kitahara
+
+#1580
+; JP: 「嘆きのボイン」を歌った、　　　関西のお笑いタレントは？ | 月亭可朝 / 月亭八方 / 月亭ハッチ / 月亭可秋
+; R
+Q: Which Kansai comedian sang "Nageki no Boin"?
+A: Kacho Tsukitei | Happo Tsukitei | Hatch Tsukitei | Kashu Tsukitei
+
+#1581
+; JP: 「必殺仕事人{V}」に出演した、　　京本政樹の役名は？ | 組紐屋の竜 / 仕掛の天平 / 飾り職人の秀 / お役者唐十郎
+; R
+Q: In "Hissatsu Shigotonin V", who did Masaki Kyomoto play?
+A: Ryu the braider | Tenpei | Hide | Tojuro
+
+#1582
+; JP: 「裕木奈江」という芸名の　　　　名付け親は？ | 五木寛之 / 山田太一 / 倉本<d84> / 秋元康
+; R - not verified
+Q: Who gave actress Nae Yuki her stage name?
+A: Hiroyuki Itsuki | Taichi Yamada | So Kuramoto | Yasushi Akimoto
+
+#1583
+; JP: １９９４年５月に解散した、小室・宇都宮・木根の三人グループは何？ | ＴＭＮ / ＹＭＯ / ＤＥＥＮ / ＴＵＢＥ
+; R
+Q: Which trio of Komuro, Utsunomiya and Kine split in May 1994?
+A: TMN | YMO | DEEN | TUBE
+
 ; ---- Showbiz & music, tier 4 ----
 #1602
 Q: What nickname was given to Eric Clapton's guitar playing?

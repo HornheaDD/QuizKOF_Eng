@@ -328,3 +328,353 @@ Q: Which of these films won the Best Picture Oscar first?
 A: The Godfather | Rocky | Platoon | Rain Man
 Src: https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture
 Status: ok
+
+#1522
+; WAS: Who composed the timeless song "Aoi Sanmyaku"? | Ryoichi Hattori
+Q: Who composed the music for "Moon River"?
+A: Henry Mancini | Burt Bacharach | Johnny Mercer | John Williams
+Src: https://en.wikipedia.org/wiki/Moon_River
+Status: ok
+
+#1524
+; WAS: Who followed Hashizo Okawa as TV's Zenigata Heiji? | Morio Kazama
+Q: Who took over from Tom Baker as Doctor Who in 1981?
+A: Peter Davison | Colin Baker | Jon Pertwee | Sylvester McCoy
+Src: https://en.wikipedia.org/wiki/Peter_Davison
+Status: ok
+
+#1525
+; WAS: In kabuki, who handles backstage chores and runs the show? | Todori
+Q: In theater, who runs the show backstage and calls the cues?
+A: Stage manager | Prompter | Dresser | Usher
+Src: https://en.wikipedia.org/wiki/Stage_manager
+Status: ok
+
+#1528
+; WAS: Kabuki and Noh "hogan-mono" plays are about whom? | Yoshitsune
+Q: Which musical is set at King Arthur's court?
+A: Camelot | Brigadoon | Carousel | Oliver!
+Src: https://en.wikipedia.org/wiki/Camelot_(musical)
+Status: ok
+
+#1529
+; WAS: In kabuki, what is the day's final piece called? | Ogiri
+Q: What are a show's try-out nights before opening called?
+A: Previews | Rehearsals | Matinees | Encores
+Src: https://en.wikipedia.org/wiki/Preview_(theatre)
+Status: ok
+
+#1530
+; WAS: In which "Hissatsu" series did Kanpei Hazama play Heromatsu? | Karakurinin
+Q: Which comedian played Latka in the sitcom "Taxi"?
+A: Andy Kaufman | Danny DeVito | Tony Danza | C. Lloyd
+Src: https://en.wikipedia.org/wiki/Andy_Kaufman
+Status: ok
+
+#1531
+; WAS: Which university did Sayuri Yoshinaga attend? | Waseda
+Q: Which Ivy League university did Jodie Foster graduate from?
+A: Yale | Harvard | Princeton | Columbia
+Src: https://en.wikipedia.org/wiki/Jodie_Foster
+Status: ok
+
+#1532
+; WAS: Which Hashi-Yoshinaga duet won the 1962 Record Award? | Itsudemo Yume o
+Q: Who sang "Somethin' Stupid" with Frank Sinatra?
+A: Nancy Sinatra | Dean Martin | Ella Fitzgerald | Judy Garland
+Src: https://en.wikipedia.org/wiki/Somethin%27_Stupid
+Status: ok
+
+#1533
+; WAS: Kyogen has two schools: Okura and which other? | Izumi
+Q: In "West Side Story", the gangs are the Jets and the ____.
+A: Sharks | Tigers | Bears | Wolves
+Src: https://en.wikipedia.org/wiki/West_Side_Story
+Status: ok
+
+#1535
+; WAS: Who bought the remake rights to Kurosawa's "Seven Samurai"? | Yul Brynner
+Q: Which Kurosawa film inspired "Star Wars"?
+A: Hidden Fortress | Rashomon | Yojimbo | Ran
+Src: https://en.wikipedia.org/wiki/The_Hidden_Fortress
+Status: ok
+
+#1536
+; WAS: In which 1972 TBS drama did Tomokazu Miura debut? | Secret Butai
+Q: Which sitcom made Michael J. Fox a TV star?
+A: Family Ties | Growing Pains | Who's the Boss? | Silver Spoons
+Src: https://en.wikipedia.org/wiki/Family_Ties
+Status: ok
+
+#1537
+; WAS: Momoe Yamaguchi's "Akai" series began with "Akai ____". | Meiro
+Q: The first James Bond film was "Dr. ____".
+A: No | Yes | Evil | Who
+Src: https://en.wikipedia.org/wiki/Dr._No_(film)
+Status: ok
+
+#1538
+; WAS: Which "Hissatsu" period drama series ran the longest? | Shigotonin
+Q: Which US TV drama ran the most seasons by 1995?
+A: Gunsmoke | Bonanza | Dallas | Lassie
+Src: https://en.wikipedia.org/wiki/Gunsmoke
+Status: ok
+
+#1539
+; WAS: In the "Hissatsu" series, what is Mondo Nakamura's only hobby? | Secret savings
+Q: Who does Columbo always talk about but never show?
+A: His wife | His dog | His boss | His mother
+Src: https://en.wikipedia.org/wiki/Columbo
+Status: ok
+
+#1541
+; WAS: In "Zenigata Heiji", Heiji's rival is Minowa no who? | Manshichi
+Q: Who is Sherlock Holmes's archenemy?
+A: Moriarty | Lestrade | Mycroft | Watson
+Src: https://en.wikipedia.org/wiki/Professor_Moriarty
+Status: ok
+
+#1542
+; WAS: Which sword school has the "Hissatsu" hero Mondo mastered? | Okuyamashinkage
+Q: In TV's "Kung Fu", which art does Caine practice?
+A: Shaolin kung fu | Karate | Judo | Tai chi
+Src: https://en.wikipedia.org/wiki/Kung_Fu_(1972_TV_series)
+Status: ok
+
+#1543
+; WAS: What is Yoshimune's alias in "Abarenbo Shogun"? | Shinnosuke T.
+Q: What is the first name of Zorro's secret identity?
+A: Don Diego | Don Carlos | Don Pedro | Don Juan
+Src: https://en.wikipedia.org/wiki/Zorro
+Status: ok
+
+#1544
+; WAS: Which of these idols uses a stage name? | Nae Yuki
+Q: Which of these singers uses a stage name?
+A: David Bowie | Billy Joel | Whitney Houston | Madonna
+Src: https://en.wikipedia.org/wiki/David_Bowie
+Status: ok
+
+#1546
+; WAS: Which group was Yasushi Ono in before Donkey Quartet? | The Drifters
+Q: Which band was Phil Collins the drummer of?
+A: Genesis | Yes | Queen | Exodus
+Src: https://en.wikipedia.org/wiki/Phil_Collins
+Status: ok
+
+#1547
+; WAS: Who wrote the lyrics of Rumiko Koyanagi's "Hoshi no Suna"? | H. Sekiguchi
+Q: Which singer co-wrote the "Tonight Show" theme?
+A: Paul Anka | Neil Sedaka | Bobby Darin | Frankie Avalon
+Src: https://en.wikipedia.org/wiki/Johnny%27s_Theme
+Status: ok
+
+#1548
+; WAS: What is Ryutaro Kamioka's theater troupe called? | Hengeza
+Q: Which Chicago troupe did John Belushi start in?
+A: Second City | Groundlings | Monty Python | The Goons
+Src: https://en.wikipedia.org/wiki/The_Second_City
+Status: ok
+
+#1549
+; WAS: The big three shingeki troupes: Haiyuza, Bungakuza and what? | Mingei
+Q: The "Big Three" US TV networks are ABC, CBS and ____.
+A: NBC | Fox | PBS | CNN
+Src: https://en.wikipedia.org/wiki/Big_Three_television_networks
+Status: ok
+
+#1550
+; WAS: Which trumpeter was go-between at Tetta Sugimoto's wedding? | Terumasa Hino
+Q: Which trumpeter produced Michael Jackson's "Thriller"?
+A: Quincy Jones | Miles Davis | Herb Alpert | Chuck Mangione
+Src: https://en.wikipedia.org/wiki/Quincy_Jones
+Status: ok
+
+#1551
+; WAS: Which "Aizen Katsura" theme was a hit for Noboru Kirishima? | Tabi no Yokaze
+Q: Which 1991 film had the Bryan Adams song "(Everything I Do)"?
+A: Robin Hood | Hook | Backdraft | Highlander
+Src: https://en.wikipedia.org/wiki/(Everything_I_Do)_I_Do_It_for_You
+Status: ok
+
+#1552
+; WAS: Kiyoko Suizenji debuted the day after which event? | Olympics close
+Q: Who was the last act to play at Woodstock in 1969?
+A: Jimi Hendrix | The Who | Santana | Janis Joplin
+Src: https://en.wikipedia.org/wiki/Woodstock
+Status: ok
+
+#1553
+; WAS: In which city was Yujiro Ishihara born? | Kobe
+Q: In which city was Elvis Presley born?
+A: Tupelo MS | Memphis TN | Nashville TN | Jackson MS
+Src: https://en.wikipedia.org/wiki/Elvis_Presley
+Status: ok
+
+#1554
+; WAS: Where did sisters Yuriko and Hikari Ishida live as children? | Taiwan
+Q: On which island was Freddie Mercury born?
+A: Zanzibar | Sri Lanka | Cyprus | Madagascar
+Src: https://en.wikipedia.org/wiki/Freddie_Mercury
+Status: ok
+
+#1555
+; WAS: Who wrote Yuko Asano's drama "Tsugo no Ii Onna"? | Makiko Uchidate
+Q: Who created "Twin Peaks" with Mark Frost?
+A: David Lynch | Oliver Stone | Tim Burton | John Waters
+Src: https://en.wikipedia.org/wiki/Twin_Peaks
+Status: ok
+
+#1557
+; WAS: Which writer formed the "Yajukai" youth club? | Yukio Mishima
+Q: Which writer led the 1960s "Merry Pranksters"?
+A: Ken Kesey | Jack Kerouac | Hunter Thompson | Tom Wolfe
+Src: https://en.wikipedia.org/wiki/Merry_Pranksters
+Status: ok
+
+#1558
+; WAS: What is the real name of Ryu, the dog in "Ie Naki Ko"? | Pyunpyun
+Q: What was the name of the dog who first played Lassie?
+A: Pal | Rex | Buddy | Spike
+Src: https://en.wikipedia.org/wiki/Pal_(dog)
+Status: ok
+
+#1559
+; WAS: In "Teru Teru Bozu", what will you get if it's sunny? | Golden bell
+Q: "Twinkle, Twinkle, Little Star" has the same tune as which song?
+A: The ABC Song | London Bridge | Frere Jacques | Hot Cross Buns
+Src: https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star
+Status: ok
+
+#1560
+; WAS: Who composed the children's song "Aka Tombo"? | Kosaku Yamada
+Q: Who wrote the song "Rudolph the Red-Nosed Reindeer"?
+A: Johnny Marks | Irving Berlin | Gene Autry | Bing Crosby
+Src: https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)
+Status: ok
+
+#1562
+; WAS: What is the CD by the Nikko Monkey Troupe called? | Saru wa Katsu
+Q: Which singer had a pet chimpanzee named Bubbles?
+A: Michael Jackson | Prince | Madonna | Elton John
+Src: https://en.wikipedia.org/wiki/Bubbles_(chimpanzee)
+Status: ok
+
+#1563
+; WAS: In Noh, what is it called when you perform without a mask? | Hitamen
+Q: Which band first appeared without make-up on MTV in 1983?
+A: Kiss | Queen | Def Leppard | Aerosmith
+Src: https://en.wikipedia.org/wiki/Lick_It_Up
+Status: ok
+
+#1564
+; WAS: Which Japanese jazz pioneer sang "Dinah"? | Dick Mine
+Q: Which jazz star sang the 1931 hit "Minnie the Moocher"?
+A: Cab Calloway | L. Armstrong | Duke Ellington | Bing Crosby
+Src: https://en.wikipedia.org/wiki/Minnie_the_Moocher
+Status: ok
+
+#1566
+; WAS: Which group did Shogo Hamada form in 1972, before going solo? | Aido
+Q: Which band was Peter Gabriel in before going solo?
+A: Genesis | Yes | Kansas | Pink Floyd
+Src: https://en.wikipedia.org/wiki/Peter_Gabriel
+Status: ok
+
+#1567
+; WAS: Which kabuki star, father of Takao Kataoka, died in 1994? | K. Nizaemon
+Q: Which film Gomez Addams actor died in 1994?
+A: Raul Julia | John Astin | C. Lloyd | Tim Curry
+Src: https://en.wikipedia.org/wiki/Ra%C3%BAl_Juli%C3%A1
+Status: ok
+
+#1568
+; WAS: What are the gray winter socks at Takarazuka school called? | Unity socks
+Q: Radio City Music Hall's famous dance troupe is the ____.
+A: Rockettes | Rockers | Rockinettes | Radiettes
+Src: https://en.wikipedia.org/wiki/The_Rockettes
+Status: ok
+
+#1569
+; WAS: At Takarazuka school graduation, what does the top student get? | President Prize
+Q: The Tony Award is named after Antoinette ____.
+A: Perry | Tony | Morgan | Hart
+Src: https://en.wikipedia.org/wiki/Antoinette_Perry
+Status: ok
+
+#1571
+; WAS: Which prefecture is the folk song "Dekansho-bushi" from? | Hyogo
+Q: "Rocky Top" is a state song of which US state?
+A: Tennessee | Kentucky | Colorado | Virginia
+Src: https://en.wikipedia.org/wiki/Rocky_Top
+Status: ok
+
+#1572
+; WAS: Which Hitoshi Ueki song goes "Salarymen have it easy"? | Dondo-bushi
+Q: Which band sang "Takin' Care of Business"?
+A: BTO | Boston | Styx | ELO
+Src: https://en.wikipedia.org/wiki/Takin%27_Care_of_Business
+Status: ok
+
+#1573
+; WAS: How many men were in Pinky and Killers? | 4
+Q: How many men were in Fleetwood Mac's "Rumours" line-up?
+A: 3 | 2 | 4 | 5
+Src: https://en.wikipedia.org/wiki/Rumours_(album)
+Status: ok
+
+#1574
+; WAS: Who came up with the Hatoya hotel's famous ad jingle? | Akiyuki Nosaka
+Q: Which singer wrote the jingle "I am stuck on Band-Aid"?
+A: Barry Manilow | Neil Diamond | Paul Anka | Billy Joel
+Src: https://en.wikipedia.org/wiki/Barry_Manilow
+Status: ok
+
+#1577
+; WAS: Who composed the opening song of "Waratte Iitomo!"? | Ginji Ito
+Q: Who composed the "Think!" music on "Jeopardy!"?
+A: Merv Griffin | Alex Trebek | Bob Barker | Mike Post
+Src: https://en.wikipedia.org/wiki/Jeopardy!
+Status: ok
+
+#1578
+; WAS: Which late manzai star grumbled "Who's in charge here?!" | Jinsei Koro
+Q: Which late comedian was famous for crying "Hey, Abbott!"?
+A: Lou Costello | Bud Abbott | Jerry Lewis | Moe Howard
+Src: https://en.wikipedia.org/wiki/Lou_Costello
+Status: ok
+
+#1579
+; WAS: Who wrote the lyrics of "Ringo no Uta"? | Hachiro Sato
+Q: Who wrote the lyrics of "Over the Rainbow"?
+A: Yip Harburg | Harold Arlen | Irving Berlin | Cole Porter
+Src: https://en.wikipedia.org/wiki/Over_the_Rainbow
+Status: ok
+
+#1580
+; WAS: Which Kansai comedian sang "Nageki no Boin"? | Kacho Tsukitei
+Q: Which comedian had a 1985 hit with "Party All the Time"?
+A: Eddie Murphy | Robin Williams | Steve Martin | Billy Crystal
+Src: https://en.wikipedia.org/wiki/Party_All_the_Time
+Status: ok
+
+#1581
+; WAS: In "Hissatsu Shigotonin V", who did Masaki Kyomoto play? | Ryu the braider
+Q: Who played Officer "Ponch" in "CHiPs"?
+A: Erik Estrada | Larry Wilcox | Tony Danza | Lorenzo Lamas
+Src: https://en.wikipedia.org/wiki/Erik_Estrada
+Status: ok
+
+#1582
+; WAS: Who gave actress Nae Yuki her stage name? | Hiroyuki Itsuki
+Q: Which DJ popularized the term "rock and roll"?
+A: Alan Freed | Wolfman Jack | Dick Clark | Casey Kasem
+Src: https://en.wikipedia.org/wiki/Alan_Freed
+Status: ok
+
+#1583
+; WAS: Which trio of Komuro, Utsunomiya and Kine split in May 1994? | TMN
+Q: Which band split up after its singer's death in 1994?
+A: Nirvana | Pearl Jam | Soundgarden | Alice in Chains
+Src: https://en.wikipedia.org/wiki/Nirvana_(band)
+Status: ok
