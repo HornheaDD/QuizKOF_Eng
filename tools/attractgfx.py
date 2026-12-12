@@ -35,23 +35,37 @@ COL0, COLS = 1, 38               # visible fix columns 1-38
 ROW0, ROWS = 2, 28               # visible fix rows 2-29
 
 TITLE = 'WARNING'
-BODY = ['THIS GAME IS AUTHORIZED FOR USE',
-        'IN ALL TERRITORIES, ON MVS, AES',
-        'OR THE TOILET.',
+BODY = ['THIS GAME IS AUTHORIZED FOR USE ON',
+        'MVS/AES/MINI/X.',
         '',
-        'THIS AI-ASSISTED TRANSLATION IS',
-        'DISTRIBUTED FREE OF CHARGE. ANY',
-        'PERSON PAYING FOR IT WILL BE',
-        'CONSTRUED AS A JABRONI AND WILL',
-        'BE MOCKED ON THE NEO FORUMS.',
+        'THIS TRANSLATION IS DISTRIBUTED',
+        '*FOR FREE.* ANYONE SELLING OR',
+        'PAYING FOR IT WILL BE CONSIDERED A',
+        'SCAMMER AND MOCKED (MERCILESSLY) ON',
+        'THE NEO-GEO.COM FORUMS.',
         '',
         'JUST PLAY THE DAMN GAME.']       # '' = paragraph break
-SIGN = '- HORNHEADD'
-TITLE_ROW, BODY_ROW, SIGN_ROW = 3, 6, 26       # body lines every 2nd row, a break adds 1 more (row 28 = LEVEL/CREDIT)
+SIGN = '-HORNHEADD'
+TITLE_ROW, BODY_ROW, SIGN_ROW = 3, 6, 24       # body lines every 2nd row, a break adds 1 more (row 28 = LEVEL/CREDIT)
 
-PUNCT = {'-': 0x6B, '.': 0xEE, ',': 0xEF}       # byte in the record (tile = 0x300 + byte)
+PUNCT = {'-': 0x6B, '/': 0x6A, '.': 0xEE, ',': 0xEF, '*': 0xBD, '(': 0xBE, ')': 0xBF}   # record byte (tile 0x300 + byte)
 PUNCT_GLYPHS = {0x3EE: ['........'] * 5 + ['...77e..', '...77e..', '...eee..'],
                 0x3EF: ['........'] * 4 + ['...77e..', '...77e..', '...7ee..', '..7ee...']}
+
+
+def _glyph(mask):
+    """'#' mask (7 rows) -> font-style rows: colour = row + 1, colour E shadow right / below / diagonal"""
+    m = [r.ljust(8, '.') for r in mask] + ['........']
+    on = lambda x, y: 0 <= y < 8 and 0 <= x < 8 and m[y][x] == '#'
+    return [''.join('%x' % (y + 1) if on(x, y) else 'e' if on(x - 1, y) or on(x, y - 1) or on(x - 1, y - 1) else '.'
+                    for x in range(8)) for y in range(8)]
+
+
+PUNCT_GLYPHS.update({
+    0x3BD: _glyph(['', '...#', '.#.#.#', '..###', '.#.#.#', '...#', '']),                        # *
+    0x3BE: _glyph(['....##', '...##', '..##', '..##', '..##', '...##', '....##']),               # (
+    0x3BF: _glyph(['.##', '..##', '...##', '...##', '...##', '..##', '.##']),                     # )
+})
 
 # white text (fix font colours 1-7), black shadow (colour E)
 PALETTE = [0x0000] + [0x7FFF] * 7 + [0x0000] * 6 + [0x8000, 0x0000]

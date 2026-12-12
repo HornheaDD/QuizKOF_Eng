@@ -9,7 +9,7 @@ red gradient in palette 216), colour F outline (white when lit, grey-blue when d
 
 Challenger card: one 208x64 block (13 columns x 4 tiles, palette 32) from a packed map at 0x38256 (format in
 titlegfx.py; here one 32-tile run + one 20-tile run that continue across columns), original tiles 0x5651-0x5682
-with 0x5651 reused as blank. Every cell gets a new tile 0xFE12 + col*4 + row and the map is rewritten in place
+with 0x5651 reused as blank. Every cell gets a new tile 0xFE15 + col*4 + row and the map is rewritten in place
 (same length). Style: fill colour by row, 15 yellow at the top -> 2 red at the bottom, colour 1 (purple) shadow
 right / below. Both lines in brush lettering (joingfx); the small bottom line opens up its Q and R.
 """
@@ -65,7 +65,7 @@ def apply(d, c3, c4):
 
 
 CARD_MAP = 0x38256
-CARD_TILE0 = 0xFE12                  # 52 new tiles, padding (crawlgfx uses 0xFE00-0xFE11, attackgfx 0xFE80+)
+CARD_TILE0 = 0xFE15                  # 52 new tiles, padding (crawlgfx uses 0xFE00-0xFE14, attackgfx 0xFE80+)
 CARD_TEXT = ('NEW CHALLENGER!', 'GET READY FOR A QUIZ BATTLE!')
 
 

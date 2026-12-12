@@ -129,7 +129,7 @@ the option labels are read from the ROM each time.
 - P2 joining mid-story (`tools/p2modegfx.py`): mode choice ストーリー / 対戦 = two 48x16 words placed by `DF pp <3 lo> FF`
   records at 0x76062 / 0x76068 (+ 0x76076 / 0x7607C for the other highlight state), palettes 215 dim / 216 lit;
   repointed to new tiles 0xFF00-0xFF05 as STORY / VS QUIZ. Picking VS shows a 208x64 card 挑戦者現る! /
-  対戦クイズ画面に移ります (packed map at 0x38256, tiles 0x5651-0x5682, palette 32): rebuilt in new tiles 0xFE12-0xFE45
+  対戦クイズ画面に移ります (packed map at 0x38256, tiles 0x5651-0x5682, palette 32): rebuilt in new tiles 0xFE15-0xFE48
   as NEW CHALLENGER! / GET READY FOR A QUIZ BATTLE!, map rewritten in place.
 - VS screen (`tools/vsgfx.py`): fighter names テリー VS 舞 etc. (96x48, ten records: 覇王丸 `B3 01` at 0x67272, リョウ as 18
   tile words at 0x67288, the other eight `B4 01` at 0x672AC + 20n) get 18 new tiles each (0xFF88.., 0xFEA0..) in brush
@@ -243,7 +243,7 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
   16 px left for two-digit numbers by a stub at 0x20BE0, and 問 arrives with 第. Both by `tools/hudgfx.py`
 - Attract mode: scene table slot 0x488 (scene 0 = attract, 0x4E8) points at a wrapper (`tools/attractgfx.py`) that
   holds the attract start (sub-state -$43E8(A5) = 0, BIOS request $7DAE(A5) = 2) for 480 frames with a fix-layer
-  page (palette 15 set to white); timer word 0x10EE00. Fix font bank 3 has no . or ,: drawn into 0x3EE/0x3EF; - is
+  page (palette 15 set to white); timer word 0x10EE00. Fix font bank 3 has no . , * ( ): drawn into 0x3EE/0x3EF and 0x3BD-0x3BF; / is 0x36A, - is
   0x36B. The timer word is inside the game's backup RAM block (0x10E000, 0xF00 bytes, from the ROM header), which the
   BIOS restores when it hands over to the game, so the page can start mid-count: it's redrawn every 64 frames
   (drawing only at 0 gave up to 8 s of black screen in console mode). 0x10EF00+ is the memory-card save buffer.

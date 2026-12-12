@@ -10,22 +10,22 @@
 ;   final (shown alone afterwards, max 40 characters, centred): 今、勇者達が結集する。
 
 #1
-"Big brother, help!"
+"Big brother, help me!"
 
 #2
 "Quiz City is in danger!"
 
 #3
-Yuri has vanished, leaving a riddle!
+Yuri vanished, leaving only clues...
 
 #4
-In Quiz City, mystery breeds mystery.
+One mystery leads to another...
 
 #5
-What new trouble is about to unfold?
+What new foe threatens Quiz City?
 
 #6
 And where is Yuri now?
 
 #final
-Now, legendary heroes assemble.
+Now, our legendary heroes assemble.
