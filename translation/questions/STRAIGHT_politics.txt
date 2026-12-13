@@ -1,0 +1,249 @@
+; STRAIGHT EDITION - POLITICS & ECONOMY questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
+; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
+; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
+; Tiers (genre 6): t1 2848-2911, t2 2928-2959, t3 2976-3007, t4 3024-3055.
+
+; ---- Politics & economy, tier 1 ----
+#2848
+; JP: 円をドルに交換する事を何という？ | 両替 / 差替え / 為替 / 交替
+; C
+Q: What is it called when you change yen into dollars?
+A: Changing money | Swapping | Exchange bill | Taking turns
+
+#2849
+; JP: 次のうち、二十歳になったら無収入でも払うものは？ | 年金 / 官金 / 貯金 / 元金
+; R
+Q: Which of these must you pay from age 20, even with no income?
+A: Pension | Public funds | Savings | Principal
+
+#2850
+; JP: 次のうち、服役し罪を償う場所は？ | 刑務所 / 税務署 / 社務所 / 市役所
+; K
+Q: Which of these is where you serve a sentence for a crime?
+A: Prison | Tax office | Shrine office | City hall
+
+#2851
+; JP: 資金不足で一時休刊に落ちいった　ソ連共産党発行の新聞は？ | プラウダ / イスベスチャ / ウニタ / ロシアンタイム
+; K
+Q: Which Soviet Communist Party paper stopped for lack of money?
+A: Pravda | Izvestia | L'Unita | Russian Times
+
+#2852
+; JP: 次のうち、首相が法の元に使用を　認められている危機回避方法は？ | 指揮権発動 / 強制入院 / 海外逃亡 / 秘書の罪にする
+; R - FIXED: JP gives this power to the PM; it is the Justice Minister's command authority over prosecutors
+Q: Which legal power lets Japan's justice minister halt a case?
+A: Command power | Hospitalization | Flee abroad | Blame secretary
+
+#2853
+; JP: 国が財源調達のために発行した債券の事を何という？ | こくさい / はくさい / ろくさい / ちんげんさい
+; C - JP wrong answers are puns: hakusai (cabbage), rokusai, chingensai (bok choy)
+Q: What are bonds issued to raise state funds called?
+A: Gov't bonds | Hakusai | Rokusai | Chingensai
+
+#2854
+; JP: 証人喚問の映像が停止になっている理由で正しい物は次のうちのどれ？ | 議会の決定 / 報道協定 / 憲法で禁止 / 丸裸だから
+; R
+Q: Why are Diet witness hearings shown only as still pictures?
+A: Diet decision | Press agreement | Constitution | They're naked
+
+#2855
+; JP: 国会議事堂の屋根の形は？ | 三角屋根 / ドーム型 / かまくら型 / 棺桶型
+; R
+Q: What shape is the roof of Japan's National Diet Building?
+A: Pyramid | Dome | Igloo | Coffin
+
+#2856
+; JP: 国会議員はＪＲを利用した場合、　運賃はどうなる？ | すべて無料 / 通常料金 / 料金倍払い / 秘書が払う
+; R
+Q: What do Diet members pay to ride JR trains?
+A: Nothing | Normal fare | Double fare | Secretary pays
+
+#2857
+; JP: 公共職業安定所の通称名は？ | ハローワーク / プリーズワーク / ショックマーン / 駆け込み寺
+; R
+Q: What is the popular name of Japan's public job agency?
+A: Hello Work | Please Work | Shock Man | Kakekomi-dera
+
+#2858
+; JP: 物価が持続的に上昇することを　　何という？ | インフレ / デノミ / インカレ / ガンバレ
+; K - JP wrong answers are puns (ganbare = go for it)
+Q: What is a steady rise in prices called?
+A: Inflation | Denomination | Intercollege | Ganbare
+
+#2859
+; JP: 日本で、選挙権を有するのは何歳　から？ | ２０歳 / １６歳 / １８歳 / ３０歳
+; R
+Q: From what age can people vote in Japan?
+A: 20 | 16 | 18 | 30
+
+#2860
+; JP: 投票に行けない時に、利用する制度は？ | 不在者投票 / 委任投票 / ＦＡＸ投票 / 電話投票
+; K
+Q: If you can't get to the polls, which system can you use?
+A: Absentee vote | Proxy vote | Fax vote | Phone vote
+
+#2861
+; JP: 現在の議院は参議院と何？ | 衆議院 / 衆議員 / 貴族院 / 臭議院
+; R - JP wrong answers pun on the name ("stinky house")
+Q: The Diet: House of Councillors and House of ____.
+A: Representatives | Representees | Peers | Stinkatives
+
+#2862
+; JP: 金丸問題の時ハンスト等で抗議したタレント議員は？ | 青島幸男 / 猪木寛至 / 森田健作 / 横山ノック
+; R
+Q: Which celebrity politician held a hunger strike over Kanemaru?
+A: Yukio Aoshima | Kanji Inoki | Kensaku Morita | Knock Yokoyama
+
+#2863
+; JP: スポーツ平和党の党首は？ | いのき / いのち / いのり / いびき
+; R - JP wrong answers are puns: inochi (life), inori (prayer), ibiki (snoring)
+Q: Who leads the Sports Peace Party?
+A: Inoki | Inochi | Inori | Ibiki
+
+#2864
+; JP: 次のうち、裏金等を贈る事を指す　言葉は？ | ワイロ / ガイロ / カイロ / ウイロウ
+; C - JP wrong answers are sound-alikes; English sound-alikes used
+Q: Which word means secret money paid to sway someone?
+A: Bribe | Tribe | Bride | Brine
+
+#2865
+; JP: 雨が降ると選挙の投票はどうなる？ | 続行 / 中止 / 延期 / 中断
+; K
+Q: What happens to voting at an election if it rains?
+A: It goes on | Canceled | Postponed | Suspended
+
+#2866
+; JP: 内戦が続く、ボスニア・ヘルツェ　ゴビナの元の国の名前は？ | ユーゴスラビア / ベトナム / 東ドイツ / フィンランド
+; K
+Q: Bosnia-Herzegovina, at civil war, was part of which country?
+A: Yugoslavia | Vietnam | East Germany | Finland
+
+#2867
+; JP: ＣＩＳの通貨単位は？ | ルーブル / ノーブル / ノーベル / ファーブル
+; K
+Q: What is the currency of the CIS?
+A: Ruble | Noble | Nobel | Fabre
+
+#2868
+; JP: 国会議員の定年は？ | 無制限 / ９０歳 / ８０歳 / １００歳
+; R
+Q: What is the retirement age for Diet members?
+A: None | 90 | 80 | 100
+
+#2869
+; JP: 竹下登首相が失脚した事件は？ | リクルート / フロムＡ / サリダ / ガテン
+; R - JP wrong answers are other Recruit magazines (From A, Salida, Garten)
+Q: Which scandal brought down Prime Minister Noboru Takeshita?
+A: Recruit | From A | Salida | Garten
+
+#2870
+; JP: 企業の独占禁止法違反を監視する所を[?][?]委員会という？ | 公正取引 / 独占監視 / 国家公安 / 交通安全
+; R
+Q: Which body watches for antitrust violations in Japan?
+A: Fair Trade | Monopoly Watch | Public Safety | Traffic Safety
+
+#2871
+; JP: 全く返済の見込みの無い債券を　　何という？ | 不良債券 / 極道債券 / 不用債券 / 卑怯債券
+; K
+Q: What is a debt with no hope of being repaid called?
+A: Bad debt | Yakuza debt | Useless debt | Coward's debt
+
+#2872
+; JP: 景気がどん底になると公定歩合は　どうなる？ | 下がる / 上がる / 現状維持 / 廃止
+; K
+Q: What happens to the discount rate in a deep recession?
+A: It goes down | It goes up | No change | Abolished
+
+#2873
+; JP: 次のうち、日本の輸出の要となっている商品は？ | 車 / 米 / 犬 / 女子高生
+; K
+Q: Which of these is the backbone of Japan's exports?
+A: Cars | Rice | Dogs | Schoolgirls
+
+#2874
+; JP: 国民総生産をアルファベット３文字でいうと？ | ＧＮＰ / ＧＨＱ / ＪＦＫ / ＬＰＧ
+; K
+Q: What three letters stand for gross national product?
+A: GNP | GHQ | JFK | LPG
+
+#2875
+; JP: 給料の支払い方法で、多くの会社が使用する方法は次のうちのどれ？ | ふりこみ / うりこみ / はたきこみ / 放銃
+; C - JP wrong answers are "-komi" puns (sumo slap-down, mahjong deal-in)
+Q: How do most companies pay salaries?
+A: Bank transfer | Sales pitch | Slap-down | Deal-in
+
+#2876
+; JP: 原爆を落とす等の過激発言で有名なロシア自由民主党の党首は？ | ジリノフスキー / エリツィン / ゴルバチョフ / ハタツトム
+; K - JP adds Japan's Tsutomu Hata as a joke answer
+Q: Which Russian party leader talked of dropping A-bombs?
+A: Zhirinovsky | Yeltsin | Gorbachev | Tsutomu Hata
+
+#2877
+; JP: 別名「ウソツキ解散」と言われた　当時の総理大臣は？ | 宮沢喜一 / 竹下登 / 中曽根康弘 / ゆうひがおか
+; R - JP joke answer Yuhigaoka (comic)
+Q: Which prime minister called the "liar's dissolution"?
+A: Kiichi Miyazawa | N. Takeshita | Y. Nakasone | Yuhigaoka
+
+#2878
+; JP: 外国の貨幣の事を？ | 外貨 / 良貨 / 特価 / 悪貨
+; K
+Q: What is money from another country called?
+A: Foreign money | Good money | Bargain | Bad money
+
+#2879
+; JP: 世界石油輸出国機構をアルファベットでいうと？ | ＯＰＥＣ / ＡＮＴＡＣ / ＯＡＰＥＣ / ＡＳＥＡＮ
+; K
+Q: Which initials stand for the oil exporters' cartel?
+A: OPEC | ANTAC | OAPEC | ASEAN
+
+#2880
+; JP: 商品の実態以上の広告・宣伝を　　何という？ | 誇大広告 / 過大広告 / 巨大広告 / 古代広告
+; K
+Q: What is an ad that oversells the product called?
+A: Exaggerated ad | Oversized ad | Giant ad | Ancient ad
+
+#2881
+; JP: 医薬品の副作用等による被害を　　何という？ | 薬害 / 公害 / 薬当たり / 雪害
+; C
+Q: What is harm from side effects of medicine called?
+A: Drug damage | Pollution | Drug hit | Snow damage
+
+#2882
+; JP: ストライキ以外の労働者の代表的　争議行為は？ | サボタージュ / 睡眠 / 喫煙 / 賭博
+; K
+Q: Besides strikes, what is a typical worker protest?
+A: Go-slow | Sleeping | Smoking | Gambling
+
+#2883
+; JP: ソ連崩壊後に成立した独立国家　　共同体の略称は？ | ＣＩＳ / ＵＳＳＲ / ＣＳＩ / ＳＣＳＩ
+; K
+Q: Which commonwealth replaced the USSR?
+A: CIS | USSR | CSI | SCSI
+
+#2884
+; JP: イギリスの社会福祉制度は、ゆり　かごからどこまでといわれている？ | 墓場 / 教会 / トイレ / ゾンビ
+; K
+Q: Britain's welfare is said to go from the cradle to the what?
+A: Grave | Church | Toilet | Zombie
+
+#2885
+; JP: 農閑期だけ、都会で働く事を何という？ | でかせぎ / でたらめ / でがらし / でたがり
+; R - JP wrong answers are "de-" puns
+Q: What is farmers' off-season work in the city called?
+A: Dekasegi | Detarame | Degarashi | Detagari
+
+#2886
+; JP: 通称“コープ”と呼ばれる物は何？ | 生活協同組合 / 生活共同組紐 / 生活共同組合 / 長いコップ
+; C - JP wrong answers are miswritten kanji and "long cup"
+Q: What is a "co-op"?
+A: Consumer union | Consumer braid | Co-living union | Long cup
+
+#2887
+; JP: 不良品や悪徳業者からの購入をやめようという運動を何という？ | 不買運動 / 不売運動 / 不幸運動 / 腹筋運動
+; K
+Q: What is a campaign to stop buying from a firm called?
+A: Boycott | Sales strike | Bad-luck drive | Sit-ups
+

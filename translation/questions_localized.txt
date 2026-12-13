@@ -1070,3 +1070,123 @@ Q: Which of these singers is the youngest?
 A: Mariah Carey | Janet Jackson | Whitney Houston | Madonna
 Src: https://en.wikipedia.org/wiki/Mariah_Carey
 Status: ok
+
+; ---- Politics & economy ----
+#2849
+; WAS: Which of these must you pay from age 20, even with no income? | Pension
+Q: Which US program pays most Americans' retirement pensions?
+A: Social Security | Medicaid | Welfare | Wall Street
+Src: https://en.wikipedia.org/wiki/Social_Security_(United_States)
+Status: ok
+
+#2852
+; WAS: Which legal power lets Japan's justice minister halt a case? | Command power
+Q: What can a US president use to block a bill from Congress?
+A: Veto | Filibuster | Impeachment | Recall
+Src: https://en.wikipedia.org/wiki/Veto
+Status: ok
+
+#2853
+; WAS: What are bonds issued to raise state funds called? | Gov't bonds
+Q: What is a loan certificate issued by a government called?
+A: Bond | Stock | Coupon | Voucher
+Src: https://en.wikipedia.org/wiki/Government_bond
+Status: ok
+
+#2854
+; WAS: Why are Diet witness hearings shown only as still pictures? | Diet decision
+Q: Which TV channel shows the US Congress live?
+A: C-SPAN | CNN | ESPN | MTV
+Src: https://en.wikipedia.org/wiki/C-SPAN
+Status: ok
+
+#2855
+; WAS: What shape is the roof of Japan's National Diet Building? | Pyramid
+Q: What shape is the top of the US Capitol building?
+A: Dome | Pyramid | Spire | Flat roof
+Src: https://en.wikipedia.org/wiki/United_States_Capitol_dome
+Status: ok
+
+#2856
+; WAS: What do Diet members pay to ride JR trains? | Nothing
+Q: What is the US president's plane called?
+A: Air Force One | Eagle One | Liberty One | Freedom One
+Src: https://en.wikipedia.org/wiki/Air_Force_One
+Status: ok
+
+#2857
+; WAS: What is the popular name of Japan's public job agency? | Hello Work
+Q: People who lose their jobs may get "____ benefits".
+A: Unemployment | Retirement | Hello Work | Overtime
+Src: https://en.wikipedia.org/wiki/Unemployment_benefits
+Status: ok
+
+#2859
+; WAS: From what age can people vote in Japan? | 20
+Q: From what age can Americans vote?
+A: 18 | 16 | 20 | 21
+Src: https://en.wikipedia.org/wiki/Twenty-sixth_Amendment_to_the_United_States_Constitution
+Status: ok
+
+#2861
+; WAS: The Diet: House of Councillors and House of ____. | Representatives
+Q: The US Congress is the Senate and the House of ____.
+A: Representatives | Commons | Lords | Councillors
+Src: https://en.wikipedia.org/wiki/United_States_House_of_Representatives
+Status: ok
+
+#2862
+; WAS: Which celebrity politician held a hunger strike over Kanemaru? | Yukio Aoshima
+Q: Which actor was elected mayor of Carmel, California in 1986?
+A: Clint Eastwood | Ronald Reagan | Sonny Bono | Jesse Ventura
+Src: https://en.wikipedia.org/wiki/Clint_Eastwood
+Status: ok
+
+#2863
+; WAS: Who leads the Sports Peace Party? | Inoki
+Q: Which pop singer was elected to the US Congress in 1994?
+A: Sonny Bono | Cher | Davy Jones | Neil Diamond
+Src: https://en.wikipedia.org/wiki/Sonny_Bono
+Status: ok
+
+#2868
+; WAS: What is the retirement age for Diet members? | None
+Q: How long is a US senator's term?
+A: 6 years | 4 years | 2 years | 8 years
+Src: https://en.wikipedia.org/wiki/United_States_Senate
+Status: ok
+
+#2869
+; WAS: Which scandal brought down Prime Minister Noboru Takeshita? | Recruit
+Q: Which scandal led to Richard Nixon's resignation?
+A: Watergate | Iran-Contra | Whitewater | Teapot Dome
+Src: https://en.wikipedia.org/wiki/Watergate_scandal
+Status: ok
+
+#2870
+; WAS: Which body watches for antitrust violations in Japan? | Fair Trade
+Q: Which US agency collects federal income taxes?
+A: IRS | FBI | FDA | EPA
+Src: https://en.wikipedia.org/wiki/Internal_Revenue_Service
+Status: ok
+
+#2873
+; WAS: Which of these is the backbone of Japan's exports? | Cars
+Q: Which of these is the backbone of Japan's exports?
+A: Cars | Rice | Dogs | Sumo wrestlers
+Src: https://en.wikipedia.org/wiki/Economy_of_Japan
+Status: ok
+
+#2877
+; WAS: Which prime minister called the "liar's dissolution"? | Kiichi Miyazawa
+Q: Which president said "Read my lips: no new taxes"?
+A: George Bush | Ronald Reagan | Bill Clinton | Jimmy Carter
+Src: https://en.wikipedia.org/wiki/Read_my_lips:_no_new_taxes
+Status: ok
+
+#2885
+; WAS: What is farmers' off-season work in the city called? | Dekasegi
+Q: Workers who move around to pick crops are ____ workers.
+A: Migrant | Moonlight | Midnight | Monday
+Src: https://en.wikipedia.org/wiki/Migrant_worker
+Status: ok
