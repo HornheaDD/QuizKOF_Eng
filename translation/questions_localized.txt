@@ -9536,3 +9536,150 @@ Q: Where did the Pilgrims land in 1620?
 A: Plymouth | Jamestown | Boston | Roanoke
 Src: https://en.wikipedia.org/wiki/Plymouth_Rock
 Status: ok
+
+#3112
+; WAS: Which anthology holds 4,500 poems up to the Nara period? | Man'yoshu
+Q: Which ancient Greek poet is said to have written "The Iliad"?
+A: Homer | Virgil | Sappho | Ovid
+Src: https://en.wikipedia.org/wiki/Iliad
+Status: ok
+
+#3113
+; WAS: Which was NOT one of the three magistrates of the Edo period? | Hatamoto
+Q: Which of these was NOT one of the Three Musketeers?
+A: D'Artagnan | Athos | Porthos | Aramis
+Src: https://en.wikipedia.org/wiki/The_Three_Musketeers
+Status: ok
+
+#3114
+; WAS: Which Edo-era village punishment shunned rule-breakers? | Murahachibu
+Q: In "The Scarlet Letter", which letter must Hester wear?
+A: A | S | H | X
+Src: https://en.wikipedia.org/wiki/The_Scarlet_Letter
+Status: ok
+
+#3116
+; WAS: What was Gennai Hiraga's friction generator called? | Elekiter
+Q: Which inventor flew a kite in a thunderstorm?
+A: Ben Franklin | Thomas Edison | Nikola Tesla | A.G. Bell
+Src: https://en.wikipedia.org/wiki/Kite_experiment
+Status: ok
+
+#3117
+; WAS: What was Sugita's Japanese "Tafel Anatomie" called? | Kaitai Shinsho
+Q: Which naturalist wrote "On the Origin of Species"?
+A: Charles Darwin | Gregor Mendel | Louis Pasteur | Isaac Newton
+Src: https://en.wikipedia.org/wiki/On_the_Origin_of_Species
+Status: ok
+
+#3118
+; WAS: Which Japanese ship did Yukichi Fukuzawa sail to America on? | Kanrin Maru
+Q: What was the name of the Pilgrims' ship?
+A: Mayflower | Santa Maria | Beagle | Bounty
+Src: https://en.wikipedia.org/wiki/Mayflower
+Status: ok
+
+#3119
+; WAS: What 1970 event had the theme "Progress and Harmony"? | World Expo
+Q: Which landmark was built for the 1889 Paris World's Fair?
+A: Eiffel Tower | Space Needle | Leaning Tower | CN Tower
+Src: https://en.wikipedia.org/wiki/Eiffel_Tower
+Status: ok
+
+#3134
+; WAS: The attack behind the 47 Ronin was in the ____ Corridor. | Pine
+Q: In which theater was Abraham Lincoln shot?
+A: Ford's Theatre | Globe Theatre | Lincoln Center | Carnegie Hall
+Src: https://en.wikipedia.org/wiki/Ford%27s_Theatre
+Status: ok
+
+#3135
+; WAS: "Fires and ____ are the flowers of Edo," goes the saying. | Fights
+Q: "The pen is mightier than the ____," goes the saying.
+A: Sword | Gun | Fist | Tongue
+Src: https://en.wikipedia.org/wiki/The_pen_is_mightier_than_the_sword
+Status: ok
+
+#3136
+; WAS: What were the Edo-period schools for reading and abacus called? | Terakoya
+Q: The old country school was the "little ____ schoolhouse".
+A: Red | White | Blue | Yellow
+Src: https://en.wikipedia.org/wiki/One-room_school
+Status: ok
+
+#3137
+; WAS: Which Sanba Shikitei work comically depicts Edo life? | Ukiyoburo
+Q: Chaucer's pilgrims tell "The ____ Tales".
+A: Canterbury | Camelot | London | Winchester
+Src: https://en.wikipedia.org/wiki/The_Canterbury_Tales
+Status: ok
+
+#3138
+; WAS: Which Kamakura warrior was called Ushiwakamaru as a boy? | Yoshitsune
+Q: In "The Sword in the Stone", what is young Arthur called?
+A: Wart | Spot | Pip | Bud
+Src: https://en.wikipedia.org/wiki/The_Sword_in_the_Stone_(novel)
+Status: ok
+
+#3140
+; WAS: On which island did Musashi Miyamoto and Kojiro Sasaki duel? | Ganryujima
+Q: In which town was the Gunfight at the O.K. Corral?
+A: Tombstone | Dodge City | Deadwood | Abilene
+Src: https://en.wikipedia.org/wiki/Gunfight_at_the_O.K._Corral
+Status: ok
+
+#3141
+; WAS: Where was Kenji Miyazawa from? | Iwate
+Q: Which river town was Mark Twain's boyhood home?
+A: Hannibal | Memphis | St. Louis | Natchez
+Src: https://en.wikipedia.org/wiki/Hannibal,_Missouri
+Status: ok
+
+#3142
+; WAS: Which Tosa samurai organized the Kaientai? | Ryoma Sakamoto
+Q: Which Confederate general surrendered at Appomattox?
+A: Robert E. Lee | S. Jackson | J.E.B. Stuart | U.S. Grant
+Src: https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House
+Status: ok
+
+#3143
+; WAS: Which hero of Burroughs's novels is called King of the Jungle? | Tarzan
+Q: On which planet are the John Carter books set?
+A: Mars | Venus | Jupiter | The Moon
+Src: https://en.wikipedia.org/wiki/John_Carter_of_Mars
+Status: ok
+
+#3144
+; WAS: Which flashily dressed Naoki Prize winner appears on TV? | Kageki Shimoda
+Q: Which white-suited author wrote "The Bonfire of the Vanities"?
+A: Tom Wolfe | Norman Mailer | Gore Vidal | Kurt Vonnegut
+Src: https://en.wikipedia.org/wiki/Tom_Wolfe
+Status: ok
+
+#3145
+; WAS: Which Soseki Natsume work is set at a school near Dogo Onsen? | Botchan
+Q: Which school does Tom Brown go to in "School Days"?
+A: Rugby | Eton | Harrow | Oxford
+Src: https://en.wikipedia.org/wiki/Tom_Brown%27s_School_Days
+Status: ok
+
+#3146
+; WAS: Who wrote the Sherlock Holmes stories? | Conan Doyle
+Q: Who is Sherlock Holmes's landlady?
+A: Mrs. Hudson | Mrs. Hughes | Miss Marple | Mrs. Watson
+Src: https://en.wikipedia.org/wiki/Mrs._Hudson
+Status: ok
+
+#3150
+; WAS: Which 107th Naoki Prize winner is married to Hiroko Shino? | Shizuka Ijuin
+Q: Which playwright was married to Marilyn Monroe?
+A: Arthur Miller | T. Williams | Neil Simon | Eugene O'Neill
+Src: https://en.wikipedia.org/wiki/Arthur_Miller
+Status: ok
+
+#3151
+; WAS: Who wrote "Night on the Galactic Railroad"? | Kenji Miyazawa
+Q: Who wrote "The Chronicles of Narnia"?
+A: C.S. Lewis | J.R.R. Tolkien | Roald Dahl | L. Frank Baum
+Src: https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia
+Status: ok

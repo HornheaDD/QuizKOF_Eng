@@ -247,3 +247,242 @@ A: Sakimori | Sakamori | Awamori | Aomori
 Q: Where did firearms first arrive in Japan?
 A: Tanegashima | Kikaijima | Okinotorishima | Sakai
 
+#3112
+; JP: 奈良時代までの４５００首の歌を　納めた歌集の名前は？ | 万葉集 / 日本書紀 / 古今和歌集 / 新古今和歌集
+; R
+Q: Which anthology holds 4,500 poems up to the Nara period?
+A: Man'yoshu | Nihon Shoki | Kokinshu | Shin Kokinshu
+
+#3113
+; JP: 次のうち江戸時代の三奉行に入っていなかったのはどれ？ | 旗本奉行 / 勘定奉行 / 町奉行 / 寺社奉行
+; R
+Q: Which was NOT one of the three magistrates of the Edo period?
+A: Hatamoto | Kanjo | Machi | Jisha
+
+#3114
+; JP: 江戸時代にルールを破った人に　　行われた農村の罰は？ | 村八分 / 市中引き回し / 遠島 / 腹八分
+; R
+Q: Which Edo-era village punishment shunned rule-breakers?
+A: Murahachibu | Paraded in town | Exile to isle | Harahachibu
+
+#3115
+; JP: 江戸時代の風俗画を、一般的に　　何という？ | 浮世絵 / 邦画 / 素描画 / 快楽画
+; K
+Q: What are Edo-period pictures of everyday life generally called?
+A: Ukiyo-e | Hoga | Sketches | Pleasure art
+
+#3116
+; JP: 平賀源内が作った摩擦式発電機の　名前は？ | エレキテル / シビレテル / イナズマ / カミナリ
+; R
+Q: What was Gennai Hiraga's friction generator called?
+A: Elekiter | Shibireteru | Inazuma | Kaminari
+
+#3117
+; JP: 杉田玄白らが翻訳した「ターヘル・アナトミア」の日本での名は？ | 解体新書 / 医学コト始メ / 医学白書 / 蘭学新書
+; R
+Q: What was Sugita's Japanese "Tafel Anatomie" called?
+A: Kaitai Shinsho | Igaku Kotohaji | Igaku Hakusho | Rangaku Shinsho
+
+#3118
+; JP: 福沢諭吉がアメリカにいった際に、乗船していた日本の船の名は？ | かんりんまる / りんかんまる / りんかいまる / かいおうまる
+; R
+Q: Which Japanese ship did Yukichi Fukuzawa sail to America on?
+A: Kanrin Maru | Rinkan Maru | Rinkai Maru | Kaio Maru
+
+#3119
+; JP: １９７０年「人類の進歩と調和」をテーマに開かれたのは？ | 万国博覧会 / 沖縄海洋博 / 花博 / 筑波科学万博
+; R
+Q: What 1970 event had the theme "Progress and Harmony"?
+A: World Expo | Okinawa Expo | Flower Expo | Tsukuba Expo
+
+#3120
+; JP: 人類が初めて月面に到着した時の　宇宙船の名前は？ | アポロ１１号 / アポロ１７号 / アポロ１５号 / コント５５号
+; K - JP joke answer: comedy duo Konto 55-go
+Q: Which spacecraft first landed people on the Moon?
+A: Apollo 11 | Apollo 17 | Apollo 15 | Konto 55
+
+#3121
+; JP: 麻薬の密貿易を禁止した清国に対して、イギリスが行った侵略戦争は？ | アヘン戦争 / 清英戦争 / 大東亜戦争 / 麻薬戦争
+; K
+Q: Which war did Britain wage on China over opium?
+A: Opium War | Qing-UK War | Greater E. Asia | Drug War
+
+#3122
+; JP: 次のうち、第二次大戦中のイタリアのリーダーだった人は？ | ムッソリーニ / チャウシェスク / パガニーニ / ヒトラー
+; K
+Q: Who of these led Italy in World War II?
+A: Mussolini | Ceausescu | Paganini | Hitler
+
+#3123
+; JP: 太平洋戦争の口火を切った日本側の奇襲作戦は？ | 真珠湾攻撃 / レイテ海海戦 / 日本海海戦 / ワシントン空爆
+; K
+Q: Which Japanese surprise attack started the Pacific War?
+A: Pearl Harbor | Leyte Gulf | Tsushima | Washington raid
+
+#3124
+; JP: 第二次大戦でドイツが得意とした機甲部隊や空軍を集中させる作戦は？ | 電撃作戦 / 砂漠の嵐作戦 / 陽動作戦 / 短期決戦
+; K
+Q: Which German tactic massed tanks and air power in World War II?
+A: Blitzkrieg | Desert Storm | Diversion | Short war
+
+#3125
+; JP: 次のうち、ポーランドにある、最も有名なユダヤ人収容所は？ | アウシュビッツ / クラウス / ベナン / ダッハウ
+; K
+Q: Which is the most famous Nazi camp for Jews in Poland?
+A: Auschwitz | Klaus | Benin | Dachau
+
+#3126
+; JP: ヒトラーは、ドイツを[?][?]帝国と　呼んでいた？ | 第三 / ドイツ / ナチス / アーリアン
+; K
+Q: Hitler called Germany the ____ Reich.
+A: Third | German | Nazi | Aryan
+
+#3127
+; JP: 大西洋を渡った後、大爆発を起こ　した飛行船の名前は？ | ヒンデンブルグ / ペテルブルグ / ルクセンブルグ / デュッセルドルフ
+; K
+Q: Which airship exploded after crossing the Atlantic?
+A: Hindenburg | Petersburg | Luxembourg | Dusseldorf
+
+#3128
+; JP: インド独立の父と呼ばれ、非暴力・不服従の無抵抗主義を貫いたのは？ | ガンジー / バンジー / ベンジー / ガンジン
+; K
+Q: Which non-violent leader is the father of India?
+A: Gandhi | Bungee | Benji | Ganjin
+
+#3129
+; JP: ベトナム共産党の指導者で独立後、初代大統領になったのは？ | ホーチミン / ナムパット / トーチミン / サッカリン
+; K - JP joke answer: saccharin
+Q: Who was the first president of independent Vietnam?
+A: Ho Chi Minh | Nam Pat | To Chi Minh | Saccharin
+
+#3130
+; JP: 余の辞書に不可能という文字はないという言葉で有名な人は？ | ナポレオン / カミュ / ドンペリ / トリス
+; K - JP wrong answers are brandy/whisky names
+Q: Who said "Impossible is not in my dictionary"?
+A: Napoleon | Camus | Dom Perignon | Torys
+
+#3131
+; JP: 冬将軍といわれた、フランスの名将ナポレオンのファーストネームは？ | ボナパルト / ドナテルロ / ミケランジェロ / パパラッツオ
+; C - FIXED: JP asks Napoleon's "first name" and calls him "General Winter" (a name for the Russian winter); Bonaparte is his family name
+Q: What was the family name of the emperor Napoleon?
+A: Bonaparte | Donatello | Michelangelo | Paparazzo
+
+#3132
+; JP: 陸路中国に渡り、「東方見聞録」を書いた人は？ | ルスティケロ / コロンブス / マルコ・ポーロ / マゼラン
+; K - FIXED: JP answer Rustichello (who wrote the book down); the traveler is Marco Polo, and Rustichello is dropped
+Q: Who went overland to China and told "The Travels"?
+A: Marco Polo | Columbus | Vasco da Gama | Magellan
+
+#3133
+; JP: １７９９年エジプトで発見された　象形文字が刻まれた石の名は？ | ロゼッタ石 / レベッカ石 / ゼペック石 / ホワイト石
+; K
+Q: Which stone with hieroglyphs was found in Egypt in 1799?
+A: Rosetta Stone | Rebecca Stone | Zepek Stone | White Stone
+
+#3134
+; JP: 赤穂浪士の討ち入りの原因となった刃傷事件があったのは[?][?]の廊下？ | 松 / 竹 / 梅 / 侍
+; R
+Q: The attack behind the 47 Ronin was in the ____ Corridor.
+A: Pine | Bamboo | Plum | Samurai
+
+#3135
+; JP: 一般に火事と、[?][?]は江戸の花と　いわれる？ | けんか / とばく / すし / まずい飯
+; R
+Q: "Fires and ____ are the flowers of Edo," goes the saying.
+A: Fights | Gambling | Sushi | Bad food
+
+#3136
+; JP: 江戸時代にあった読み書きや算盤を教えた学校を何という？ | 寺子屋 / 松下村塾 / 鉄火場 / 松下政経塾
+; R
+Q: What were the Edo-period schools for reading and abacus called?
+A: Terakoya | Shoka Sonjuku | Tekkaba | Matsushita Juku
+
+#3137
+; JP: 江戸文化をおもしろ、おかしく　　描いた式亭三馬の作品といえば？ | 浮世風呂 / サウナ風呂 / ひのき風呂 / 泡風呂
+; R
+Q: Which Sanba Shikitei work comically depicts Edo life?
+A: Ukiyoburo | Sauna bath | Cypress bath | Bubble bath
+
+#3138
+; JP: 幼名を「牛若丸」という鎌倉時代の武将といえば？ | 源義経 / 源頼朝 / 源義朝 / 武蔵坊弁慶
+; R
+Q: Which Kamakura warrior was called Ushiwakamaru as a boy?
+A: Yoshitsune | Yoritomo | Yoshitomo | Benkei
+
+#3139
+; JP: 三国志に登場する武将で劉備玄徳が三顧の礼で迎えた天才軍師は？ | 諸葛孔明 / 関羽雲長 / 法正孝直 / 郭嘉奉考
+; K
+Q: Which strategist did Liu Bei visit 3 times to recruit?
+A: Zhuge Liang | Guan Yu | Fa Zheng | Guo Jia
+
+#3140
+; JP: 宮本武蔵と佐々木小次郎が決闘したといわれる島の名前は？ | 厳流島 / 佐渡ヶ島 / 鬼ヶ島 / 沖の鳥島
+; R
+Q: On which island did Musashi Miyamoto and Kojiro Sasaki duel?
+A: Ganryujima | Sadogashima | Onigashima | Okinotorishima
+
+#3141
+; JP: 宮沢賢治の出身地は？ | 岩手県 / 秋田県 / 千葉県 / 宮城県
+; R
+Q: Where was Kenji Miyazawa from?
+A: Iwate | Akita | Chiba | Miyagi
+
+#3142
+; JP: 海援隊を組織した土佐藩出身の志士の名前は？ | 坂本龍馬 / 武市半平太 / 岡田以蔵 / 坂本龍一
+; R
+Q: Which Tosa samurai organized the Kaientai?
+A: Ryoma Sakamoto | H. Takechi | Izo Okada | R. Sakamoto
+
+#3143
+; JP: バローズの小説の主人公で密林の　王者と呼ばれるのは？ | ターザン / ターザン後藤 / ヤーチャン / スターザンス
+; K
+Q: Which hero of Burroughs's novels is called King of the Jungle?
+A: Tarzan | Tarzan Goto | Yachan | Starzans
+
+#3144
+; JP: 派手な衣装をきてＴＶ番組に登場　する直木賞作家といえば？ | 志茂田景樹 / 直木三十五 / 横溝正史 / 西村京太郎
+; R
+Q: Which flashily dressed Naoki Prize winner appears on TV?
+A: Kageki Shimoda | Sanjugo Naoki | Seishi Yokomizo | K. Nishimura
+
+#3145
+; JP: 夏目<d6b>石の作品で道後温泉の近くの学校を舞台にした作品は？ | 坊っちゃん / 三四郎 / こころ / 我輩は猫である
+; R
+Q: Which Soseki Natsume work is set at a school near Dogo Onsen?
+A: Botchan | Sanshiro | Kokoro | I Am a Cat
+
+#3146
+; JP: シャーロック・ホームズの作者は？ | コナン・ドイル / コナン・グレート / コナキ・ジジィ / コナミ・コマンド
+; K - JP wrong answers are puns (Konaki-jiji is a ghost; Konami Command)
+Q: Who wrote the Sherlock Holmes stories?
+A: Conan Doyle | Conan Great | Konaki-jiji | Konami Command
+
+#3147
+; JP: 神の啓示で百年戦争に加わった　　「オルレアンの少女」といえば？ | ジャンヌ / シュンレイ / モリガン / マイ
+; K - JP wrong answers are fighting-game heroines
+Q: Which "Maid of Orleans" joined the Hundred Years' War?
+A: Joan | Chun-Li | Morrigan | Mai
+
+#3148
+; JP: 童話「不思議の国のアリス」の作者は誰？ | キャロル / ジョンソン / ジョイナー / オッティー
+; K - JP wrong answers are sprinters
+Q: Who wrote "Alice's Adventures in Wonderland"?
+A: Carroll | Johnson | Joyner | Ottey
+
+#3149
+; JP: シェークスピアの悲劇は「[?][?]と　ジュリエット」？ | ロミオ / ロミ山田 / ロデム / ロプロス
+; K - JP wrong answers: Romi Yamada (TV star); Rodem, Ropross (Babel II)
+Q: Shakespeare's tragedy is "____ and Juliet".
+A: Romeo | Romi Yamada | Rodem | Ropross
+
+#3150
+; JP: 第１０７回直木賞作家で、篠ひろ子の夫といえば？ | 伊集院静 / 伊集院光 / 源静香 / 志茂田景樹
+; R
+Q: Which 107th Naoki Prize winner is married to Hiroko Shino?
+A: Shizuka Ijuin | Hikaru Ijuin | S. Minamoto | Kageki Shimoda
+
+#3151
+; JP: 「銀河鉄道の夜」の作者は誰？ | 宮沢賢治 / ミッキー吉野 / 松本零士 / タケカワユキヒデ
+; R
+Q: Who wrote "Night on the Galactic Railroad"?
+A: Kenji Miyazawa | Mickey Yoshino | Leiji Matsumoto | Y. Takekawa
