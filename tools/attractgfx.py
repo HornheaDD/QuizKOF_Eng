@@ -36,7 +36,7 @@ ROW0, ROWS = 2, 28               # visible fix rows 2-29
 
 TITLE = 'WARNING'
 BODY = ['THIS GAME IS AUTHORIZED FOR USE ON',
-        'MVS/AES/MINI/X.',
+        'THE NEO-GEO SYSTEM.',
         '',
         'THIS TRANSLATION IS DISTRIBUTED',
         '*FOR FREE.* ANYONE SELLING OR',
