@@ -1,0 +1,249 @@
+; STRAIGHT EDITION - LITERATURE & HISTORY questions: faithful translation of every original question.
+; Both editions use these unless translation/questions_localized.txt replaces one (the localized edition only).
+; Format: #NNNN (question number, see script/questions_jp.txt), Q: question (max 2 lines of 32 characters),
+; A: correct answer first | then three wrong answers (max 15 characters each). Lines starting with ; are notes.
+; Style: "In <title>, ...?" (not "<title>: ...?"); fill-in questions use a blank "____".
+; Accuracy: a faithful translation, but factually wrong original answers are corrected (tag note "FIXED: ...").
+; Tiers (genre 7): t1 3072-3151, t2 3168-3215, t3 3232-3279, t4 3296-3327.
+
+; ---- Literature & history, tier 1 ----
+#3072
+; JP: 「姿三四郎」で、扱われている　　スポーツは？ | 柔道 / 剣道 / 空手 / プロレス
+; K
+Q: Which sport is featured in "Sugata Sanshiro"?
+A: Judo | Kendo | Karate | Pro wrestling
+
+#3073
+; JP: 「ガダラの豚」の作者は誰？ | 中島らも / 中島勉 / 中島らもす / 中島みゆき
+; R
+Q: Who wrote the novel "Gadara no Buta"?
+A: Ramo Nakajima | T. Nakajima | R. Nakajimasu | Miyuki Nakajima
+
+#3074
+; JP: 次のうち、ショートショートの神様といえば？ | 星新一 / 森村誠一 / 北杜夫 / 松本清張
+; R
+Q: Who is called the god of the short-short story?
+A: Shinichi Hoshi | S. Morimura | Morio Kita | S. Matsumoto
+
+#3075
+; JP: 次のうち、小説「ロードス島戦記」の原案は水野良と後一人は誰？ | 安田均 / 安田等 / 安田成美 / 安田隆行
+; R - JP wrong answer is the same name in other kanji
+Q: "Record of Lodoss War" was created by Ryo Mizuno and who?
+A: Hitoshi Yasuda | Hitoshi Yasuta | Narumi Yasuda | Takayuki Yasuda
+
+#3076
+; JP: 次のうち村上春樹の大ベストセラーといえば、次のうちどれ？ | ノルウェーの森 / デンマークの森 / フィンランドの森 / 軽井沢の森
+; K
+Q: Which of these is Haruki Murakami's huge bestseller?
+A: Norwegian Wood | Danish Wood | Finnish Wood | Karuizawa Wood
+
+#3077
+; JP: 小説「ライ麦畑でつかまえて」の　作者は？ | サリンジャー / ゴレンジャー / サレンジャー / ヒノレンジャー
+; K - JP wrong answers pun on Japanese "sentai" hero teams (Goranger...)
+Q: Who wrote "The Catcher in the Rye"?
+A: Salinger | Goranger | Salenger | Hinoranger
+
+#3078
+; JP: 童話「おやゆび姫」で姫がむりやり結婚を迫られるのは？ | かえる / からす / おおかみ / ジミー大西
+; K - JP joke answer: comedian Jimmy Onishi
+Q: In "Thumbelina", who tries to force the girl to marry him?
+A: Toad | Crow | Wolf | Jimmy Onishi
+
+#3079
+; JP: 次のうち、「動物記」で有名な人は誰？ | シートン / ノートン / ニュートン / アイルトン
+; K
+Q: Who is famous for his books of wild animal stories?
+A: Seton | Norton | Newton | Ayrton
+
+#3080
+; JP: 次のうち、「昆虫記」で有名な人は誰？ | ファーブル / ノーブル / ノーベル / ドーベル
+; K
+Q: Who is famous for his books about insects?
+A: Fabre | Noble | Nobel | Doberman
+
+#3081
+; JP: 次のうち、最も多く発行されている本は？ | 聖書 / ピノキオ / 種の起源 / 経済論
+; K
+Q: Which of these books has been printed the most?
+A: The Bible | Pinocchio | Species Origin | Das Kapital
+
+#3082
+; JP: 夏目<d6b>石の「坊っちゃん」。主人公の職業は？ | 教師 / ヤクザ / 住職 / 車夫
+; R
+Q: In Soseki Natsume's "Botchan", what is the hero's job?
+A: Teacher | Yakuza | Priest | Rickshaw man
+
+#3083
+; JP: 映画になった事で有名な、「ぼくらの七日間戦争」の作者は？ | 宗田理 / 宗田理八郎 / 宗田駿 / 宗田治
+; R - JP wrong answers are near-identical names
+Q: Who wrote "Bokura no Nanokakan Senso", famous as a film?
+A: Osamu Souda | Ripachiro Souda | Shun Souda | Osamu Soda
+
+#3084
+; JP: 「ミクロの決死圏」の作者は？ | アシモフ / キング / ブラッドベリ / ナヒモフ
+; K
+Q: Who wrote the novel "Fantastic Voyage"?
+A: Asimov | King | Bradbury | Nakhimov
+
+#3085
+; JP: ミステリーの女王と呼ばれるのは、アガサ・[?][?]？ | クリスティー / クリスティーン / クリストファー / クリスマス
+; K
+Q: The "Queen of Mystery" is Agatha ____.
+A: Christie | Christine | Christopher | Christmas
+
+#3086
+; JP: 「走れメロス」の作者は？ | 太宰治 / 三島由起夫 / 芥川龍之介 / 田山花袋
+; R
+Q: Who wrote "Run, Melos!"?
+A: Osamu Dazai | Yukio Mishima | R. Akutagawa | Katai Tayama
+
+#3087
+; JP: 小説「セーラー服と機関銃」の作者は誰？ | 赤川次郎 / 内田康夫 / 菊池秀行 / 飯干晃一
+; R
+Q: Who wrote the novel "Sailor Suit and Machine Gun"?
+A: Jiro Akagawa | Yasuo Uchida | H. Kikuchi | Koichi Iiboshi
+
+#3088
+; JP: 小説「トロッコ」の作者は？ | 芥川龍之介 / 夏目<d6b>石 / 内田康夫 / 太宰治
+; R
+Q: Who wrote the story "Torokko" ("The Handcart")?
+A: R. Akutagawa | Soseki Natsume | Yasuo Uchida | Osamu Dazai
+
+#3089
+; JP: 「仁義なき戦い」の作者、飯干晃一の娘でタレントといえば？ | 飯星景子 / 野沢那智 / 野沢直子 / 夏目雅子
+; R
+Q: Which TV star is writer Koichi Iiboshi's daughter?
+A: Keiko Iiboshi | Nachi Nozawa | Naoko Nozawa | Masako Natsume
+
+#3090
+; JP: 小説「イエローキャブ」の作者は？ | 家田荘子 / 内田荘子 / 中田荘子 / 持田荘子
+; R
+Q: Who wrote the book "Yellow Cab"?
+A: Shoko Ieda | Shoko Uchida | Shoko Nakata | Shoko Mochida
+
+#3091
+; JP: 坂本竜馬の一生を描いた司馬遼太郎の作品は？ | 竜馬がいく / 江戸を斬る / 海援隊がいく / 維新の嵐
+; R
+Q: Which Ryotaro Shiba novel tells the life of Ryoma Sakamoto?
+A: Ryoma ga Yuku | Edo o Kiru | Kaientai Yuku | Ishin no Arashi
+
+#3092
+; JP: 名探偵「エルキュール・ポアロ」を生み出した作家は？ | Ａ・クリスティ / Ｅ・クイーン / Ｍ・ゾウハー / Ｅ・Ａ・ポー
+; K
+Q: Which author created the detective Hercule Poirot?
+A: A. Christie | E. Queen | M. Bar-Zohar | E.A. Poe
+
+#3093
+; JP: Ｄ・マレルの小説「一人だけの軍隊」が映画化された時のタイトルは？ | ランボー / ヤンボー / マンボー / トンボー
+; K - JP: "First Blood" was released in Japan as "Rambo"
+Q: David Morrell's novel "First Blood" made which hero famous?
+A: Rambo | Yanbo | Mambo | Tombo
+
+#3094
+; JP: 大沢在昌「屍蘭」や「無限人形」に登場する刑事のあだ名は？ | 新宿鮫 / 新宿猿 / 新宿野郎 / 新宿刑事
+; R
+Q: What is Arimasa Osawa's detective nicknamed?
+A: Shinjuku Shark | Shinjuku Monkey | Shinjuku Guy | Shinjuku Cop
+
+#3095
+; JP: Ｊ・ブリッシュの小説「宇宙大作戦」の映画化された時のタイトルは？ | スター・トレック / スター・ウォーズ / ハレーズコメット / 銀河大作戦
+; K
+Q: James Blish wrote books based on which TV series?
+A: Star Trek | Star Wars | Halley's Comet | Galaxy Battle
+
+#3096
+; JP: 栗本薫の小説で完結までには百巻になる予定という大作のタイトルは？ | グイン・サーガ / グリン・サーガ / クイン・サーガ / グレン・ダイザー
+; R - JP joke answer: Grendizer (anime robot)
+Q: Which Kaoru Kurimoto saga is planned to run 100 volumes?
+A: Guin Saga | Grin Saga | Quin Saga | Grendizer
+
+#3097
+; JP: 平井和正原作で、超能力者達の死闘を描いた壮大な物語は？ | 幻魔大戦 / 異能戦士 / サイコ / 麻雀放浪記
+; R
+Q: Which Kazumasa Hirai epic pits psychics in a death fight?
+A: Genma Taisen | Inou Senshi | Psycho | Mahjong Horoki
+
+#3098
+; JP: 名探偵「シャーロック・ホームズ」を生み出した作家は？ | コナン・ドイル / ジョン・ドール / ヴァン・ダイン / ラリー・ホームズ
+; K
+Q: Which writer created the detective Sherlock Holmes?
+A: Conan Doyle | John Doll | Van Dine | Larry Holmes
+
+#3099
+; JP: ”ロボット三原則”を作り出したといわれるＳＦ界の第一人者は？ | アシモフ / ヴェルヌ / ウィンク / ウェルズ
+; K
+Q: Who created the "Three Laws of Robotics"?
+A: Asimov | Verne | Wink | Wells
+
+#3100
+; JP: 次のうち、「目明かし」と同じ意味の言葉は？ | 岡っ引き / 素浪人 / 丁稚 / 辻斬り
+; R
+Q: Which of these words means the same as "meakashi" (a deputy)?
+A: Okappiki | Suronin | Detchi | Tsujigiri
+
+#3101
+; JP: 次のうち、明治になって平民にも　名字を付けさせた理由はどれ？ | 徴兵のため / 貧富をなくす為 / 身分制度廃止の為 / 気まぐれ
+; R
+Q: Why were commoners made to take surnames in the Meiji era?
+A: Conscription | To end poverty | End of classes | A whim
+
+#3102
+; JP: 「いなばの白うさぎ」の”いなば”は今の[?][?]県にあたる？ | 鳥取 / 広島 / 奈良 / 青森
+; R
+Q: "Inaba", of "The White Hare of Inaba", is now where?
+A: Tottori | Hiroshima | Nara | Aomori
+
+#3103
+; JP: エジプト最大のピラミッドを建造　させた王の名は？ | クフ / コフ / バウ / バフ
+; K
+Q: Which king built Egypt's biggest pyramid?
+A: Khufu | Kofu | Bau | Baf
+
+#3104
+; JP: 次のうち、坂本竜馬が組織した隊はどれ？ | 海援隊 / 陸援隊 / 奇兵隊 / 愚連隊
+; R
+Q: Which group did Ryoma Sakamoto organize?
+A: Kaientai | Rikuentai | Kiheitai | Gurentai
+
+#3105
+; JP: 江戸時代に日本で使用されていた暦はどれ？ | 大陰暦 / 太陽暦 / 江戸暦 / 日本暦
+; R
+Q: Which calendar was used in Japan in the Edo period?
+A: Lunar | Solar | Edo | Japanese
+
+#3106
+; JP: 日露戦争終了時に講和条約が、　　結ばれた都市はどこ？ | ポーツマス / ポツダム / ナンキン / ブリュッセル
+; K
+Q: Where was the Russo-Japanese War peace treaty signed?
+A: Portsmouth | Potsdam | Nanking | Brussels
+
+#3107
+; JP: 第二次世界大戦が終結した年は？ | １９４５年 / １９４１年 / １９４２年 / １９３５年
+; K
+Q: In which year did World War II end?
+A: 1945 | 1941 | 1942 | 1935
+
+#3108
+; JP: ロッキード事件で糾弾された首相は誰？ | 田中角栄 / 三木武夫 / 海部俊樹 / 中曽根康弘
+; R
+Q: Which prime minister was charged in the Lockheed scandal?
+A: Kakuei Tanaka | Takeo Miki | Toshiki Kaifu | Y. Nakasone
+
+#3109
+; JP: 日本に設置された「連合軍最高指令官総指令部」の略称は？ | ＧＨＱ / ＣＨＱ / ＧＨＯ / ＣＨＮ
+; K
+Q: What were the Allied occupation headquarters in Japan called?
+A: GHQ | CHQ | GHO | CHN
+
+#3110
+; JP: その昔、北九州沿岸の警備に行か　された人たちを何といった？ | さきもり / さかもり / あわもり / あおもり
+; R - JP wrong answers are puns (awamori liquor, Aomori)
+Q: What were the men sent to guard Kyushu's coast long ago called?
+A: Sakimori | Sakamori | Awamori | Aomori
+
+#3111
+; JP: 日本に初めて鉄砲が伝来した所は？ | 種子島 / 喜界島 / 沖之鳥島 / 堺
+; R
+Q: Where did firearms first arrive in Japan?
+A: Tanegashima | Kikaijima | Okinotorishima | Sakai
+

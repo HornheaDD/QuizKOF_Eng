@@ -9381,3 +9381,158 @@ Q: Where did Bill Clinton study as a Rhodes Scholar?
 A: Oxford | Cambridge | Harvard | Yale
 Src: https://en.wikipedia.org/wiki/Bill_Clinton
 Status: ok
+
+; ---- Literature & history ----
+#3073
+; WAS: Who wrote the novel "Gadara no Buta"? | Ramo Nakajima
+Q: Who wrote the novel "Jurassic Park"?
+A: M. Crichton | Stephen King | Tom Clancy | John Grisham
+Src: https://en.wikipedia.org/wiki/Jurassic_Park_(novel)
+Status: ok
+
+#3074
+; WAS: Who is called the god of the short-short story? | Shinichi Hoshi
+Q: Which writer is known as the "Master of Horror"?
+A: Stephen King | Dean Koontz | Anne Rice | R.L. Stine
+Src: https://en.wikipedia.org/wiki/Stephen_King
+Status: ok
+
+#3075
+; WAS: "Record of Lodoss War" was created by Ryo Mizuno and who? | Hitoshi Yasuda
+Q: Who wrote "The Lord of the Rings"?
+A: J.R.R. Tolkien | C.S. Lewis | T.H. White | Terry Brooks
+Src: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings
+Status: ok
+
+#3082
+; WAS: In Soseki Natsume's "Botchan", what is the hero's job? | Teacher
+Q: In "Sleepy Hollow", what is Ichabod Crane's job?
+A: Schoolteacher | Blacksmith | Preacher | Doctor
+Src: https://en.wikipedia.org/wiki/The_Legend_of_Sleepy_Hollow
+Status: ok
+
+#3083
+; WAS: Who wrote "Bokura no Nanokakan Senso", famous as a film? | Osamu Souda
+Q: Who wrote the teen novel "The Outsiders"?
+A: S.E. Hinton | Judy Blume | Beverly Cleary | Roald Dahl
+Src: https://en.wikipedia.org/wiki/The_Outsiders_(novel)
+Status: ok
+
+#3086
+; WAS: Who wrote "Run, Melos!"? | Osamu Dazai
+Q: Who wrote "The Tell-Tale Heart"?
+A: E.A. Poe | Mark Twain | H.P. Lovecraft | O. Henry
+Src: https://en.wikipedia.org/wiki/The_Tell-Tale_Heart
+Status: ok
+
+#3087
+; WAS: Who wrote the novel "Sailor Suit and Machine Gun"? | Jiro Akagawa
+Q: Who wrote the 1991 bestseller "The Firm"?
+A: John Grisham | Tom Clancy | Scott Turow | M. Crichton
+Src: https://en.wikipedia.org/wiki/The_Firm_(novel)
+Status: ok
+
+#3088
+; WAS: Who wrote the story "Torokko" ("The Handcart")? | R. Akutagawa
+Q: Who wrote "The Adventures of Tom Sawyer"?
+A: Mark Twain | Jack London | Bret Harte | O. Henry
+Src: https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+Status: ok
+
+#3089
+; WAS: Which TV star is writer Koichi Iiboshi's daughter? | Keiko Iiboshi
+Q: Which writer created Tarzan?
+A: E.R. Burroughs | Jack London | R. Kipling | Zane Grey
+Src: https://en.wikipedia.org/wiki/Edgar_Rice_Burroughs
+Status: ok
+
+#3090
+; WAS: Who wrote the book "Yellow Cab"? | Shoko Ieda
+Q: Who wrote "The Diary of a Young Girl"?
+A: Anne Frank | Helen Keller | Golda Meir | Marie Curie
+Src: https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl
+Status: ok
+
+#3091
+; WAS: Which Ryotaro Shiba novel tells the life of Ryoma Sakamoto? | Ryoma ga Yuku
+Q: Harper Lee's Atticus Finch novel is "To Kill a ____".
+A: Mockingbird | Bluebird | Hummingbird | Nightingale
+Src: https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird
+Status: ok
+
+#3094
+; WAS: What is Arimasa Osawa's detective nicknamed? | Shinjuku Shark
+Q: Mickey Spillane's tough private eye is Mike ____.
+A: Hammer | Spade | Nail | Wrench
+Src: https://en.wikipedia.org/wiki/Mike_Hammer
+Status: ok
+
+#3096
+; WAS: Which Kaoru Kurimoto saga is planned to run 100 volumes? | Guin Saga
+Q: Robert Jordan's "The Eye of the World" began which series?
+A: Wheel of Time | Dragonlance | Shannara | Belgariad
+Src: https://en.wikipedia.org/wiki/The_Wheel_of_Time
+Status: ok
+
+#3097
+; WAS: Which Kazumasa Hirai epic pits psychics in a death fight? | Genma Taisen
+Q: Which Stephen King novel ends with a deadly prom?
+A: Carrie | Firestarter | Christine | Cujo
+Src: https://en.wikipedia.org/wiki/Carrie_(novel)
+Status: ok
+
+#3100
+; WAS: Which of these words means the same as "meakashi" (a deputy)? | Okappiki
+Q: In the Old West, what was a group called up by a sheriff?
+A: Posse | Mob | Gang | Troop
+Src: https://en.wikipedia.org/wiki/Posse_comitatus
+Status: ok
+
+#3101
+; WAS: Why were commoners made to take surnames in the Meiji era? | Conscription
+Q: New York's Ellis Island was the gateway for whom?
+A: Immigrants | Prisoners | Soldiers | Gold miners
+Src: https://en.wikipedia.org/wiki/Ellis_Island
+Status: ok
+
+#3102
+; WAS: "Inaba", of "The White Hare of Inaba", is now where? | Tottori
+Q: In which state was the Battle of Gettysburg fought?
+A: Pennsylvania | Virginia | Maryland | Ohio
+Src: https://en.wikipedia.org/wiki/Battle_of_Gettysburg
+Status: ok
+
+#3104
+; WAS: Which group did Ryoma Sakamoto organize? | Kaientai
+Q: Which cavalry unit did Teddy Roosevelt lead in 1898?
+A: Rough Riders | Pony Express | Texas Rangers | Green Berets
+Src: https://en.wikipedia.org/wiki/Rough_Riders
+Status: ok
+
+#3105
+; WAS: Which calendar was used in Japan in the Edo period? | Lunar
+Q: Which calendar do most countries use today?
+A: Gregorian | Julian | Lunar | Mayan
+Src: https://en.wikipedia.org/wiki/Gregorian_calendar
+Status: ok
+
+#3108
+; WAS: Which prime minister was charged in the Lockheed scandal? | Kakuei Tanaka
+Q: Which US vice president resigned over bribery in 1973?
+A: Spiro Agnew | Gerald Ford | N. Rockefeller | Walter Mondale
+Src: https://en.wikipedia.org/wiki/Spiro_Agnew
+Status: ok
+
+#3110
+; WAS: What were the men sent to guard Kyushu's coast long ago called? | Sakimori
+Q: What were the soldiers guarding Rome's emperors called?
+A: Praetorians | Gladiators | Centurions | Legionnaires
+Src: https://en.wikipedia.org/wiki/Praetorian_Guard
+Status: ok
+
+#3111
+; WAS: Where did firearms first arrive in Japan? | Tanegashima
+Q: Where did the Pilgrims land in 1620?
+A: Plymouth | Jamestown | Boston | Roanoke
+Src: https://en.wikipedia.org/wiki/Plymouth_Rock
+Status: ok
