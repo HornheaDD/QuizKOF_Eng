@@ -106,8 +106,10 @@ the option labels are read from the ROM each time.
   RAILING, BENCH) and the lists repointed.
 - Fight win banner 勝ち (two 64x64 blocks either side of the dinosaur, 0xB4DB-0xB4F8, 0xB411 = shared blank) now
   YOU [dino] WIN.
-- Button Mash quiz card 連打 now MASH!. It flashes between two 64x48 starbursts: 0xB6AF-0xB6BA (star colours 9-D,
-  letters F / outline E) and 0xB6BB-0xB6C6 (orange star 2-5, red letters 6 / white outline F); frame list at 0x69DA8.
+- Button Mash quiz card 連打 now MASH!! in comic lettering. It flashes between two 64x48 starbursts: 0xB6AF-0xB6BA
+  (star colours 9-D; was white F letters / black E outline) and 0xB6BB-0xB6C6 (orange star 2-5; was red 6 / white F);
+  frame list at 0x69DA8. One shared palette (ROM 0x42848). New lettering: hand-pixelled letters with an italic lean
+  and arch, 1px coloured ring + 1px black ring; frame 1 white on red, frame 2 red on yellow.
   Reached via dialogue #0174 (hunt for pointer 175).
 - Player 2 join box OK/途中参加 (64x80, tiles 0x858C-0x859F, palette 209) now P2 / PRESS / START! in brush strokes
   (`tools/joingfx.py`: stroke paths stamped with an oval nib at 4x, reduced and shaded; the navy texture repeats
