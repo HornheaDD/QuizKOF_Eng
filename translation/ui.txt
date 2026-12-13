@@ -12,16 +12,16 @@ Pick answers and
 confirm selections
 
 #chapter1
-"Yuri, Kidnapped Again"
+"Yuri's been taken again!"
 
 #chapter2
-"Mystery Q"
+"The mystery - Q who?"
 
 #chapter3
-"Foul Play"
+"Ultimate quiz battle."
 
 #chapter4
-"Imperial Ire"
+"The Emperor's Wrath."
 
 #gold.Haohmaru
 Haohmaru 

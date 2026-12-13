@@ -42,8 +42,10 @@ roman numerals I-X 0x1AC; arrow order 0x1A4.. = ↑↗→↘↓↙←↖, the co
 
 A third kind of text: short strings stored as plain 16-bit tile codes in the code area, handled by
 `tools/uistr.py` from `translation/ui.txt`:
-- Chapter titles 「...」 drawn tile by tile after the 第N章 graphic: 0x4D4E (13 tiles; 0x4D68 is code), 0x91B0 (7),
-  0xBEF4 (8), 0xC1CE (7). Fixed length, padded with blanks.
+- Chapter titles 「...」 drawn tile by tile after the 第N章 graphic: originally 0x4D4E (13 tiles; 0x4D68 is code), 0x91B0 (7),
+  0xBEF4 (8), 0xC1CE (7). Now kind `chapter`: up to 18 tiles, handed to `tools/chaptergfx.py`, which puts them in
+  each card's data block and centres them (the old slots get the first N tiles but are no longer read). The longest
+  card uses 24 sprites, the same as the original Chapter One card.
 - How-to-play (controls) screen after Start: 3 lines x 10 tiles, interleaved table at 0x202A2 (stride 6; draw loop
   0x2025A). Table 0x202DE holds font codes 0x343-0x346 (reserved in build.py, purpose unclear); the orange レバー
   label actually shown is sprite art in tiles 0x399C-0x39A7 (redrawn as STICK by `tools/howtogfx.py`).

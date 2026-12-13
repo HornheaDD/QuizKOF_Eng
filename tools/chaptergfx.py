@@ -11,7 +11,8 @@ New: one shared routine (same register use, same VRAM writes) driven by a data b
 up to 12 columns (192 px) centred on x=160. Each card entry jumps there after setting A0:
   lea BLOCK.l,a4 ; jmp ROUTINE.l          (overwrites the old `lea table(pc),a4` and what follows)
 Data block: +0 sprites-1, +2 subtitle tiles, +4..+11 positions, +12 attribute, +14/+16 SCB3 chain heads,
-+18 heading (top, bottom) tile pairs then the subtitle tiles (copied from the old table, after uistr.py).
++18 heading (top, bottom) tile pairs then the subtitle tiles (from uistr.CHAPTER, any length up to
+uistr.CHAPTER_MAX, centred on x=160).
 The routines are in ROM order, not story order: 0xBE3A is 最終章 (ui.txt key chapter3), 0xC11A is 第三章 (chapter4).
 Heading lettering: font/chapter_glyphs.txt (Liberation Serif Bold), colour 1 with a colour-3 shadow like the kanji.
 New tiles: C3/C4 padding 0xFB40+ (empty in the original; titlegfx uses 0xFC00+, crawlgfx 0xFD00+, menugfx 0xFF80+).
@@ -19,16 +20,16 @@ usage (preview): chaptergfx.py out.png
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import pairfont
+import pairfont, uistr
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# (card routine entry, old table, old subtitle length, heading text)
+# (card routine entry, old table, old subtitle length, heading text, ui.txt subtitle key)
 CARDS = [
-    (0x4C9A, 0x4D2C, 13, 'Chapter One:'),
-    (0x90FC, 0x918E, 7, 'Chapter Two:'),
-    (0xBE3A, 0xBED2, 8, 'Final Chapter:'),
-    (0xC11A, 0xC1AC, 7, 'Chapter Three:'),
+    (0x4C9A, 0x4D2C, 13, 'Chapter One:', 'chapter1'),
+    (0x90FC, 0x918E, 7, 'Chapter Two:', 'chapter2'),
+    (0xBE3A, 0xBED2, 8, 'Final Chapter:', 'chapter3'),
+    (0xC11A, 0xC1AC, 7, 'Chapter Three:', 'chapter4'),
 ]
 OLD_COLS = 5
 TILE0 = 0xFB40                  # new heading tiles (C3/C4 padding)
@@ -128,7 +129,7 @@ def apply(d, c3, c4):
     rout = CODE
     at = (CODE + len(code) + 15) & ~15
     tile = TILE0
-    for entry, table, nsub, text in CARDS:
+    for entry, table, nsub, text, key in CARDS:
         assert d[entry:entry + 6].hex() == '41f9003c0002', hex(entry)
         assert d[entry + 6:entry + 8].hex() == '49fa' and entry + 8 + int.from_bytes(d[entry + 8:entry + 10], 'big', signed=True) == table, hex(entry)
         assert W(table + 8) == 0xF000 and W(table + 10) == 0x8201 and W(table + 12) == 0x8200 + 1 + OLD_COLS, hex(table)
@@ -144,9 +145,11 @@ def apply(d, c3, c4):
                 pairfont.put_tile(c3, c4, tile - 0x8000, tile_of(px, c, r))
                 pair.append(tile); tile += 1
             tiles += pair
-        sub = [W(table + 14 + OLD_COLS * 4 + 2 * i) for i in range(nsub)]
+        # subtitle: from uistr.py (any length up to CHAPTER_MAX), else the old in-place tiles; centred
+        sub = uistr.CHAPTER.get(key) or [W(table + 14 + OLD_COLS * 4 + 2 * i) for i in range(nsub)]
+        nsub = len(sub)
         block = w(cols + nsub - 1, nsub,
-                  W(table), 160 - cols * 8, W(table + 4), W(table + 6),
+                  W(table), 160 - cols * 8, W(table + 4), 160 - nsub * 8,
                   0xF000, 0x8201, 0x8201 + cols) + w(*tiles) + w(*sub)
         assert at + len(block) <= CODE_END, 'chapter card data overflow'
         d[at:at + len(block)] = block
@@ -158,7 +161,7 @@ if __name__ == '__main__':
     from PIL import Image
     g = load()
     ims = []
-    for *_, text in CARDS:
+    for _, _, _, text, _ in CARDS:
         cols, px = render(g[text])
         im = Image.new('RGB', (cols * 16, 32))
         for y in range(32):

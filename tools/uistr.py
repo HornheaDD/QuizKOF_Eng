@@ -1,7 +1,9 @@
 """UI strings stored as 16-bit tile codes inside the program (not in the text banks).
 
 Kinds:
-  inline  N tiles written in place, padded with blank tiles (chapter titles, drawn tile by tile)
+  inline  N tiles written in place, padded with blank tiles
+  chapter chapter card subtitle: up to CHAPTER_MAX tiles, kept in CHAPTER for chaptergfx.py, which puts them in the
+          card's own data block (the old in-place slots, N tiles, get the first N and are no longer read)
   lstr    length-prefixed string (word = count-1, then codes) written in place, max N tiles
   reloc   length-prefixed string moved to free space; the long at `ptr` is repointed
   strided N tiles at addr, addr+stride, ... (interleaved rows of a table), padded with 0xFFF
@@ -14,10 +16,10 @@ FREE_START, FREE_END = 0x21000, 0x25C00      # 0xFF-filled, verified unread duri
 
 SPEC = {
     # chapter title cards (「...」 drawn after the 第N章 graphic)
-    'chapter1': ('inline', 0x4D4E, 13),   # 13, not 14: 0x4D68 is code (card fade-in)
-    'chapter2': ('inline', 0x91B0, 7),
-    'chapter3': ('inline', 0xBEF4, 8),
-    'chapter4': ('inline', 0xC1CE, 7),
+    'chapter1': ('chapter', 0x4D4E, 13),   # 13, not 14: 0x4D68 is code (card fade-in)
+    'chapter2': ('chapter', 0x91B0, 7),
+    'chapter3': ('chapter', 0xBEF4, 8),
+    'chapter4': ('chapter', 0xC1CE, 7),
     # "How to play" controls screen after Start: 10 sprite columns x 3 lines, table at 0x202A2 (draw loop 0x2025A)
     'howto1': ('strided', 0x202A2, 10, 6),   # next to the lever:  スゴロク移動・諸設定
     'howto2': ('strided', 0x202A4, 10, 6),   # next to A-D bracket: 解答決定と
@@ -38,6 +40,8 @@ SPEC = {
     'boss.Geese':    ('reloc', 0xBD40),
     'boss.Amakusa':  ('reloc', 0xBD44),
 }
+CHAPTER_MAX = 18        # 288 px of the 320 px screen
+CHAPTER = {}            # key -> subtitle tile codes (filled by apply)
 
 
 def apply(d, entries, alloc):
@@ -47,12 +51,18 @@ def apply(d, entries, alloc):
         if key not in SPEC: errors.append('ui: unknown key %s' % key); continue
         kind = SPEC[key][0]
         try:
-            lines = entext.encode_lines(text, alloc, strip=(kind in ('inline', 'strided')))
+            lines = entext.encode_lines(text, alloc, strip=(kind in ('inline', 'strided', 'chapter')))
             if len(lines) != 1: raise ValueError('must be one line')
             codes = lines[0]
         except ValueError as e:
             errors.append('ui %s: %s' % (key, e)); continue
-        if kind == 'inline':
+        if kind == 'chapter':
+            if len(codes) > CHAPTER_MAX: errors.append('ui %s: %d tiles, max %d' % (key, len(codes), CHAPTER_MAX)); continue
+            CHAPTER[key] = codes
+            n = SPEC[key][2]
+            old = (codes + [0] * n)[:n]
+            for i, c in enumerate(old): d[SPEC[key][1] + 2*i:SPEC[key][1] + 2*i + 2] = c.to_bytes(2, 'big')
+        elif kind == 'inline':
             n = SPEC[key][2]
             if len(codes) > n: errors.append('ui %s: %d tiles, max %d' % (key, len(codes), n)); continue
             codes = codes + [0] * (n - len(codes))
