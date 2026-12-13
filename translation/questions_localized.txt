@@ -678,3 +678,395 @@ Q: Which band split up after its singer's death in 1994?
 A: Nirvana | Pearl Jam | Soundgarden | Alice in Chains
 Src: https://en.wikipedia.org/wiki/Nirvana_(band)
 Status: ok
+
+#1601
+; WAS: Who produced the album "Crazy Cats Deluxe"? | Eiichi Ohtaki
+Q: Who produced the Beatles' "Let It Be" album as released?
+A: Phil Spector | George Martin | Glyn Johns | Brian Eno
+Src: https://en.wikipedia.org/wiki/Let_It_Be_(album)
+Status: ok
+
+#1604
+; WAS: What name did Southern All Stars use for their concert in China? | Nanten Gunsei
+Q: In 1993 a singer became "The Artist Formerly Known as ____".
+A: Prince | Purple | Paisley | Jamie
+Src: https://en.wikipedia.org/wiki/Prince_(musician)
+Status: ok
+
+#1605
+; WAS: How many members does salsa band Orquesta de la Luz have? | 12
+Q: How many members did the reggae band UB40 have?
+A: 8 | 4 | 6 | 40
+Src: https://en.wikipedia.org/wiki/UB40
+Status: ok
+
+#1611
+; WAS: Who wrote the theme of "Shin Genji Monogatari" (1981)? | Ryudo Uzaki
+Q: Who composed the music for the musical "Cats"?
+A: A. Lloyd Webber | Tim Rice | S. Sondheim | C. Mackintosh
+Src: https://en.wikipedia.org/wiki/Cats_(musical)
+Status: ok
+
+#1612
+; WAS: How many steps has the Takarazuka grand staircase? | 26
+Q: How many steps does Rocky run up at the Philadelphia museum?
+A: 72 | 50 | 100 | 64
+Src: https://en.wikipedia.org/wiki/Rocky_Steps
+Status: ok
+
+#1613
+; WAS: Jusaburo Tsujimura and who else designed Takarazuka costumes? | Kenzo Takada
+Q: Which designer made Madonna's cone bra for her 1990 tour?
+A: J.P. Gaultier | Versace | Calvin Klein | Thierry Mugler
+Src: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour
+Status: ok
+
+#1614
+; WAS: What is the leader of each Takarazuka troupe called? | Kumicho
+Q: An orchestra's lead first violinist is the ____.
+A: Concertmaster | Conductor | Maestro | Bandleader
+Src: https://en.wikipedia.org/wiki/Concertmaster
+Status: ok
+
+#1615
+; WAS: Who was NOT in the first show, "Hissatsu Shikakenin"? | Makoto Fujita
+Q: Who was NOT in the first cast of "Saturday Night Live"?
+A: Bill Murray | Chevy Chase | Gilda Radner | Dan Aykroyd
+Src: https://en.wikipedia.org/wiki/List_of_Saturday_Night_Live_cast_members
+Status: ok
+
+#1616
+; WAS: Which number Kinshiro is Hiroki Matsukata? | 6th
+Q: In the Bond films, Roger Moore was the ____ to play 007.
+A: 3rd | 2nd | 4th | 5th
+Src: https://en.wikipedia.org/wiki/James_Bond_in_film
+Status: ok
+
+#1617
+; WAS: Who played Kazama Shunsuke in parts 5-9 of "Ooka Echizen"? | Koji Wada
+Q: Who replaced Shelley Long as the female lead of "Cheers"?
+A: Kirstie Alley | Rhea Perlman | Bebe Neuwirth | Helen Hunt
+Src: https://en.wikipedia.org/wiki/Kirstie_Alley
+Status: ok
+
+#1618
+; WAS: How many singers sang themes across the 29 "Hissatsu" series? | 20
+Q: How many weeks was "Thriller" the No. 1 album in the US?
+A: 37 | 12 | 24 | 52
+Src: https://en.wikipedia.org/wiki/Thriller_(album)
+Status: ok
+
+#1619
+; WAS: Where does Miho Nakayama work in "Moshimo Negai ga Kanau nara"? | Sizzler
+Q: In the sitcom "Alice", where does Alice work?
+A: Mel's Diner | Arnold's | Al's Diner | Monk's
+Src: https://en.wikipedia.org/wiki/Alice_(American_TV_series)
+Status: ok
+
+#1620
+; WAS: What is Narumi Yasuda's baby called in "Sugao no Mama de"? | Yuna
+Q: What did Murphy Brown name her baby son?
+A: Avery | Austin | Ashley | Adam
+Src: https://en.wikipedia.org/wiki/Murphy_Brown
+Status: ok
+
+#1621
+; WAS: In "Taiyo ni Hoero", what children does Cho-san have? | 1 son, 1 girl
+Q: How many children do Cliff and Clair Huxtable have?
+A: 5 | 3 | 4 | 6
+Src: https://en.wikipedia.org/wiki/The_Cosby_Show
+Status: ok
+
+#1622
+; WAS: In "Taiyo ni Hoero", what judo rank is Detective "Texas"? | 4th dan
+Q: What rank is Frank Drebin in "The Naked Gun"?
+A: Lieutenant | Sergeant | Captain | Detective
+Src: https://en.wikipedia.org/wiki/Frank_Drebin
+Status: ok
+
+#1623
+; WAS: Which actress has written a script for "Taiyo ni Hoero"? | Nobuyo Oyama
+Q: Which "Star Wars" actress became a top Hollywood script doctor?
+A: Carrie Fisher | S. Weaver | Karen Allen | Margot Kidder
+Src: https://en.wikipedia.org/wiki/Carrie_Fisher
+Status: ok
+
+#1624
+; WAS: Which university did Hound Dog's leader Kohei Otomo attend? | Tohoku Gakuin
+Q: Which university did Mick Jagger attend?
+A: LSE | Oxford | Cambridge | King's College
+Src: https://en.wikipedia.org/wiki/Mick_Jagger
+Status: ok
+
+#1630
+; WAS: Who appeared most on Fuji TV's long-running "Star Sen'ichiya"? | S. Yoshinaga
+Q: Who has won more Academy Awards than anyone else?
+A: Walt Disney | K. Hepburn | Billy Wilder | John Ford
+Src: https://en.wikipedia.org/wiki/Walt_Disney
+Status: ok
+
+#1634
+; WAS: Who composed "Chiisai Aki" and "Yuki no Furu Machi o"? | Yoshinao Nakada
+Q: Who wrote "Rubber Duckie" for "Sesame Street"?
+A: Jeff Moss | Joe Raposo | Jim Henson | Paul Williams
+Src: https://en.wikipedia.org/wiki/Rubber_Duckie
+Status: ok
+
+#1635
+; WAS: In the Russian song "A Week", what is bought with thread? | Hemp
+Q: Frosty the Snowman's two eyes are made of what?
+A: Coal | Buttons | Stones | Raisins
+Src: https://en.wikipedia.org/wiki/Frosty_the_Snowman
+Status: ok
+
+#1636
+; WAS: Who was first meant to play Komon in "Mito Komon"? | H. Morishige
+Q: Who was first cast as Marty McFly in "Back to the Future"?
+A: Eric Stoltz | C.T. Howell | Johnny Depp | Ralph Macchio
+Src: https://en.wikipedia.org/wiki/Eric_Stoltz
+Status: ok
+
+#1637
+; WAS: What is the kabuki trapdoor on the hanamichi for ghosts called? | Suppon
+Q: What is the part of a stage nearest the audience called?
+A: Downstage | Upstage | Backstage | The wings
+Src: https://en.wikipedia.org/wiki/Stage_(theatre)
+Status: ok
+
+#1639
+; WAS: Kabuki actors have house names. What is Tamasaburo Bando's? | Yamatoya
+Q: What is the O'Hara plantation called in "Gone with the Wind"?
+A: Tara | Twelve Oaks | Graceland | Monticello
+Src: https://en.wikipedia.org/wiki/Tara_(plantation)
+Status: ok
+
+#1640
+; WAS: In kabuki, what is a long speech on the hanamichi called? | Tsurane
+Q: A line said to the audience, unheard by others, is an ____.
+A: Aside | Cue | Chorus | Encore
+Src: https://en.wikipedia.org/wiki/Aside
+Status: ok
+
+#1641
+; WAS: Who wrote the lyrics of the classic anime "8 Man" theme? | Takehiko Maeda
+Q: Who co-wrote the Muppets song "Rainbow Connection"?
+A: Paul Williams | Joe Raposo | Jim Henson | Jeff Moss
+Src: https://en.wikipedia.org/wiki/Rainbow_Connection
+Status: ok
+
+#1644
+; WAS: What was Hiroshi Itsuki's debut song? | Shinjuku Eki
+Q: What was Madonna's first single, released in 1982?
+A: Everybody | Holiday | Lucky Star | Borderline
+Src: https://en.wikipedia.org/wiki/Everybody_(Madonna_song)
+Status: ok
+
+#1645
+; WAS: Which kabuki actor was famed for the "wagoto" style? | Tojuro Sakata
+Q: Marlon Brando was famous for which acting approach?
+A: The Method | Mime | Commedia | Improv
+Src: https://en.wikipedia.org/wiki/Method_acting
+Status: ok
+
+#1646
+; WAS: Who was the first guest on "Tetsuko no Heya"? | H. Morishige
+Q: Who introduced Johnny Carson on his first "Tonight Show"?
+A: Groucho Marx | Bob Hope | Jack Benny | Ed McMahon
+Src: https://en.wikipedia.org/wiki/The_Tonight_Show_Starring_Johnny_Carson
+Status: ok
+
+#1647
+; WAS: How many times did Toshiro Omi change his stage name? | 11
+Q: How many times had Elizabeth Taylor married by 1995?
+A: 8 | 6 | 7 | 9
+Src: https://en.wikipedia.org/wiki/Elizabeth_Taylor
+Status: ok
+
+#1648
+; WAS: What was the late Hibari Misora's family business? | Fish shop
+Q: What was Elvis Presley's job before he became famous?
+A: Truck driver | Barber | Mechanic | Usher
+Src: https://en.wikipedia.org/wiki/Elvis_Presley
+Status: ok
+
+#1649
+; WAS: Which crest was on period-drama hero Tange Sazen's white kimono? | Skull
+Q: Which symbol does Marvel's Punisher wear on his chest?
+A: A Skull | A Spider | A Bat | A Star
+Src: https://en.wikipedia.org/wiki/Punisher
+Status: ok
+
+#1650
+; WAS: How many daughters has Mondo's mother-in-law in "Hissatsu"? | 3
+Q: How many von Trapp children are in "The Sound of Music"?
+A: 7 | 5 | 6 | 8
+Src: https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)
+Status: ok
+
+#1651
+; WAS: In "Kogarashi Monjiro", which food does Monjiro hate? | Konnyaku
+Q: Who directed the movie "Ishtar"?
+A: Elaine May | George Lucas | F.F. Coppola | M. Scorsese
+Src: https://en.wikipedia.org/wiki/Ishtar_(film)
+Status: ok
+
+#1652
+; WAS: Who did NOT go to Horikoshi school? | Marina Watanabe
+Q: Which of these was NOT on the 1990s "Mickey Mouse Club"?
+A: Alyssa Milano | Keri Russell | J. Timberlake | Ryan Gosling
+Src: https://en.wikipedia.org/wiki/The_All-New_Mickey_Mouse_Club
+Status: ok
+
+#1653
+; WAS: Which of these idols uses a stage name? | Hikaru Nishida
+Q: Which star's real name is Caryn Johnson?
+A: Whoopi Goldberg | Queen Latifah | Oprah Winfrey | Diana Ross
+Src: https://en.wikipedia.org/wiki/Whoopi_Goldberg
+Status: ok
+
+#1655
+; WAS: How many verses has the "Tetsudo Shoka" railway song? | 66
+Q: What movie featured the song "Dangerous Business"?
+A: Ishtar | Risky Business | Godfather II | 9 1/2 Weeks
+Src: https://en.wikipedia.org/wiki/Ishtar_(film)
+Status: ok
+
+#1656
+; WAS: "Omoide Zake" was Sachiko Kobayashi's which single? | 32nd
+Q: How many US No. 1 hits did the Beatles have?
+A: 20 | 12 | 15 | 27
+Src: https://en.wikipedia.org/wiki/List_of_songs_recorded_by_the_Beatles
+Status: ok
+
+#1657
+; WAS: Whose apprentice was Ken Matsudaira? | Shintaro Katsu
+Q: Jimi Hendrix once opened on tour for which band?
+A: The Monkees | The Beatles | The Doors | The Byrds
+Src: https://en.wikipedia.org/wiki/Jimi_Hendrix
+Status: ok
+
+#1658
+; WAS: What is Kaku-san's real name in "Mito Komon"? | A. Kakunoshin
+Q: In "Happy Days", what is the Fonz's first name?
+A: Arthur | Anthony | Alfred | Albert
+Src: https://en.wikipedia.org/wiki/Fonzie
+Status: ok
+
+#1660
+; WAS: In which drama did Koji Ishizaka play vigilante Itoi Mitsugu? | Shitomenin
+Q: Who played vigilante Paul Kersey in "Death Wish"?
+A: C. Bronson | C. Eastwood | Lee Marvin | Chuck Norris
+Src: https://en.wikipedia.org/wiki/Death_Wish_(1974_film)
+Status: ok
+
+#1661
+; WAS: What was the job of Yukiji Asaoka's father? | Painter
+Q: ____ wrote the songs for the movie "Ishtar".
+A: Paul Williams | John Williams | Robin Williams | Laura Williams
+Src: https://en.wikipedia.org/wiki/Ishtar_(film)
+Status: ok
+
+#1662
+; WAS: Who is descended from a Japanese Titanic survivor? | Haruomi Hosono
+Q: Which Titanic survivor was called "unsinkable"?
+A: Molly Brown | Annie Oakley | Mae West | Lillian Russell
+Src: https://en.wikipedia.org/wiki/Margaret_Brown
+Status: ok
+
+#1664
+; WAS: Who composed "Sendo Kouta", said to be the origin of enka? | S. Nakayama
+Q: Who is known as the "Father of the Blues"?
+A: W.C. Handy | Robert Johnson | B.B. King | Muddy Waters
+Src: https://en.wikipedia.org/wiki/W._C._Handy
+Status: ok
+
+#1665
+; WAS: What is the audience seating at a Noh theater called? | Kensho
+Q: British theater's top balcony seats are called "____".
+A: The gods | The heavens | The stars | The rafters
+Src: https://en.wikipedia.org/wiki/Balcony
+Status: ok
+
+#1666
+; WAS: What was Hibari Misora's second single? | Sad Whistle
+Q: What was Michael Jackson's first solo No. 1 hit in the US?
+A: Ben | Rockin' Robin | Got to Be There | Billie Jean
+Src: https://en.wikipedia.org/wiki/Ben_(song)
+Status: ok
+
+#1667
+; WAS: How many verses has the folk song "Chakkiri-bushi"? | 30
+Q: About how long is Don McLean's "American Pie"?
+A: 8 1/2 minutes | 5 minutes | 6 1/2 minutes | 11 minutes
+Src: https://en.wikipedia.org/wiki/American_Pie_(song)
+Status: ok
+
+#1668
+; WAS: Who wrote the lyrics of the song "Amefuri"? | H. Kitahara
+Q: Who sang "Singin' in the Rain" in the 1952 film?
+A: Gene Kelly | Fred Astaire | Donald O'Connor | Frank Sinatra
+Src: https://en.wikipedia.org/wiki/Singin%27_in_the_Rain
+Status: ok
+
+#1670
+; WAS: How many times did house-hopping Marilyn Monroe move? | 57
+Q: How many times was Marilyn Monroe married?
+A: 3 | 2 | 4 | 5
+Src: https://en.wikipedia.org/wiki/Marilyn_Monroe
+Status: ok
+
+#1672
+; WAS: In Fuji TV's "Good Morning", what is the family business? | Funeral home
+Q: In "Sanford and Son", what is the family business?
+A: Junkyard | Funeral home | Diner | Taxi stand
+Src: https://en.wikipedia.org/wiki/Sanford_and_Son
+Status: ok
+
+#1673
+; WAS: Ucchan Nanchan is Teruyoshi Uchimura and who? | K. Nanbara
+Q: Who was Dean Martin's comedy partner?
+A: Jerry Lewis | Bob Hope | Danny Kaye | Lou Costello
+Src: https://en.wikipedia.org/wiki/Martin_and_Lewis
+Status: ok
+
+#1674
+; WAS: Who was the popular Nepali on "Sanma's Nandemo Derby"? | Malakar
+Q: Which Russian-born comic is known for "What a country!"?
+A: Yakov Smirnoff | Andy Kaufman | Bronson Pinchot | Gallagher
+Src: https://en.wikipedia.org/wiki/Yakov_Smirnoff
+Status: ok
+
+#1675
+; WAS: What is Naoki Hosaka's job in "Maido Gomennasai"? | Carpenter
+Q: In "Home Improvement", what is Tim's TV show called?
+A: Tool Time | Fix It Up | Handyman | Power Hour
+Src: https://en.wikipedia.org/wiki/Home_Improvement_(TV_series)
+Status: ok
+
+#1676
+; WAS: Shinobu Nakayama, Junko Kawada and Mamiko Tayama formed what? | Rakutenshi
+Q: What was the trio of Chynna, Carnie and Wendy called?
+A: Wilson Phillips | En Vogue | Bananarama | The Bangles
+Src: https://en.wikipedia.org/wiki/Wilson_Phillips
+Status: ok
+
+#1677
+; WAS: Who sang the original of ZARD's hit "Kimi ga Inai"? | Tune's
+Q: Who first recorded "Respect", later Aretha Franklin's hit?
+A: Otis Redding | Sam Cooke | Ray Charles | James Brown
+Src: https://en.wikipedia.org/wiki/Respect_(song)
+Status: ok
+
+#1678
+; WAS: What is Hotaru's full name in "Kita no Kuni kara"? | Hotaru Kuroita
+Q: What is TV hero MacGyver's first name?
+A: Angus | Mac | Martin | Richard
+Src: https://en.wikipedia.org/wiki/MacGyver
+Status: ok
+
+#1679
+; WAS: Which of these is the youngest? | Misa Shimizu
+Q: Which of these singers is the youngest?
+A: Mariah Carey | Janet Jackson | Whitney Houston | Madonna
+Src: https://en.wikipedia.org/wiki/Mariah_Carey
+Status: ok

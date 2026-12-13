@@ -3466,22 +3466,482 @@ Q: Which trio of Komuro, Utsunomiya and Kine split in May 1994?
 A: TMN | YMO | DEEN | TUBE
 
 ; ---- Showbiz & music, tier 4 ----
+#1600
+; JP: ３３回転ＬＰを発売したのは、　　コロンビア、４５回転レコードは？ | ＲＣＡビクター / ワーナー / ポリドール / ＢＧＭビクター
+; K
+Q: Columbia launched the 33 rpm LP. Who launched the 45 rpm single?
+A: RCA Victor | Warner | Polydor | BGM Victor
+
+#1601
+; JP: 「クレイジーキャッツデラックス」をプロデュースしたのは？ | 大瀧詠一 / 坂本龍一 / 細野晴臣 / 杉真理
+; R
+Q: Who produced the album "Crazy Cats Deluxe"?
+A: Eiichi Ohtaki | R. Sakamoto | Haruomi Hosono | Masamichi Sugi
+
 #1602
+; JP: エリック・クラプトンのギター・　プレイを指して、何と呼んだ？ | スローハンド / ラビットハンド / ファストハンド / ゴッドハンド
+; K
 Q: What nickname was given to Eric Clapton's guitar playing?
 A: Slowhand | Rabbithand | Fasthand | Godhand
 
 #1603
+; JP: ギルバート・オサリバンはどこの国で生まれた？ | アイルランド / カナダ / アメリカ / オーストラリア
+; K
 Q: In which country was Gilbert O'Sullivan born?
 A: Ireland | Canada | America | Australia
 
+#1604
+; JP: サザンオールスターズが中国で、　コンサートを行った時の名は？ | 南天群星 / 南方全星 / 東京星座 / 東京南星
+; R - not verified
+Q: What name did Southern All Stars use for their concert in China?
+A: Nanten Gunsei | Nanpo Zensei | Tokyo Seiza | Tokyo Nansei
+
+#1605
+; JP: サルサバンド、オルケスタ・デ・ラ・ルスのメンバーは何人？ | １２人 / ８人 / ５人 / １５人
+; R - not verified
+Q: How many members does salsa band Orquesta de la Luz have?
+A: 12 | 8 | 5 | 15
+
 #1606
+; JP: シェイクスピアの４大悲劇のうち、３人の娘との悲劇を演じるのは？ | リア王 / マクベス / ハムレット / オセロ
+; K
 Q: Which Shakespeare tragedy is about a king and 3 daughters?
 A: King Lear | Macbeth | Hamlet | Othello
 
+#1607
+; JP: シカゴの「素直になれなくて」は、何年のヒット曲？ | １９８２ / １９７６ / １９８５ / １９９０
+; K
+Q: In which year was Chicago's "Hard to Say I'm Sorry" a hit?
+A: 1982 | 1976 | 1985 | 1990
+
 #1608
+; JP: シューベルトの未完成交響曲、　　といえば、何番？ | ８番 / ４番 / ６番 / １０番
+; K
 Q: Schubert's "Unfinished Symphony" is which number?
 A: No. 8 | No. 4 | No. 6 | No. 10
 
 #1609
+; JP: ショパンとジョルジュ・サンドが、共に過ごした地中海の島は？ | マジョルカ島 / コルシカ島 / マルタ島 / シチリア島
+; K
 Q: On which Mediterranean island did Chopin and George Sand stay?
 A: Majorca | Corsica | Malta | Sicily
+
+#1610
+; JP: スティービー・ワンダーの「ＳｉｒＤｕｋｅ」は何年のヒット曲？ | １９７７ / １９７９ / １９８１ / １９８５
+; K
+Q: In which year was Stevie Wonder's "Sir Duke" a hit?
+A: 1977 | 1979 | 1981 | 1985
+
+#1611
+; JP: １９８１年のタカラヅカ作品。　　「新源氏物語」主題歌の作曲者は？ | 宇崎竜童 / 松任谷由実 / 森田公一 / 筒美京平
+; R - not verified
+Q: Who wrote the theme of "Shin Genji Monogatari" (1981)?
+A: Ryudo Uzaki | Yumi Matsutoya | Koichi Morita | Kyohei Tsutsumi
+
+#1612
+; JP: タカラヅカのフィナーレには、　　欠かせない大階段。その段数は？ | ２６段 / １０段 / １５段 / ２２段
+; R
+Q: How many steps has the Takarazuka grand staircase?
+A: 26 | 10 | 15 | 22
+
+#1613
+; JP: タカラヅカの衣装デザインに外部　参加したのは辻村ジュサブローと？ | 高田賢三 / 横尾忠則 / 石岡瑛子 / 和田エミ
+; R - not verified
+Q: Jusaburo Tsujimura and who else designed Takarazuka costumes?
+A: Kenzo Takada | Tadanori Yokoo | Eiko Ishioka | Emi Wada
+
+#1614
+; JP: タカラヅカの各組を統率する、　　リーダーを何という？ | 組長 / 団長 / 級長 / トップ
+; R
+Q: What is the leader of each Takarazuka troupe called?
+A: Kumicho | Dancho | Kyucho | Top
+
+#1615
+; JP: テレビ時代劇必殺シリーズ第１弾。「必殺仕掛人」に出ていないのは？ | 藤田まこと / 緒方拳 / 林与一 / 山崎努
+; R
+Q: Who was NOT in the first show, "Hissatsu Shikakenin"?
+A: Makoto Fujita | Ken Ogata | Yoichi Hayashi | T. Yamazaki
+
+#1616
+; JP: 「遠山の金さん」で、遠山金四郎演じる松方弘樹は何代目？ | ６代目 / ５代目 / ７代目 / ４代目
+; R - not verified
+Q: Which number Kinshiro is Hiroki Matsukata?
+A: 6th | 5th | 7th | 4th
+
+#1617
+; JP: ＴＶ時代劇「大岡越前」の５〜９部まで同心・風間駿介を演じたのは？ | 和田浩治 / 大坂志郎 / 原田大二郎 / 森田健作
+; R - not verified
+Q: Who played Kazama Shunsuke in parts 5-9 of "Ooka Echizen"?
+A: Koji Wada | Shiro Osaka | Daijiro Harada | Kensaku Morita
+
+#1618
+; JP: テレビ必殺シリーズ全２９作で、　主題歌を歌った人は何人？ | ２０人 / ２３人 / ２９人 / ２５人
+; R - not verified
+Q: How many singers sang themes across the 29 "Hissatsu" series?
+A: 20 | 23 | 29 | 25
+
+#1619
+; JP: 「もしも願いが叶うなら」で、　　中山美穂が働くレストランは？ | シズラー / すかいらーく / ファミール / ココス
+; R - not verified
+Q: Where does Miho Nakayama work in "Moshimo Negai ga Kanau nara"?
+A: Sizzler | Skylark | Famil | Coco's
+
+#1620
+; JP: ドラマ「素顔のままで」で安田成美の産んだ女の子の名前は？ | 優奈 / ありさ / 奈江 / 里穂
+; R - not verified
+Q: What is Narumi Yasuda's baby called in "Sugao no Mama de"?
+A: Yuna | Arisa | Nae | Riho
+
+#1621
+; JP: ドラマ「太陽にほえろ」で下川辰平演じる長さんの子供は？ | 一男一女 / 二男一女 / 三男一女 / 二女
+; R - not verified
+Q: In "Taiyo ni Hoero", what children does Cho-san have?
+A: 1 son, 1 girl | 2 sons, 1 girl | 3 sons, 1 girl | 2 daughters
+
+#1622
+; JP: ドラマ「太陽にほえろ」で、勝野洋演じる、テキサス刑事は柔道何段？ | ４段 / ５段 / ３段 / ６段
+; R - not verified
+Q: In "Taiyo ni Hoero", what judo rank is Detective "Texas"?
+A: 4th dan | 5th dan | 3rd dan | 6th dan
+
+#1623
+; JP: ドラマ「太陽にほえろ」の脚本を　書いた事のある女優は？ | 大山のぶ代 / 関根恵子 / 菅井きん / 浅野ゆう子
+; R
+Q: Which actress has written a script for "Taiyo ni Hoero"?
+A: Nobuyo Oyama | Keiko Sekine | Kin Sugai | Yuko Asano
+
+#1624
+; JP: ハウンド・ドックのリーダー、　　大友康平の出身大学は？ | 東北学院大学 / 明治学院大学 / 青山学院大学 / 関西学院大学
+; R
+Q: Which university did Hound Dog's leader Kohei Otomo attend?
+A: Tohoku Gakuin | Meiji Gakuin | Aoyama Gakuin | Kwansei Gakuin
+
+#1625
+; JP: バッハによって確立された作曲技法で、遁走曲といわれるのは何？ | フーガ / カンタータ / ソナタ / マズルカ
+; C - JP "tonsokyoku" = flight piece
+Q: Which Bach-perfected form takes its name from "flight"?
+A: Fugue | Cantata | Sonata | Mazurka
+
+#1626
+; JP: ビートルズが来日したのは、　　　昭和４１年の[?][?]月？ | ６ / ３ / ８ / １１
+; K
+Q: In which month of 1966 did the Beatles come to Japan?
+A: June | March | August | November
+
+#1627
+; JP: ビートルズのレコードで、日本で　最初にＣＤ化されたのは？ | アビィ・ロード / ４人はアイドル / リボルバー / ラバー・ソウル
+; K
+Q: Which Beatles album was the first released on CD in Japan?
+A: Abbey Road | Help! | Revolver | Rubber Soul
+
+#1628
+; JP: ビートルズ「４人はアイドル」の　ジャケットで手旗信号の「Ｈ」は？ | ジョージ / リンゴ / ポール / ジョン
+; K - the cover was planned as H-E-L-P
+Q: On the Beatles' "Help!" cover, who signals the letter "H"?
+A: George | Ringo | Paul | John
+
+#1629
+; JP: ビリー・ジョエルがビートルズに　捧げるといったアルバムは？ | ナイロンカーテン / イノセントマン / ストレンジャー / グラスハウス
+; K
+Q: Which album did Billy Joel call his tribute to the Beatles?
+A: Nylon Curtain | Innocent Man | The Stranger | Glass Houses
+
+#1630
+; JP: フジの長寿番組「スター千一夜」に最多出演したのは？ | 吉永小百合 / 王貞治 / 加山雄三 / 長島茂雄
+; R - not verified
+Q: Who appeared most on Fuji TV's long-running "Star Sen'ichiya"?
+A: S. Yoshinaga | Sadaharu Oh | Yuzo Kayama | S. Nagashima
+
+#1631
+; JP: プレスリーと同じ１月８日が、　　誕生日なのは誰？ | デビット・ボウイ / プリンス / スティング / Ｍ・ジャクソン
+; K
+Q: Who shares Elvis Presley's birthday, January 8th?
+A: David Bowie | Prince | Sting | M. Jackson
+
+#1632
+; JP: マイケル・ランドンが出演していた６０年代の大ヒット西部劇は？ | ボナンザ / ローハイド / ガンスモーク / ララミー牧場
+; K
+Q: Which hit 1960s western did Michael Landon star in?
+A: Bonanza | Rawhide | Gunsmoke | Laramie
+
+#1633
+; JP: マドンナのヒット曲「ライク・ア・ヴァージン」は何年にヒットした？ | １９８４ / １９８６ / １９８７ / １９８２
+; K
+Q: In which year was Madonna's "Like a Virgin" a hit?
+A: 1984 | 1986 | 1987 | 1982
+
+#1634
+; JP: 「小さい秋」「雪のふる町を」等の歌曲、童謡を手掛けた作曲家は？ | 中田喜直 / 滝廉太郎 / <d88>伊玖磨 / 中山晋平
+; R
+Q: Who composed "Chiisai Aki" and "Yuki no Furu Machi o"?
+A: Yoshinao Nakada | Rentaro Taki | Ikuma Dan | S. Nakayama
+
+#1635
+; JP: ロシア民謡「一週間」で、日曜日に市場で買ってきたのは糸と何？ | 麻 / 絹 / 綿 / 毛糸
+; R
+Q: In the Russian song "A Week", what is bought with thread?
+A: Hemp | Silk | Cotton | Wool
+
+#1636
+; JP: 「水戸黄門」シリーズで、黄門役に当初予定されていた俳優は？ | 森繁久弥 / 笠智衆 / 伴淳三郎 / 片岡千恵蔵
+; R - not verified
+Q: Who was first meant to play Komon in "Mito Komon"?
+A: H. Morishige | Chishu Ryu | Junzaburo Ban | C. Kataoka
+
+#1637
+; JP: 歌舞伎で幽霊や妖術使いが、出たり消えたりする花道途中のセリは？ | スッポン / ナマズ / マムシ / ウナギ
+; R
+Q: What is the kabuki trapdoor on the hanamichi for ghosts called?
+A: Suppon | Namazu | Mamushi | Unagi
+
+#1638
+; JP: 「椿姫」「アイーダ」等の歌劇で、知られるイタリアの作家は？ | ヴェルディ / ロッシーニ / プッチーニ / ベルリーニ
+; K
+Q: Which Italian composer wrote "La Traviata" and "Aida"?
+A: Verdi | Rossini | Puccini | Bellini
+
+#1639
+; JP: 歌舞伎役者には屋号がありますが、坂東玉三郎は何という？ | 大和屋 / 紀伊国屋 / 橘屋 / 松島屋
+; R
+Q: Kabuki actors have house names. What is Tamasaburo Bando's?
+A: Yamatoya | Kinokuniya | Tachibanaya | Matsushimaya
+
+#1640
+; JP: 歌舞伎の用語で、役者が花道で、　述べる長い台詞の事を何という？ | つらね / つけ / だんまり / けれん
+; R
+Q: In kabuki, what is a long speech on the hanamichi called?
+A: Tsurane | Tsuke | Danmari | Keren
+
+#1641
+; JP: 懐かしのＴＶアニメ「エイトマン」の主題歌を作詞したのは？ | 前田武彦 / 青島幸男 / 永六輔 / 大橋巨泉
+; R
+Q: Who wrote the lyrics of the classic anime "8 Man" theme?
+A: Takehiko Maeda | Yukio Aoshima | Rokusuke Ei | Kyosen Ohashi
+
+#1642
+; JP: 「歌に生き恋に生き」「星も光ぬ」等で有名なプッチーニの歌劇は？ | トスカ / 蝶々夫人 / ロザムンテ / フィデリオ
+; K
+Q: Which Puccini opera has "Vissi d'arte"?
+A: Tosca | Butterfly | Rosamunde | Fidelio
+
+#1643
+; JP: 戯曲「十人十色」で、　　　　　　知られる作家は？ | ベン・ジョンソン / カール・ルイス / セルゲイ・ブブカ / リロイ・バレル
+; K
+Q: Who wrote the play "Every Man in His Humour"?
+A: Ben Jonson | Carl Lewis | Sergey Bubka | Leroy Burrell
+
+#1644
+; JP: 五木ひろしのデビュー曲は？ | 新宿駅から / 青森駅から / 上野駅から / 大阪駅から
+; R - not verified; titles shortened from "... Eki kara"
+Q: What was Hiroshi Itsuki's debut song?
+A: Shinjuku Eki | Aomori Eki | Ueno Eki | Osaka Eki
+
+#1645
+; JP: 荒事の市川団十郎に対して、和事の演出で知られた歌舞伎俳優は？ | 坂田藤十郎 / 松本幸四郎 / 中村歌右衛門 / 市川猿之助
+; R
+Q: Which kabuki actor was famed for the "wagoto" style?
+A: Tojuro Sakata | K. Matsumoto | U. Nakamura | E. Ichikawa
+
+#1646
+; JP: 黒柳徹子司会、「徹子の部屋」の　第１回目のゲストは？ | 森繁久弥 / 加山雄三 / 三船敏郎 / 石原裕次郎
+; R
+Q: Who was the first guest on "Tetsuko no Heya"?
+A: H. Morishige | Yuzo Kayama | Toshiro Mifune | Y. Ishihara
+
+#1647
+; JP: いまは亡き、近江俊郎は何回、　　芸名を変えた？ | １１回 / ３回 / ７回 / １５回
+; R - not verified
+Q: How many times did Toshiro Omi change his stage name?
+A: 11 | 3 | 7 | 15
+
+#1648
+; JP: いまは亡き、美空ひばりの実家は？ | 魚屋 / 八百屋 / 豆腐屋 / 米屋
+; R
+Q: What was the late Hibari Misora's family business?
+A: Fish shop | Greengrocer | Tofu shop | Rice shop
+
+#1649
+; JP: 時代劇のヒーロー・丹下左膳の黒衿の白い紋付に描かれていた紋は？ | しゃれこうべ / 毒蜘<d8c> / 般若 / 虎
+; R
+Q: Which crest was on period-drama hero Tange Sazen's white kimono?
+A: Skull | Poison spider | Hannya mask | Tiger
+
+#1650
+; JP: 時代劇必殺シリーズで中村主水の姑せんは何人の娘の母？ | ３人 / ２人 / １人 / ５人
+; R - not verified
+Q: How many daughters has Mondo's mother-in-law in "Hissatsu"?
+A: 3 | 2 | 1 | 5
+
+#1651
+; JP: 時代劇「木枯し紋次郎」で中村敦夫扮する紋次郎が嫌いな食べ物は？ | こんにゃく / いか / 納豆 / <d6f>頭
+; R - not verified
+Q: In "Kogarashi Monjiro", which food does Monjiro hate?
+A: Konnyaku | Squid | Natto | Manju
+
+#1652
+; JP: 堀越学園出身でないのは？ | 渡辺満里奈 / 松木安太郎 / 酒井法子 / 渡辺美奈代
+; R - not verified
+Q: Who did NOT go to Horikoshi school?
+A: Marina Watanabe | Y. Matsuki | Noriko Sakai | Minayo Watanabe
+
+#1653
+; JP: 次のアイドルのうち、芸名なのは？ | 西田ひかる / 松雪泰子 / 森高千里 / 有森也美
+; R - not verified
+Q: Which of these idols uses a stage name?
+A: Hikaru Nishida | Y. Matsuyuki | C. Moritaka | Narumi Arimori
+
+#1654
+; JP: 次の作曲者のうち、一番最初に　　死んだのは誰？ | モーツァルト / ハイドン / シューベルト / ショパン
+; K
+Q: Which of these composers died first?
+A: Mozart | Haydn | Schubert | Chopin
+
+#1655
+; JP: 「汽笛一声新橋を・・」で、始まる「鉄道唱歌」は何番まである？ | ６６節 / ５５節 / ７７節 / ８８節
+; R
+Q: How many verses has the "Tetsudo Shoka" railway song?
+A: 66 | 55 | 77 | 88
+
+#1656
+; JP: 小林幸子の「おもいで酒」は何曲目にしてのヒットとなった？ | ３２ / ２４ / １６ / ８
+; R - not verified
+Q: "Omoide Zake" was Sachiko Kobayashi's which single?
+A: 32nd | 24th | 16th | 8th
+
+#1657
+; JP: 松平健は誰の弟子？ | 勝新太郎 / 三船敏郎 / 山城新伍 / 横山エンタツ
+; R
+Q: Whose apprentice was Ken Matsudaira?
+A: Shintaro Katsu | Toshiro Mifune | S. Yamashiro | E. Yokoyama
+
+#1658
+; JP: 人気時代劇「水戸黄門」に登場する格さんの本名は？ | 渥美格之進 / 太田格之進 / 木下格之進 / 池田格之進
+; R
+Q: What is Kaku-san's real name in "Mito Komon"?
+A: A. Kakunoshin | O. Kakunoshin | K. Kakunoshin | I. Kakunoshin
+
+#1659
+; JP: 世界的な指揮者、ズービン・メータはどこの国の人？ | インド / ベトナム / オーストリア / スリランカ
+; K
+Q: Which country is conductor Zubin Mehta from?
+A: India | Vietnam | Austria | Sri Lanka
+
+#1660
+; JP: 石坂浩二が、闇の義賊・糸井貢役を演じたテレビ時代劇は？ | 暗闇仕留人 / 必殺仕舞人 / 助け人走る / 新必殺からくり人
+; R - JP 暗闇仕留人 = Kurayami Shitomenin; shortened
+Q: In which drama did Koji Ishizaka play vigilante Itoi Mitsugu?
+A: Shitomenin | Shimainin | Tasukenin | Karakurinin
+
+#1661
+; JP: 朝丘雪路の父親の職業は？ | 日本画家 / 歌手 / 浪曲師 / 陶芸家
+; R
+Q: What was the job of Yukiji Asaoka's father?
+A: Painter | Singer | Rokyoku singer | Potter
+
+#1662
+; JP: 沈没したタイタニック号から奇跡的に生還した日本人の子孫は？ | 細野晴臣 / 坂本龍一 / 高橋幸宏 / 渡辺香津美
+; R
+Q: Who is descended from a Japanese Titanic survivor?
+A: Haruomi Hosono | R. Sakamoto | Y. Takahashi | Kazumi Watanabe
+
+#1663
+; JP: 二重奏はデュエット、四重奏は　　カルテット、では八重奏は？ | オクテット / アクテット / イクテット / エクテット
+; K
+Q: Duet, quartet... and a group of eight is a what?
+A: Octet | Actet | Ictet | Ectet
+
+#1664
+; JP: 日本の演歌の原点ともいわれる、　「船頭小唄」の作曲者は？ | 中山晋平 / 浜口庫之助 / 滝廉太郎 / 古賀政男
+; R
+Q: Who composed "Sendo Kouta", said to be the origin of enka?
+A: S. Nakayama | K. Hamaguchi | Rentaro Taki | Masao Koga
+
+#1665
+; JP: 日本の古典芸能・能の見物席の事を何という？ | 見所 / 立場 / 見場 / 塵かぶり
+; R
+Q: What is the audience seating at a Noh theater called?
+A: Kensho | Tachiba | Miba | Chirikaburi
+
+#1666
+; JP: 美空ひばりのデビュー曲は「河童　ブギウギ」ですが、さて二枚目は？ | 悲しき口笛 / 東京キッド / 私は街の子 / リンゴ追分
+; R - titles translated: Kanashiki Kuchibue / Tokyo Kid / Watashi wa Machi no Ko / Ringo Oiwake
+Q: What was Hibari Misora's second single?
+A: Sad Whistle | Tokyo Kid | Town Child | Apple Oiwake
+
+#1667
+; JP: 民謡「チャッキリ節」。　　　　　歌詞があるのは何番まで？ | ３０番 / ２０番 / １０番 / ４０番
+; R
+Q: How many verses has the folk song "Chakkiri-bushi"?
+A: 30 | 20 | 10 | 40
+
+#1668
+; JP: 「あめあめふれふれ」で、始まる　唱歌「あめふり」の作詞者は？ | 北原白秋 / 宮沢賢治 / 野口雨情 / 与謝野晶子
+; R
+Q: Who wrote the lyrics of the song "Amefuri"?
+A: H. Kitahara | Kenji Miyazawa | Ujo Noguchi | Akiko Yosano
+
+#1669
+; JP: 「チゴイネルワイゼン」の作曲者　サラサーテは、どんな楽器の名手？ | バイオリン / ピアノ / ハーブ / チェロ
+; K
+Q: Which instrument did Sarasate, of "Zigeunerweisen", master?
+A: Violin | Piano | Harp | Cello
+
+#1670
+; JP: 引越し魔だった、マリリンモンローが生涯に引越した回数は？ | ５７回 / １９回 / １０１回 / ３１回
+; K
+Q: How many times did house-hopping Marilyn Monroe move?
+A: 57 | 19 | 101 | 31
+
+#1671
+; JP: テレビなどの公開番組でＡＤが、　本番前に観客に対してする事は？ | 前説 / 小話 / 漫才 / ものまね
+; C
+Q: Before a TV taping, what does the AD do for the audience?
+A: Warm-up talk | Short story | Manzai | Impressions
+
+#1672
+; JP: フジＴＶ「グッドモーニング」で、舞台となっている家の仕事は？ | 葬儀社 / 電気屋 / ＴＶ局 / 学校
+; R - not verified
+Q: In Fuji TV's "Good Morning", what is the family business?
+A: Funeral home | Electric shop | TV station | School
+
+#1673
+; JP: ウッチャンナンチャンといえば、　内村光良とあともう一人は？ | 南原清隆 / 南野陽子 / 南桂孝 / 南田洋子
+; R
+Q: Ucchan Nanchan is Teruyoshi Uchimura and who?
+A: K. Nanbara | Yoko Minamino | Keiko Minami | Yoko Minamida
+
+#1674
+; JP: 「さんまのなんでもダービー」で、人気のネパール人といえば？ | マラカー / ブブカ / カレカ / リネカー
+; R - not verified
+Q: Who was the popular Nepali on "Sanma's Nandemo Derby"?
+A: Malakar | Bubka | Careca | Lineker
+
+#1675
+; JP: 「毎度ゴメンなさぁい」で保阪尚輝が演じる職業は？ | 大工 / ヤクザ / 小学校の教師 / 学生
+; R - not verified
+Q: What is Naoki Hosaka's job in "Maido Gomennasai"?
+A: Carpenter | Yakuza | Teacher | Student
+
+#1676
+; JP: 中山忍、河田純子、田山真美子の　３人のユニット名は？ | 楽天使 / Ｔｕ−Ｔｕ / ＢＡＢＹ’Ｓ / Ｔｉａｒａ
+; R
+Q: Shinobu Nakayama, Junko Kawada and Mamiko Tayama formed what?
+A: Rakutenshi | Tu-Tu | Baby's | Tiara
+
+#1677
+; JP: ＺＡＲＤのヒット曲「君がいない」のオリジナルを歌っているのは誰？ | Ｔｕｎｅ’Ｓ / ＢＡＢＹ’Ｓ / Ｔｉａｒａ / Ｍｅｌｏｄｙ
+; R - not verified
+Q: Who sang the original of ZARD's hit "Kimi ga Inai"?
+A: Tune's | Baby's | Tiara | Melody
+
+#1678
+; JP: 「北の国から」で、中嶋朋子演じるホタルのフルネームは？ | 黒板蛍 / 黒坂蛍 / 赤板蛍 / 坂上蛍
+; R
+Q: What is Hotaru's full name in "Kita no Kuni kara"?
+A: Hotaru Kuroita | Hotaru Kurosaka | Hotaru Akaita | Hotaru Sakagami
+
+#1679
+; JP: 次のうち、一番若いのは誰？ | 清水美砂 / 工藤静香 / 坂井真紀 / 鶴田真由
+; R - not verified
+Q: Which of these is the youngest?
+A: Misa Shimizu | Shizuka Kudo | Maki Sakai | Mayu Tsuruta
