@@ -775,3 +775,485 @@ A: Himeji | Osaka | Edo | Hatabota
 ; R
 Q: Which of these did Mitsukuni Mito really compile?
 A: Dai Nihonshi | Ezo Nikki | Hosomichi | Shokoku Manyuki
+
+; ---- Literature & history, tier 3 ----
+#3232
+; JP: 作家なのに人間のアゴの骨を研究し進化論にまで影響を与えたのは？ | ゲーテ / カフケ / メンデルス / フロイト
+; K
+Q: Which writer studied jawbones and swayed evolution theory?
+A: Goethe | Kafke | Mendel | Freud
+
+#3233
+; JP: スタンダールの「赤と黒」。黒は　僧衣を表しているが、さて赤は何？ | 軍服 / シスター / バラ / チェッカーの駒
+; K
+Q: In "The Red and the Black", black is the clergy. Red is?
+A: Army uniform | A nun | Roses | Checkers
+
+#3234
+; JP: 「ガリバー旅行記」はスィフト。では「ロビンソン・クルーソー」は？ | デフォー / カミュ / スィフト / ギブソン
+; K
+Q: Who wrote "Robinson Crusoe"?
+A: Defoe | Camus | Swift | Gibson
+
+#3235
+; JP: 「われ反抗す、ゆえに我ら在り」という言葉をいったのは誰？ | カミュ / ゴドー / カフカ / デカルト
+; K
+Q: Who said "I rebel, therefore we exist"?
+A: Camus | Godot | Kafka | Descartes
+
+#3236
+; JP: フランスで、短編小説の名人といわれる人は？ | モーパッサン / ドルシネーア / モラヴィア / シヌノン
+; K
+Q: Who is called France's master of the short story?
+A: Maupassant | Dulcinea | Moravia | Sinunon
+
+#3237
+; JP: ロシア文学界の巨匠で「戦争と平和」の作者といえば？ | トルストイ / ドストエフスキー / ツルゲーネフ / ジリノフスキー
+; K - JP joke answer: Zhirinovsky
+Q: Which Russian master wrote "War and Peace"?
+A: Tolstoy | Dostoevsky | Turgenev | Zhirinovsky
+
+#3238
+; JP: 蛙の俳句で有名なのは小林一茶。　では、蛙の詩で有名な人は誰？ | 草野心平 / 吉村彰 / 梶井玲子 / 堤幻想
+; R
+Q: Issa wrote frog haiku. Who is famous for frog poems?
+A: Shinpei Kusano | Akira Yoshimura | Reiko Kajii | Genso Tsutsumi
+
+#3239
+; JP: 現代ＳＦの開祖と言われるのは、　ヴェルヌ、ウェルズと後一人は誰？ | ドイル / ニーブン / ルブラン / チェイス
+; K
+Q: Modern SF's founders are said to be Verne, Wells and who?
+A: Doyle | Niven | Leblanc | Chase
+
+#3240
+; JP: アルセーヌ・ルパンを産みだした　作家は？ | ルブラン / ドイル / フレミング / フィツボッツ
+; K
+Q: Which author created Arsene Lupin?
+A: Leblanc | Doyle | Fleming | Fitzbotts
+
+#3241
+; JP: 小説「スタイルズ荘の怪事件」で、デビューした推理作家は？ | クリスティ / 赤川次郎 / 夏樹静子 / アルレー
+; K
+Q: Who debuted with "The Mysterious Affair at Styles"?
+A: Christie | Jiro Akagawa | Shizuko Natsuki | Arley
+
+#3242
+; JP: 天智・天武兄弟が争奪戦を繰り広げたといわれる、絶世の美女の名は？ | 額田王 / 虞美人 / 朱雀姫 / 小野妹子
+; R
+Q: Which great beauty did brothers Tenji and Tenmu fight over?
+A: Nukata-no-Okimi | Yu Meiren | Suzaku-hime | Ono no Imoko
+
+#3243
+; JP: 廃止されていた明との「勘合貿易」を再会したのは？ | 足利義政 / 足利義持 / 光明天皇 / 足利尊氏
+; R - FIXED: JP answer Yoshimasa; the kango trade was resumed by Ashikaga Yoshinori (1432)
+Q: Who resumed the abandoned "kango" trade with Ming China?
+A: A. Yoshinori | A. Yoshimochi | Emperor Komyo | A. Takauji
+
+#3244
+; JP: 相撲のルーツが記載されている　　書物は？ | 日本書紀 / 風土記 / 古事記 / 奇伝眼測記
+; R
+Q: Which book records the roots of sumo?
+A: Nihon Shoki | Fudoki | Kojiki | Kiden Gansokuki
+
+#3245
+; JP: 昔の豪商で三井家の屋号といえば？ | 越後屋 / 松坂屋 / 越前屋 / 三越屋
+; R
+Q: What was the trade name of the old merchant Mitsui family?
+A: Echigoya | Matsuzakaya | Echizenya | Mitsukoshiya
+
+#3246
+; JP: １８５１年、世界初の海底電線が　引かれたのは？ | イギリス海峡 / ベーリング海峡 / パナマ運河 / モスコー海峡
+; K
+Q: Where was the world's first undersea cable laid, in 1851?
+A: English Channel | Bering Strait | Panama Canal | Moscow Strait
+
+#3247
+; JP: 大西洋の語源となった、今はなき　大陸の名前は？ | アトランティス / ムー / ユーラシア / アトランタ
+; K
+Q: Which lost continent gave the Atlantic its name?
+A: Atlantis | Mu | Eurasia | Atlanta
+
+#3248
+; JP: 我々の祖先、ネアンデルタールの　“タール”の意味は？ | 谷 / 初め / 大地 / 野生
+; K
+Q: What does the "thal" in Neanderthal mean?
+A: Valley | Beginning | Earth | Wild
+
+#3249
+; JP: １９世紀のオスマン＝トルコとヨーロッパ列強の対立を何という？ | 東方問題 / 石の沈黙 / 氷の微笑 / オスマンの叫び
+; K - JP joke answers are film titles (Basic Instinct etc.)
+Q: What was the 1800s Ottoman-Europe conflict called?
+A: Eastern Q. | Stone Silence | Basic Instinct | Osman's Scream
+
+#3250
+; JP: ベルリン条約によって、イギリスがトルコから奪った領土は？ | キプロス島 / カナリア諸島 / ロードス島 / バルハシ半島
+; K
+Q: Which island did Britain take from Turkey in 1878?
+A: Cyprus | Canary Isles | Rhodes | Balkhash
+
+#3251
+; JP: １７世紀頃、ニューアムステルダムと呼ばれていた場所は？ | ニューヨーク / ワシントン / ニューオリンズ / ロサンゼルス
+; K
+Q: Which place was called New Amsterdam in the 17th century?
+A: New York | Washington | New Orleans | Los Angeles
+
+#3252
+; JP: インド支配を巡る英仏の戦いに決着をつけたのは[?][?]の戦い？ | プラッシー / ファンタ / パレード / カルピス
+; K - JP wrong answers are soft drinks (Fanta, Calpis)
+Q: The Battle of ____ settled the Anglo-French fight over India.
+A: Plassey | Fanta | Parade | Calpis
+
+#3253
+; JP: 私立探偵・浅見光彦を産み出した　推理作家は？ | 内田康夫 / 片岡義男 / 森村誠一 / 大薮春彦
+; R
+Q: Which mystery writer created private eye Mitsuhiko Asami?
+A: Yasuo Uchida | Yoshio Kataoka | S. Morimura | Haruhiko Oyabu
+
+#3254
+; JP: 異色作家・志茂田景樹が直木賞を　受賞した作品のタイトルは？ | 黄色い牙 / 赤いグラス / 青い雨 / 紫のパンスト
+; R
+Q: Which novel won offbeat writer Kageki Shimoda the Naoki Prize?
+A: Kiiroi Kiba | Akai Glass | Aoi Ame | Purple Tights
+
+#3255
+; JP: 「瀬戸内少年野球団」の作者は誰？ | 阿久悠 / 谷啓 / 水島新司 / ジョージ川口
+; R
+Q: Who wrote "Setouchi Shonen Yakyudan"?
+A: Yu Aku | Kei Tani | S. Mizushima | G. Kawaguchi
+
+#3256
+; JP: アメリカの施設団長ペリーとの会話は何語で行った？ | オランダ語 / 英語 / 日本語 / ポルトガル語
+; K
+Q: In what language did Japan talk with Commodore Perry?
+A: Dutch | English | Japanese | Portuguese
+
+#3257
+; JP: 天照大神をまつる神社の名前は？ | 伊勢神宮 / 出雲大社 / 明治神宮 / 住吉大社
+; R
+Q: Which shrine honors the sun goddess Amaterasu?
+A: Ise Jingu | Izumo | Meiji | Sumiyoshi
+
+#3258
+; JP: ドストエフスキーの「罪と罰」の　主人公の青年の名前は？ | ラスコリーニコフ / イワン / グレゴリー / ラングレン
+; K - JP joke answer: Dolph Lundgren
+Q: What is the young hero of "Crime and Punishment" called?
+A: Raskolnikov | Ivan | Gregory | Lundgren
+
+#3259
+; JP: 作家マーク・トゥエインはどんな　職業からペンネームを思いついた？ | 蒸気船の案内人 / 保安官 / ピアニスト / 幌馬車の運転手
+; K
+Q: Mark Twain took his pen name from which job?
+A: Riverboat pilot | Sheriff | Pianist | Wagon driver
+
+#3260
+; JP: 伝染病学者でありながら、事典の　編集で有名になった人は誰？ | ウェブスター / モーム / フォークナー / ギブスン
+; K
+Q: Which epidemic scholar became famous for his dictionary?
+A: Webster | Maugham | Faulkner | Gibson
+
+#3261
+; JP: “断腸亭”というペンネームをもつ作家は誰？ | 永井荷風 / 島崎島村 / 川端康成 / 三島由起夫
+; R
+Q: Which writer used the pen name "Danchotei"?
+A: Kafu Nagai | Toson Shimazaki | Y. Kawabata | Yukio Mishima
+
+#3262
+; JP: ハードボイルド小説の元祖といわれる作家は誰？ | Ｄ・ハメット / Ｊ・ヒギンズ / Ｒ・チャンドラー / Ｐ・マキ
+; K
+Q: Who is said to have founded the hard-boiled novel?
+A: D. Hammett | J. Higgins | R. Chandler | P. Maki
+
+#3263
+; JP: 次のうち、マリリン・モンローと　結婚した事のある作家は？ | ミラー / モルツ / バドワイザー / ドライ
+; K - JP wrong answers are beers (Malts, Budweiser, Dry)
+Q: Which writer was once married to Marilyn Monroe?
+A: Miller | Malts | Budweiser | Dry
+
+#3264
+; JP: 「２００１年宇宙の旅」で知られるアメリカＳＦ界の大御所は？ | クラーク / ウェルズ / チトー / リボー
+; K - FIXED: JP calls Clarke an American SF great; he was British
+Q: Which British SF great is known for "2001: A Space Odyssey"?
+A: Clarke | Wells | Tito | Ribot
+
+#3265
+; JP: メグレ警視を産み出した作家は？ | シムノン / セメノン / ユーノン / クセノン
+; K
+Q: Which writer created Inspector Maigret?
+A: Simenon | Semenon | Junon | Xenon
+
+#3266
+; JP: 江戸時代に、種子島に伝来された　鉄砲の数は？ | ２丁 / ４３丁 / １５丁 / １２５丁
+; R
+Q: How many guns arrived at Tanegashima in 1543?
+A: 2 | 43 | 15 | 125
+
+#3267
+; JP: 次のうち、シーザー亡き後、クレオパトラと結婚したのは誰？ | アントニウス / ブルータス / プロメテウス / ダイダロス
+; K
+Q: Who married Cleopatra after Caesar's death?
+A: Antony | Brutus | Prometheus | Daedalus
+
+#3268
+; JP: 「クレオパトラの鼻が少し低かったら歴史は変わった」といった人は？ | パスカル / シーザー / アントニウス / アルゴス
+; K
+Q: Who said history would change if Cleopatra's nose were shorter?
+A: Pascal | Caesar | Antony | Argos
+
+#3269
+; JP: １９２９年にウォール街で株が　　大暴落したが、この時は何曜日？ | 木曜日 / 水曜日 / 月曜日 / 火曜日
+; K - FIXED: JP distractors Monday and Tuesday were also crash days (Black Monday/Tuesday); replaced
+Q: On which day of the week did the 1929 Wall Street crash begin?
+A: Thursday | Wednesday | Friday | Saturday
+
+#3270
+; JP: 明暦３年１月１８日に起こった大火を、その原因から[?][?]火事という？ | 振袖 / 留袖 / 焼魚 / ええじゃないか
+; R
+Q: Edo's great fire of 1657 is the ____ Fire.
+A: Furisode | Tomesode | Grilled fish | Eejanaika
+
+#3271
+; JP: 「閑けさや岩にしみ入蝉の声」と刻んだ碑のある山形県の寺の名前は？ | 立石寺 / 毛越寺 / 医王寺 / 八王寺
+; R
+Q: Which temple has a stone with Basho's cicada haiku?
+A: Risshakuji | Motsuji | Ioji | Hachioji
+
+#3272
+; JP: 幕末、人斬り半次郎と名をはせた、中村半次郎の後の名は？ | 桐野利秋 / 大久保利通 / 伊藤博文 / 板垣退助
+; R
+Q: What was the later name of "Hanjiro the Killer" Nakamura?
+A: Toshiaki Kirino | T. Okubo | Hirobumi Ito | Taisuke Itagaki
+
+#3273
+; JP: 坂本龍馬とともに勝海舟を斬りに　入った、桶町の竜といえば？ | 千葉重太郎 / 千葉周作 / 千葉定吉 / 千葉真一
+; R
+Q: Who went with Ryoma Sakamoto to kill Kaishu Katsu?
+A: Jutaro Chiba | Shusaku Chiba | Sadakichi Chiba | Shinichi Chiba
+
+#3274
+; JP: 次のうち松下村塾の塾生でなかったのは幕末の志士は誰？ | 望月亀弥太 / 伊藤博文 / 久坂玄瑞 / 吉田稔磨
+; R
+Q: Which of these was NOT a pupil at Shoka Sonjuku?
+A: K. Mochizuki | Hirobumi Ito | Genzui Kusaka | T. Yoshida
+
+#3275
+; JP: 東洋のマタハリと言われた日本の　女スパイは誰？ | 川島芳子 / 川島嘉子 / 川島桂子 / 川島良子
+; R - JP wrong answers are near-identical names
+Q: Which Japanese spy was called the "Mata Hari of the Orient"?
+A: Y. Kawashima | Y. Kawajima | Keiko Kawashima | Ryoko Kawashima
+
+#3276
+; JP: 新撰組の近藤勇の愛刀と言われるのはどれ？ | 虎徹 / 村正 / 典太 / 陸奥守吉行
+; R
+Q: Which sword was Shinsengumi leader Isami Kondo's favorite?
+A: Kotetsu | Muramasa | Denta | Mutsunokami
+
+#3277
+; JP: 江戸時代初期に活躍したウィリアム・アダムスの日本名は？ | 三浦按針 / 三浦安兵衛 / 三浦阿多夢 / 呂宋助左衛門
+; K
+Q: What was William Adams's Japanese name?
+A: Miura Anjin | Miura Yasubei | Miura Atamu | Sukezaemon
+
+#3278
+; JP: 石川啄木の「啄木」とは何のこと？ | キツツキ / ホトトギス / ウグイス / ニワトリ
+; R
+Q: What is the "takuboku" in Takuboku Ishikawa?
+A: Woodpecker | Cuckoo | Bush warbler | Chicken
+
+#3279
+; JP: 大阪冬の陣で家康が本陣をおいた、天王寺区にある小高い丘といえば？ | 茶臼山 / 生駒山 / 岩湧山 / 金剛山
+; R
+Q: Where did Ieyasu camp in the Winter Siege of Osaka?
+A: Chausuyama | Ikomayama | Iwawakisan | Kongosan
+
+; ---- Literature & history, tier 4 ----
+#3296
+; JP: ローマ人とガリア人の戦闘を記録　した「ガリア戦記」の作者は？ | シーザー / アレキサンダー / ブルータス / アントニウス
+; K
+Q: Who wrote "The Gallic War"?
+A: Caesar | Alexander | Brutus | Antony
+
+#3297
+; JP: クラックスらと共にスパルタクスの反乱を鎮圧したローマの名将軍は？ | ポンペイウス / カエサル / モリソ / ユリウス
+; K
+Q: Which Roman general put down Spartacus's revolt with Crassus?
+A: Pompey | Caesar | Moriso | Julius
+
+#3298
+; JP: 遠藤周作の「おバカさん」は誰を　主人公にしたもの？ | ナポレオンの子孫 / 空海の子孫 / 坂本竜馬の子孫 / 一休の子孫
+; R
+Q: Who is the hero of Shusaku Endo's "Obakasan"?
+A: Napoleon's heir | Kukai's heir | Ryoma's heir | Ikkyu's heir
+
+#3299
+; JP: キリスト教文化の終末を予言して　一大センセーションを呼んだのは？ | 西洋の没落 / 十字架の涙 / ゴルゴダの砂 / キリストの黄昏
+; K
+Q: Which book foretold the end of Christian culture?
+A: West's Decline | Tears of Cross | Golgotha Sand | Christ's Dusk
+
+#3300
+; JP: 「ドン・キホーテ」で妄想にでて　くる姫君の名前は？ | ドルシネーア / シャーロット / エリザベート / オフェーリア
+; K
+Q: What is the lady in Don Quixote's fantasies called?
+A: Dulcinea | Charlotte | Elisabeth | Ophelia
+
+#3301
+; JP: 「Ｒ・Ｕ・Ｒ」でロボットという　言葉を創案した作家は？ | チャベック / パケット / チャベス / スミソニアン
+; K
+Q: Which writer coined the word "robot" in "R.U.R."?
+A: Capek | Packet | Chavez | Smithsonian
+
+#3302
+; JP: 「原子爆弾」という言葉を創り出　した人は？ | ウェルズ / オッペンハイマー / アインシュタイン / ヒトラー
+; K
+Q: Who coined the term "atomic bomb"?
+A: Wells | Oppenheimer | Einstein | Hitler
+
+#3303
+; JP: ガリレオが一大センセーションを　起こした論文のタイトルは？ | 天文対話 / 地動説理 / 天空講義 / 自転証明
+; K
+Q: What was the title of Galileo's sensational book?
+A: Dialogue | Heliocentrism | Sky Lectures | Rotation Proof
+
+#3304
+; JP: Ａ・クリスティの本は全世界で、　およそ何冊売れたといわれている？ | ２０億冊 / １２億冊 / ５．３億冊 / １４．５億冊
+; K
+Q: About how many Agatha Christie books have sold worldwide?
+A: 2 billion | 1.2 billion | 530 million | 1.45 billion
+
+#3305
+; JP: チャレンジャー教授が活躍する　　「失われた世界」を書いた作家は？ | ドイル / カー / ダイン / ポー
+; K
+Q: Who wrote "The Lost World", starring Professor Challenger?
+A: Doyle | Carr | Dine | Poe
+
+#3306
+; JP: 「蛤御門の変」の指導者といわれる長州藩士は誰？ | 久坂玄瑞 / 吉田松陰 / 高杉晋作 / 桂小五郎
+; R
+Q: Which Choshu samurai is said to have led the Kinmon Incident?
+A: Genzui Kusaka | Shoin Yoshida | S. Takasugi | K. Katsura
+
+#3307
+; JP: シーボルトの作った診療所兼、学塾の名前は？ | 鳴滝塾 / 英傑塾 / 蘭学塾 / 医学塾
+; R
+Q: What was Siebold's clinic and school called?
+A: Narutaki Juku | Eiketsu Juku | Rangaku Juku | Igaku Juku
+
+#3308
+; JP: 聖武天皇の祖父で奈良時代初期、　政界の実力者だったのは藤原[?][?]？ | フヒト / フビト / カマタリ / シビト
+; R
+Q: Emperor Shomu's grandfather was Fujiwara no ____.
+A: Fuhito | Fubito | Kamatari | Shibito
+
+#3309
+; JP: フランスの王で「聖王」はルイ９世では、「太陽王」といえば？ | ルイ１４世 / ルイ・フィリップ / ルイ１２世 / ルイ１３世
+; K
+Q: France's "Saint King" was Louis IX. Who was the "Sun King"?
+A: Louis XIV | Louis-Philippe | Louis XII | Louis XIII
+
+#3310
+; JP: 江戸川乱歩のデビュー作は？ | 二銭銅貨 / 怪人二十面相 / 少年探偵団 / 夜歩く
+; R
+Q: What was Edogawa Rampo's debut work?
+A: Nisen Doka | Kaijin 20 Menso | Tanteidan | Yoru Aruku
+
+#3311
+; JP: 第１回芥川賞を受賞した作家は？ | 石川達三 / 三島由起夫 / 野間宏 / 直木三十五
+; R
+Q: Who won the first Akutagawa Prize?
+A: T. Ishikawa | Yukio Mishima | Hiroshi Noma | Sanjugo Naoki
+
+#3312
+; JP: 推理作家コーネル・ウールリッチの別名はウィリアム・[?][?]？ | アイリッシュ / スタイルズ / ジェファーソン / コーネリアス
+; K
+Q: Mystery writer Cornell Woolrich also wrote as William ____.
+A: Irish | Styles | Jefferson | Cornelius
+
+#3313
+; JP: 「千夜一夜物語」で１００１夜に　渡って話をする女性の名前は？ | シェラザート / シェリルダン / ジェラールド / シェリブズスター
+; K
+Q: Who tells stories for 1001 nights in "The Arabian Nights"?
+A: Scheherazade | Sherildan | Gerald | Sheribzstar
+
+#3314
+; JP: 志賀直哉の「暗夜行路」の最終章にでてくる山は？ | 大山 / 富士山 / 月山 / 阿蘇山
+; R
+Q: Which mountain ends Shiga's "An'ya Koro"?
+A: Daisen | Fuji | Gassan | Aso
+
+#3315
+; JP: 小便でパリ市民２６万人を溺死させるという物語の主人公の名前は？ | ガルガンチュア / ダビデス / ガンガディーン / ヘドバリア
+; K
+Q: Which giant drowns 260,000 Parisians with his urine?
+A: Gargantua | Davides | Gangadin | Hedbaria
+
+#3316
+; JP: 「泥棒日記」を書いた“塀の中”　出身の作家は？ | ジュネ / コクトー / 安部譲二 / バザール
+; K
+Q: Which ex-convict writer wrote "The Thief's Journal"?
+A: Genet | Cocteau | Joji Abe | Bazaar
+
+#3317
+; JP: 「宝島」に対抗すべく書かれた、　「ソロモン王の洞窟」の作者は？ | ハガート / サガット / モーリス / ビルフィエ
+; K - JP joke answer: Sagat (Street Fighter II)
+Q: Who wrote "King Solomon's Mines"?
+A: Haggard | Sagat | Maurice | Bilfie
+
+#3318
+; JP: イアン・フレミングが昔、やった事のある職業は？ | スパイ / 私立探偵 / 医師 / 墓守
+; K
+Q: What job did Ian Fleming once do?
+A: Spy | Private eye | Doctor | Gravedigger
+
+#3319
+; JP: 次のうち「宝治の乱」の後に引退し出家したのは誰？ | 北条時朝 / 源実朝 / 後鳥羽上皇 / 白猪玄道
+; R - not verified
+Q: Who retired and became a monk after the Hoji War?
+A: Hojo Tokitomo | Sanetomo | Go-Toba | Shirai Gendo
+
+#3320
+; JP: 小説「細雪」に登場する、四姉妹の名字は？ | 蒔岡 / 上岡 / 氷見岡 / 花岡
+; K
+Q: What is the family name of the four sisters in "Sasameyuki"?
+A: Makioka | Kamioka | Himioka | Hanaoka
+
+#3321
+; JP: “フィロソフィー”を哲学と最初に訳したのは誰？ | 西周 / 西田幾太郎 / 吉沢多久斗 / 三木清
+; R
+Q: Who first translated "philosophy" as "tetsugaku"?
+A: Amane Nishi | Kitaro Nishida | T. Yoshizawa | Kiyoshi Miki
+
+#3322
+; JP: 全国各地に“なた彫り”の仏像を　残した臨済宗の僧は？ | 円空 / 淡海 / 瑞雲 / 空海
+; R
+Q: Which monk left hatchet-carved Buddhas across Japan?
+A: Enku | Tankai | Zuiun | Kukai
+
+#3323
+; JP: ロシア・トルコ戦争の後に半独立国として認められた国はどこ？ | 大ブルガリア / 大ハンガリー / 大ローマ / 大オスマン
+; K
+Q: Which state rose after the 1877 Russo-Turkish War?
+A: Gr. Bulgaria | Gr. Hungary | Gr. Rome | Gr. Ottoman
+
+#3324
+; JP: 北大路魯山人が大正１４年に麹町に作った会員制の料亭を何という？ | 星岡茶寮 / 美食倶楽部 / 花の茶屋 / 大雅堂
+; R
+Q: What was Rosanjin's 1925 members-only restaurant?
+A: Hoshigaoka | Bishoku Club | Hana no Chaya | Taigado
+
+#3325
+; JP: オッペケペー節で、一世を風<d95>した新派俳優は誰？ | 川上音二郎 / 中江兆民 / 宮地茂平 / 土居金馬
+; R
+Q: Which shinpa actor was a hit with the "Oppekepe" song?
+A: O. Kawakami | Chomin Nakae | Mohei Miyaji | Kinba Doi
+
+#3326
+; JP: 次のうち、戊辰戦争で幕軍遊撃隊を率いた隻腕の剣士といえば誰？ | 伊庭八郎 / 榊原鍵吉 / 森要蔵 / 黒河内伝五郎
+; R
+Q: Which one-armed swordsman fought in the Boshin War?
+A: Hachiro Iba | K. Sakakibara | Yozo Mori | D. Kurokochi
+
+#3327
+; JP: 武蔵坊弁慶の幼名は？ | 鬼若 / 龍鬼 / 雲若 / 雲龍
+; R
+Q: What was Benkei's childhood name?
+A: Oniwaka | Ryuki | Unwaka | Unryu

@@ -9921,3 +9921,248 @@ Q: Which Roman leader wrote of his own Gallic Wars?
 A: Julius Caesar | Augustus | Nero | Cicero
 Src: https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico
 Status: ok
+
+#3238
+; WAS: Issa wrote frog haiku. Who is famous for frog poems? | Shinpei Kusano
+Q: Who wrote the poem "The Road Not Taken"?
+A: Robert Frost | Carl Sandburg | Walt Whitman | Ezra Pound
+Src: https://en.wikipedia.org/wiki/The_Road_Not_Taken
+Status: ok
+
+#3242
+; WAS: Which great beauty did brothers Tenji and Tenmu fight over? | Nukata-no-Okimi
+Q: Which queen of Carthage fell for Aeneas in Virgil's epic?
+A: Dido | Helen | Medea | Penelope
+Src: https://en.wikipedia.org/wiki/Dido
+Status: ok
+
+#3243
+; WAS: Who resumed the abandoned "kango" trade with Ming China? | A. Yoshinori
+Q: Which family ruled Florence in the Renaissance?
+A: Medici | Borgia | Sforza | Visconti
+Src: https://en.wikipedia.org/wiki/House_of_Medici
+Status: ok
+
+#3244
+; WAS: Which book records the roots of sumo? | Nihon Shoki
+Q: The Marquess of Queensberry Rules are for which sport?
+A: Boxing | Rugby | Cricket | Polo
+Src: https://en.wikipedia.org/wiki/Marquess_of_Queensberry_Rules
+Status: ok
+
+#3245
+; WAS: What was the trade name of the old merchant Mitsui family? | Echigoya
+Q: Which detective's sidekick is Archie Goodwin?
+A: Nero Wolfe | Philip Marlowe | Sam Spade | Ellery Queen
+Src: https://en.wikipedia.org/wiki/Nero_Wolfe
+Status: ok
+
+#3253
+; WAS: Which mystery writer created private eye Mitsuhiko Asami? | Yasuo Uchida
+Q: Which lawyer created Perry Mason?
+A: E.S. Gardner | Rex Stout | R. Chandler | M. Spillane
+Src: https://en.wikipedia.org/wiki/Erle_Stanley_Gardner
+Status: ok
+
+#3254
+; WAS: Which novel won offbeat writer Kageki Shimoda the Naoki Prize? | Kiiroi Kiba
+Q: John Updike's Harry Angstrom is nicknamed ____.
+A: Rabbit | Fox | Bear | Wolf
+Src: https://en.wikipedia.org/wiki/Rabbit_Angstrom
+Status: ok
+
+#3255
+; WAS: Who wrote "Setouchi Shonen Yakyudan"? | Yu Aku
+Q: Who wrote the baseball novel "The Natural"?
+A: B. Malamud | Philip Roth | Saul Bellow | J.D. Salinger
+Src: https://en.wikipedia.org/wiki/The_Natural
+Status: ok
+
+#3257
+; WAS: Which shrine honors the sun goddess Amaterasu? | Ise Jingu
+Q: To which goddess is the Parthenon dedicated?
+A: Athena | Hera | Aphrodite | Artemis
+Src: https://en.wikipedia.org/wiki/Parthenon
+Status: ok
+
+#3261
+; WAS: Which writer used the pen name "Danchotei"? | Kafu Nagai
+Q: Who wrote the poem "The Raven"?
+A: Edgar A. Poe | H.P. Lovecraft | N. Hawthorne | H. Melville
+Src: https://en.wikipedia.org/wiki/The_Raven
+Status: ok
+
+#3266
+; WAS: How many guns arrived at Tanegashima in 1543? | 2
+Q: How many ships sailed with Columbus in 1492?
+A: 3 | 5 | 2 | 7
+Src: https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus
+Status: ok
+
+#3270
+; WAS: Edo's great fire of 1657 is the ____ Fire. | Furisode
+Q: Which US city burned in the Great Fire of 1871?
+A: Chicago | Boston | New York | San Francisco
+Src: https://en.wikipedia.org/wiki/Great_Chicago_Fire
+Status: ok
+
+#3271
+; WAS: Which temple has a stone with Basho's cicada haiku? | Risshakuji
+Q: Chaucer's pilgrims tell "The ____ Tales".
+A: Canterbury | Winchester | York | Lincoln
+Src: https://en.wikipedia.org/wiki/The_Canterbury_Tales
+Status: ok
+
+#3272
+; WAS: What was the later name of "Hanjiro the Killer" Nakamura? | Toshiaki Kirino
+Q: Which outlaw was born Henry McCarty?
+A: Billy the Kid | Jesse James | Butch Cassidy | Wild Bill
+Src: https://en.wikipedia.org/wiki/Billy_the_Kid
+Status: ok
+
+#3273
+; WAS: Who went with Ryoma Sakamoto to kill Kaishu Katsu? | Jutaro Chiba
+Q: Who killed Alexander Hamilton in an 1804 duel?
+A: Aaron Burr | T. Jefferson | James Madison | John Adams
+Src: https://en.wikipedia.org/wiki/Burr%E2%80%93Hamilton_duel
+Status: ok
+
+#3274
+; WAS: Which of these was NOT a pupil at Shoka Sonjuku? | K. Mochizuki
+Q: Which of these was NOT one of the four Gospel writers?
+A: Peter | Matthew | Mark | Luke
+Src: https://en.wikipedia.org/wiki/Four_Evangelists
+Status: ok
+
+#3275
+; WAS: Which Japanese spy was called the "Mata Hari of the Orient"? | Y. Kawashima
+Q: Which dancer was shot by France as a German spy in 1917?
+A: Mata Hari | Josephine Baker | Edith Cavell | M. Dietrich
+Src: https://en.wikipedia.org/wiki/Mata_Hari
+Status: ok
+
+#3276
+; WAS: Which sword was Shinsengumi leader Isami Kondo's favorite? | Kotetsu
+Q: Who is Robin Hood's love interest?
+A: Maid Marian | Guinevere | Isolde | Rowena
+Src: https://en.wikipedia.org/wiki/Maid_Marian
+Status: ok
+
+#3278
+; WAS: What is the "takuboku" in Takuboku Ishikawa? | Woodpecker
+Q: Charlotte Bronte first published under which pen name?
+A: Currer Bell | Ellis Bell | Acton Bell | George Sand
+Src: https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB
+Status: ok
+
+#3279
+; WAS: Where did Ieyasu camp in the Winter Siege of Osaka? | Chausuyama
+Q: The Battle of Bunker Hill was fought by which city?
+A: Boston | Philadelphia | New York | Baltimore
+Src: https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill
+Status: ok
+
+#3296
+; WAS: Who wrote "The Gallic War"? | Caesar
+Q: Which Carthaginian general crossed the Alps with elephants?
+A: Hannibal | Hamilcar | Scipio | Attila
+Src: https://en.wikipedia.org/wiki/Hannibal
+Status: ok
+
+#3298
+; WAS: Who is the hero of Shusaku Endo's "Obakasan"? | Napoleon's heir
+Q: Who wrote "The Count of Monte Cristo"?
+A: Dumas | Hugo | Verne | Balzac
+Src: https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo
+Status: ok
+
+#3306
+; WAS: Which Choshu samurai is said to have led the Kinmon Incident? | Genzui Kusaka
+Q: Which slave led an 1831 revolt in Virginia?
+A: Nat Turner | F. Douglass | John Brown | Denmark Vesey
+Src: https://en.wikipedia.org/wiki/Nat_Turner%27s_slave_rebellion
+Status: ok
+
+#3307
+; WAS: What was Siebold's clinic and school called? | Narutaki Juku
+Q: Which nurse was called "the Lady with the Lamp"?
+A: F. Nightingale | Clara Barton | Edith Cavell | Mary Seacole
+Src: https://en.wikipedia.org/wiki/Florence_Nightingale
+Status: ok
+
+#3308
+; WAS: Emperor Shomu's grandfather was Fujiwara no ____. | Fuhito
+Q: Queen Victoria's husband was Prince ____.
+A: Albert | Philip | Edward | George
+Src: https://en.wikipedia.org/wiki/Albert,_Prince_Consort
+Status: ok
+
+#3310
+; WAS: What was Edogawa Rampo's debut work? | Nisen Doka
+Q: What was Charles Dickens's first novel?
+A: Pickwick Papers | Oliver Twist | Bleak House | Hard Times
+Src: https://en.wikipedia.org/wiki/The_Pickwick_Papers
+Status: ok
+
+#3311
+; WAS: Who won the first Akutagawa Prize? | T. Ishikawa
+Q: Who won the first Nobel Prize in Literature, in 1901?
+A: S. Prudhomme | Leo Tolstoy | Mark Twain | Emile Zola
+Src: https://en.wikipedia.org/wiki/Sully_Prudhomme
+Status: ok
+
+#3314
+; WAS: Which mountain ends Shiga's "An'ya Koro"? | Daisen
+Q: Hemingway's story is "The Snows of ____".
+A: Kilimanjaro | Everest | Fuji | Olympus
+Src: https://en.wikipedia.org/wiki/The_Snows_of_Kilimanjaro
+Status: ok
+
+#3319
+; WAS: Who retired and became a monk after the Hoji War? | Hojo Tokitomo
+Q: Which emperor abdicated and retired to a monastery?
+A: Charles V | Philip II | Maximilian I | Ferdinand I
+Src: https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor
+Status: ok
+
+#3321
+; WAS: Who first translated "philosophy" as "tetsugaku"? | Amane Nishi
+Q: Who wrote "Utopia" in 1516?
+A: Thomas More | F. Bacon | T. Hobbes | Erasmus
+Src: https://en.wikipedia.org/wiki/Utopia_(book)
+Status: ok
+
+#3322
+; WAS: Which monk left hatchet-carved Buddhas across Japan? | Enku
+Q: Who sculpted "The Thinker"?
+A: Rodin | Michelangelo | Donatello | Bernini
+Src: https://en.wikipedia.org/wiki/The_Thinker
+Status: ok
+
+#3324
+; WAS: What was Rosanjin's 1925 members-only restaurant? | Hoshigaoka
+Q: Which French chef wrote "Le Guide Culinaire" in 1903?
+A: Escoffier | Careme | Bocuse | Brillat-Savarin
+Src: https://en.wikipedia.org/wiki/Auguste_Escoffier
+Status: ok
+
+#3325
+; WAS: Which shinpa actor was a hit with the "Oppekepe" song? | O. Kawakami
+Q: Who wrote "The Mikado" and other operas with Sullivan?
+A: W.S. Gilbert | D'Oyly Carte | Offenbach | Noel Coward
+Src: https://en.wikipedia.org/wiki/W._S._Gilbert
+Status: ok
+
+#3326
+; WAS: Which one-armed swordsman fought in the Boshin War? | Hachiro Iba
+Q: Which one-armed admiral died winning at Trafalgar?
+A: Lord Nelson | Francis Drake | William Bligh | J.P. Jones
+Src: https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson
+Status: ok
+
+#3327
+; WAS: What was Benkei's childhood name? | Oniwaka
+Q: Which US president was nicknamed "Old Hickory"?
+A: A. Jackson | A. Lincoln | T. Roosevelt | U.S. Grant
+Src: https://en.wikipedia.org/wiki/Andrew_Jackson
+Status: ok
