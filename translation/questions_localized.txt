@@ -9683,3 +9683,241 @@ Q: Who wrote "The Chronicles of Narnia"?
 A: C.S. Lewis | J.R.R. Tolkien | Roald Dahl | L. Frank Baum
 Src: https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia
 Status: ok
+
+#3170
+; WAS: Which disciple traveled with Basho on "Oku no Hosomichi"? | Sora
+Q: Who was Don Quixote's faithful squire?
+A: Sancho Panza | Dulcinea | Rocinante | Friday
+Src: https://en.wikipedia.org/wiki/Sancho_Panza
+Status: ok
+
+#3171
+; WAS: How is the title {jp:義}{jp:経}{jp:記} read? | Gikeiki
+Q: What is the Latin name of Odysseus, hero of "The Odyssey"?
+A: Ulysses | Achilles | Hector | Ajax
+Src: https://en.wikipedia.org/wiki/Odysseus
+Status: ok
+
+#3172
+; WAS: Endo Shusaku is "Kori-an". Who is "Dokutoru Manbo"? | Morio Kita
+Q: What was Mark Twain's real name?
+A: Samuel Clemens | Henry James | Bret Harte | John Twain
+Src: https://en.wikipedia.org/wiki/Mark_Twain
+Status: ok
+
+#3174
+; WAS: Which writer changed his pen name once a year? | Sanjugo Naoki
+Q: Which pen name did Eric Blair write under?
+A: George Orwell | Lewis Carroll | O. Henry | Mark Twain
+Src: https://en.wikipedia.org/wiki/George_Orwell
+Status: ok
+
+#3175
+; WAS: Which Tanizaki work is about a blind koto player? | Shunkinsho
+Q: Which hunchback loves Esmeralda in Victor Hugo's novel?
+A: Quasimodo | Frollo | Phoebus | Gringoire
+Src: https://en.wikipedia.org/wiki/Quasimodo
+Status: ok
+
+#3177
+; WAS: Which was Takuboku Ishikawa's first poetry collection? | Ichiaku no Suna
+Q: Whose first poetry book was "Leaves of Grass"?
+A: Walt Whitman | E. Dickinson | Robert Frost | E.A. Poe
+Src: https://en.wikipedia.org/wiki/Leaves_of_Grass
+Status: ok
+
+#3178
+; WAS: Who is the daughter of thinker Takaaki Yoshimoto? | B. Yoshimoto
+Q: Which "Frankenstein" author was Mary Wollstonecraft's daughter?
+A: Mary Shelley | Jane Austen | Emily Bronte | George Eliot
+Src: https://en.wikipedia.org/wiki/Mary_Shelley
+Status: ok
+
+#3179
+; WAS: Who wrote the novel "An'ya Koro" ("A Dark Night's Passing")? | Naoya Shiga
+Q: Who wrote "The Great Gatsby"?
+A: F.S. Fitzgerald | E. Hemingway | W. Faulkner | J. Steinbeck
+Src: https://en.wikipedia.org/wiki/The_Great_Gatsby
+Status: ok
+
+#3180
+; WAS: What is Takiji Kobayashi's best-known work? | Kanikosen
+Q: Which Steinbeck novel follows the Joads to California?
+A: Grapes of Wrath | Of Mice and Men | East of Eden | Cannery Row
+Src: https://en.wikipedia.org/wiki/The_Grapes_of_Wrath
+Status: ok
+
+#3181
+; WAS: Ryu Murakami's debut is "Almost Transparent ____". | Blue
+Q: Bret Easton Ellis's debut novel is "Less Than ____".
+A: Zero | One | Nothing | Love
+Src: https://en.wikipedia.org/wiki/Less_than_Zero_(novel)
+Status: ok
+
+#3182
+; WAS: Who won the Naoki Prize for "Soul Music Lovers Only"? | Eimi Yamada
+Q: Which novel won Toni Morrison the 1988 Pulitzer Prize?
+A: Beloved | Jazz | Sula | Song of Solomon
+Src: https://en.wikipedia.org/wiki/Beloved_(novel)
+Status: ok
+
+#3183
+; WAS: Which 713 records listed each province's land and lore? | Fudoki
+Q: Which 1086 survey recorded the land of England?
+A: Domesday Book | Magna Carta | Bayeux Tapestry | Book of Kells
+Src: https://en.wikipedia.org/wiki/Domesday_Book
+Status: ok
+
+#3184
+; WAS: What is Japan's oldest history book? | Kojiki
+Q: Which Greek is called the "Father of History"?
+A: Herodotus | Thucydides | Homer | Plutarch
+Src: https://en.wikipedia.org/wiki/Herodotus
+Status: ok
+
+#3185
+; WAS: In which battle was the Taira clan wiped out? | Dan-no-ura
+Q: Which battle in 1066 ended Anglo-Saxon England?
+A: Hastings | Agincourt | Bosworth | Culloden
+Src: https://en.wikipedia.org/wiki/Battle_of_Hastings
+Status: ok
+
+#3187
+; WAS: What is a revolt of farmers against officials called? | Ikki
+Q: Who led the English Peasants' Revolt of 1381?
+A: Wat Tyler | Robin Hood | Jack Cade | Guy Fawkes
+Src: https://en.wikipedia.org/wiki/Wat_Tyler
+Status: ok
+
+#3188
+; WAS: Who rebelled as the "new emperor" in 935, and lost? | Taira Masakado
+Q: Which Scottish rebel was executed by the English in 1305?
+A: W. Wallace | Robert Bruce | Rob Roy | Macbeth
+Src: https://en.wikipedia.org/wiki/William_Wallace
+Status: ok
+
+#3189
+; WAS: Which wife of Yoritomo was feared as the "Nun Shogun"? | Hojo Masako
+Q: Which English queen was called "the Virgin Queen"?
+A: Elizabeth I | Mary I | Victoria | Anne
+Src: https://en.wikipedia.org/wiki/Elizabeth_I
+Status: ok
+
+#3191
+; WAS: What was warlord Dosan Saito's nickname? | Viper
+Q: Which English king was called "the Lionheart"?
+A: Richard I | Henry VIII | John | Edward I
+Src: https://en.wikipedia.org/wiki/Richard_I_of_England
+Status: ok
+
+#3192
+; WAS: Which warlord of the northeast was the "One-Eyed Dragon"? | Date Masamune
+Q: Which Israeli general was famous for his eye patch?
+A: Moshe Dayan | Ariel Sharon | Yitzhak Rabin | Menachem Begin
+Src: https://en.wikipedia.org/wiki/Moshe_Dayan
+Status: ok
+
+#3193
+; WAS: In the Siege of Osaka that ended the Toyotomi, which came first? | Winter
+Q: Which of these happened first?
+A: Magna Carta | Black Death | Columbus sails | Constantinople
+Src: https://en.wikipedia.org/wiki/Magna_Carta
+Status: ok
+
+#3194
+; WAS: Ganryujima, of the Musashi duel, is in which city? | Shimonoseki
+Q: Alcatraz Island sits in the bay of which city?
+A: San Francisco | Los Angeles | Seattle | San Diego
+Src: https://en.wikipedia.org/wiki/Alcatraz_Island
+Status: ok
+
+#3195
+; WAS: How is {jp:月}{jp:代}, a topknot's shaved crown, read? | Sakayaki
+Q: What is the shaved crown of a monk's head called?
+A: Tonsure | Mohawk | Topknot | Mullet
+Src: https://en.wikipedia.org/wiki/Tonsure
+Status: ok
+
+#3196
+; WAS: "A cropped head sounds of ____," went the saying. | Enlightenment
+Q: Which Bible strongman lost his strength with his hair?
+A: Samson | Goliath | David | Hercules
+Src: https://en.wikipedia.org/wiki/Samson
+Status: ok
+
+#3197
+; WAS: Which reform came with the change from Edo to Meiji? | Haihan Chiken
+Q: Which amendment to the US Constitution abolished slavery?
+A: 13th | 1st | 5th | 19th
+Src: https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution
+Status: ok
+
+#3203
+; WAS: Who wrote the legal thriller "The Pelican Brief"? | J. Grisham
+Q: Who wrote "The Bourne Identity"?
+A: Robert Ludlum | Tom Clancy | F. Forsyth | Ken Follett
+Src: https://en.wikipedia.org/wiki/The_Bourne_Identity_(novel)
+Status: ok
+
+#3204
+; WAS: Who wrote "Marks no Yama"? | Kaoru Takamura
+Q: Who wrote "The Hunt for Red October"?
+A: Tom Clancy | John le Carre | Ian Fleming | Robert Ludlum
+Src: https://en.wikipedia.org/wiki/The_Hunt_for_Red_October
+Status: ok
+
+#3205
+; WAS: Ryu Murakami's essay says "All men are ____". | Expendable
+Q: "Men Are from Mars, Women Are from ____" (1992).
+A: Venus | Saturn | Earth | Pluto
+Src: https://en.wikipedia.org/wiki/Men_Are_from_Mars,_Women_Are_from_Venus
+Status: ok
+
+#3206
+; WAS: "Jurassic Park" was written by Michael who? | Crichton
+Q: Which Michael Crichton novel was filmed in 1994 with Demi Moore?
+A: Disclosure | Rising Sun | Sphere | Congo
+Src: https://en.wikipedia.org/wiki/Disclosure_(novel)
+Status: ok
+
+#3207
+; WAS: Who wrote "Ippai no Kakesoba" ("A Bowl of Noodles")? | Ryohei Kuri
+Q: Who wrote "The Gift of the Magi"?
+A: O. Henry | Mark Twain | Jack London | E.A. Poe
+Src: https://en.wikipedia.org/wiki/The_Gift_of_the_Magi
+Status: ok
+
+#3211
+; WAS: What court rank does "Komon" in "Mito Komon" mean? | Chunagon
+Q: Which British noble title ranks highest?
+A: Duke | Earl | Baron | Viscount
+Src: https://en.wikipedia.org/wiki/Peerages_in_the_United_Kingdom
+Status: ok
+
+#3212
+; WAS: Which great Edo magistrate judged the Shirokoya Okuma case? | Ooka Echizen
+Q: Which wise king settled two women's claim to one baby?
+A: Solomon | David | Saul | Herod
+Src: https://en.wikipedia.org/wiki/Judgment_of_Solomon
+Status: ok
+
+#3213
+; WAS: Edo police were "the gentlemen of ____". | Hatchobori
+Q: London's Metropolitan Police HQ is called ____.
+A: Scotland Yard | Royal Police | Bobby Service | British Fuzz
+Src: https://en.wikipedia.org/wiki/Scotland_Yard
+Status: ok
+
+#3214
+; WAS: Which castle is also called "White Heron Castle"? | Himeji
+Q: Which French palace was the home of Louis XIV?
+A: Versailles | Louvre | Elysee | Fontainebleau
+Src: https://en.wikipedia.org/wiki/Palace_of_Versailles
+Status: ok
+
+#3215
+; WAS: Which of these did Mitsukuni Mito really compile? | Dai Nihonshi
+Q: Which Roman leader wrote of his own Gallic Wars?
+A: Julius Caesar | Augustus | Nero | Cicero
+Src: https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico
+Status: ok

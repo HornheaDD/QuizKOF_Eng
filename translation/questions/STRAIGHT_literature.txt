@@ -486,3 +486,292 @@ A: Shizuka Ijuin | Hikaru Ijuin | S. Minamoto | Kageki Shimoda
 ; R
 Q: Who wrote "Night on the Galactic Railroad"?
 A: Kenji Miyazawa | Mickey Yoshino | Leiji Matsumoto | Y. Takekawa
+
+; ---- Literature & history, tier 2 ----
+#3168
+; JP: 世界で最初に印刷された本は？ | 聖書 / 童話 / 絵本 / カーマスートラ
+; K - FIXED: JP asks for the world's first printed book (older printed books exist, e.g. the Diamond Sutra); asked about Gutenberg instead
+Q: Which was the first major book printed on Gutenberg's press?
+A: The Bible | Fairy tales | Picture book | Kama Sutra
+
+#3169
+; JP: 「ツァラトゥストラはかく語りき」の作者は誰？ | ニーチェ / キューブリック / サルトル / ソクラテス
+; K - JP joke answer: Kubrick (2001's theme)
+Q: Who wrote "Thus Spoke Zarathustra"?
+A: Nietzsche | Kubrick | Sartre | Socrates
+
+#3170
+; JP: 松尾芭蕉が「奥の細道」の編さんの旅に連れていった弟子の名は？ | ソラ / ウミ / サンゴ / ヤマ
+; R - JP wrong answers pun on "sora" = sky (sea, coral, mountain)
+Q: Which disciple traveled with Basho on "Oku no Hosomichi"?
+A: Sora | Umi | Sango | Yama
+
+#3171
+; JP: 弁慶や義経の活躍を書いた「義経記」、さてこの読み方は？ | ぎけいき / よしつねき / ほうがんき / よしつねのり
+; R
+Q: How is the title {jp:義}{jp:経}{jp:記} read?
+A: Gikeiki | Yoshitsuneki | Hoganki | Yoshitsunenori
+
+#3172
+; JP: 狐狸庵は遠藤周作。では、どくとるマンボウは誰？ | 北杜夫 / 糸井重里 / 志茂田景樹 / 景山民夫
+; R
+Q: Endo Shusaku is "Kori-an". Who is "Dokutoru Manbo"?
+A: Morio Kita | Shigesato Itoi | Kageki Shimoda | Tamio Kageyama
+
+#3173
+; JP: 小説「老人と海」で格闘の末に最後に釣り上げた魚は？ | カジキマグロ / ホオジロザメ / セミクジラ / イトマキエイ
+; K
+Q: In "The Old Man and the Sea", which fish is finally landed?
+A: Marlin | Great white | Right whale | Manta ray
+
+#3174
+; JP: 次のうち、ペンネームを年に一回　変えていった作家は？ | 直木三十五 / 芥川龍之介 / 太宰治 / 有島武郎
+; R
+Q: Which writer changed his pen name once a year?
+A: Sanjugo Naoki | R. Akutagawa | Osamu Dazai | Takeo Arishima
+
+#3175
+; JP: 谷崎潤一郎作で盲目のお琴と彼女に尽くす男の純愛を描いた作品は？ | 春琴抄 / 細雪 / 見えざる手 / 家なき子
+; R
+Q: Which Tanizaki work is about a blind koto player?
+A: Shunkinsho | Sasameyuki | Invisible Hand | Ie Naki Ko
+
+#3176
+; JP: 小説「白鯨」に登場する鯨のあだ名はモービー・[?][?]？ | ディック / ホエール / キャプテン / キング
+; K
+Q: The whale in "Moby-Dick" is called Moby ____.
+A: Dick | Whale | Captain | King
+
+#3177
+; JP: 次のうち石川啄木の第一の歌集は？ | 一握の砂 / さびしき玩具 / てのひら / 空を見上げて
+; R
+Q: Which was Takuboku Ishikawa's first poetry collection?
+A: Ichiaku no Suna | Sabishiki Gangu | Tenohira | Sora o Miagete
+
+#3178
+; JP: 思想家・吉本隆明の娘は？ | 吉本ばなな / 山田詠美 / 家田荘子 / 吉本せい
+; R
+Q: Who is the daughter of thinker Takaaki Yoshimoto?
+A: B. Yoshimoto | Eimi Yamada | Shoko Ieda | Sei Yoshimoto
+
+#3179
+; JP: 小説「暗夜行路」の作者は？ | 志賀直哉 / 島崎藤村 / 直木三十五 / 島崎俊郎
+; R
+Q: Who wrote the novel "An'ya Koro" ("A Dark Night's Passing")?
+A: Naoya Shiga | Toson Shimazaki | Sanjugo Naoki | T. Shimazaki
+
+#3180
+; JP: 次のうち、プロレタリア作家・小林多喜二の代表作は？ | 蟹工船 / 難破船 / 海賊船 / 夢工船
+; R
+Q: What is Takiji Kobayashi's best-known work?
+A: Kanikosen | Shipwreck | Pirate Ship | Dream Ship
+
+#3181
+; JP: 村上龍のデビュー作は「限りなく　透明に近い[?][?]」？ | ブルー / 空 / 犯人 / パンティ
+; R
+Q: Ryu Murakami's debut is "Almost Transparent ____".
+A: Blue | Sky | Culprit | Panties
+
+#3182
+; JP: 「ラバーズ・オンリー」で直木賞をとった作家は誰？ | 山田詠美 / 家田荘子 / 吉本ばなな / 山田邦子
+; R
+Q: Who won the Naoki Prize for "Soul Music Lovers Only"?
+A: Eimi Yamada | Shoko Ieda | B. Yoshimoto | Kuniko Yamada
+
+#3183
+; JP: ７１３年に諸国の地誌・伝説・産物等を書き出させた書物は？ | 風土記 / 漫遊記 / 大日本史 / 西遊記
+; R
+Q: Which 713 records listed each province's land and lore?
+A: Fudoki | Man'yuki | Dai Nihonshi | Saiyuki
+
+#3184
+; JP: 日本最古の歴史書は？ | 古事記 / 三国史 / 大和書記 / ヤマタイ記
+; R
+Q: What is Japan's oldest history book?
+A: Kojiki | Sangokushi | Yamato Shoki | Yamatai-ki
+
+#3185
+; JP: 次のうち、平家一門が滅亡した戦いは何？ | 壇の浦の戦い / 九条の役 / 桶狭間の戦い / 応仁の乱
+; R
+Q: In which battle was the Taira clan wiped out?
+A: Dan-no-ura | Kujo | Okehazama | Onin War
+
+#3186
+; JP: １３世紀初めに蒙古高原のモンゴル族を統一したのは誰？ | チンギス・ハーン / フビライ・ハーン / 秦の始皇帝 / イヤンア・ハーン
+; K - JP joke answer: "Iyanna Khan" (pun)
+Q: Who united the Mongol tribes in the early 1200s?
+A: Genghis Khan | Kublai Khan | Qin Shi Huang | Iyanna Khan
+
+#3187
+; JP: 主に農民が一致団結し、代官等に　反逆する行為を何という？ | 一<d8d> / ええじゃないか / 市中引き回し / 一気
+; R - JP joke answer "ikki" = chugging a drink
+Q: What is a revolt of farmers against officials called?
+A: Ikki | Eejanaika | Paraded in town | Chug-a-lug
+
+#3188
+; JP: ９３５年に”新皇”を称して挙兵　したが、敗れた人は？ | 平将門 / 平清盛 / 源頼朝 / 武蔵坊弁慶
+; R
+Q: Who rebelled as the "new emperor" in 935, and lost?
+A: Taira Masakado | Taira Kiyomori | Yoritomo | Benkei
+
+#3189
+; JP: 源頼朝の妻で、後に尼将軍と恐れ　られたのは誰？ | 北条政子 / 細川ガラシャ / 建門礼院 / 和田アキ子
+; R - JP joke answer: singer Akiko Wada
+Q: Which wife of Yoritomo was feared as the "Nun Shogun"?
+A: Hojo Masako | Hosokawa Gracia | Kenreimon-in | Akiko Wada
+
+#3190
+; JP: 二度に渡って日本に攻めてきた元の皇帝は？ | フビライ・ハーン / チンギス・ハーン / 秦の始皇帝 / イヤンア・ハーン
+; K
+Q: Which Yuan emperor attacked Japan twice?
+A: Kublai Khan | Genghis Khan | Qin Shi Huang | Iyanna Khan
+
+#3191
+; JP: 戦国の武将、斉藤道三のあだ名は　どれ？ | まむし / たぬき / はげ / かっぱ
+; R
+Q: What was warlord Dosan Saito's nickname?
+A: Viper | Raccoon dog | Baldy | Kappa
+
+#3192
+; JP: 東北地方を牛耳った戦国の武将で、独眼竜といえば誰？ | 伊達正宗 / 柳生十兵衛 / 片倉小十郎 / 伊達輝宗
+; R
+Q: Which warlord of the northeast was the "One-Eyed Dragon"?
+A: Date Masamune | Yagyu Jubei | Katakura | Date Terumune
+
+#3193
+; JP: 豊臣家滅亡をかけて始まった大坂の陣で、最初に起こったのはどれ？ | 大坂冬の陣 / 大坂夏の陣 / 大坂秋の陣 / 大坂春の陣
+; R
+Q: In the Siege of Osaka that ended the Toyotomi, which came first?
+A: Winter | Summer | Autumn | Spring
+
+#3194
+; JP: 武蔵と小次郎が戦った「厳流島」。現在は、どこの都市に属する？ | 下関市 / 北九州市 / 広島市 / 浜田市
+; R
+Q: Ganryujima, of the Musashi duel, is in which city?
+A: Shimonoseki | Kitakyushu | Hiroshima | Hamada
+
+#3195
+; JP: チョンマゲのてっぺんの剃った部分を“月代”というが、何と読む？ | さかやき / げったい / つきしろ / てるしろ
+; R
+Q: How is {jp:月}{jp:代}, a topknot's shaved crown, read?
+A: Sakayaki | Gettai | Tsukishiro | Terushiro
+
+#3196
+; JP: 「ザンギリ頭を叩いてみれば〜。」一体、[?][?]の音がするといわれた？ | 文明開化 / 富国強兵 / 芸者の涙 / 尊王譲位
+; R
+Q: "A cropped head sounds of ____," went the saying.
+A: Enlightenment | Rich & strong | Geisha's tears | Restoration
+
+#3197
+; JP: 江戸から明治に変わった時に行われた改革は、次のうちのどれ？ | 廃藩置県 / 刀狩り / 享保の改革 / 文明改革
+; R
+Q: Which reform came with the change from Edo to Meiji?
+A: Haihan Chiken | Sword hunt | Kyoho Reforms | Bunmei Reform
+
+#3198
+; JP: 歴史上最古の法典で、「目には目を・・」で有名な物は[?][?]法典？ | ハムラビ / ナマハム / ハムカツ / ハムブラ
+; K - FIXED: JP calls it the oldest law code (Ur-Nammu is older); asked as the famous one
+Q: Which famous ancient law code says "an eye for an eye"?
+A: Hammurabi | Nama-ham | Ham cutlet | Hamubra
+
+#3199
+; JP: プラトンの弟子で、アレクサンダー大王の家庭教師だったのは誰？ | アリストテレス / ソクラテス / サルトル / ガダルカナル
+; K - JP joke answer: Guadalcanal
+Q: Which pupil of Plato tutored Alexander the Great?
+A: Aristotle | Socrates | Sartre | Guadalcanal
+
+#3200
+; JP: 多神教のギリシャで、すべての神々が「父」と呼ぶ最高神は？ | ゼウス / アマデウス / ロンギヌス / ゼメキス
+; K - JP wrong answers: Amadeus, Longinus, Zemeckis
+Q: Which top Greek god do all the gods call "father"?
+A: Zeus | Amadeus | Longinus | Zemeckis
+
+#3201
+; JP: ナポレオンが流刑された島は？ | セントヘレナ / アルカトラズ / バスチーユ / サドガー
+; K
+Q: To which island was Napoleon finally exiled?
+A: St. Helena | Alcatraz | Bastille | Sadogar
+
+#3202
+; JP: 次のうち１９世紀のアメリカの大資本家で石油で巨万の富を得たのは？ | ロックフェラー / カーネギー / ゲッティー / カモネギー
+; K - JP joke answer "Kamonegi" (pun on Carnegie)
+Q: Which 19th-century American tycoon made a fortune in oil?
+A: Rockefeller | Carnegie | Getty | Kamonegi
+
+#3203
+; JP: 「ペリカン文書」等の法廷サスペンスで有名な作家は誰？ | Ｊ・グリシャム / Ｊ・ネスコ / Ｓ・キング / Ｔ・ハリス
+; K
+Q: Who wrote the legal thriller "The Pelican Brief"?
+A: J. Grisham | J. Nesco | S. King | T. Harris
+
+#3204
+; JP: 「マークスの山」の作者は？ | 高村薫 / 高山薫 / 栗本薫 / 高橋薫
+; R
+Q: Who wrote "Marks no Yama"?
+A: Kaoru Takamura | Kaoru Takayama | Kaoru Kurimoto | Kaoru Takahashi
+
+#3205
+; JP: 村上龍の辛口恋愛論のタイトルは　「すべての男は何である」？ | 消耗品 / 狼 / 敵 / マスオさん
+; R - JP joke answer: Masuo-san (henpecked Sazae-san husband)
+Q: Ryu Murakami's essay says "All men are ____".
+A: Expendable | Wolves | Enemies | Masuo-san
+
+#3206
+; JP: 「ジュラシック・パーク」の原作者はマイケル・何？ | クライトン / エクレストン / クレルトン / ヒカルトン
+; K
+Q: "Jurassic Park" was written by Michael who?
+A: Crichton | Eccleston | Clerton | Hikaruton
+
+#3207
+; JP: 「一杯のかけそば」の作者は？ | 栗良平 / 小栗薫 / 栗本慎一郎 / 小栗帽子
+; R
+Q: Who wrote "Ippai no Kakesoba" ("A Bowl of Noodles")?
+A: Ryohei Kuri | Kaoru Oguri | S. Kurimoto | Boshi Oguri
+
+#3208
+; JP: フランク・ハーバートが描く壮大なスペースオペラのタイトルは？ | デューン / ビューン / ヒューン / ティフォーン
+; K
+Q: What is Frank Herbert's grand space opera called?
+A: Dune | Byun | Hyun | Typhoon
+
+#3209
+; JP: エド・マクベインの小説で有名なのは何分署シリーズ？ | ８７ / ８２ / １１９ / ６４
+; K
+Q: Ed McBain is famous for which precinct series?
+A: 87th | 82nd | 119th | 64th
+
+#3210
+; JP: ９４年６月現在、１９１巻まで刊行されているＳＦシリーズは？ | ローダン / ジョーダン / オーディン / ゴーダン
+; K
+Q: Which SF series had 191 volumes in Japan by 1994?
+A: Perry Rhodan | Jordan | Odin | Godan
+
+#3211
+; JP: 水戸黄門の黄門が指す官位は？ | 中納言 / 大納言 / 太政大臣 / 副将軍
+; R
+Q: What court rank does "Komon" in "Mito Komon" mean?
+A: Chunagon | Dainagon | Daijo Daijin | Vice-Shogun
+
+#3212
+; JP: 白子屋お熊事件を裁いた名奉行として知られる南町奉行といえば？ | 大岡越前 / 大岡越後 / 遠山金四郎 / 遠山金志郎
+; R - JP wrong answers include near-identical names
+Q: Which great Edo magistrate judged the Shirokoya Okuma case?
+A: Ooka Echizen | Ooka Echigo | Toyama Kinshiro | Kinshiro Toyama
+
+#3213
+; JP: 与力や同心のことを屋敷のあった　土地の名をとり何の旦那と呼んだ？ | 八丁堀 / 御徒町 / 吉原 / 鈴ヶ森
+; R
+Q: Edo police were "the gentlemen of ____".
+A: Hatchobori | Okachimachi | Yoshiwara | Suzugamori
+
+#3214
+; JP: 別名「白鷺城」と呼ばれる城は？ | 姫路城 / 大阪城 / 江戸城 / 旗坊田城
+; R
+Q: Which castle is also called "White Heron Castle"?
+A: Himeji | Osaka | Edo | Hatabota
+
+#3215
+; JP: ＴＶでも同じみの水戸光<d9a>が実際に編さんしたのは次のどれ？ | 大日本史 / 蝦夷日記 / 奥の細道 / 諸国万遊記
+; R
+Q: Which of these did Mitsukuni Mito really compile?
+A: Dai Nihonshi | Ezo Nikki | Hosomichi | Shokoku Manyuki

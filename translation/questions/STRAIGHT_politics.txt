@@ -303,9 +303,9 @@ A: Nihon Keizai | Asahi | Mainichi | Sankei
 
 #2897
 ; JP: 北朝鮮の首都“ピョンヤン”を漢字で書くと？ | 平壌 / 平城 / 平安 / 平譲
-; R - JP answers are kanji spellings; readings shown
+; R
 Q: How is North Korea's capital Pyongyang written in Japanese?
-A: Heijo (soil) | Heijo (castle) | Heian | Heijo (yield)
+A: {jp:平}{jp:壌} | {jp:平}{jp:城} | {jp:平}{jp:安} | {jp:平}{jp:譲}
 
 #2898
 ; JP: 内部に通じた人間が特権を利用し、不正に行う株取引を何という？ | インサイダー / アウトサイダー / ゴッドサイダー / ミツヤサイダー
@@ -357,8 +357,8 @@ A: Knock Yokoyama | Hook Aoshiba | Chinpei Nozue | Taikan Yokoyama
 
 #2906
 ; JP: 漢字で「白耳義」と書く国はどこ？ | ベルギー / フランス / アメリカ / イタリア
-; C - JP "白耳義" = "white ear justice"
-Q: Which country's kanji mean "white ear justice"?
+; R
+Q: Which country is written {jp:白}{jp:耳}{jp:義} in kanji?
 A: Belgium | France | America | Italy
 
 #2907
