@@ -9136,3 +9136,87 @@ Q: Workers who move around to pick crops are ____ workers.
 A: Migrant | Moonlight | Midnight | Monday
 Src: https://en.wikipedia.org/wiki/Migrant_worker
 Status: ok
+
+#2888
+; WAS: Who was Japan's prime minister as of September 1994? | T. Murayama
+Q: Who was the US vice president in 1994?
+A: Al Gore | Dan Quayle | Bob Dole | Walter Mondale
+Src: https://en.wikipedia.org/wiki/Al_Gore
+Status: ok
+
+#2889
+; WAS: Which party does Prime Minister Murayama belong to? | Socialist
+Q: Which party did Bill Clinton run for president with?
+A: Democratic | Republican | Reform | Green
+Src: https://en.wikipedia.org/wiki/Bill_Clinton
+Status: ok
+
+#2891
+; WAS: Which minister made news over temp stewardesses? | Shizuka Kamei
+Q: Which vice president famously misspelled "potato"?
+A: Dan Quayle | Al Gore | Spiro Agnew | Walter Mondale
+Src: https://en.wikipedia.org/wiki/Dan_Quayle
+Status: ok
+
+#2894
+; WAS: Which ex-PM is the father of science minister Makiko Tanaka? | Kakuei Tanaka
+Q: What is the name of Bill Clinton's daughter?
+A: Chelsea | Amy | Caroline | Tricia
+Src: https://en.wikipedia.org/wiki/Chelsea_Clinton
+Status: ok
+
+#2896
+; WAS: Which company publishes the Nikkei Sangyo Shimbun? | Nihon Keizai
+Q: Which newspaper is published by Dow Jones?
+A: Wall St Journal | New York Times | USA Today | Washington Post
+Src: https://en.wikipedia.org/wiki/The_Wall_Street_Journal
+Status: ok
+
+#2897
+; WAS: How is North Korea's capital Pyongyang written in Japanese? | Heijo (soil)
+Q: What is the capital of North Korea?
+A: Pyongyang | Seoul | Pusan | Kaesong
+Src: https://en.wikipedia.org/wiki/Pyongyang
+Status: ok
+
+#2900
+; WAS: As of September 1994, what is Japan's consumption tax rate? | 3%
+Q: What was the US federal minimum wage per hour in 1995?
+A: $4.25 | $3.35 | $5.15 | $6.00
+Src: https://en.wikipedia.org/wiki/Minimum_wage_in_the_United_States
+Status: ok
+
+#2905
+; WAS: Which Upper House member was in the comedy Manga Trio? | Knock Yokoyama
+Q: Which actor became governor of California in 1967?
+A: Ronald Reagan | Clint Eastwood | John Wayne | Charlton Heston
+Src: https://en.wikipedia.org/wiki/Ronald_Reagan
+Status: ok
+
+#2906
+; WAS: Which country's kanji mean "white ear justice"? | Belgium
+Q: Which country's capital is Brussels?
+A: Belgium | France | Netherlands | Luxembourg
+Src: https://en.wikipedia.org/wiki/Brussels
+Status: ok
+
+#2910
+; WAS: Which party is led by Masayoshi Takemura? | Sakigake
+Q: Which billionaire ran for US president in 1992?
+A: Ross Perot | Bill Gates | Donald Trump | Ted Turner
+Src: https://en.wikipedia.org/wiki/Ross_Perot
+Status: ok
+
+#2935
+; WAS: What is the medical and pension plan of civil servants called? | Kyosai
+Q: Which US health program covers people aged 65 and over?
+A: Medicare | Medicaid | Welfare | Social Security
+Src: https://en.wikipedia.org/wiki/Medicare_(United_States)
+Status: ok
+
+#2957
+; WAS: Which ex-PM was called "a bulldozer with a computer"? | Kakuei Tanaka
+Q: Which British prime minister was called "the Iron Lady"?
+A: M. Thatcher | Golda Meir | Indira Gandhi | Benazir Bhutto
+Src: https://en.wikipedia.org/wiki/Margaret_Thatcher
+Status: ok

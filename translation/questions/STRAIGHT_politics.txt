@@ -247,3 +247,339 @@ A: Consumer union | Consumer braid | Co-living union | Long cup
 Q: What is a campaign to stop buying from a firm called?
 A: Boycott | Sales strike | Bad-luck drive | Sit-ups
 
+#2888
+; JP: ’９４年９月現在、日本の総理大臣は誰？ | 村山富市 / 海部俊樹 / 宮沢喜一 / 亀井静香
+; R
+Q: Who was Japan's prime minister as of September 1994?
+A: T. Murayama | Toshiki Kaifu | Kiichi Miyazawa | Shizuka Kamei
+
+#2889
+; JP: 村山首相の所属政党は？ | 社会党 / 自民党 / 民社党 / スポーツ平和党
+; R
+Q: Which party does Prime Minister Murayama belong to?
+A: Socialist | LDP | Democratic Soc. | Sports Peace
+
+#2890
+; JP: ’９４年現在、アメリカの大統領は誰？ | クリントン / デュカキス / クリキントン / クリスマス
+; K - JP wrong answers pun: kurikinton (sweet chestnut), Christmas
+Q: Who is the US president as of 1994?
+A: Clinton | Dukakis | Kurikinton | Christmas
+
+#2891
+; JP: アルバイトスチュワーデス問題で、有名になった運輸大臣は？ | 亀井静香 / 工藤静香 / 源静香 / 亀山努
+; R - JP wrong answers pun on "Shizuka" (Kudo Shizuka, Doraemon's Shizuka)
+Q: Which minister made news over temp stewardesses?
+A: Shizuka Kamei | Shizuka Kudo | S. Minamoto | T. Kameyama
+
+#2892
+; JP: 現在の国連事務総長の名前は？ | ガリ / アガリ / オアイソ / カンパチ
+; K - JP wrong answers are sushi-bar words (agari = tea, oaiso = the bill, kanpachi = amberjack)
+Q: Who is the current UN Secretary-General?
+A: Boutros-Ghali | Agari | Oaiso | Kanpachi
+
+#2893
+; JP: ’９４年現在のイギリスの首相は？ | メージャー / ノギス / コンパス / サッチャー
+; K - JP wrong answers pun on "Major" (a tape measure in Japanese)
+Q: Who is the British prime minister as of 1994?
+A: Major | Calipers | Compass | Thatcher
+
+#2894
+; JP: 科学技術長官、田中真紀子議員の　父親で元首相といえば？ | 田中角栄 / 田中康夫 / 田中角衛 / 田中角兵衛
+; R
+Q: Which ex-PM is the father of science minister Makiko Tanaka?
+A: Kakuei Tanaka | Yasuo Tanaka | Kakue Tanaka | Kakubee Tanaka
+
+#2895
+; JP: 著作権は、原則として創作時から　著作者の死後[?][?]年間存続する？ | ５０ / ３０ / １０ / １００
+; K
+Q: Copyright lasts how many years after the author dies?
+A: 50 | 30 | 10 | 100
+
+#2896
+; JP: 日経産業新聞を発行している会社はどこ？ | 日本経済新聞社 / 朝日新聞社 / 毎日新聞社 / 産経新聞社
+; R
+Q: Which company publishes the Nikkei Sangyo Shimbun?
+A: Nihon Keizai | Asahi | Mainichi | Sankei
+
+#2897
+; JP: 北朝鮮の首都“ピョンヤン”を漢字で書くと？ | 平壌 / 平城 / 平安 / 平譲
+; R - JP answers are kanji spellings; readings shown
+Q: How is North Korea's capital Pyongyang written in Japanese?
+A: Heijo (soil) | Heijo (castle) | Heian | Heijo (yield)
+
+#2898
+; JP: 内部に通じた人間が特権を利用し、不正に行う株取引を何という？ | インサイダー / アウトサイダー / ゴッドサイダー / ミツヤサイダー
+; K - JP wrong answer "Mitsuya Cider" is a soft drink pun
+Q: What is illegal trading by someone with inside knowledge?
+A: Insider | Outsider | God-sider | Mitsuya Cider
+
+#2899
+; JP: ソ連の現在の大統領は誰？ | ソ連はない / ゴルバチョフ / エリツィン / フルシチョフ
+; K
+Q: Who is the current president of the Soviet Union?
+A: No USSR now | Gorbachev | Yeltsin | Khrushchev
+
+#2900
+; JP: ’９４年９月現在、通常の消費税率は何％？ | ３％ / ５％ / ７％ / ０、３％
+; R
+Q: As of September 1994, what is Japan's consumption tax rate?
+A: 3% | 5% | 7% | 0.3%
+
+#2901
+; JP: 「日本人はアリ」等の爆弾発言の後話題にならない仏の元首相は？ | クレッソン / パセリ / ラディッシュ / グリンピース
+; K - JP wrong answers pun on cresson = watercress
+Q: Which ex-French PM called the Japanese "ants"?
+A: Cresson | Parsley | Radish | Green peas
+
+#2902
+; JP: ’９４年に死亡した北朝鮮の最高　指導者は？ | 金日成 / 金成日 / 金勝一 / 金賢姫
+; K
+Q: Which North Korean leader died in 1994?
+A: Kim Il-sung | Kim Song-il | Kim Sung-il | Kim Hyon-hui
+
+#2903
+; JP: ロシア共和国の大統領は誰？ | エリツィン / ゴルバチョフ / ハハレイシビリ / 大統領はいない
+; K - JP joke answer Khakhaleishvili (Georgian judoka)
+Q: Who is the president of the Russian Republic?
+A: Yeltsin | Gorbachev | Khakhaleishvili | No president
+
+#2904
+; JP: 「人民の人民による人民のための政治」と演説した大統領は？ | リンカーン / ルーズベルト / フォード / ワシントン
+; K
+Q: Which president spoke of government "of the people"?
+A: Lincoln | Roosevelt | Ford | Washington
+
+#2905
+; JP: 参議院議員で元漫画トリオの一員といえば？ | 横山ノック / 青芝フック / 野末陳平 / 横山大観
+; R
+Q: Which Upper House member was in the comedy Manga Trio?
+A: Knock Yokoyama | Hook Aoshiba | Chinpei Nozue | Taikan Yokoyama
+
+#2906
+; JP: 漢字で「白耳義」と書く国はどこ？ | ベルギー / フランス / アメリカ / イタリア
+; C - JP "白耳義" = "white ear justice"
+Q: Which country's kanji mean "white ear justice"?
+A: Belgium | France | America | Italy
+
+#2907
+; JP: イギリスから１９９７年に中国に　返還されるのはどこ？ | ホンコン / シャンハイ / フェイロン / サイゴン
+; K
+Q: Which place will Britain hand back to China in 1997?
+A: Hong Kong | Shanghai | Feilong | Saigon
+
+#2908
+; JP: 外国人を排斥しようとするドイツ人集団でスキンヘッドで有名なのは？ | ネオ・ナチス / ネオ・ジオ / ジオン公国 / ハゲの軍団
+; K
+Q: Which German skinhead group attacks foreigners?
+A: Neo-Nazis | Neo Geo | Zeon | Bald Army
+
+#2909
+; JP: スキャンダルまみれのイギリスの　皇室。さて、その皇太子の名前は？ | チャールズ / チャールストン / チャイムズ / チャイルズ
+; K
+Q: The scandal-hit British royals: what is the prince's name?
+A: Charles | Charleston | Chimes | Childs
+
+#2910
+; JP: 武村正義が党首の政党は？ | さきがけ / かわづがけ / さきだけ / さかざき
+; R - JP wrong answers are puns on "Sakigake"
+Q: Which party is led by Masayoshi Takemura?
+A: Sakigake | Kawazugake | Sakidake | Sakazaki
+
+#2911
+; JP: 東南アジア諸国連合の略称は？ | ＡＳＥＡＮ / ＯＰＥＣ / ＯＡＰＥＣ / ＧＡＴＴ
+; K
+Q: What is the short name of the Southeast Asian bloc?
+A: ASEAN | OPEC | OAPEC | GATT
+
+; ---- Politics & economy, tier 2 ----
+#2928
+; JP: ドイツ統一条約が調印された都市はどこ？ | ボン / ベルリン / フランクフルト / ケルン
+; K - FIXED: JP answer Bonn; the Unification Treaty was signed in (East) Berlin, 31 Aug 1990
+Q: In which city was the German Unification Treaty signed?
+A: Berlin | Bonn | Frankfurt | Cologne
+
+#2929
+; JP: 小数の者が市場を独占している状態を何という？ | カセン / モノゲン / ウール / ユニ
+; C - JP "kasen" (oligopoly) also means synthetic fiber; wrong answers are fabric puns
+Q: What is a market controlled by only a few firms called?
+A: Oligopoly | Monogen | Wool | Uni
+
+#2930
+; JP: 同種企業が販売地域や生産量、価格に対する協定を結ぶ事を何という？ | カルテル / カルデラ / カルテ / カストル
+; K
+Q: What is a pact among similar firms on prices and output?
+A: Cartel | Caldera | Carte | Castor
+
+#2931
+; JP: 乳幼児を持つ親が安心して働く為の法律を何という？ | 育児休業法 / 育児参加法 / 育児産休法 / ラマーズ法
+; K - JP joke answer "Lamaze method" (same word "ho" = law/method)
+Q: Which law helps parents of small children keep working?
+A: Childcare leave | Childcare join | Birth leave law | Lamaze method
+
+#2932
+; JP: 労使間の紛争の予防、調整を任務とする行政委員会を何という？ | 労働委員会 / 社会委員会 / 風紀委員会 / 政調委員会
+; K
+Q: Which commission works to prevent labor disputes?
+A: Labor board | Social board | Morals board | Policy board
+
+#2933
+; JP: 次のうち、失業者数を労働力人口で割ってでた数を表すのは？ | 失業率 / 就業率 / 産業発展率 / うらみ率
+; K
+Q: What is the number of jobless divided by the labor force?
+A: Unemployment | Employment | Growth rate | Grudge rate
+
+#2934
+; JP: わが国の典型的な雇用制度は？ | 終身雇用 / 執心雇用 / パート雇用 / 修身雇用
+; K - JP wrong answers are sound-alikes of "shushin"
+Q: What is Japan's typical employment system?
+A: Lifetime job | Obsession job | Part-time job | Ethics job
+
+#2935
+; JP: 公務員が結成している医療・年金　保険の名前は？ | 共済 / 共立 / あんしん / らくらく
+; R
+Q: What is the medical and pension plan of civil servants called?
+A: Kyosai | Kyoritsu | Anshin | Rakuraku
+
+#2936
+; JP: 食費を総支出額で割るとでるものは何？ | エンゲル係数 / ユンケル係数 / エンゼル係数 / 食い過ぎ指数
+; K - JP wrong answers: Yunker (energy drink), angel, "overeating index"
+Q: What do you get by dividing food costs by total spending?
+A: Engel ratio | Yunker ratio | Angel ratio | Pig-out index
+
+#2937
+; JP: 核家族化が進み、増えてきた問題は何？ | 独居老人 / 独立老人 / 孤独老人 / ボケ老人
+; K
+Q: Which problem has grown as nuclear families spread?
+A: Elderly alone | Old & free | Lonely old | Senile old
+
+#2938
+; JP: 今だに各地に傷痕を残す程の大惨事を起こしたロシアの原発の名は？ | チェルノブイリ / スリーマイル / チャウシェスク / 労働１号
+; K
+Q: Which Soviet nuclear plant had a terrible disaster?
+A: Chernobyl | Three Mile | Ceausescu | Labor No. 1
+
+#2939
+; JP: 議会の評決や国民投票によって成立する憲法を何という？ | 成文憲法 / 成分憲法 / 謹呈憲法 / 精分憲法
+; C - FIXED: JP asks for a constitution made by parliament or referendum (minteikenpo) but answers "written constitution"; question reworded to fit. Wrong answers are sound-alikes
+Q: What is a constitution set down in writing called?
+A: Written | Ingredient | Presented | Vital
+
+#2940
+; JP: 次のうちシビリアン・コントロールが意味する言葉はどれ？ | 文民統制 / 軍需統制 / 軍人天国 / 文民警察
+; C
+Q: "Civilian control" means the military is run by whom?
+A: Civilians | Arms makers | Soldiers | Civil police
+
+#2941
+; JP: 他国からの侵略に対し、武力の行使をできるという権利を何という？ | 自衛権 / 防衛権 / 攻撃権 / 護衛権
+; K
+Q: What is the right to use force against an invader called?
+A: Self-defense | Defense | Attack | Escort
+
+#2942
+; JP: 核弾頭を搭載した長距離航行可能な誘導ミサイルを何という？ | ＩＣＢＭ / Ｈ２ / ＳＤＩ / ＩＢＭＰＣ
+; K
+Q: What is a long-range guided missile with a nuclear warhead?
+A: ICBM | H-II | SDI | IBM PC
+
+#2943
+; JP: アメリカの水爆実験に巻き込まれた日本の漁船の名前は？ | 第五福竜丸 / 第一光竜丸 / 第三昇龍丸 / なだしお
+; K
+Q: Which Japanese fishing boat was caught in a US H-bomb test?
+A: Lucky Dragon 5 | Lucky Light 1 | Rising Dragon 3 | Nadashio
+
+#2944
+; JP: 次のうち、中国で起きた民主化を求める市民と軍の激しい戦いはどれ？ | 天安門事件 / 蛤御門の変 / 南京大虐殺 / 浅間山荘事件
+; K
+Q: Which Chinese crackdown crushed democracy protests?
+A: Tiananmen | Hamaguri Gate | Nanking | Asama Sanso
+
+#2945
+; JP: ゴルバチョフ大統領の政策でロシア語で情報公開の意味をもつのは？ | グラスノスチ / ペレストロイカ / トロイカ / ペチカ
+; K
+Q: Which Gorbachev policy is Russian for "openness"?
+A: Glasnost | Perestroika | Troika | Pechka
+
+#2946
+; JP: 次のうち、ロシアが日本海に不法　投棄して話題になったものはどれ？ | 核廃棄物 / 人工衛星 / キャビア / 年寄り
+; K
+Q: What did Russia illegally dump in the Sea of Japan?
+A: Nuclear waste | Satellites | Caviar | Old people
+
+#2947
+; JP: ホッブスやロックと並び社会契約説を唱えた思想家は？ | ルソー / ゲソー / ゴッホ / マルクス
+; K - JP wrong answer "geso" = squid legs
+Q: Who argued social contract theory with Hobbes and Locke?
+A: Rousseau | Geso | Van Gogh | Marx
+
+#2948
+; JP: 歴史上初めてアジア・アフリカ諸国が集まって会議した場所は？ | バンドン / ドンドン / パンパン / ドンパン
+; K
+Q: Where did Asian and African nations first confer?
+A: Bandung | Dondon | Panpan | Donpan
+
+#2949
+; JP: キューバ革命の指導者で後の首相となる人物は？ | カストロ / カステラ / カストリ / スカテロ
+; K - JP wrong answers pun on Castro (castella cake etc.)
+Q: Which Cuban revolution leader later became premier?
+A: Castro | Castella | Kasutori | Sukatero
+
+#2950
+; JP: 武力による権力争奪を目指す事を　何という？ | クーデター / プレデター / トンデター / メーデー
+; K
+Q: What is seizing power by force called?
+A: Coup d'etat | Predator | Tondeta | May Day
+
+#2951
+; JP: 国際平和の安全を維持する事を任務としている国連の機関は？ | 安全保障理事会 / 安全保障委員会 / 安全保証委員会 / 安全保証理事会
+; K - JP wrong answers are near-identical Japanese names
+Q: Which UN body keeps world peace and security?
+A: Sec. Council | Sec. Committee | Safety Council | Safety Board
+
+#2952
+; JP: 紛争地帯で見かける戦車等に書かれている“ＵＮ”の文字の意味は？ | 国連 / グリンピース / ネオナチ / ウンナン
+; K
+Q: What does "UN" mean, painted on tanks in war zones?
+A: United Nations | Greenpeace | Neo-Nazis | Unnan
+
+#2953
+; JP: デタントとは何を意味する？ | 冷戦 / 冷房 / 冷麦 / 冷麺
+; C - FIXED: JP answers "Cold War" for what detente means (it means easing of tension); reworded. Wrong answers are "cold" puns
+Q: Detente was an easing of tension during which?
+A: Cold War | Cool air | Cold noodles | Naengmyeon
+
+#2954
+; JP: 資本主義ならではの景気循環の事を別の言葉でいうと？ | 景気変動 / 景気圧縮 / 景気生き生き / 刑期延長
+; K
+Q: What is capitalism's boom-and-bust cycle also called?
+A: Business cycle | Business crush | Business pep | Longer sentence
+
+#2955
+; JP: ベトナム戦争に初めて軍事顧問を　派遣したのは誰？ | ケネディ / ニクソン / カーター / ジョンソン
+; C - FIXED: JP says Kennedy first sent advisers; Truman/Eisenhower did. Reworded to the 1961 build-up
+Q: Which president greatly expanded US military advisers in Vietnam?
+A: Kennedy | Nixon | Carter | Johnson
+
+#2956
+; JP: 次のうち、ベトナム戦争に拡大する前の呼び方を表すのはどれ？ | インドシナ問題 / ジャワ問題 / 満州事変 / ホーチミン大乱
+; C
+Q: Before it grew into the Vietnam War, what was it called?
+A: Indochina issue | Java issue | Manchuria Inc. | Saigon riot
+
+#2957
+; JP: 「コンピューター付きのブルドーザー」と評された元首相は誰？ | 田中角栄 / 大平正芳 / 三木武夫 / 中曽根康弘
+; R
+Q: Which ex-PM was called "a bulldozer with a computer"?
+A: Kakuei Tanaka | Masayoshi Ohira | Takeo Miki | Y. Nakasone
+
+#2958
+; JP: 人間の人権を徹底して守り抜こうという団体の名は？ | アムネスティ / オムネスティ / アネモネスティ / オネスティ
+; K
+Q: What is the group dedicated to defending human rights called?
+A: Amnesty | Omnesty | Anemonesty | Honesty
+
+#2959
+; JP: ストライキをした社員を会社内に入れない様に締め出す事を何という？ | ロックアウト / ロックアップ / バリケードオン / ロックオン
+; K
+Q: What is it called when a firm shuts striking workers out?
+A: Lockout | Lockup | Barricade | Lock-on
