@@ -583,3 +583,389 @@ A: Amnesty | Omnesty | Anemonesty | Honesty
 ; K
 Q: What is it called when a firm shuts striking workers out?
 A: Lockout | Lockup | Barricade | Lock-on
+
+; ---- Politics & economy, tier 3 ----
+#2976
+; JP: 「必要な物を必要な時に作る」というトヨタの在庫管理方式は何？ | かんばん方式 / 受注方式 / 無在庫方式 / そろばん方式
+; K
+Q: What is Toyota's just-in-time stock system called?
+A: Kanban | Made to order | Zero stock | Soroban
+
+#2977
+; JP: 国際紛争を武力の行使をせずに解決しようという内容の条約はどれ？ | パリ不戦条約 / ジュネーブ条約 / ローマ条約 / デリー不戦条約
+; K
+Q: Which treaty aimed to settle disputes without using force?
+A: Pact of Paris | Geneva | Rome | Delhi Pact
+
+#2978
+; JP: 全上場株式をある日の終値で評価し合計した物を何という？ | 時価総額 / 評価総額 / 絶対総額 / 見積総額
+; K
+Q: All listed shares valued at one day's closing prices make what?
+A: Market cap | Appraised total | Absolute total | Estimated total
+
+#2979
+; JP: 平成景気のきっかけになったのは　“ドル安”“低金利”と何？ | 原油安 / 関税安 / 過労働 / 不法就労
+; K
+Q: Weak dollar, low rates and what began the Heisei boom?
+A: Cheap oil | Low tariffs | Overwork | Illegal labor
+
+#2980
+; JP: “ＢＡＮＫ”を銀行と訳したのは？ | 渋沢栄一 / 岩崎弥太郎 / 岩倉具視 / 三井高利
+; R
+Q: Who translated "bank" into Japanese as "ginko"?
+A: E. Shibusawa | Yataro Iwasaki | Tomomi Iwakura | T. Mitsui
+
+#2981
+; JP: 国会議事堂は、どの方角に向いて　立っている？ | うしとら / たつみ / いぬい / うま
+; R - not verified
+Q: Which way does Japan's National Diet Building face?
+A: Northeast | Southeast | Northwest | South
+
+#2982
+; JP: 日本の標準時を管理している省庁はどこ？ | 郵政省 / 大蔵省 / 通産省 / 気象庁
+; R
+Q: Which ministry kept Japan Standard Time in 1994?
+A: Posts | Finance | MITI | Weather Agency
+
+#2983
+; JP: アメリカの大統領就任式が行われるのは、いつと決められている？ | １月２０日 / ２月２０日 / ５月２０日 / ７月２０日
+; K
+Q: On what date is a US president inaugurated?
+A: January 20 | February 20 | May 20 | July 20
+
+#2984
+; JP: 大都市の居住者が地方に移住し就職する事を？ | Ｉターン / Ｕターン / Ｔターン / Ｏターン
+; R
+Q: What is moving from a big city to a country job called?
+A: I-turn | U-turn | T-turn | O-turn
+
+#2985
+; JP: 中国共産党が発行する新聞は？ | 人民日報 / 中華日報 / 共産日報 / 赤旗
+; K
+Q: Which newspaper does the Chinese Communist Party publish?
+A: People's Daily | China Daily | Communist Daily | Akahata
+
+#2986
+; JP: ジブラルタル海峡の語源となった、ジブラルタルは現在はどこの領土？ | イギリス / フランス / スペイン / ベルギー
+; K
+Q: Gibraltar, which names the Strait, is now whose territory?
+A: Britain | France | Spain | Belgium
+
+#2987
+; JP: 銀行では頭取、信託銀行では社長。それでは信用金庫では何という？ | 理事長 / 会長 / 統括長 / 元締
+; R
+Q: A bank has a president. What is the head of a shinkin bank?
+A: Rijicho | Kaicho | Tokatsucho | Motojime
+
+#2988
+; JP: アメリカの大統領官邸はホワイトハウス。ではフランス大統領官邸は？ | エリーゼ宮 / クイリナーレ宮殿 / ベルサイユ宮殿 / バッキンガム宮殿
+; K
+Q: The US has the White House. What is the French president's home?
+A: Elysee Palace | Quirinal | Versailles | Buckingham
+
+#2989
+; JP: 銀行等で、お金の受渡しに使われる小さな盆を何という？ | カートン / テラー / トナー / ブランカ
+; R
+Q: What is the little tray used to pass money at a bank called?
+A: Carton | Teller | Toner | Blanca
+
+#2990
+; JP: イギリスでマンション・ハウスと　いえば誰の官邸を指す？ | ロンドン市長 / ダイアナ妃 / チャールズ皇太子 / 知事
+; K
+Q: In Britain, whose official residence is the Mansion House?
+A: Lord Mayor | Princess Diana | Prince Charles | Governor
+
+#2991
+; JP: 三公社五現業のうち残っているのは郵政・印刷・固有林野と何？ | 造幣局 / 輸入公社 / 塩専売 / 税関
+; R
+Q: Japan's state firms left: Posts, Printing, Forests and?
+A: The Mint | Import Corp. | Salt Monopoly | Customs
+
+#2992
+; JP: 次のうち、最も多くの国を通過しているのは？ | 北回帰線 / 南回帰線 / 赤道 / グリニッジ標準線
+; K
+Q: Which of these lines passes through the most countries?
+A: T. of Cancer | T. of Capricorn | Equator | Greenwich
+
+#2993
+; JP: 晴天白実満地紅旗といえば、どこの国旗？ | 中華民国 / 大韓民国 / 中華人民共和国 / ミャンマー
+; K
+Q: Whose flag is "Blue Sky, White Sun, Red Earth"?
+A: Rep. of China | South Korea | PR China | Myanmar
+
+#2994
+; JP: 日本の日銀に相当するアメリカの　銀行は？ | 連邦準備銀行 / 連邦総合銀行 / 連邦議会銀行 / 連邦政府銀行
+; K
+Q: Which US bank is like the Bank of Japan?
+A: Federal Reserve | Fed. General | Fed. Congress | Fed. Gov't
+
+#2995
+; JP: ＥＣ加盟国の中で最も小さな国は？ | ルクセンブルグ / バチカン共和国 / モナコ公国 / カリオストロ公国
+; K - JP joke answer: Cagliostro (from Lupin III)
+Q: Which is the smallest EC member state?
+A: Luxembourg | Vatican | Monaco | Cagliostro
+
+#2996
+; JP: 世界のエメラルドの９０％を産出　している国は？ | コロンビア / ボリビア / マダガスカル / ラトビア
+; K
+Q: Which country produces 90% of the world's emeralds?
+A: Colombia | Bolivia | Madagascar | Latvia
+
+#2997
+; JP: チェルネンコ書記長の崩御によって書記長に就任した人は誰？ | ゴルバチョフ / レーニン / フルシチョフ / ザンギエフ
+; K - JP joke answer Zangief (Street Fighter II)
+Q: Who became general secretary after Chernenko died?
+A: Gorbachev | Lenin | Khrushchev | Zangief
+
+#2998
+; JP: レーニンの妻、クレープスカヤが　始めた運動は？ | ピオネール / ビクソール / クレオール / クレゾール
+; K
+Q: Which movement did Lenin's wife Krupskaya start?
+A: Pioneers | Bixol | Creole | Cresol
+
+#2999
+; JP: フランスのジスカール・デスタン　大統領が提唱して始まったのは？ | サミット / ガット / 国連安保理 / Ｇ７
+; K - FIXED: JP wrong answer "G7" grew from the same summits; replaced with OECD
+Q: What did French President Giscard d'Estaing start?
+A: The summits | GATT | UN Sec. Council | OECD
+
+#3000
+; JP: 無限責任社員と有限責任社員から　なる会社は？ | 合資会社 / 同志会社 / 増資会社 / 同士会社
+; K
+Q: Which company has both unlimited and limited partners?
+A: Ltd partnership | Comrade co. | Capital-up co. | Fellow co.
+
+#3001
+; JP: 企業規模の拡大によって増してくる利潤を何という？ | 規模の利益 / 拡大利潤 / 流動資産 / 魔法の利益
+; K
+Q: What are the gains that grow as a firm gets bigger?
+A: Scale economies | Growth profit | Current assets | Magic profit
+
+#3002
+; JP: 総理大臣が行う労働争議の解決を　何という？ | 緊急調整 / 緊急調停 / 緊急調節 / 緊急調査
+; R
+Q: What is a labor dispute settled by the prime minister called?
+A: Kinkyu Chosei | Kinkyu Chotei | Kinkyu Chosetsu | Kinkyu Chosa
+
+#3003
+; JP: ＧＨＱのマッカーサー司令が愛用　したパイプはどれ？ | コーン / ボーン / ポーン / ダンヒル
+; K
+Q: Which pipe did GHQ's General MacArthur favor?
+A: Corncob | Bone | Pawn | Dunhill
+
+#3004
+; JP: 韓国・台湾・シンガポール・香港のＮＩＥＳの俗称を何という？ | フォードラゴンズ / フォータイガース / フォーライオンズ / フォーリーブス
+; K - FIXED: JP wrong answer "Four Tigers" is the usual English name; replaced with "Four Eagles"
+Q: What are S. Korea, Taiwan, Singapore and Hong Kong called?
+A: Four Dragons | Four Eagles | Four Lions | Four Leaves
+
+#3005
+; JP: １９９２年大前研一氏を中心に発足させた超党派的政策集団の名は？ | 平成維新の会 / 平成海援隊 / 平成新撰組 / 平成研一一家
+; R
+Q: What policy group did Kenichi Ohmae start in 1992?
+A: Heisei Ishin | Kaientai | Shinsengumi | Kenichi Ikka
+
+#3006
+; JP: 江田五月社民連代表が旗揚げした　超党派議員集団の名は？ | シリウス / アンタレス / プロメテウス / ペテルギウス
+; R
+Q: What is the cross-party group founded by Satsuki Eda called?
+A: Sirius | Antares | Prometheus | Betelgeuse
+
+#3007
+; JP: 行政の適正運用の確保を図る為に　行動する人を何という？ | オンブズマン / スポークスマン / コミンフォルム / ルフールマン
+; K
+Q: Who acts to keep government running properly for citizens?
+A: Ombudsman | Spokesman | Cominform | Refoulement
+
+; ---- Politics & economy, tier 4 ----
+#3024
+; JP: 静かなインフレと呼ばれる、物価がゆるやかに上昇するインフレは？ | クリーピング / マロリーニ / グスタフ / スローモー
+; K
+Q: What is a slow, "quiet" rise in prices called?
+A: Creeping | Mallorini | Gustav | Slow-mo
+
+#3025
+; JP: 賃貸の信用関係において、代表的なのは商業信用と何？ | 消費信用 / 個人信用 / 担保信用 / 保証信用
+; K
+Q: The main kinds of credit are commercial credit and what?
+A: Consumer | Personal | Secured | Guaranteed
+
+#3026
+; JP: 民本主義で知られる日本の政治学者は誰？ | 吉野作造 / 内田博磐 / 吉岡大紀 / 舛添要一
+; R
+Q: Which scholar is known for "minponshugi" democracy?
+A: Sakuzo Yoshino | Hiroiwa Uchida | Daiki Yoshioka | Yoichi Masuzoe
+
+#3027
+; JP: 近代政治学の祖で「君主論」の作者は誰？ | マキャベリ / ゲインズ / マックスウェバー / フランクリン
+; K
+Q: Who founded modern political science and wrote "The Prince"?
+A: Machiavelli | Keynes | Max Weber | Franklin
+
+#3028
+; JP: デスタン大統領の提唱で開かれた、第一回先進国首脳会議の開催地は？ | ランブイエ / ランパンテ / カパリーノ / サセッティ
+; K
+Q: Where was the first G6 summit held, in 1975?
+A: Rambouillet | Rampante | Caparino | Sassetti
+
+#3029
+; JP: 千代田区永田町２−３−１にある建物は？ | 首相官邸 / 国会議事堂 / 衆議院会館 / 最高裁判所
+; R
+Q: Which building is at 2-3-1 Nagatacho, Chiyoda, Tokyo?
+A: PM's residence | Diet Building | Lower House | Supreme Court
+
+#3030
+; JP: 政治学の父と呼ばれる古代ギリシャの学者は？ | アリストテレス / ソクラテス / プラトン / ロンバイユ
+; K
+Q: Which Greek scholar is called the father of political science?
+A: Aristotle | Socrates | Plato | Rombaille
+
+#3031
+; JP: ９４年現在、最も多く総理大臣を輩出している県は？ | 山口県 / 新潟県 / 山梨県 / 茨城県
+; R
+Q: By 1994, which prefecture had the most prime ministers?
+A: Yamaguchi | Niigata | Yamanashi | Ibaraki
+
+#3032
+; JP: 予算の提出権をもっている機関は？ | 内閣 / 経済企画庁 / 衆議院 / 大蔵省
+; R
+Q: Which body has the right to submit Japan's budget?
+A: The Cabinet | Planning Agency | Lower House | Finance Min.
+
+#3033
+; JP: 孫文の三民主義とは、民族主義・民権主義と後一つは何？ | 民生主義 / 人民主義 / 民国主義 / 民間主義
+; K
+Q: Sun Yat-sen's 3 principles: nationalism, democracy and what?
+A: Livelihood | Populism | Republicanism | Privatism
+
+#3034
+; JP: ユダヤ人によるイスラエル建国で結実したといわれる運動は？ | シオニズム / パレニズム / ジオニズム / インティファーダ
+; K
+Q: Which movement bore fruit in the founding of Israel?
+A: Zionism | Palenism | Zeonism | Intifada
+
+#3035
+; JP: 中江兆民が訳したルソーの著書は？ | 社会契約論 / 社会共正論 / 社会実践論 / 社会公民論
+; R
+Q: Which Rousseau book did Chomin Nakae translate?
+A: Social Contract | Social Justice | Social Practice | Social Civics
+
+#3036
+; JP: 憲政の神様と呼ばれた人物は？ | 尾崎行雄 / 真田重蔵 / 景浦将 / 山下実
+; R
+Q: Who was called the god of constitutional politics?
+A: Yukio Ozaki | Jyuzo Sanada | Masaru Kageura | M. Yamashita
+
+#3037
+; JP: 自民党本部にある学校は[?][?]大学院？ | 中央政治 / 指導政治 / 一極政治 / 独裁政治
+; R
+Q: The LDP runs a school: the ____ Graduate School.
+A: Chuo Seiji | Shido Seiji | Ikkyoku Seiji | Dokusai Seiji
+
+#3038
+; JP: 衆・参議院議長室に飾れられているのは誰の絵？ | 東山魁夷 / ルノアール / 横山大観 / ミレー
+; R - not verified
+Q: Whose painting hangs in the Diet speakers' offices?
+A: K. Higashiyama | Renoir | T. Yokoyama | Millet
+
+#3039
+; JP: アムネスティ・インターナショナルの本部のある都市は？ | ロンドン / パリ / ブリュッセル / メルボルン
+; K
+Q: In which city is Amnesty International's headquarters?
+A: London | Paris | Brussels | Melbourne
+
+#3040
+; JP: ソ連・東欧の変革を受けて、通常戦力の半減をうたった条約は？ | ＣＦＥ / ＩＣＥ / ＢＥＣ / ＧＰＸ
+; K
+Q: Which treaty cut conventional forces after the Cold War?
+A: CFE | ICE | BEC | GPX
+
+#3041
+; JP: 次のうち、社会党からでた総理大臣は誰？ | 片山哲 / 松岡洋右 / 小磯国昭内 / 石橋湛山
+; R
+Q: Which of these prime ministers came from the Socialist Party?
+A: Tetsu Katayama | Yosuke Matsuoka | Kuniaki Koiso | T. Ishibashi
+
+#3042
+; JP: 次のうち、首相官邸で“あかずの門”と呼ばれているのは？ | 坂下門 / 安土門 / 通用門 / 西門
+; R - not verified
+Q: Which gate of the PM's residence is the "never-opened gate"?
+A: Sakashita Gate | Azuchi Gate | Service Gate | West Gate
+
+#3043
+; JP: 賃金上昇が原因で、物価が上がる　インフレを[?][?]インフレという？ | コストプッシュ / コストアップ / コストライズ / コストウィズ
+; K
+Q: Inflation caused by rising wages is called ____ inflation.
+A: Cost-push | Cost-up | Cost-rise | Cost-with
+
+#3044
+; JP: フランスの大統領官邸はエリーゼ宮では、イタリアは[?][?]宮殿と呼ぶ？ | クイリナーレ / エスピナード / マウリシオ / ベルトラン
+; K
+Q: France has the Elysee. What is the Italian president's palace?
+A: Quirinal | Espinardo | Mauricio | Beltran
+
+#3045
+; JP: 米ドルやスイスフランの様にすぐに交換できる通貨を何という？ | ハードカレンシー / イージーチェンジ / ハードカスタマー / カレントチェンジ
+; K
+Q: The dollar and Swiss franc are what kind of currency?
+A: Hard currency | Easy change | Hard customer | Current change
+
+#3046
+; JP: 世界で唯一国旗の裏と表のデザインが違う国は？ | パラグアイ / マレーシア / メキシコ / ネパール
+; K
+Q: Which is the only country whose flag differs front and back?
+A: Paraguay | Malaysia | Mexico | Nepal
+
+#3047
+; JP: 大衆決起を意味するアラビア語でパレスチナ人抵抗運動を示す言葉は？ | インティファーダ / インテグラーレ / モサド / スペツナズ
+; K
+Q: Which Arabic word names the Palestinian uprising?
+A: Intifada | Integrale | Mossad | Spetsnaz
+
+#3048
+; JP: ブレトン・ウッズ機構といわれるのはＩＭＦと何銀行を総称したもの？ | 国際復興開発 / 国際通貨準備 / 国際金利安定 / 国際修好通商
+; K
+Q: The Bretton Woods institutions are the IMF and which bank?
+A: World Bank | Reserve Bank | Rate Bank | Trade Bank
+
+#3049
+; JP: １９８９年海部内閣の下で取り上げられた事件といえば？ | パチンコ疑惑 / リクルート事件 / ＫＤＤ事件 / 共和事件
+; R
+Q: Which scandal came up under the Kaifu cabinet in 1989?
+A: Pachinko | Recruit | KDD | Kyowa
+
+#3050
+; JP: 自民党派閥の中で最も長い歴史を　誇る宏池会の初代会長は誰？ | 池田勇人 / 佐藤栄作 / 岸信介 / 大平正芳
+; R
+Q: Who first led Kochikai, the LDP's oldest faction?
+A: Hayato Ikeda | Eisaku Sato | Nobusuke Kishi | Masayoshi Ohira
+
+#3051
+; JP: 歴代内閣総理大臣の中で水産講習所卒という肩書きを持つのは？ | 鈴木善幸 / 大平正芳 / 山本権兵衛 / 高橋是清
+; R
+Q: Which prime minister graduated from the Fisheries Institute?
+A: Zenko Suzuki | Masayoshi Ohira | Gonbee Yamamoto | K. Takahashi
+
+#3052
+; JP: ’９４地球開発サミットが行われたブラジルの都市は？ | リオデジャネイロ / ブラジリア / サンテブルグ / サンパウロ
+; K - FIXED: JP says '94; the Earth Summit in Brazil was in 1992
+Q: In which Brazilian city was the 1992 Earth Summit held?
+A: Rio de Janeiro | Brasilia | Santeburg | Sao Paulo
+
+#3053
+; JP: 次のうち、Ｇ１０に加盟していない国はどれ？ | ロシア / オランダ / ベルギー / スウェーデン
+; K
+Q: Which of these countries is NOT in the G10?
+A: Russia | Netherlands | Belgium | Sweden
+
+#3054
+; JP: 先進国政府で構成する主要債券国　会議を[?][?]会議という？ | パリ / ローマ / ロンドン / 東京
+; K
+Q: The group of creditor governments is the ____ Club.
+A: Paris | Rome | London | Tokyo
+
+#3055
+; JP: ９２年２月に欧州理事会で合意を　みた欧州連合条約を何条約という？ | マーストリヒト / アムネスティ / ジュネーブ / サザーランド
+; K
+Q: What is the EU treaty signed in February 1992 called?
+A: Maastricht | Amnesty | Geneva | Sutherland

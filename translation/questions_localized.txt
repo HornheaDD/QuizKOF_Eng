@@ -9220,3 +9220,164 @@ Q: Which British prime minister was called "the Iron Lady"?
 A: M. Thatcher | Golda Meir | Indira Gandhi | Benazir Bhutto
 Src: https://en.wikipedia.org/wiki/Margaret_Thatcher
 Status: ok
+
+#2980
+; WAS: Who translated "bank" into Japanese as "ginko"? | E. Shibusawa
+Q: Which economist wrote "The Wealth of Nations" (1776)?
+A: Adam Smith | J.M. Keynes | Karl Marx | David Ricardo
+Src: https://en.wikipedia.org/wiki/The_Wealth_of_Nations
+Status: ok
+
+#2981
+; WAS: Which way does Japan's National Diet Building face? | Northeast
+Q: What is the president's White House office called?
+A: Oval Office | East Room | Blue Room | Map Room
+Src: https://en.wikipedia.org/wiki/Oval_Office
+Status: ok
+
+#2982
+; WAS: Which ministry kept Japan Standard Time in 1994? | Posts
+Q: Which London district gives its name to GMT?
+A: Greenwich | Kew | Westminster | Chelsea
+Src: https://en.wikipedia.org/wiki/Greenwich_Mean_Time
+Status: ok
+
+#2984
+; WAS: What is moving from a big city to a country job called? | I-turn
+Q: US migration to the warm South and West is to the "____ Belt".
+A: Sun | Rust | Bible | Corn
+Src: https://en.wikipedia.org/wiki/Sun_Belt
+Status: ok
+
+#2987
+; WAS: A bank has a president. What is the head of a shinkin bank? | Rijicho
+Q: Who chaired the US Federal Reserve in 1995?
+A: Alan Greenspan | Paul Volcker | Robert Rubin | Lloyd Bentsen
+Src: https://en.wikipedia.org/wiki/Alan_Greenspan
+Status: ok
+
+#2989
+; WAS: What is the little tray used to pass money at a bank called? | Carton
+Q: What is a bank's counter clerk who handles cash called?
+A: Teller | Broker | Auditor | Underwriter
+Src: https://en.wikipedia.org/wiki/Bank_teller
+Status: ok
+
+#2991
+; WAS: Japan's state firms left: Posts, Printing, Forests and? | The Mint
+Q: Which US agency makes the nation's coins?
+A: The Mint | The Treasury | The Fed | The IRS
+Src: https://en.wikipedia.org/wiki/United_States_Mint
+Status: ok
+
+#3002
+; WAS: What is a labor dispute settled by the prime minister called? | Kinkyu Chosei
+Q: Which president fired striking air traffic controllers in 1981?
+A: Ronald Reagan | Jimmy Carter | George Bush | Gerald Ford
+Src: https://en.wikipedia.org/wiki/Professional_Air_Traffic_Controllers_Organization_(1968)
+Status: ok
+
+#3005
+; WAS: What policy group did Kenichi Ohmae start in 1992? | Heisei Ishin
+Q: Which party did Ross Perot launch in 1995?
+A: Reform Party | Green Party | Libertarian | Independence
+Src: https://en.wikipedia.org/wiki/Reform_Party_of_the_United_States_of_America
+Status: ok
+
+#3006
+; WAS: What is the cross-party group founded by Satsuki Eda called? | Sirius
+Q: What was Reagan's Strategic Defense Initiative nicknamed?
+A: Star Wars | Star Trek | Moonshot | Sky Shield
+Src: https://en.wikipedia.org/wiki/Strategic_Defense_Initiative
+Status: ok
+
+#3026
+; WAS: Which scholar is known for "minponshugi" democracy? | Sakuzo Yoshino
+Q: Who wrote "The End of History and the Last Man" (1992)?
+A: F. Fukuyama | S. Huntington | Noam Chomsky | H. Kissinger
+Src: https://en.wikipedia.org/wiki/The_End_of_History_and_the_Last_Man
+Status: ok
+
+#3029
+; WAS: Which building is at 2-3-1 Nagatacho, Chiyoda, Tokyo? | PM's residence
+Q: What is the address of the British prime minister?
+A: 10 Downing St. | 11 Downing St. | 1 Whitehall | 221B Baker St.
+Src: https://en.wikipedia.org/wiki/10_Downing_Street
+Status: ok
+
+#3031
+; WAS: By 1994, which prefecture had the most prime ministers? | Yamaguchi
+Q: Which US state is called the "Mother of Presidents"?
+A: Virginia | Ohio | New York | Massachusetts
+Src: https://en.wikipedia.org/wiki/Virginia
+Status: ok
+
+#3032
+; WAS: Which body has the right to submit Japan's budget? | The Cabinet
+Q: In the US, which body must start all tax bills?
+A: The House | The Senate | The Cabinet | Supreme Court
+Src: https://en.wikipedia.org/wiki/Origination_Clause
+Status: ok
+
+#3035
+; WAS: Which Rousseau book did Chomin Nakae translate? | Social Contract
+Q: Who wrote "Leviathan" (1651)?
+A: Thomas Hobbes | John Locke | Rousseau | David Hume
+Src: https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)
+Status: ok
+
+#3036
+; WAS: Who was called the god of constitutional politics? | Yukio Ozaki
+Q: Who is called the "Father of the Constitution" in the US?
+A: James Madison | G. Washington | T. Jefferson | John Adams
+Src: https://en.wikipedia.org/wiki/James_Madison
+Status: ok
+
+#3037
+; WAS: The LDP runs a school: the ____ Graduate School. | Chuo Seiji
+Q: The Kennedy School of Government is part of which university?
+A: Harvard | Yale | Princeton | Georgetown
+Src: https://en.wikipedia.org/wiki/Harvard_Kennedy_School
+Status: ok
+
+#3038
+; WAS: Whose painting hangs in the Diet speakers' offices? | K. Higashiyama
+Q: Leutze's famous painting shows Washington crossing the ____.
+A: Delaware | Potomac | Hudson | Ohio
+Src: https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware
+Status: ok
+
+#3041
+; WAS: Which of these prime ministers came from the Socialist Party? | Tetsu Katayama
+Q: Which British party did prime minister Harold Wilson lead?
+A: Labour | Conservative | Liberal | SDP
+Src: https://en.wikipedia.org/wiki/Harold_Wilson
+Status: ok
+
+#3042
+; WAS: Which gate of the PM's residence is the "never-opened gate"? | Sakashita Gate
+Q: Which Berlin gate stood right by the Wall?
+A: Brandenburg | Ishtar | Arc | Golden
+Src: https://en.wikipedia.org/wiki/Brandenburg_Gate
+Status: ok
+
+#3049
+; WAS: Which scandal came up under the Kaifu cabinet in 1989? | Pachinko
+Q: Which scandal over Arkansas land deals dogged Bill Clinton?
+A: Whitewater | Watergate | Iran-Contra | Abscam
+Src: https://en.wikipedia.org/wiki/Whitewater_controversy
+Status: ok
+
+#3050
+; WAS: Who first led Kochikai, the LDP's oldest faction? | Hayato Ikeda
+Q: Which party was Abraham Lincoln elected president for?
+A: Republican | Democratic | Whig | Federalist
+Src: https://en.wikipedia.org/wiki/Abraham_Lincoln
+Status: ok
+
+#3051
+; WAS: Which prime minister graduated from the Fisheries Institute? | Zenko Suzuki
+Q: Where did Bill Clinton study as a Rhodes Scholar?
+A: Oxford | Cambridge | Harvard | Yale
+Src: https://en.wikipedia.org/wiki/Bill_Clinton
+Status: ok
