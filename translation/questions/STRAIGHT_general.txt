@@ -7,44 +7,664 @@
 
 ; ---- General knowledge, tier 1 ----
 #3520
+; JP: １８８８年、空気入りのゴムタイヤを発明した人は？ | ダンロップ / ブリジストン / グッドイヤー / タンロッフ
+; K - JP wrong answer "Tunlop" is a pun
 Q: Who invented the pneumatic rubber tire in 1888?
 A: Dunlop | Bridgestone | Goodyear | Tunlop
 
+#3521
+; JP: １９３１年に法大が合宿して以来、ラグビーのメッカとなった高原は？ | 菅平 / 花園 / 北海道 / 奥多摩
+; R
+Q: Which highland is the mecca of rugby training camps?
+A: Sugadaira | Hanazono | Hokkaido | Okutama
+
 #3522
+; JP: １９５４年に建造された、世界初の原子力潜水艦の名前は？ | ノーチラス号 / ダグラス号 / マンチェスター号 / ユーフラテス号
+; K
 Q: Name the first nuclear submarine, built in 1954.
 A: Nautilus | Douglas | Manchester | Euphrates
 
 #3523
+; JP: １９９１年６月に、今世紀最大の　噴火をしたフィリピンの山は？ | ピナトゥボ / モンプレー / セントヘレンズ / モンブラン
+; K
 Q: Which Philippine volcano had the century's biggest eruption?
 A: Pinatubo | Mont Pelee | St. Helens | Mont Blanc
 
+#3524
+; JP: 毛利さんと一緒にスペースシャトルで宇宙に飛んだのは？ | コイ / イカ / イヌ / 愛人
+; R - JP joke answer: "a lover"
+Q: Which animals flew on the space shuttle with Mamoru Mohri?
+A: Carp | Squid | Dogs | A lover
+
 #3525
+; JP: ９２年、宇宙飛行士毛利衛さんが　乗ったスペースシャトルの名前は？ | エンデバー / サンデバー / ランデバー / ディスカバリー
+; R - JP wrong answers pun on "Endeavour"
 Q: In 1992, astronaut Mamoru Mohri flew on which space shuttle?
 A: Endeavour | Sundeavour | Rendeavour | Discovery
 
+#3526
+; JP: １９９２年発表された、イギリスの長者番付で、第一位となったのは？ | エリザベス女王 / サッチャー前首相 / ダイアナ妃 / チャールズ皇太子
+; C - not verified
+Q: Who topped Britain's 1992 rich list?
+A: Queen Elizabeth | Mrs. Thatcher | Princess Diana | Prince Charles
+
+#3527
+; JP: １９９３年、伊勢にオープンした　時代村は？ | 戦国時代村 / 日光江戸村 / ハウステンボス村 / ディズニー村
+; R
+Q: Which "period village" opened in Ise in 1993?
+A: Sengoku Village | Nikko Edomura | Huis Ten Bosch | Disney Village
+
 #3528
+; JP: １９９３年に流行した古着を用いたファッションを？ | グランジ / アイビー / ワーカーズ / コンサバ
+; K
 Q: What 1993 fashion trend was built around secondhand clothes?
 A: Grunge | Ivy | Workwear | Preppy
 
+#3529
+; JP: １９９３年流行したソールの非常に厚いサンダルや靴は？ | サボ / ローファー / サイドゴア / デザブー
+; C - not verified
+Q: What were 1993's thick-soled shoes called?
+A: Sabots | Loafers | Side gores | Dezaboo
+
+#3530
+; JP: 一万円札に描かれている鳥はキジ。では、千円札は？ | ツル / ヒバリ / トキ / キングギドラ
+; R - JP joke answer: King Ghidorah
+Q: Which bird is on the 1,000 yen note?
+A: Crane | Skylark | Crested ibis | King Ghidorah
+
 #3531
+; JP: ＣＤ（コンパクトディスク）の　　最大録音時間は？ | ７４分 / ４分 / ３４秒 / 無制限
+; K
 Q: What is the maximum playing time of a CD?
 A: 74 minutes | 4 minutes | 34 seconds | Unlimited
 
 #3532
+; JP: Ｆ−１マシンに装備が義務付けられているものは？ | バックミラー / ワイパー / ウィンカー / エアバック
+; K
 Q: Which of these must an F1 car be fitted with?
 A: Rear mirrors | Wipers | Turn signals | Airbag
 
 #3533
+; JP: Ｆ−１の運転席や飛行機の操縦席のことを英語で何という？ | コックピット / キックピット / カックピット / ケックピット
+; K
 Q: What is the driver's seat of an F1 car or a plane called?
 A: Cockpit | Kickpit | Cackpit | Keckpit
 
+#3534
+; JP: ＪＡＳ規格で、麺の太さが最も細いのは何？ | そうめん / きしめん / うどん / そば
+; R
+Q: Which noodle is the thinnest by Japan's JAS standard?
+A: Somen | Kishimen | Udon | Soba
+
+#3535
+; JP: ＮＡＳＡの宇宙開発で、宇宙初の　日本食として選ばれたのは？ | 梅干 / めんたい / ふぐの肝 / ごはん
+; R - not verified
+Q: Which was the first Japanese food NASA chose for space?
+A: Umeboshi | Mentaiko | Fugu liver | Rice
+
+#3536
+; JP: あみだ笠をかぶり、徳利を下げた　狸の焼物といえば、何焼き？ | 信楽焼 / イカ刺し / たこ焼き / 今川焼き
+; R - JP wrong answers are foods ("-yaki")
+Q: Tanuki statues with a straw hat and a sake flask are which ware?
+A: Shigaraki | Squid sashimi | Takoyaki | Imagawayaki
+
+#3537
+; JP: ある年齢の人が、あと何年生きられるかを計算した平均数値は？ | 平均余命 / 平均寿命 / 平均人生 / 平均生存期間
+; K
+Q: Average years left to live at a given age is?
+A: Life expectancy | Lifespan | Life | Survival time
+
 #3538
+; JP: 次のうち、一番面積が広い大陸は？ | アフリカ大陸 / 本州 / オーストラリア / 南極大陸
+; K - JP lists Honshu as a joke option; Asia (largest) is not an option
 Q: Which of these is the largest continent?
 A: Africa | Honshu | Australia | Antarctica
 
+#3539
+; JP: いつも、お菓子を口にしている　　人たちの俗称は？ | 小鳥族 / ヨダレ族 / カニ族 / ナマケモノ族
+; R - not verified
+Q: What are people who are always snacking nicknamed?
+A: Little birds | Drool tribe | Crab tribe | Sloth tribe
+
+#3540
+; JP: 「桃太郎」で、最初に家来になった動物は？ | 犬 / うさぎ / とんぼ / バッタ
+; K
+Q: In "Momotaro", which animal was first to join him?
+A: Dog | Rabbit | Dragonfly | Grasshopper
+
 #3541
+; JP: 約３００万点の作品を所蔵しているニューヨークの美術館は？ | メトロポリタン / ルーブル / バッキンガム / ノートルダム
+; K
 Q: Which New York art museum holds about 3 million works?
 A: Metropolitan | Louvre | Buckingham | Notre Dame
+
+#3542
+; JP: 寿司に「笹の葉」を入れる理由は？ | 防腐効果 / 見た目がきれい / 香りを楽しむ / 森林浴効果
+; C
+Q: Why are bamboo leaves put in with sushi?
+A: Keeps it fresh | Looks pretty | For the scent | Forest air
+
+#3543
+; JP: 寿司屋で「ガリ」といえばショウガでは、「ナミダ」は？ | ワサビ / カラシ / お茶 / しょうゆ
+; R
+Q: At sushi bars "gari" is ginger. What is "namida" ("tears")?
+A: Wasabi | Mustard | Tea | Soy sauce
+
+#3544
+; JP: ことわざで、男が敷居をまたぐと　何人の敵がいるという？ | ７人 / １人 / １３人 / １８人
+; R
+Q: A proverb says a man outside his gate has how many foes?
+A: 7 | 1 | 13 | 18
+
+#3545
+; JP: ことわざで、「立っているものは、[?][?]でも使え」？ | 親 / 猫 / 坊主 / ハサミ
+; R
+Q: "Use anyone standing, even your ____," says a proverb.
+A: Parent | Cat | Monk | Scissors
+
+#3546
+; JP: ことわざで、「老いては誰に従え」という？ | 子 / 孫 / 嫁 / 自分
+; R
+Q: "When old, obey your ____," says the proverb.
+A: Child | Grandchild | Daughter-in-law | Self
+
+#3547
+; JP: ことわざ「人を呪わば穴二つ」の　穴とは？ | 墓穴 / 尻の穴 / へその穴 / 堪忍袋の穴
+; R
+Q: "Curse someone and dig two holes." What are the holes?
+A: Graves | Butt holes | Navels | Patience holes
+
+#3548
+; JP: にきびのことを英語で何という？ | アクネ / ドクネ / ウミネ / イヤネ
+; K - JP wrong answers are made-up words
+Q: What is "nikibi" (pimples) in English?
+A: Acne | Dokne | Umine | Iyane
+
+#3549
+; JP: 「円柱」という意味の新聞や雑誌の囲み記事を？ | コラム / ラムネ / ネーム / レイアウト
+; K
+Q: Which word for a boxed newspaper article comes from "pillar"?
+A: Column | Ramune | Name | Layout
+
+#3550
+; JP: 「山の頂上」という意味の　　　　先進国首脳会議の通称といえば？ | サミット / Ｇ７ / コミット / グローバル
+; K
+Q: Which name for the leaders' summit means "mountaintop"?
+A: Summit | G7 | Commit | Global
+
+#3551
+; JP: やぐら、うちわ、祇園、から　　　連想される楽器は？ | 太鼓 / トロンボーン / 鐘 / 拍子木
+; R
+Q: Yagura, uchiwa fans and Gion suggest which instrument?
+A: Taiko drum | Trombone | Bell | Clappers
+
+#3552
+; JP: アイスクリームやピザなどの上に、好みの食べ物をのせることを？ | トッピング / モッピング / ラッピング / 気前良くね！
+; K - JP joke answer: "Be generous!"
+Q: What is putting extra food on ice cream or pizza called?
+A: Topping | Mopping | Wrapping | Be generous!
+
+#3553
+; JP: アイヌの伝説に出てくる、大きな　フキの葉の下にいる小人たちを？ | コロボックル / 毛虫 / ゲジゲジ君 / ぼのぼの
+; R - JP wrong answers include Bonobono (manga)
+Q: Who are the Ainu legend's little people under leaves?
+A: Korobokkuru | Caterpillars | Gejigeji-kun | Bonobono
+
+#3554
+; JP: アスパラガスの茎についている、　三角形の葉の俗称は？ | ハカマ / キモノタビ / タレ / マワシ
+; R
+Q: What are asparagus's triangle leaves called in Japan?
+A: Hakama | Kimono tabi | Tare | Mawashi
+
+#3555
+; JP: アマゾン川に生息する淡水魚で、　世界最大の魚といえば？ | ピラルク / ナマズ / イトウ / 大フナ
+; C - FIXED: JP calls it the world's largest fish; it is one of the largest freshwater fish
+Q: Which giant Amazon fish is a top freshwater giant?
+A: Arapaima | Catfish | Huchen | Giant carp
+
+#3556
+; JP: アメリカではサブウェイと呼ばれる乗り物を、フランスでは何という？ | メトロ / チュウトロ / オオトロ / トトロ
+; K - JP wrong answers pun on "toro" (Totoro)
+Q: What is the US "subway" called in France?
+A: Metro | Chutoro | Otoro | Totoro
+
+#3557
+; JP: アメリカの国旗に描かれている　　星の数は、全部で幾つ？ | ５０ / ４５ / ６０ / ５００
+; K
+Q: How many stars are on the US flag?
+A: 50 | 45 | 60 | 500
+
+#3558
+; JP: アメリカの通貨はドル。　　　　　では、イタリアの通貨は？ | リラ / ウォン / ペソ / フラン
+; K
+Q: America's currency is the dollar. What is Italy's?
+A: Lira | Won | Peso | Franc
+
+#3559
+; JP: アメリカ国防相の通称は、　　　　その建物の形状からなんという？ | ペンタゴン / ログハウス / コンベンション / ホワイトハウス
+; K
+Q: What is the US defense HQ called, from its shape?
+A: Pentagon | Log house | Convention | White House
+
+#3560
+; JP: アメリカ西海岸で、ケーブルカーや霧で有名な都市は？ | サンフランシスコ / ロサンジェルス / サンディエゴ / シアトル
+; K
+Q: Which US west coast city is famous for cable cars and fog?
+A: San Francisco | Los Angeles | San Diego | Seattle
+
+#3561
+; JP: アルプス山中の遭難者救助で　　　活躍する、スイス原産の大型犬は？ | セントバーナード / ドーベルマン / サルキー / 秋田犬
+; K
+Q: Which big Swiss dog breed is famous for Alpine rescues?
+A: St. Bernard | Doberman | Saluki | Akita
+
+#3562
+; JP: イギリスの通貨はポンド。　　　　では、オランダの通貨は？ | ギルダー / リラ / ペニー / ダッグ
+; K
+Q: Britain's currency is the pound. What is the Netherlands'?
+A: Guilder | Lira | Penny | Dag
+
+#3563
+; JP: イギリスの賭博会社の呼び名は？ | ブックメーカー / カーメーカー / スーツメーカー / フードメーカー
+; K
+Q: What are Britain's betting companies called?
+A: Bookmakers | Carmakers | Suitmakers | Foodmakers
+
+#3564
+; JP: いちごは、[?][?]科の植物か？ | バラ / グミ / みかん / コカノキ
+; K
+Q: The strawberry belongs to the ____ family.
+A: Rose | Silverberry | Citrus | Coca
+
+#3565
+; JP: インドの神話に登場する、　　　　「ガネーシャ」とは、どんな動物？ | 象 / 猿 / 虎 / 蛇
+; K
+Q: In Indian myth, what kind of animal is Ganesha?
+A: Elephant | Monkey | Tiger | Snake
+
+#3566
+; JP: エスカレーターの傾斜角度として、定められているのは何度以内？ | ３０度 / ７７度 / 無制限 / ９０度
+; C - Japan's rule
+Q: By Japan's rules, an escalator's slope may be at most how steep?
+A: 30 degrees | 77 degrees | Unlimited | 90 degrees
+
+#3567
+; JP: エッセー「恋する伊勢物語」の　　著者は？ | 俵万智 / 椎名誠 / 吉本ばなな / 橋本治
+; R
+Q: Who wrote the essay "Koi Suru Ise Monogatari"?
+A: Machi Tawara | Makoto Shiina | B. Yoshimoto | Osamu Hashimoto
+
+#3568
+; JP: オートバイのアクロバティックな　乗り方で前輪を上げて走ることを？ | ウイリー / ウォーリー / ジャックナイフ / 曲芸
+; K
+Q: What is riding a motorbike with the front wheel up called?
+A: Wheelie | Wally | Jackknife | Stunt
+
+#3569
+; JP: オットセイは、[?][?]科の動物？ | アシカ / ラッコ / オットセイ / ハシカ
+; K
+Q: The fur seal belongs to the ____ family.
+A: Sea lion | Sea otter | Fur seal | Measles
+
+#3570
+; JP: オランダの「休日」という意味で、博多の祭りの名前で知られるのは？ | どんたく / でんがく / ねぶた / がんたく
+; R
+Q: Which Hakata festival is named from Dutch for "holiday"?
+A: Dontaku | Dengaku | Nebuta | Gantaku
+
+#3571
+; JP: オンタリオ湖と、エリー湖の　　　中間にある、有名な滝といえば？ | ナイアガラ滝 / イグアスの滝 / 那智の滝 / フリーフォール
+; K
+Q: Which famous falls lie between Lake Ontario and Lake Erie?
+A: Niagara | Iguazu | Nachi | Free Fall
+
+#3572
+; JP: カタクチイワシの子を、関東では　タズクリ。では、関西では？ | ゴマメ / ニボシ / ハマチ / メダカ
+; R
+Q: Baby anchovies are "tazukuri" in Kanto. What are they in Kansai?
+A: Gomame | Niboshi | Hamachi | Medaka
+
+#3573
+; JP: ガダニーニ、ストラディバリウス　といえば、どんな楽器？ | バイオリン / ピアノ / ドラム / ハーモニカ
+; K
+Q: Guadagnini and Stradivarius made which instruments?
+A: Violins | Pianos | Drums | Harmonicas
+
+#3574
+; JP: キビ、月見、みたらしといえば　　どんな食べ物？ | だんご / ブイヤベース / もち / ケーキ
+; R
+Q: Kibi, tsukimi and mitarashi are kinds of what?
+A: Dango | Bouillabaisse | Mochi | Cake
+
+#3575
+; JP: ギリシャ神話でゼウスなどの　　　神々が住んでいた山は？ | オリンポス / キリマンジャロ / エベレスト / サロンパス
+; K
+Q: In Greek myth, on which mountain did Zeus and the gods live?
+A: Olympus | Kilimanjaro | Everest | Salonpas
+
+#3576
+; JP: ギリシャ神話で、ロウで固めた　　羽根を付けて飛ぶのは？ | イカロス / タコロス / カニロス / エビロス
+; K - JP wrong answers pun on squid/octopus/crab/shrimp
+Q: In Greek myth, who flew with wings held with wax?
+A: Icarus | Takorus | Kanirus | Ebirus
+
+#3577
+; JP: ギリシャ神話の女神アフロディーテは、ローマ神話では何と呼ばれる？ | ヴィーナス / ボーナス / ポセイドン / バッカス
+; K
+Q: What is the Greek goddess Aphrodite called in Roman myth?
+A: Venus | Bonus | Poseidon | Bacchus
+
+#3578
+; JP: クロ、ヤマト、チャバネといった　種類がある虫は？ | ゴキブリ / 蚊 / ふんころがし / アリ
+; K
+Q: Which insect comes in black, Yamato and German types?
+A: Cockroach | Mosquito | Dung beetle | Ant
+
+#3579
+; JP: コーヒーの銘柄としてもおなじみのアフリカ大陸で一番高い山は？ | キリマンジャロ / エベレスト / Ｋ２ / チョモランマ
+; K
+Q: Which is Africa's highest mountain, also a coffee?
+A: Kilimanjaro | Everest | K2 | Qomolangma
+
+#3580
+; JP: ココナツミルクを酢酸系のナタ菌で発酵させ固形化したデザートを？ | ナタ・デ・ココ / ティラミス / ココ・ハ・ドコ / パンナコッタ
+; K
+Q: What is the jelly dessert of fermented coconut milk?
+A: Nata de coco | Tiramisu | Coco ha doko | Panna cotta
+
+#3581
+; JP: ゴルフ等の仲間内の大会を　　　　「コンペ」というが、何の略？ | コンペティション / コンプレックス / コンベンション / こん平とやろう！
+; K - JP joke answer: "Let's play with Konpei!"
+Q: A golf get-together is a "compe". Short for what?
+A: Competition | Complex | Convention | Compei Time!
+
+#3582
+; JP: サンドイッチに添えられるキュウリを酢で漬けた、西洋風食べ物を？ | ピクルス / キワノ / ライチ / うるぐす
+; K - JP joke answer: Urugusu (TV show)
+Q: What are the vinegared cucumbers served with sandwiches?
+A: Pickles | Kiwano | Lychee | Urugusu
+
+#3583
+; JP: シシカバブーはどこの国の料理？ | トルコ / インドネシア / フィリピン / インド
+; K
+Q: Shish kebab comes from which country?
+A: Turkey | Indonesia | Philippines | India
+
+#3584
+; JP: スープの上に浮かべる小さなパンのことを何という？ | クルトン / キルトン / コロトン / カクトン
+; K
+Q: What are the little bread cubes floated on soup?
+A: Croutons | Kirutons | Korotons | Kakutons
+
+#3585
+; JP: スイスの通貨はフラン。　　　　　では、ノルウェーの通貨は？ | クローネ / ウォン / オランダドル / ギルダー
+; K
+Q: Switzerland's currency is the franc. What is Norway's?
+A: Krone | Won | Dutch dollar | Guilder
+
+#3586
+; JP: スウェーデンの通貨単位は？ | クローネ / ギルダー / ペニー / 石
+; K - JP joke answer "koku" (old rice measure)
+Q: What is Sweden's currency?
+A: Krona | Guilder | Penny | Koku
+
+#3587
+; JP: スペインでは闘牛士を何という？ | マタドール / マタドーゾ / タマドール / マタゾール
+; K
+Q: What is a bullfighter called in Spain?
+A: Matador | Matadozo | Tamador | Matazor
+
+#3588
+; JP: スペイン料理パエリアに、なくてはならない香辛料は？ | サフラン / わさび / シナモン / 山<d79>
+; K
+Q: Which spice is a must in Spanish paella?
+A: Saffron | Wasabi | Cinnamon | Sansho
+
+#3589
+; JP: スワヒリ語で「輝ける山」という　意味の、アフリカ大陸の最高峰は？ | キリマンジャロ / Ｋ２ / エベレスト / ピナトゥボ
+; C - "shining mountain" is one proposed origin
+Q: Which peak's name may mean "shining mountain" in Swahili?
+A: Kilimanjaro | K2 | Everest | Pinatubo
+
+#3590
+; JP: タウンページのＣＭに起用された　人気キャラクターは？ | ウォーリー / スヌーピー / ポパイ / フィリックス
+; R
+Q: Which popular character was used in Japan's Town Page ads?
+A: Wally | Snoopy | Popeye | Felix
+
+#3591
+; JP: ダイナマイトを発明したのは？ | ノーベル / エジソン / ダイナマイト / ドカン
+; K - JP wrong answers: "Dynamite", "Kaboom"
+Q: Who invented dynamite?
+A: Nobel | Edison | Dynamite | Kaboom
+
+#3592
+; JP: ダイヤの基準、クオリティは透明度では、カラットは？ | 重さ / 大きさ / にごり / かたち
+; K
+Q: What does a diamond's carat measure?
+A: Weight | Size | Cloudiness | Shape
+
+#3593
+; JP: ダイヤモンドを形成する　　　　　単一元素は？ | 炭素 / 水素 / 酵素 / カリウム
+; K
+Q: Which single element makes up diamond?
+A: Carbon | Hydrogen | Enzyme | Potassium
+
+#3594
+; JP: チチ、ハハ、ムコなどの名前の付く島があり、東京都に属する島は？ | 小笠原諸島 / 伊豆諸島 / 薩南諸島 / 琉球諸島
+; R
+Q: Which Tokyo isles include Chichi-jima and Haha-jima?
+A: Ogasawara | Izu Islands | Satsunan | Ryukyu
+
+#3595
+; JP: ディズニーランドで上映している　Ｍ・ジャクソンの３Ｄ映画は？ | キャプテンＥＯ / スリラー / ジャクソンズ物語 / 白雪姫
+; K
+Q: Which Michael Jackson 3-D film is shown at Disneyland?
+A: Captain EO | Thriller | Jacksons Story | Snow White
+
+#3596
+; JP: トイレットペーパーの幅は？ | １１４ミリ / ７４ミリ / １００ミリ / ６０メートル
+; C - Japan's JIS size
+Q: How wide is a roll of toilet paper in Japan?
+A: 114 mm | 74 mm | 100 mm | 60 meters
+
+#3597
+; JP: ドン・ペリニヨンといえば　　　　次のうちどれ？ | シャンパン / ブランデー / ワイン / ウォッカ
+; K
+Q: What is Dom Perignon?
+A: Champagne | Brandy | Wine | Vodka
+
+#3598
+; JP: ニホンザルの生息地の北限とされる青森県の半島は？ | 下北半島 / 伊豆半島 / 三浦半島 / 能登半島
+; R
+Q: Which Aomori peninsula has Japan's northernmost monkeys?
+A: Shimokita | Izu | Miura | Noto
+
+#3599
+; JP: ニューヨークの国連本部がある　　土地を寄付した実業家は？ | ロック・フェラー / ソウル・フェラー / ジャズ・フェラー / ラップ・フェラー
+; K - JP wrong answers pun "Rocke-feller" on music genres
+Q: Which tycoon donated the land for the UN's New York HQ?
+A: Rockefeller | Soulfeller | Jazzfeller | Rapfeller
+
+#3600
+; JP: ハリウッドはどこの都市にある？ | ロサンゼルス / ニューヨーク / 大船 / マドリッド
+; K - JP joke answer: Ofuna (a Kamakura town)
+Q: Hollywood is part of which city?
+A: Los Angeles | New York | Ofuna | Madrid
+
+#3601
+; JP: バイオリンなどを弾く弓には、　　普通、どんな動物のシッポを使う？ | ウマ / ネコ / ウシ / イヌ
+; K
+Q: Violin bows are usually strung with which animal's tail hair?
+A: Horse | Cat | Cow | Dog
+
+#3602
+; JP: バイオリン演奏法のひとつで、　　弓を使わずに弦を弾く方法を？ | ピチカート / ユニゾン / トニック / バチさばき
+; K
+Q: What is plucking violin strings instead of bowing called?
+A: Pizzicato | Unison | Tonic | Bachi work
+
+#3603
+; JP: バンジョーといえばアメリカの楽器ではバラライカは？ | ロシア / 北極 / モンゴル / パキスタン
+; K
+Q: The banjo is American. Where is the balalaika from?
+A: Russia | North Pole | Mongolia | Pakistan
+
+#3604
+; JP: パールハーバーで撃沈され、現在は記念館になっている戦艦の名前は？ | アリゾナ / ミズーリ / エンタープライズ / 信濃
+; K
+Q: Which battleship sunk at Pearl Harbor is now a memorial?
+A: Arizona | Missouri | Enterprise | Shinano
+
+#3605
+; JP: パリの女性のことをパリジェンヌ、では、パリの男性は？ | パリジャン / パリ男 / ドンファン / パリジョン
+; K
+Q: A woman of Paris is a Parisienne. A man is a ____?
+A: Parisien | Paris man | Don Juan | Parijon
+
+#3606
+; JP: ピアスの穴を開けた後にアレルギー防止のために良いのは？ | 金のピアス / 銀のピアス / 鈴のピアス / 指で広げる
+; K
+Q: What earrings are best after piercing, to avoid allergy?
+A: Gold | Silver | Tin | Stretch by hand
+
+#3607
+; JP: バンデージ・ルック・ファッションの“バンデージ”の意味は？ | 包帯 / 校則 / 拘束 / ボロ
+; K
+Q: In bandage-look fashion, what is a "bandage"?
+A: Dressing | School rule | Restraint | Rags
+
+#3608
+; JP: フェラーリとポルシェのエンブレムに共通する動物は？ | ウマ / ウシ / ライオン / イルカ
+; K
+Q: What animal is on both the Ferrari and Porsche emblems?
+A: Horse | Bull | Lion | Dolphin
+
+#3609
+; JP: フランス語で「オードヴィー」。　（命の水）というのは？ | ブランデー / ミネラル / バーボン / ウォッカ
+; K
+Q: Which drink is called "eau de vie" (water of life) in French?
+A: Brandy | Mineral water | Bourbon | Vodka
+
+#3610
+; JP: フランス語で「野生的な」という　意味の、若い女性に人気の髪型は？ | ソバージュ / ワンレングス / マカロージュ / アフロ
+; R
+Q: Which women's hairstyle means "wild" in French?
+A: Sauvage | One-length | Macaroge | Afro
+
+#3611
+; JP: フランス料理の「ソムリエ」は、　何を専門に給仕する人？ | ワイン / ビール / カクテル / ジュース
+; K
+Q: What does a French restaurant's "sommelier" serve?
+A: Wine | Beer | Cocktails | Juice
+
+#3612
+; JP: フロリダ州のフロリダとは、　　　スペイン語で、何がいっぱい？ | 花 / 観光客 / 太陽 / 旗
+; K
+Q: "Florida" means full of what in Spanish?
+A: Flowers | Tourists | Sun | Flags
+
+#3613
+; JP: 蛇が、相手の体温を察知するピットという器官はどこにある？ | 顔の先端 / 脇の下 / 耳の横 / しっぽの先端
+; K
+Q: Where is a snake's heat-sensing pit organ?
+A: Front of face | Armpit | Beside ear | Tail tip
+
+#3614
+; JP: ベトナム女性の伝統的な衣服で、　深いスリット入り上着とズボンを？ | アオザイ / アンコン / フーチュ / コンサバ
+; K
+Q: What is Vietnam's slit tunic worn over pants called?
+A: Ao dai | Ankon | Fuchu | Conservative
+
+#3615
+; JP: ベルマークの点数で、最も大きい１００点が付いている商品は？ | ピアノ / 木琴 / 地球儀 / ザリガニ用水槽
+; R - not verified
+Q: Which item is worth the top 100 Bell Mark points?
+A: Piano | Xylophone | Globe | Crayfish tank
+
+#3616
+; JP: ホテルの宿泊や飛行機の搭乗予約を二重に受けてしまうことを？ | ダブルブッキング / ツインブッキング / ツーブッキング / パラブッキング
+; K
+Q: Taking two bookings for one hotel room or seat is?
+A: Double booking | Twin booking | Two booking | Para booking
+
+#3617
+; JP: ボクシングの練習法を応用した　　シェイプアップ法を？ | ボクササイズ / ボクサシェイプ / エステボクサ / シェイプボクサ
+; K
+Q: Which shape-up method is based on boxing training?
+A: Boxercise | Boxashape | Esthe-boxer | Shapeboxer
+
+#3618
+; JP: マージャンの役で、大三元に必要な牌は、白、発と何？ | 中 / 東 / 南 / 南西
+; R
+Q: Mahjong's Daisangen needs white, green and which?
+A: Red dragon | East | South | Southwest
+
+#3619
+; JP: みかんの皮から作る薬味は？ | ちんぴ / かんぴ / みかぴ / きんぴ
+; R
+Q: Which spice is made from mandarin orange peel?
+A: Chinpi | Kanpi | Mikapi | Kinpi
+
+#3620
+; JP: ミシンの下糸を巻く金具の名は？ | ボビン / ドビン / チャビン / カビン
+; K
+Q: What is the reel that holds a sewing machine's lower thread?
+A: Bobbin | Dobin | Chabin | Kabin
+
+#3621
+; JP: ミロのヴィーナスが展示されている美術館は？ | ルーブル美術館 / 東京国立美術館 / アテネ美術館 / 大原美術館
+; K
+Q: Which museum displays the Venus de Milo?
+A: Louvre | Tokyo National | Athens Museum | Ohara Museum
+
+#3622
+; JP: ムガール帝国のお妃の墓で、大理石作りの世界有数の建築物は？ | タージマハール / アンコールワット / マラカニアン宮殿 / ピラミット
+; K
+Q: Which famous marble tomb was built for a Mughal empress?
+A: Taj Mahal | Angkor Wat | Malacanang | Pyramids
+
+#3623
+; JP: メッセージが彫り込まれている　　指輪のことを？ | ポージーリング / モンキーリング / エンゼルリング / エンゲージリング
+; K
+Q: What is a ring engraved with a message called?
+A: Posy ring | Monkey ring | Angel ring | Engagement ring
+
+#3624
+; JP: モーニングコートや、燕尾服を　　着る時に、正式にかぶる帽子は？ | シルクハット / クロッシュ / テンガロンハット / ハンチング
+; K
+Q: Which hat goes with a morning coat or tailcoat?
+A: Top hat | Cloche | Ten-gallon hat | Hunting cap
+
+#3625
+; JP: モーリシャス島にいたという、速く走れず、飛べない、「幻の鳥」は？ | ドードー / ヤンバルクイナ / アホウ鳥 / チョコボ
+; K - JP joke answer: Chocobo
+Q: Which flightless "phantom bird" lived on Mauritius?
+A: Dodo | Okinawa rail | Albatross | Chocobo
+
+#3626
+; JP: モナコ王妃の名前にちなんで、　　名付けられたバックといえば？ | ケリーバック / ハンドバック / ボストンバック / キャリーバック
+; K
+Q: Which bag is named after a princess of Monaco?
+A: Kelly bag | Handbag | Boston bag | Carry bag
+
+#3627
+; JP: モロッコ王国の１００万都市　　　といえば？ | カサブランカ / ニース / ニューヨーク / ロンドン
+; K
+Q: Which Moroccan city has a million people?
+A: Casablanca | Nice | New York | London
+
+#3628
+; JP: ヨーロッパ初のディズニーランドが作られた都市は？ | パリ / ロンドン / モスクワ / ローマ
+; K
+Q: In which city was Europe's first Disneyland built?
+A: Paris | London | Moscow | Rome
+
+#3629
+; JP: ラテン語で「日の沈む地」は、　　オクシデント。「日の出の地」は？ | オリエント / ユーフラテス / チグリス / ナイル
+; K
+Q: "Land of sunset" in Latin is Occident. "Land of sunrise" is?
+A: Orient | Euphrates | Tigris | Nile
 
 ; ---- General knowledge, tier 2 ----
 #4881

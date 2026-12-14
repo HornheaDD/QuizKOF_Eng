@@ -47,6 +47,12 @@
       testers). Names to come from the user, best once testing is finished. Found: not a scroll but timed pages of
       fix-layer records, each page its own routine (0x1F400-0x1FB10, see TECHNICAL.md); a new page means a new
       routine + records. The font has A-Z, digits, ! and a middle dot.
+- [ ] Restored questions (after General Knowledge is done): 661 complete original questions the game never asks,
+      in 40 blocks, one after each genre tier (16 each, e.g. #0320-#0335; the last, #6032-#6068, has 37). Raising a
+      tier's block count in the picker table (0x14334) by one makes it use the block after it, so +16 questions per
+      tier. More than one extra block per tier means renumbering. A block's 16 questions must all be translated
+      first. 7 of the 661 repeat questions the game already asks. Check first: text space (~20 KB free in the
+      localized edition), whether the game tracks asked questions by tier size, then a MAME test.
 - [x] Flashier menu text: MODE SELECT (STORY / VS QUIZ / PROFILES) and LEVEL SELECT (EASY / NORMAL / HARD / MVS)
       now bold; the user chose bold over italic, outlined and brush from a mockup.
 

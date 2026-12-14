@@ -10166,3 +10166,207 @@ Q: Which US president was nicknamed "Old Hickory"?
 A: A. Jackson | A. Lincoln | T. Roosevelt | U.S. Grant
 Src: https://en.wikipedia.org/wiki/Andrew_Jackson
 Status: ok
+
+; ---- General knowledge ----
+#3521
+; WAS: Which highland is the mecca of rugby training camps? | Sugadaira
+Q: In which English school town was rugby football born?
+A: Rugby | Eton | Harrow | Oxford
+Src: https://en.wikipedia.org/wiki/Rugby_School
+Status: ok
+
+#3524
+; WAS: Which animals flew on the space shuttle with Mamoru Mohri? | Carp
+Q: Which dog became the first animal to orbit Earth, in 1957?
+A: Laika | Belka | Lassie | Benji
+Src: https://en.wikipedia.org/wiki/Laika
+Status: ok
+
+#3525
+; WAS: In 1992, astronaut Mamoru Mohri flew on which space shuttle? | Endeavour
+Q: Which space shuttle was lost in January 1986?
+A: Challenger | Columbia | Discovery | Atlantis
+Src: https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster
+Status: ok
+
+#3527
+; WAS: Which "period village" opened in Ise in 1993? | Sengoku Village
+Q: Which Florida resort opened in October 1971?
+A: Disney World | Busch Gardens | Universal | Disney Land
+Src: https://en.wikipedia.org/wiki/Walt_Disney_World
+Status: ok
+
+#3530
+; WAS: Which bird is on the 1,000 yen note? | Crane
+Q: Whose portrait is on the US one-dollar bill?
+A: Washington | Lincoln | Jefferson | Franklin
+Src: https://en.wikipedia.org/wiki/United_States_one-dollar_bill
+Status: ok
+
+#3534
+; WAS: Which noodle is the thinnest by Japan's JAS standard? | Somen
+Q: Which pasta's name means "little worms" in Italian?
+A: Vermicelli | Spaghetti | Linguine | Penne
+Src: https://en.wikipedia.org/wiki/Vermicelli
+Status: ok
+
+#3535
+; WAS: Which was the first Japanese food NASA chose for space? | Umeboshi
+Q: Which powdered orange drink went up with NASA's astronauts?
+A: Tang | Kool-Aid | Gatorade | Ovaltine
+Src: https://en.wikipedia.org/wiki/Tang_(drink)
+Status: ok
+
+#3536
+; WAS: Tanuki statues with a straw hat and a sake flask are which ware? | Shigaraki
+Q: Blue-and-white Delftware comes from which country?
+A: Netherlands | Denmark | Germany | France
+Src: https://en.wikipedia.org/wiki/Delftware
+Status: ok
+
+#3539
+; WAS: What are people who are always snacking nicknamed? | Little birds
+Q: What is a lazy person who watches TV all day called?
+A: Couch potato | Mall rat | Bookworm | Night owl
+Src: https://en.wikipedia.org/wiki/Couch_potato
+Status: ok
+
+#3543
+; WAS: At sushi bars "gari" is ginger. What is "namida" ("tears")? | Wasabi
+Q: In diner slang, what is "Adam and Eve on a raft"?
+A: Eggs on toast | Ham sandwich | Apple pie | Pancakes
+Src: https://en.wikipedia.org/wiki/Diner_lingo
+Status: ok
+
+#3544
+; WAS: A proverb says a man outside his gate has how many foes? | 7
+Q: "An apple a day keeps the ____ away."
+A: Doctor | Dentist | Teacher | Tax man
+Src: https://en.wikipedia.org/wiki/An_apple_a_day_keeps_the_doctor_away
+Status: ok
+
+#3545
+; WAS: "Use anyone standing, even your ____," says a proverb. | Parent
+Q: "Don't count your ____ before they hatch."
+A: Chickens | Eggs | Ducks | Pennies
+Src: https://en.wikipedia.org/wiki/Don%27t_count_your_chickens_before_they_hatch
+Status: ok
+
+#3546
+; WAS: "When old, obey your ____," says the proverb. | Child
+Q: "Too many cooks spoil the ____."
+A: Broth | Soup | Meal | Pot
+Src: https://en.wikipedia.org/wiki/Too_many_cooks_spoil_the_broth
+Status: ok
+
+#3547
+; WAS: "Curse someone and dig two holes." What are the holes? | Graves
+Q: "People in glass houses shouldn't throw ____."
+A: Stones | Parties | Punches | Eggs
+Src: https://en.wikipedia.org/wiki/People_who_live_in_glass_houses_shouldn%27t_throw_stones
+Status: ok
+
+#3551
+; WAS: Yagura, uchiwa fans and Gion suggest which instrument? | Taiko drum
+Q: The bagpipes are the best-known instrument of which country?
+A: Scotland | Norway | Ireland | Austria
+Src: https://en.wikipedia.org/wiki/Great_Highland_bagpipe
+Status: ok
+
+#3553
+; WAS: Who are the Ainu legend's little people under leaves? | Korobokkuru
+Q: Which little men of Irish folklore guard pots of gold?
+A: Leprechauns | Trolls | Gnomes | Pixies
+Src: https://en.wikipedia.org/wiki/Leprechaun
+Status: ok
+
+#3554
+; WAS: What are asparagus's triangle leaves called in Japan? | Hakama
+Q: Which vegetable is nicknamed a "spud"?
+A: Potato | Carrot | Onion | Turnip
+Src: https://en.wikipedia.org/wiki/Potato
+Status: ok
+
+#3567
+; WAS: Who wrote the essay "Koi Suru Ise Monogatari"? | Machi Tawara
+Q: Who wrote the 1989 novel "The Joy Luck Club"?
+A: Amy Tan | M.H. Kingston | Alice Walker | Toni Morrison
+Src: https://en.wikipedia.org/wiki/The_Joy_Luck_Club
+Status: ok
+
+#3570
+; WAS: Which Hakata festival is named from Dutch for "holiday"? | Dontaku
+Q: Which US city is famous for its Mardi Gras carnival?
+A: New Orleans | Memphis | Houston | Miami
+Src: https://en.wikipedia.org/wiki/Mardi_Gras_in_New_Orleans
+Status: ok
+
+#3572
+; WAS: Baby anchovies are "tazukuri" in Kanto. What are they in Kansai? | Gomame
+Q: What is a baby kangaroo called?
+A: Joey | Cub | Kid | Pup
+Src: https://en.wikipedia.org/wiki/Kangaroo
+Status: ok
+
+#3574
+; WAS: Kibi, tsukimi and mitarashi are kinds of what? | Dango
+Q: Which ring-shaped bread is boiled before it is baked?
+A: Bagel | Pretzel | Muffin | Croissant
+Src: https://en.wikipedia.org/wiki/Bagel
+Status: ok
+
+#3589
+; WAS: Which peak's name may mean "shining mountain" in Swahili? | Kilimanjaro
+Q: Which river is usually called the world's longest?
+A: Nile | Amazon | Mississippi | Yangtze
+Src: https://en.wikipedia.org/wiki/Nile
+Status: ok
+
+#3590
+; WAS: Which popular character was used in Japan's Town Page ads? | Wally
+Q: Which striped-shirt hero hides in crowds in "Where's Waldo?"
+A: Waldo | Carmen | Dennis | Charlie
+Src: https://en.wikipedia.org/wiki/Where%27s_Wally%3F
+Status: ok
+
+#3594
+; WAS: Which Tokyo isles include Chichi-jima and Haha-jima? | Ogasawara
+Q: Which island chain became the 50th US state in 1959?
+A: Hawaii | Aleutians | Florida Keys | Guam
+Src: https://en.wikipedia.org/wiki/Hawaii
+Status: ok
+
+#3598
+; WAS: Which Aomori peninsula has Japan's northernmost monkeys? | Shimokita
+Q: Which national park is home to the Old Faithful geyser?
+A: Yellowstone | Yosemite | Grand Canyon | Glacier
+Src: https://en.wikipedia.org/wiki/Old_Faithful
+Status: ok
+
+#3610
+; WAS: Which women's hairstyle means "wild" in French? | Sauvage
+Q: Which 1995 haircut was named for a "Friends" character?
+A: The Rachel | The Monica | The Phoebe | The Joey
+Src: https://en.wikipedia.org/wiki/The_Rachel
+Status: ok
+
+#3615
+; WAS: Which item is worth the top 100 Bell Mark points? | Piano
+Q: Which toy brick brand comes from Denmark?
+A: LEGO | K'Nex | Mega Bloks | Tinkertoy
+Src: https://en.wikipedia.org/wiki/Lego
+Status: ok
+
+#3618
+; WAS: Mahjong's Daisangen needs white, green and which? | Red dragon
+Q: In poker, which of these hands beats a full house?
+A: Four of a kind | Flush | Straight | Three of a kind
+Src: https://en.wikipedia.org/wiki/List_of_poker_hands
+Status: ok
+
+#3619
+; WAS: Which spice is made from mandarin orange peel? | Chinpi
+Q: Which red spice from ground peppers is Hungary's favorite?
+A: Paprika | Cumin | Turmeric | Nutmeg
+Src: https://en.wikipedia.org/wiki/Paprika
+Status: ok
