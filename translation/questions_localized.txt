@@ -10692,3 +10692,332 @@ Q: Which US job requires passing the bar exam?
 A: Lawyer | Doctor | Pilot | Accountant
 Src: https://en.wikipedia.org/wiki/Bar_examination
 Status: ok
+
+#3731
+; WAS: Which of these is the name of a women's magazine? | Bisho (smile)
+Q: Which magazine names a "Man of the Year" each year?
+A: Time | Newsweek | Life | People
+Src: https://en.wikipedia.org/wiki/Time_Person_of_the_Year
+Status: ok
+
+#3733
+; WAS: Which of these restaurant chain names is a bird? | Skylark
+Q: Which of these restaurant chains is named after a bird?
+A: Red Robin | Denny's | Wendy's | Arby's
+Src: https://en.wikipedia.org/wiki/Red_Robin
+Status: ok
+
+#3737
+; WAS: Which of these celebrations is for the oldest people? | Hakuju
+Q: Which wedding anniversary is the 50th?
+A: Golden | Silver | Ruby | Pearl
+Src: https://en.wikipedia.org/wiki/Wedding_anniversary
+Status: ok
+
+#3739
+; WAS: In Japan, what are cars with plate kana "a" to "ko"? | Commercial cars
+Q: Which US state's license plates say "Land of Lincoln"?
+A: Illinois | Kentucky | Indiana | Ohio
+Src: https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Illinois
+Status: ok
+
+#3741
+; WAS: Others' trouble is "a fire across the ____". | River
+Q: "The grass is always greener on the other side of the ____."
+A: Fence | Hill | River | Road
+Src: https://en.wikipedia.org/wiki/The_grass_is_always_greener_on_the_other_side
+Status: ok
+
+#3743
+; WAS: Which seasoning idiom means bragging about yourself? | Temae miso
+Q: Bragging is "tootin' your own ____".
+A: Horn | Trumpet | Whistle | Bugle
+Src: https://en.wikipedia.org/wiki/Wiktionary:toot_one%27s_own_horn
+Status: ok
+
+#3746
+; WAS: Deep in debt, "one's ____ won't turn," goes the saying. | Neck
+Q: Someone deep in debt is "up to their ____" in it.
+A: Neck | Knees | Ankles | Elbows
+Src: https://en.wikipedia.org/wiki/Wiktionary:up_to_one%27s_neck
+Status: ok
+
+#3749
+; WAS: Which summer gift do housewives most want to receive? | Gift vouchers
+Q: On which holiday are the most US greeting cards sent?
+A: Christmas | Valentine's | Mother's Day | Easter
+Src: https://en.wikipedia.org/wiki/Greeting_card
+Status: ok
+
+#3750
+; WAS: Which flower, whose head drops whole, is a bad gift? | Camellia
+Q: Which flower is the classic Mother's Day gift in the US?
+A: Carnation | Tulip | Daisy | Lily
+Src: https://en.wikipedia.org/wiki/Mother%27s_Day_(United_States)
+Status: ok
+
+#3751
+; WAS: Cucumber rolls are "kappa". What are kanpyo rolls? | Teppo
+Q: Which fruit goes inside a California roll?
+A: Avocado | Mango | Banana | Pineapple
+Src: https://en.wikipedia.org/wiki/California_roll
+Status: ok
+
+#3752
+; WAS: What is the name of Prince Akishino's first child? | Mako
+Q: What is the name of Prince William's younger brother?
+A: Harry | Andrew | Edward | Philip
+Src: https://en.wikipedia.org/wiki/Prince_Harry,_Duke_of_Sussex
+Status: ok
+
+#3753
+; WAS: Akita's "buriko" roe is from which fish? | Hatahata
+Q: True caviar is the roe of which fish?
+A: Sturgeon | Salmon | Cod | Herring
+Src: https://en.wikipedia.org/wiki/Caviar
+Status: ok
+
+#3756
+; WAS: What are the gift-envelope cords of red-white or black-white? | Mizuhiki
+Q: Which color ribbon is worn for AIDS awareness?
+A: Red | Pink | Yellow | Blue
+Src: https://en.wikipedia.org/wiki/Red_ribbon
+Status: ok
+
+#3757
+; WAS: Of the spring seven herbs, suzuna is turnip. Suzushiro? | Daikon
+Q: Which herb is the base of Italian pesto?
+A: Basil | Parsley | Mint | Oregano
+Src: https://en.wikipedia.org/wiki/Pesto
+Status: ok
+
+#3762
+; WAS: Which shogi word means someone who suddenly got rich? | Narikin
+Q: Which phrase means people who are newly rich and showy?
+A: Nouveau riche | Blue blood | Old money | Jet set
+Src: https://en.wikipedia.org/wiki/Nouveau_riche
+Status: ok
+
+#3764
+; WAS: Which bird is used to describe Nobunaga, Hideyoshi and Ieyasu? | Cuckoo
+Q: Which bird is said to bring babies?
+A: Stork | Crane | Pelican | Swan
+Src: https://en.wikipedia.org/wiki/White_stork
+Status: ok
+
+#3765
+; WAS: Which newspaper ad was first tried in Japan in 1992? | Scented ad
+Q: "Scratch and ____" stickers were a 1980s craze.
+A: Sniff | Smell | Rub | Scent
+Src: https://en.wikipedia.org/wiki/Scratch_and_sniff
+Status: ok
+
+#3766
+; WAS: What is the "inchworm" called in Japanese? | Shakutorimushi
+Q: What does an inchworm grow up to be?
+A: Moth | Butterfly | Beetle | Dragonfly
+Src: https://en.wikipedia.org/wiki/Geometer_moth
+Status: ok
+
+#3767
+; WAS: What do you hang at a shrine to pray to pass exams? | Ema
+Q: The album "Moving Pictures" is by the band ____.
+A: Rush | Led Zeppelin | Jethro Tull | Yes
+Src: https://en.wikipedia.org/wiki/Moving_Pictures_(Rush_album)
+Status: ok
+
+#3768
+; WAS: What is clapping your hands when praying at a shrine called? | Kashiwade
+Q: What do people knock on to avoid bad luck?
+A: Wood | Glass | Iron | Stone
+Src: https://en.wikipedia.org/wiki/Knocking_on_wood
+Status: ok
+
+#3771
+; WAS: Which body part takes "sora", "fuku" and "jigoku"? | Ear
+Q: A "cauliflower ____" is a common wrestler's injury.
+A: Ear | Nose | Knee | Lip
+Src: https://en.wikipedia.org/wiki/Cauliflower_ear
+Status: ok
+
+#3777
+; WAS: A drunk's stagger is likened to which bird? | Plover
+Q: The bass player for the band Rush is ____.
+A: Geddy Lee | Neil Peart | Alex Lifeson | John Rutsey
+Src: https://en.wikipedia.org/wiki/Geddy_Lee
+Status: ok
+
+#3779
+; WAS: Megijima in the Seto Inland Sea is known in folklore as? | Onigashima
+Q: On which Greek island was the Minotaur's labyrinth said to be?
+A: Crete | Rhodes | Corfu | Delos
+Src: https://en.wikipedia.org/wiki/Labyrinth
+Status: ok
+
+#3780
+; WAS: Manga judged bad for youth are called ____ comics. | Harmful
+Q: Which US film rating replaced "X" in 1990?
+A: NC-17 | R | PG-13 | A
+Src: https://en.wikipedia.org/wiki/NC-17
+Status: ok
+
+#3782
+; WAS: Who must approve a change of your legal name? | Family court
+Q: Which US office issues driver's licenses?
+A: DMV | IRS | FBI | INS
+Src: https://en.wikipedia.org/wiki/Department_of_motor_vehicles
+Status: ok
+
+#3786
+; WAS: Shizuoka's "Unagi Pie", said to boost stamina, is also called? | Night snack
+Q: Which candy bar was named after the Mars family's horse?
+A: Snickers | Milky Way | Mars | Baby Ruth
+Src: https://en.wikipedia.org/wiki/Snickers
+Status: ok
+
+#3787
+; WAS: The Seikan Tunnel runs under the ____ Strait. | Tsugaru
+Q: In which year did the Channel Tunnel open?
+A: 1994 | 1990 | 1992 | 1996
+Src: https://en.wikipedia.org/wiki/Channel_Tunnel
+Status: ok
+
+#3788
+; WAS: A bamboo grove is said to be safe in which disaster? | Earthquake
+Q: Which scale is used for earthquake magnitude?
+A: Richter | Kelvin | Beaufort | Mohs
+Src: https://en.wikipedia.org/wiki/Richter_magnitude_scale
+Status: ok
+
+#3789
+; WAS: In "Kobutori Jiisan", who removed the old man's lump? | Oni
+Q: In "Rumpelstiltskin", straw is spun into what?
+A: Gold | Silk | Silver | Wool
+Src: https://en.wikipedia.org/wiki/Rumpelstiltskin
+Status: ok
+
+#3790
+; WAS: Which spear-like weapon is "sheathed" to make peace? | Hoko
+Q: Which long pole weapon did knights use for jousting?
+A: Lance | Halberd | Pike | Mace
+Src: https://en.wikipedia.org/wiki/Lance
+Status: ok
+
+#3792
+; WAS: Which boat do the Seven Lucky Gods ride? | Treasure ship
+Q: How many lives is a cat said to have?
+A: 9 | 7 | 3 | 12
+Src: https://en.wikipedia.org/wiki/Cat_lives
+Status: ok
+
+#3793
+; WAS: In sugoroku, the goal is "agari". What is the start? | Furidashi
+Q: In Monopoly, how much do you collect for passing GO?
+A: $200 | $100 | $500 | $50
+Src: https://en.wikipedia.org/wiki/Monopoly_(game)
+Status: ok
+
+#3796
+; WAS: A lie, they say, is which color? | Bright red
+Q: "Liar, liar, pants on ____!"
+A: Fire | Sale | Backwards | Ice
+Src: https://en.wikipedia.org/wiki/Wiktionary:liar,_liar,_pants_on_fire
+Status: ok
+
+#3797
+; WAS: Hearing the same thing over and over gives your ears a? | Callus
+Q: A chatterbox will "talk your ____ off".
+A: Ear | Head | Nose | Hair
+Src: https://en.wikipedia.org/wiki/Wiktionary:talk_someone%27s_ear_off
+Status: ok
+
+#3798
+; WAS: "When might passes, ____ steps back," goes the saying. | Reason
+Q: "Might makes ____."
+A: Right | Light | Fright | Night
+Src: https://en.wikipedia.org/wiki/Might_makes_right
+Status: ok
+
+#3799
+; WAS: What is a mole just under the eye called in Japan? | Crying mole
+Q: Which supermodel was nicknamed "The Body"?
+A: Elle Macpherson | Kate Moss | Naomi Campbell | C. Schiffer
+Src: https://en.wikipedia.org/wiki/Elle_Macpherson
+Status: ok
+
+#3800
+; WAS: "If you eat poison, eat the ____ too," goes the saying. | Plate
+Q: "In for a penny, in for a ____."
+A: Pound | Dollar | Dime | Shilling
+Src: https://en.wikipedia.org/wiki/Wiktionary:in_for_a_penny,_in_for_a_pound
+Status: ok
+
+#3802
+; WAS: What is aloe's nickname in Japan? | Doctor-free
+Q: Which plant's gel is used to soothe sunburn?
+A: Aloe vera | Mint | Ivy | Fern
+Src: https://en.wikipedia.org/wiki/Aloe_vera
+Status: ok
+
+#3805
+; WAS: Osaka's stock market is Kitahama. Where is Tokyo's? | Kabutocho
+Q: The FTSE 100 index tracks shares in which city?
+A: London | Paris | Frankfurt | Zurich
+Src: https://en.wikipedia.org/wiki/FTSE_100_Index
+Status: ok
+
+#3806
+; WAS: Which body parts do people put together to confer? | Knees
+Q: To confer is to "put your ____ together".
+A: Heads | Hands | Knees | Feet
+Src: https://en.wikipedia.org/wiki/Wiktionary:put_heads_together
+Status: ok
+
+#3807
+; WAS: The Oyodo River is in Miyazaki. Where is the Yodo River? | Osaka
+Q: Which river flows through London?
+A: Thames | Seine | Severn | Tyne
+Src: https://en.wikipedia.org/wiki/River_Thames
+Status: ok
+
+#3809
+; WAS: Which bird is said to cry in a shop with no customers? | Kankodori
+Q: Total silence is described with which insect's chirping?
+A: Crickets | Bees | Flies | Cicadas
+Src: https://en.wikipedia.org/wiki/Cricket_(insect)
+Status: ok
+
+#3819
+; WAS: Which bug does a grumpy person "chew up"? | Bitter bug
+Q: "Good night, sleep tight, don't let the ____ bite."
+A: Bedbugs | Fleas | Mosquitoes | Spiders
+Src: https://en.wikipedia.org/wiki/Bed_bug
+Status: ok
+
+#3820
+; WAS: Which Dutch-style resort is in Sasebo, Nagasaki? | Huis Ten Bosch
+Q: Which Disney World park has the World Showcase?
+A: EPCOT | Magic Kingdom | MGM Studios | Typhoon Lagoon
+Src: https://en.wikipedia.org/wiki/Epcot
+Status: ok
+
+#3822
+; WAS: Nozawana pickles are the leaves of which plant? | Turnip
+Q: What vegetable is a dill pickle made from?
+A: Cucumber | Zucchini | Carrot | Okra
+Src: https://en.wikipedia.org/wiki/Pickled_cucumber
+Status: ok
+
+#3826
+; WAS: "Deki-shi" is drowning. What is dying while traveling? | Kakushi
+Q: Which liner was sunk by a German U-boat in 1915?
+A: Lusitania | Britannic | Olympic | Mauretania
+Src: https://en.wikipedia.org/wiki/RMS_Lusitania
+Status: ok
+
+#3829
+; WAS: Which fish is the star of Ishikari hot pot? | Salmon
+Q: Which fish is most often used in British fish and chips?
+A: Cod | Salmon | Tuna | Trout
+Src: https://en.wikipedia.org/wiki/Fish_and_chips
+Status: ok
