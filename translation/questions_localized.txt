@@ -10370,3 +10370,325 @@ Q: Which red spice from ground peppers is Hungary's favorite?
 A: Paprika | Cumin | Turmeric | Nutmeg
 Src: https://en.wikipedia.org/wiki/Paprika
 Status: ok
+
+#3630
+; WAS: Licca-chan dated Wataru, Masato. Who is it now? | Isamu
+Q: What is the name of Barbie's longtime boyfriend?
+A: Ken | Bob | Kevin | Dave
+Src: https://en.wikipedia.org/wiki/Ken_(doll)
+Status: ok
+
+#3635
+; WAS: Which Russian-born word means a work quota in Japan? | Noruma
+Q: Which Russian word for "council" named the USSR's system?
+A: Soviet | Duma | Kremlin | Politburo
+Src: https://en.wikipedia.org/wiki/Soviet_(council)
+Status: ok
+
+#3637
+; WAS: Which of these is a real bird of the hawk family? | Sashiba
+Q: Which bird was chosen as the US national bird in 1782?
+A: Bald eagle | Green jay | Robin | Hawk
+Src: https://en.wikipedia.org/wiki/Bald_eagle
+Status: ok
+
+#3638
+; WAS: Which of these is one of the Izu Seven Islands? | Hachijojima
+Q: Which islands off Ecuador inspired Charles Darwin?
+A: Galapagos | Canaries | Azores | Falklands
+Src: https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands
+Status: ok
+
+#3639
+; WAS: Go's center point is tengen. What is shogi's? | Tennozan
+Q: In chess, which piece moves only diagonally?
+A: Bishop | Rook | Knight | King
+Src: https://en.wikipedia.org/wiki/Bishop_(chess)
+Status: ok
+
+#3641
+; WAS: What are the 50 thin rods used in I Ching fortune-telling? | Zeichiku
+Q: How many cards are in a poker deck?
+A: 52 | 21 | 13 | 54
+Src: https://en.wikipedia.org/wiki/Standard_52-card_deck
+Status: ok
+
+#3645
+; WAS: What is a fashion made popular by a movie called in Japan? | Cine mode
+Q: Which 1983 movie made ripped sweatshirts a fashion?
+A: Flashdance | Footloose | Fame | Dirty Dancing
+Src: https://en.wikipedia.org/wiki/Flashdance
+Status: ok
+
+#3648
+; WAS: Which summer sight is called "fireworks" in English? | Hanabi
+Q: Which country invented fireworks?
+A: China | India | Italy | Egypt
+Src: https://en.wikipedia.org/wiki/Fireworks
+Status: ok
+
+#3649
+; WAS: Which home appliance is called a "microwave" in English? | Denshi renji
+Q: Which company sold the first microwave oven, the Radarange?
+A: Raytheon | GE | Sears | Whirlpool
+Src: https://en.wikipedia.org/wiki/Microwave_oven
+Status: ok
+
+#3650
+; WAS: What does "bus pool" mean in English? | Bus depot
+Q: London's classic red double-decker bus is the ____.
+A: Routemaster | Ironmaster | Busmaster | Roadmaster
+Src: https://en.wikipedia.org/wiki/AEC_Routemaster
+Status: ok
+
+#3652
+; WAS: What is the horn blown by ramen street vendors called? | Charumera
+Q: Which long wooden horn do Swiss herdsmen blow?
+A: Alphorn | Tuba | Bugle | Sousaphone
+Src: https://en.wikipedia.org/wiki/Alphorn
+Status: ok
+
+#3655
+; WAS: What are men who must smoke out on the balcony called? | Firefly tribe
+Q: Which cigarette brand's ads starred a rugged cowboy?
+A: Marlboro | Camel | Winston | Kool
+Src: https://en.wikipedia.org/wiki/Marlboro_Man
+Status: ok
+
+#3656
+; WAS: In hanafuda, which bird is on the January card with the pine? | Crane
+Q: On playing cards, which king traditionally has no mustache?
+A: Hearts | Spades | Clubs | Diamonds
+Src: https://en.wikipedia.org/wiki/King_(playing_card)
+Status: ok
+
+#3657
+; WAS: In hanafuda, which creature is shown with the peony? | Butterfly
+Q: How many wheels does a freight truck with trailer have?
+A: 18 | 12 | 8 | 16
+Src: https://en.wikipedia.org/wiki/Semi-trailer_truck
+Status: ok
+
+#3658
+; WAS: Kegon Falls is in ____ Prefecture. | Tochigi
+Q: Angel Falls, the world's highest waterfall, is in which country?
+A: Venezuela | Brazil | Peru | Colombia
+Src: https://en.wikipedia.org/wiki/Angel_Falls
+Status: ok
+
+#3665
+; WAS: Kitakata, famous for ramen, is in ____ Prefecture. | Fukushima
+Q: The cheesesteak sandwich comes from which US city?
+A: Philadelphia | Chicago | Boston | Baltimore
+Src: https://en.wikipedia.org/wiki/Cheesesteak
+Status: ok
+
+#3666
+; WAS: Which is NOT a term used in Japan's weather observation? | Kasumi (haze)
+Q: Which scale rates the strength of tornadoes?
+A: Fujita | Beaufort | Richter | Mercalli
+Src: https://en.wikipedia.org/wiki/Fujita_scale
+Status: ok
+
+#3668
+; WAS: Where does Princess Nori work? | Yamashina Inst.
+Q: Who is Queen Elizabeth II's only daughter?
+A: Princess Anne | P. Margaret | Princess Diana | Sarah Ferguson
+Src: https://en.wikipedia.org/wiki/Anne,_Princess_Royal
+Status: ok
+
+#3669
+; WAS: Stalling votes by walking slowly is the ____ tactic. | Gyuho (ox pace)
+Q: What is redrawing voting districts for party gain called?
+A: Gerrymandering | Filibustering | Logrolling | Lobbying
+Src: https://en.wikipedia.org/wiki/Gerrymandering
+Status: ok
+
+#3674
+; WAS: At an izakaya, what do you get when you order "itawasa"? | Kamaboko
+Q: Spicy Buffalo wings come from Buffalo in which state?
+A: New York | Texas | Ohio | Kansas
+Src: https://en.wikipedia.org/wiki/Buffalo_wing
+Status: ok
+
+#3675
+; WAS: Kyoto's three great festivals are Gion, Jidai and? | Aoi
+Q: Which Spanish city holds the Running of the Bulls?
+A: Pamplona | Seville | Madrid | Barcelona
+Src: https://en.wikipedia.org/wiki/Running_of_the_bulls
+Status: ok
+
+#3676
+; WAS: Which vegetable is Kyoto's famous "senmaizuke" pickle? | Turnip
+Q: What vegetable is sauerkraut made from?
+A: Cabbage | Turnip | Cucumber | Onion
+Src: https://en.wikipedia.org/wiki/Sauerkraut
+Status: ok
+
+#3679
+; WAS: A koto is played with picks. What plays the shamisen? | Bachi
+Q: What is another name for a guitar pick?
+A: Plectrum | Capo | Fret | Bridge
+Src: https://en.wikipedia.org/wiki/Guitar_pick
+Status: ok
+
+#3681
+; WAS: Kutani porcelain comes from ____ Prefecture. | Ishikawa
+Q: Which English potter is famous for blue jasperware?
+A: Wedgwood | Royal Doulton | Spode | Minton
+Src: https://en.wikipedia.org/wiki/Jasperware
+Status: ok
+
+#3682
+; WAS: "A samurai, even unfed, uses a ____," means hiding hardship. | Toothpick
+Q: "The early bird catches the ____."
+A: Worm | Bus | Train | Fish
+Src: https://en.wikipedia.org/wiki/Early_bird
+Status: ok
+
+#3686
+; WAS: What does "tokuso" mean in Japanese police terms? | Special probe
+Q: What does the "I" in FBI stand for?
+A: Investigation | Intelligence | Inspection | Interior
+Src: https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation
+Status: ok
+
+#3687
+; WAS: In Japan, which number gives the weather forecast? | 177
+Q: What number do you dial for emergencies in the US?
+A: 911 | 999 | 110 | 119
+Src: https://en.wikipedia.org/wiki/9-1-1
+Status: ok
+
+#3688
+; WAS: Which four-character idiom means flying into a rage? | Dohatsu shoten
+Q: Someone who is very angry is "hot under the ____".
+A: Collar | Hat | Sun | Covers
+Src: https://en.wikipedia.org/wiki/Wiktionary:hot_under_the_collar
+Status: ok
+
+#3689
+; WAS: "Hand over the ____" means to deal the final blow. | Indo
+Q: "The straw that broke the ____'s back."
+A: Camel | Horse | Donkey | Mule
+Src: https://en.wikipedia.org/wiki/The_straw_that_broke_the_camel%27s_back
+Status: ok
+
+#3694
+; WAS: What is rice you can cook without washing called? | Musenmai
+Q: Uncle Ben's is a famous brand of what?
+A: Rice | Pancakes | Soup | Coffee
+Src: https://en.wikipedia.org/wiki/Uncle_Ben%27s
+Status: ok
+
+#3699
+; WAS: Which current Japanese banknote shows a world map? | 5,000 yen
+Q: Which US coin shows Abraham Lincoln?
+A: Penny | Nickel | Dime | Quarter
+Src: https://en.wikipedia.org/wiki/Penny_(United_States_coin)
+Status: ok
+
+#3702
+; WAS: Which kanji spelling of "kika" means naturalization? | {jp:帰}{jp:化}
+Q: A US "green card" lets a foreigner do what?
+A: Live and work | Drive | Vote | Hunt
+Src: https://en.wikipedia.org/wiki/Green_card
+Status: ok
+
+#3704
+; WAS: Who are the blind mediums of Mt. Osore, who channel the dead? | Itako
+Q: Which Massachusetts town held the 1692 witch trials?
+A: Salem | Boston | Plymouth | Concord
+Src: https://en.wikipedia.org/wiki/Salem_witch_trials
+Status: ok
+
+#3705
+; WAS: Which was one of Edo's "three arrest tools"? | Tsukubo
+Q: Which lawman fought at the O.K. Corral in 1881?
+A: Wyatt Earp | Wild Bill | Pat Garrett | Bat Masterson
+Src: https://en.wikipedia.org/wiki/Gunfight_at_the_O.K._Corral
+Status: ok
+
+#3706
+; WAS: What were the inns for feudal lords at Edo post towns? | Honjin
+Q: Which pioneer route led from Missouri to the Northwest?
+A: Oregon Trail | Santa Fe Trail | Chisholm Trail | Natchez Trace
+Src: https://en.wikipedia.org/wiki/Oregon_Trail
+Status: ok
+
+#3707
+; WAS: Which famous detective did Edogawa Rampo create? | Kogoro Akechi
+Q: Which TV detective's catchphrase was "Who loves ya, baby?"
+A: Kojak | Columbo | Baretta | Cannon
+Src: https://en.wikipedia.org/wiki/Kojak
+Status: ok
+
+#3708
+; WAS: Where were the Edo police officers' official homes? | Hatchobori
+Q: Canada's "Mounties" are better known by which initials?
+A: RCMP | CSIS | OPP | CBC
+Src: https://en.wikipedia.org/wiki/Royal_Canadian_Mounted_Police
+Status: ok
+
+#3709
+; WAS: Japan's imperial villas are at Suzaki, Hayama and? | Nasu
+Q: What is the US president's country retreat in Maryland?
+A: Camp David | Kennebunkport | Hyde Park | Monticello
+Src: https://en.wikipedia.org/wiki/Camp_David
+Status: ok
+
+#3710
+; WAS: On what date did the Crown Prince and Masako wed? | June 9
+Q: In which year did Prince Charles marry Lady Diana?
+A: 1981 | 1979 | 1985 | 1977
+Src: https://en.wikipedia.org/wiki/Wedding_of_Prince_Charles_and_Lady_Diana_Spencer
+Status: ok
+
+#3714
+; WAS: The three duties of a Japanese citizen are taxes, work and? | Education
+Q: Which amendment protects free speech in the US?
+A: First | Second | Fifth | Tenth
+Src: https://en.wikipedia.org/wiki/First_Amendment_to_the_United_States_Constitution
+Status: ok
+
+#3715
+; WAS: What is a garden of sand and stone that shows water called? | Karesansui
+Q: What is the art of growing miniature trees in pots?
+A: Bonsai | Banzai | Origami | Topiary
+Src: https://en.wikipedia.org/wiki/Bonsai
+Status: ok
+
+#3719
+; WAS: What is a story printed in a magazine in parts called? | Rensai
+Q: What is the first test episode of a TV series called?
+A: Pilot | Premise | Teaser | Primer
+Src: https://en.wikipedia.org/wiki/Television_pilot
+Status: ok
+
+#3722
+; WAS: Grabbing with fingers spread is named after which bird? | Eagle grab
+Q: Which bird with an olive branch is a symbol of peace?
+A: Dove | Swan | Eagle | Owl
+Src: https://en.wikipedia.org/wiki/Doves_as_symbols
+Status: ok
+
+#3725
+; WAS: Which river belongs to the Tanabata legend? | Milky Way
+Q: What is the name of our galaxy?
+A: Milky Way | Andromeda | Orion | Sombrero
+Src: https://en.wikipedia.org/wiki/Milky_Way
+Status: ok
+
+#3726
+; WAS: What is Shiseido's members' card called? | Hanatsubaki
+Q: Which cheap plastic Swiss watch was a 1980s craze?
+A: Swatch | Timex | Casio | Rolex
+Src: https://en.wikipedia.org/wiki/Swatch
+Status: ok
+
+#3728
+; WAS: Which of these needs no national exam in Japan? | Gardener
+Q: Which US job requires passing the bar exam?
+A: Lawyer | Doctor | Pilot | Accountant
+Src: https://en.wikipedia.org/wiki/Bar_examination
+Status: ok

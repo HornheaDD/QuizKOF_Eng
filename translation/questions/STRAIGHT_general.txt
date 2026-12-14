@@ -666,6 +666,606 @@ A: Paris | London | Moscow | Rome
 Q: "Land of sunset" in Latin is Occident. "Land of sunrise" is?
 A: Orient | Euphrates | Tigris | Nile
 
+#3630
+; JP: リカちゃんの彼氏は、まずワタル、そしてマサト。では、今の彼氏は？ | イサム / タメゴロウ / ポパイ / ヒロシ
+; R - JP joke answers: Tamegoro, Popeye
+Q: Licca-chan dated Wataru, Masato. Who is it now?
+A: Isamu | Tamegoro | Popeye | Hiroshi
+
+#3631
+; JP: リンゴの種類で、国光とデリシャスをかけ合わせて作ったのは？ | 富士 / 八戸 / 青森 / ２０世紀
+; C
+Q: Which apple was bred from Ralls Janet and Delicious?
+A: Fuji | Hachinohe | Aomori | 20th Century
+
+#3632
+; JP: ルネッサンス中心地として栄え、花の都と呼ばれたイタリアの都市は？ | フィレンツェ / マドリッド / ローマ / ジェノア
+; K
+Q: Which Renaissance city is called the City of Flowers?
+A: Florence | Madrid | Rome | Genoa
+
+#3633
+; JP: ロシア等で産出される、古代の植物の樹脂が化石となったものとは？ | <d7a><d7b> / 石油 / 水晶 / オパール
+; K
+Q: Which fossilized tree resin is found in Russia and elsewhere?
+A: Amber | Oil | Crystal | Opal
+
+#3634
+; JP: ロシアの生理学者パブロフが、犬を使った実験で発見したのは？ | 条件反射 / 約束反射 / 規則反射 / 用件反射
+; K
+Q: Pavlov's dog experiments showed the ____ reflex.
+A: Conditioned | Promised | Rule-based | Errand
+
+#3635
+; JP: ロシア語で「基準」。割当てられた仕事の量をあらわす言葉は？ | ノルマ / ボランティア / モラル / マトリクス
+; R
+Q: Which Russian-born word means a work quota in Japan?
+A: Noruma | Volunteer | Morale | Matrix
+
+#3636
+; JP: ワイキキビーチがあるのはハワイ。では、パタヤビーチがあるのは？ | タイ / サイパン / フィリピン / グアム
+; K
+Q: Waikiki Beach is in Hawaii. Where is Pattaya Beach?
+A: Thailand | Saipan | Philippines | Guam
+
+#3637
+; JP: ワシタカ科の鳥で本当にいるのは？ | サシバ / イレバ / マエバ / ムシバ
+; R - JP wrong answers pun on teeth: dentures, front tooth, cavity
+Q: Which of these is a real bird of the hawk family?
+A: Sashiba | Ireba | Maeba | Mushiba
+
+#3638
+; JP: 伊豆七島といえば、大島、利島、　新島、神津島、三宅島、御蔵島と？ | 八丈島 / 父島 / 鬼ヶ島 / 奄美大島
+; R
+Q: Which of these is one of the Izu Seven Islands?
+A: Hachijojima | Chichijima | Onigashima | Amami Oshima
+
+#3639
+; JP: 囲碁盤の中心点を天元というが、　将棋盤の中心点を何という？ | 天王山 / 霞が関 / 富士山 / 阿蘇山
+; R
+Q: Go's center point is tengen. What is shogi's?
+A: Tennozan | Kasumigaseki | Mt. Fuji | Mt. Aso
+
+#3640
+; JP: 意外にも、その口中には４７本の歯がある、血を吸う夏の虫は？ | 蚊 / アブ / ヒル / 吸血コウモリ
+; C - not verified (popular claim)
+Q: Which blood-sucking summer pest is said to have 47 teeth?
+A: Mosquito | Horsefly | Leech | Vampire bat
+
+#3641
+; JP: 易占いに使う、５０本の細い竹の棒のことを何という？ | ぜいちく / タロット / 水晶 / 当たるも八卦！
+; R - JP joke answer: "Hit or miss, it's fortune-telling!"
+Q: What are the 50 thin rods used in I Ching fortune-telling?
+A: Zeichiku | Tarot | Crystal | Hit or miss!
+
+#3642
+; JP: 異なる通貨間の交換比率のことを、一般に何という？ | 為替レート / 外貨レート / 交換レート / 銀行レート
+; K
+Q: What is the rate for swapping one currency for another?
+A: Exchange rate | Forex rate | Swap rate | Bank rate
+
+#3643
+; JP: 遺伝子のデオキシリボ核酸のことをアルファベット３文字で？ | ＤＮＡ / ＲＮＡ / ＰＴＡ / ＤＨＡ
+; K
+Q: Deoxyribonucleic acid is known by which three letters?
+A: DNA | RNA | PTA | DHA
+
+#3644
+; JP: 一般に「アレルギー反応」を起こす原因となる物質のことを？ | アレルゲン / レントゲン / ゾーリンゲン / ヒトゲノム
+; K
+Q: What is a substance that causes an allergic reaction called?
+A: Allergen | Roentgen | Solingen | Human genome
+
+#3645
+; JP: 映画によって流行したファッションを俗に何という？ | シネモード / シャビールック / ネオマスキュリン / シンプルリッチ
+; R
+Q: What is a fashion made popular by a movie called in Japan?
+A: Cine mode | Shabby look | Neo masculine | Simple rich
+
+#3646
+; JP: 映画やテレビで先に撮影しておいて後から音声をのせる方法を？ | アフレコ / オフレコ / アトリエ / アトアテ
+; C
+Q: What is recording the voices after filming called?
+A: Dubbing | Off the record | Atelier | Ato-ate
+
+#3647
+; JP: 栄養価が高く、消化の良いことから「海のミルク」と呼ばれるのは？ | カキ / アワビ / コンブ / ナマコ
+; K
+Q: Which nutritious seafood is called "the milk of the sea"?
+A: Oysters | Abalone | Kelp | Sea cucumber
+
+#3648
+; JP: 英語では「ファイアーワークス」といわれる、夏の風物詩といえば？ | 花火 / 焚火 / たいまつ / 清原の一発！
+; R - JP joke answer: a Kiyohara home run
+Q: Which summer sight is called "fireworks" in English?
+A: Hanabi | Bonfire | Torches | Kiyohara homer
+
+#3649
+; JP: 英語で「マイクロウェーブ」という家庭用電化製品といえば？ | 電子レンジ / 赤外線カメラ / 液晶ビデオ / フロッピーカメラ
+; R
+Q: Which home appliance is called a "microwave" in English?
+A: Denshi renji | IR camera | LCD video | Floppy camera
+
+#3650
+; JP: 英語で「ＢＵＳ　ＰＯＯＬ」　　　といったら？ | バスの車庫 / 大きなお風呂 / バス専用の洗車機 / バス程のプール
+; R
+Q: What does "bus pool" mean in English?
+A: Bus depot | Big bath | Bus washer | Bus-sized pool
+
+#3651
+; JP: 世界最大、５３０カラット！　　　英国王室所蔵のダイアモンドは？ | アフリカの星 / 南十字星 / 希望の星 / 巨人の星
+; C - FIXED: JP calls it the world's largest; it was the largest cut diamond until 1985
+Q: Which 530-carat crown diamond was long the largest cut?
+A: Star of Africa | Southern Cross | Star of Hope | Star of Giants
+
+#3652
+; JP: 屋台のラーメン屋さんが吹く笛は？ | チャルメラ / オカリナ / ハーモニカ / フルート
+; R
+Q: What is the horn blown by ramen street vendors called?
+A: Charumera | Ocarina | Harmonica | Flute
+
+#3653
+; JP: 音の法廷測量単位とは？ | デシベル / デシリンリン / ヘルツ / ワット
+; K
+Q: What is the legal unit for measuring sound?
+A: Decibel | Decirinrin | Hertz | Watt
+
+#3654
+; JP: 夏野菜の御三家といえばトマト、　キュウリと、もう一つは？ | ナス / 大根 / ゴボウ / セリ
+; C
+Q: The big three summer vegetables are tomato, cucumber and?
+A: Eggplant | Daikon | Burdock | Seri
+
+#3655
+; JP: 家の中でタバコを吸えずベランダで吸う事から付いた名は？ | ホタル族 / たそがれ族 / ピグミー族 / コウモリ族
+; R
+Q: What are men who must smoke out on the balcony called?
+A: Firefly tribe | Dusk tribe | Pygmy tribe | Bat tribe
+
+#3656
+; JP: 花札で、１月の札で松とともに　　描かれている鳥といえば？ | ツル / アヒル / カラス / ダチョウ
+; R
+Q: In hanafuda, which bird is on the January card with the pine?
+A: Crane | Duck | Crow | Ostrich
+
+#3657
+; JP: 花札で、牡丹の花と一緒に　　　　描かれている昆虫は？ | 蝶 / カエル / トンボ / 蛾
+; R
+Q: In hanafuda, which creature is shown with the peony?
+A: Butterfly | Frog | Dragonfly | Moth
+
+#3658
+; JP: 華厳の滝は、[?][?]県所在？ | 栃木 / 長野 / 静岡 / 埼玉
+; R
+Q: Kegon Falls is in ____ Prefecture.
+A: Tochigi | Nagano | Shizuoka | Saitama
+
+#3659
+; JP: 蚊に刺されると、かゆいのは　　　蚊の口にある何のせい？ | 唾液 / 血液 / 毒 / 菌
+; K
+Q: What in a mosquito's mouth makes its bite itch?
+A: Saliva | Blood | Poison | Germs
+
+#3660
+; JP: 海外で「ジャパニーズボブテール」と呼ばれ、珍重される猫の品種は？ | 三毛猫 / トラ猫 / 招き猫 / ドラ猫
+; K
+Q: Which cat is prized abroad as the "Japanese Bobtail"?
+A: Calico | Tabby | Lucky cat | Alley cat
+
+#3661
+; JP: 外側を砂糖で固めた中にジュースやお酒を入れたお菓子のことを？ | ボンボン / ウィウィ / シュシュ / ボンタンアメ
+; K
+Q: What are sweets with juice or liquor in a sugar shell?
+A: Bonbons | Wee-wees | Chouchous | Bontan Ame
+
+#3662
+; JP: 核査察問題でも登場する、　　　　国際原子力機関の略称は？ | ＩＡＥＡ / ＡＰＥＣ / ＳＡＬＴ / ＰＴＢＴ
+; K
+Q: What is the International Atomic Energy Agency's acronym?
+A: IAEA | APEC | SALT | PTBT
+
+#3663
+; JP: 角砂糖にブランデーを注ぎ、　　　火をつけて飲むコーヒーは？ | カフェロワイヤル / ホットコーヒー / カフェオレ / カフェラテ
+; K
+Q: Which coffee has a sugar cube soaked in brandy and set alight?
+A: Cafe royal | Hot coffee | Cafe au lait | Cafe latte
+
+#3664
+; JP: 観光地などで見かける、２人乗りの自転車のことを何という？ | タンデム車 / 人力車 / ２馬力車 / マウンテンバイク
+; K
+Q: What is a bicycle for two riders called?
+A: Tandem | Rickshaw | Two-horsepower | Mountain bike
+
+#3665
+; JP: 喜多方ラーメンで、知られる　　　喜多方市は、[?][?]県？ | 福島 / 栃木 / 福岡 / 山形
+; R
+Q: Kitakata, famous for ramen, is in ____ Prefecture.
+A: Fukushima | Tochigi | Fukuoka | Yamagata
+
+#3666
+; JP: 気象観測用語にないのは？ | かすみ / はれ / くもり / あめ
+; R
+Q: Which is NOT a term used in Japan's weather observation?
+A: Kasumi (haze) | Hare (clear) | Kumori (cloud) | Ame (rain)
+
+#3667
+; JP: 気象用語で、気圧の谷に対して　気圧の高い部分を？ | 気圧の尾根 / 気圧の山 / 気圧の盆地 / 気圧の屋根
+; K
+Q: The opposite of a low-pressure trough is a ____.
+A: Ridge | Mountain | Basin | Roof
+
+#3668
+; JP: 紀宮さまが、お勤めになられているのは？ | 山階鳥類研究所 / 日本鳥類研究所 / 料亭「二重橋」 / ホテル「皇室」
+; R - JP joke answers: a "Nijubashi" restaurant, a "Royal" hotel
+Q: Where does Princess Nori work?
+A: Yamashina Inst. | Bird Institute | Nijubashi Inn | Hotel Imperial
+
+#3669
+; JP: 議会などで、審議を引き延ばす為に用いる戦術を「[?][?]戦術」という？ | 牛歩 / じらし / 遅刻 / 昼寝
+; R
+Q: Stalling votes by walking slowly is the ____ tactic.
+A: Gyuho (ox pace) | Teasing | Lateness | Nap
+
+#3670
+; JP: 吸血鬼ドラキュラの祖国は？ | ルーマニア / 中国 / ドイツ / タンザニア
+; K
+Q: Where is Count Dracula's homeland?
+A: Romania | China | Germany | Tanzania
+
+#3671
+; JP: 救急車のなかで、医師からの指示に従って医療行為ができる人を？ | 救急救命士 / 救急消防士 / 救急警察士 / 救急救命マン
+; C
+Q: Who can treat patients in an ambulance on a doctor's orders?
+A: Paramedic | Rescue fireman | Rescue police | Rescue Man
+
+#3672
+; JP: 旧約聖書で、紅海を二つに割り、　ヘブライ人を助けたのは誰？ | モーゼ / ユダ / アントニウス / シーザー
+; K
+Q: In the Old Testament, who parted the Red Sea for the Hebrews?
+A: Moses | Judas | Antony | Caesar
+
+#3673
+; JP: 牛乳を真空状態で濃縮した物を　　何という？ | 練乳 / チーズ / バター / ヨーグルト
+; K
+Q: What is milk concentrated in a vacuum called?
+A: Condensed milk | Cheese | Butter | Yogurt
+
+#3674
+; JP: 居酒屋などで「いたわさ」といえば出てくる食べ物は何？ | かまぼこ / さしみ / ちくわ / わさび
+; R
+Q: At an izakaya, what do you get when you order "itawasa"?
+A: Kamaboko | Sashimi | Chikuwa | Wasabi
+
+#3675
+; JP: 京都三大祭りといえば、祇園祭り、時代祭りともう一つは？ | 葵祭り / 三社祭り / 裸祭り / ねぶた祭り
+; R
+Q: Kyoto's three great festivals are Gion, Jidai and?
+A: Aoi | Sanja | Hadaka | Nebuta
+
+#3676
+; JP: 京都名物「千枚漬」となる野菜は？ | かぶら / ぜんまい / せり / 水菜
+; R
+Q: Which vegetable is Kyoto's famous "senmaizuke" pickle?
+A: Turnip | Fiddlehead | Seri | Mizuna
+
+#3677
+; JP: 狂犬病のワクチンを発見したことで知られるフランスの科学者は誰？ | パスツール / ドック博士 / キューリー夫人 / ツェイマー
+; K
+Q: Which French scientist made the first rabies vaccine?
+A: Pasteur | Dr. Dock | Marie Curie | Zeimer
+
+#3678
+; JP: 業務上の疲労が原因で死亡することを何という？ | 過労死 / 殉死 / 悶絶死 / 突然死
+; K
+Q: What is death from overwork called in Japan?
+A: Karoshi | Junshi | Monzetsu | Sudden death
+
+#3679
+; JP: 琴を弾くのは爪。では、三味線を　弾くのは？ | バチ / ピック / 弓 / 手
+; R
+Q: A koto is played with picks. What plays the shamisen?
+A: Bachi | Pick | Bow | Hand
+
+#3680
+; JP: 金魚の一種で、背びれが無く、　　頭部にコブがある種を？ | ランチュウ / デメキン / コイ / デコッパチ
+; C
+Q: Which goldfish has no back fin and a lumpy head?
+A: Ranchu | Demekin | Carp | Dekoppachi
+
+#3681
+; JP: 九谷焼きとは、[?][?]県の磁器？ | 石川 / 沖縄 / 岩手 / 宮崎
+; R
+Q: Kutani porcelain comes from ____ Prefecture.
+A: Ishikawa | Okinawa | Iwate | Miyazaki
+
+#3682
+; JP: 苦しくても弱みをみせないという　意味で「武士は食わねど[?][?]」？ | 高ようじ / 腹いっぱい / つまようじ / 高いびき
+; R
+Q: "A samurai, even unfed, uses a ____," means hiding hardship.
+A: Toothpick | Full belly | Tsumayoji | Loud snore
+
+#3683
+; JP: 空を飛べたと、考えられている　　恐竜は？ | プテラノドン / ブラキオザウルス / ステゴザウルス / ディノニックス
+; C - FIXED: JP calls it a dinosaur; pterosaurs were not dinosaurs
+Q: Which prehistoric reptile is thought to have flown?
+A: Pteranodon | Brachiosaurus | Stegosaurus | Deinonychus
+
+#3684
+; JP: 空気を大小の筒に送って音を出す、巨大な楽器は？ | パイプオルガン / ドラム / ハープ / トロンボーン
+; K
+Q: Which huge instrument sounds by blowing air into pipes?
+A: Pipe organ | Drum | Harp | Trombone
+
+#3685
+; JP: 群れを作って、季節とともに一定の経路に沿って移動する魚を？ | 回遊魚 / 移動魚 / 出世魚 / 飛び魚
+; K
+Q: Fish that travel in schools along set routes by season are?
+A: Migratory fish | Moving fish | Promoted fish | Flying fish
+
+#3686
+; JP: 警察でいう「特捜」とは何の略？ | 特別捜査 / 特殊捜索 / 特効捜査 / 特務捜索
+; R
+Q: What does "tokuso" mean in Japanese police terms?
+A: Special probe | Special search | Strong probe | Duty search
+
+#3687
+; JP: 警察への通報は１１０番、番号案内は１０４番。では、天気予報は？ | １７７ / １１７ / １１９ / １１４
+; R
+Q: In Japan, which number gives the weather forecast?
+A: 177 | 117 | 119 | 114
+
+#3688
+; JP: 激しく怒った様を表す四字熟語は？ | 怒髪衝天 / 快楽絶頂 / 備栗仰天 / 悪霊退散
+; R
+Q: Which four-character idiom means flying into a rage?
+A: Dohatsu shoten | Kairaku zetcho | Bikkuri gyoten | Akuryo taisan
+
+#3689
+; JP: 決定的な打撃を与えるという意味で「[?][?]を渡す」？ | 引導 / 手袋 / 印篭 / 変な物
+; R
+Q: "Hand over the ____" means to deal the final blow.
+A: Indo | Gloves | Inro | Weird thing
+
+#3690
+; JP: 月面などに多く見られる、<d72>石が　ぶつかった後の大きなくぼみを？ | クレーター / クローター / クリッター / クボーター
+; K
+Q: What is the big hollow left by a meteorite on the Moon?
+A: Crater | Crotter | Critter | Kubotter
+
+#3691
+; JP: 犬のアフガン・ハウンドの　　　　原産地は？ | アフガニスタン / ザイール / イラン / トルコ
+; K
+Q: Where does the Afghan Hound come from?
+A: Afghanistan | Zaire | Iran | Turkey
+
+#3692
+; JP: 犬のゴールデン・レトリバーの原産地は？ | スコットランド / グリーンランド / スウェーデン / インドネシア
+; K
+Q: Where does the golden retriever come from?
+A: Scotland | Greenland | Sweden | Indonesia
+
+#3693
+; JP: 犬の中で最も足が速いのは？ | グレイハウンド / セントバーナード / ダックスフント / チワワ
+; K
+Q: Which is the fastest dog?
+A: Greyhound | St. Bernard | Dachshund | Chihuahua
+
+#3694
+; JP: 研がずに炊ける米を何という？ | 無洗米 / 即炊米 / スグタケール / 水晶米
+; R
+Q: What is rice you can cook without washing called?
+A: Musenmai | Sokusuimai | Sugutakeru | Suishomai
+
+#3695
+; JP: 元素記号Ｆｅで表される物質は？ | 鉄 / フェロモン / フッ素 / ヒ素
+; K
+Q: Which substance has the symbol Fe?
+A: Iron | Pheromone | Fluorine | Arsenic
+
+#3696
+; JP: 元素記号Ｚｎで表される物質は？ | 亜鉛 / 金 / チタン / ジュラルミン
+; K
+Q: Which substance has the symbol Zn?
+A: Zinc | Gold | Titanium | Duralumin
+
+#3697
+; JP: 元素記号はＮ、空気中に最も多く　含まれている気体といえば？ | 窒素 / 酸素 / 水素 / 炭素
+; K
+Q: Symbol N, it is the most common gas in the air.
+A: Nitrogen | Oxygen | Hydrogen | Carbon
+
+#3698
+; JP: 元旦に生まれた子供の　　　　　　星座は、[?][?]座？ | 山羊 / 獅子 / 天秤 / かに
+; K
+Q: A child born on New Year's Day is a ____.
+A: Capricorn | Leo | Libra | Cancer
+
+#3699
+; JP: 現在の日本のお札の中で、　　　　「世界地図」が描かれているのは？ | 五千円札 / 一万円札 / 千円札 / 五百円札
+; R - not verified
+Q: Which current Japanese banknote shows a world map?
+A: 5,000 yen | 10,000 yen | 1,000 yen | 500 yen
+
+#3700
+; JP: 現在、地球上に存在している　　　飛ぶ鳥の中で最大の鳥は？ | アホウドリ / ドバト / ダチョウ / ベニスズメ
+; C - by wingspan
+Q: Which living flying bird is the biggest?
+A: Albatross | Pigeon | Ostrich | Waxbill
+
+#3701
+; JP: 現地で、「大音響」という意味の　アマゾン川でおこる大逆流現象を？ | ポロロッカ / パロロッカ / ペロロッカ / ピロロッカ
+; K - JP wrong answers are near-identical words
+Q: What is the Amazon's tidal bore, named "great roar" locally?
+A: Pororoca | Parorocca | Perorocca | Pirorocca
+
+#3702
+; JP: 個人が希望して、外国の国籍を　　取得する「きか」で正しいのは？ | 帰化 / 気化 / 棄化 / 貴化
+; R
+Q: Which kanji spelling of "kika" means naturalization?
+A: {jp:帰}{jp:化} | {jp:気}{jp:化} | {jp:棄}{jp:化} | {jp:貴}{jp:化}
+
+#3703
+; JP: 光の速度は、音の速度の約[?][?]倍？ | １００万 / １万 / １０００ / １００
+; K
+Q: Light is about ____ times faster than sound.
+A: 1 million | 10,000 | 1,000 | 100
+
+#3704
+; JP: 口よせの儀式で知られる下北半島の恐山にいる<d7c>女といえば？ | イタコ / イタチ / イボコ / 詐欺師
+; R - JP joke answer: "a con artist"
+Q: Who are the blind mediums of Mt. Osore, who channel the dead?
+A: Itako | Itachi | Iboko | Con artists
+
+#3705
+; JP: 江戸時代、捕縛時に使用した　　　「番所の三つ道具」の一つは？ | 突棒 / 手錠 / 懐中電灯 / 拳銃
+; R - JP wrong answers: handcuffs, flashlight, pistol
+Q: Which was one of Edo's "three arrest tools"?
+A: Tsukubo | Handcuffs | Flashlight | Pistol
+
+#3706
+; JP: 江戸時代の宿場に設けられた、　　諸大名が泊まるための宿舎を？ | 本陣 / 五形陣 / 大本営 / 旅館
+; R
+Q: What were the inns for feudal lords at Edo post towns?
+A: Honjin | Gogyojin | Daihon'ei | Ryokan
+
+#3707
+; JP: 江戸川乱歩の生み出した、　　　　名探偵といえば？ | 明智小五郎 / 金田一耕助 / 長谷川平蔵 / 遠山錦史郎
+; R
+Q: Which famous detective did Edogawa Rampo create?
+A: Kogoro Akechi | K. Kindaichi | Heizo Hasegawa | Kinshiro Toyama
+
+#3708
+; JP: 江戸町奉行配下の与力、同心の社宅である「役宅」はどこにあった？ | 八丁堀 / 六本木 / 浅草 / 吉原
+; R
+Q: Where were the Edo police officers' official homes?
+A: Hatchobori | Roppongi | Asakusa | Yoshiwara
+
+#3709
+; JP: 皇室の御用邸は日本に三ヶ所あるが須崎、葉山ともう１つは？ | 那須 / 伊勢 / 京都 / 奈良
+; R
+Q: Japan's imperial villas are at Suzaki, Hayama and?
+A: Nasu | Ise | Kyoto | Nara
+
+#3710
+; JP: 皇太子さま、雅子さまの結婚の儀が行われた日は？ | ６月９日 / １月１日 / １２月３１日 / ３月３日
+; R
+Q: On what date did the Crown Prince and Masako wed?
+A: June 9 | January 1 | December 31 | March 3
+
+#3711
+; JP: 航空会社の略号で「ＡＦ」はエアーフランス。では、「ＫＬＭ」は？ | オランダ航空 / メキシコ航空 / ザイール航空 / ロシア航空
+; K
+Q: Air France is "AF". Which airline is "KLM"?
+A: Dutch | Mexican | Zairean | Russian
+
+#3712
+; JP: 航空会社の略名で、日本航空は　　「ＪＡＬ」。では、大韓航空は？ | ＫＡＬ / ＡＮＡ / ＫＬＭ / ＮＨＫ
+; K
+Q: Japan Airlines is "JAL". What is Korean Air?
+A: KAL | ANA | KLM | NHK
+
+#3713
+; JP: 航空会社の略名で、アリタリアは　「ＡＺ」、では英国航空は？ | ＢＡ / ＤＣ / ＦＥ / ＨＧ
+; K
+Q: Alitalia's code is "AZ". What is British Airways'?
+A: BA | DC | FE | HG
+
+#3714
+; JP: 国民の３つの義務とは　　　　　　納税、勤労と何？ | 教育 / 睡眠 / 飲食 / <d7d>沢
+; R - JP joke answer: luxury
+Q: The three duties of a Japanese citizen are taxes, work and?
+A: Education | Sleep | Eating | Luxury
+
+#3715
+; JP: 砂と石組みだけで、池の水や流れを表現したものを何という？ | 枯山水 / 山紫水名 / 四季折々 / 無水庭園
+; R
+Q: What is a garden of sand and stone that shows water called?
+A: Karesansui | Sanshi suimei | Shiki oriori | Dry garden
+
+#3716
+; JP: 最も北に首都がある国は？ | アイスランド / イギリス / カナダ / 北極帝国
+; K - JP joke answer: "Arctic Empire"
+Q: Which country has the northernmost capital?
+A: Iceland | Britain | Canada | Arctic Empire
+
+#3717
+; JP: 最高級は「ビジョン・ブラッド」　とも呼ばれる宝石は？ | ルビー / トルコ石 / 真珠 / 珊瑚
+; K
+Q: The finest grade of which gem is called "pigeon's blood"?
+A: Ruby | Turquoise | Pearl | Coral
+
+#3718
+; JP: 最大<d78>乳類であるシロナガスクジラのことを英語で何とよぶ？ | ブルーホエール / タイヨウホエール / シオフキホエール / グレートホエール
+; C
+Q: What is the largest mammal called in English?
+A: Blue whale | Sun whale | Spout whale | Great whale
+
+#3719
+; JP: 雑誌などで続けて載せる読み物の　ことを何という？ | 連載 / 単発 / 読み切り / 打ち切り
+; R
+Q: What is a story printed in a magazine in parts called?
+A: Rensai | Tanpatsu | Yomikiri | Uchikiri
+
+#3720
+; JP: 酸化の反対は還元。ではアルカリ性の反対は？ | 酸性 / 賛成 / 参政 / 酸生
+; C - JP wrong answers are homophones of "acid"
+Q: Oxidation's opposite is reduction. Alkaline's opposite?
+A: Acidic | Agreeable | Political | Sour-born
+
+#3721
+; JP: 子供の時に背中に白い線があるため瓜坊と呼ばれる動物は？ | イノシシ / シカ / クマ / リス
+; C
+Q: Which animal's young are called "urinbo" for their stripes?
+A: Wild boar | Deer | Bear | Squirrel
+
+#3722
+; JP: 指を大きく広げて物をつかむことを鳥の名を用いて何という？ | わしづかみ / トンビがさらう / すずめの涙 / 前田美波利
+; R - JP joke answer: Mihari Maeda (Kiyohara's pun)
+Q: Grabbing with fingers spread is named after which bird?
+A: Eagle grab | Kite snatch | Sparrow tears | Maeda Mihari
+
+#3723
+; JP: 指人形をギニョールといいますが、あやつり人形を何という？ | マリオネット / オブジェ / マスコット / かぶりもの
+; K
+Q: A finger puppet is a guignol. What is a puppet on strings?
+A: Marionette | Objet | Mascot | Costume
+
+#3724
+; JP: 指輪の「ピンキーリング」。　　　はめるのは、何指？ | 小指 / 親指 / 中指 / 人差指
+; K
+Q: Which finger is a "pinky ring" worn on?
+A: Little finger | Thumb | Middle finger | Index finger
+
+#3725
+; JP: 七夕に関係する川は？ | 天の川 / 星の川 / 尼の川 / 海女の川
+; R - JP wrong answers pun on "Amanogawa"
+Q: Which river belongs to the Tanabata legend?
+A: Milky Way | Star River | Nun River | Diver River
+
+#3726
+; JP: 資生堂が発行している　　　　　　メンバーズカードは？ | 花椿 / 牡丹 / ジョモ / 寒椿
+; R
+Q: What is Shiseido's members' card called?
+A: Hanatsubaki | Botan | Jomo | Kantsubaki
+
+#3727
+; JP: 次のうち、インドと国境を　　　　接している国は？ | ミャンマー / モンゴル / トルコ / フィリピン
+; K
+Q: Which of these countries borders India?
+A: Myanmar | Mongolia | Turkey | Philippines
+
+#3728
+; JP: 次のうち、国家試験による資格を　必要としないものは？ | 造園師 / 理容師 / 調理師 / 教師
+; R
+Q: Which of these needs no national exam in Japan?
+A: Gardener | Barber | Cook | Teacher
+
+#3729
+; JP: 次のうち最も古く建立されたのは？ | ベルサイユ宮殿 / 東京都庁 / 西郷隆盛像 / 五稜郭
+; K
+Q: Which of these was built first?
+A: Versailles | Tokyo City Hall | Saigo statue | Goryokaku
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?
