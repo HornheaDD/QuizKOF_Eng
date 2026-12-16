@@ -3666,6 +3666,606 @@ A: Gravity | Magnetism | Centrifugal | Adrenaline
 Q: Which of these is used as fuel in a nuclear reactor?
 A: Plutonium | Geothermal heat | Helium | Gasoline
 
+#4130
+; JP: 女性が足首に付けるアクセサリーを何という？ | アンクレット / 足かせ / ブレスレット / 大根オロシ器
+; K
+Q: What is jewelry worn around the ankle called?
+A: Anklet | Ball and chain | Bracelet | Radish grater
+
+#4131
+; JP: 光を利用して、二酸化炭素を酸素に変える植物特有のメカニズムは何？ | 光合成 / 呼吸 / 酸化 / 整合性
+; K
+Q: How do plants use light to turn CO2 into oxygen?
+A: Photosynthesis | Breathing | Oxidation | Consistency
+
+#4132
+; JP: 次のうち、阪神タイガースの　　　球団応援歌は？ | 六甲おろし / 好っきやねん / 鳴呼、甲子園 / 砂の十字架
+; R
+Q: What is the Hanshin Tigers' fight song?
+A: Rokko Oroshi | Sukkiyanen | Ah, Koshien | Sand Cross
+
+#4133
+; JP: 光さえも逃げられない、恐怖の　　重力の穴を何という？ | ブラックホール / ブラックデビル / ブラックマンデー / ブラックバス
+; K
+Q: What is the pit of gravity that even light can't escape?
+A: Black hole | Black Devil | Black Monday | Black bass
+
+#4134
+; JP: エルニーニョ現象の起こる原因は　次のうちのどれ？ | 海水温度の上昇 / 株価の暴落 / プレートの歪み / 役満の出しすぎ
+; K - yakuman is a top mahjong hand
+Q: What causes El Nino?
+A: Warmer seas | A stock crash | Shifting plates | Mahjong wins
+
+#4135
+; JP: 銀行が貸してくれる物で、お金以外の物といえば、次のうちのどれ？ | 金庫 / 他人の口座 / 名刺 / 登記書
+; K
+Q: Besides money, what else can you get the use of at a bank?
+A: Safe box | Someone's funds | Business cards | Property deeds
+
+#4136
+; JP: チベット密教の別名を何という？ | ラマ教 / ヒンズー教 / ブードゥ教 / マラ教
+; K
+Q: What is another name for Tibetan Buddhism?
+A: Lamaism | Hinduism | Voodoo | Maraism
+
+#4137
+; JP: “ホールドアップ！”の意味は何？ | 手をあげろ / いくらですか / エロビデオ / 死になさい
+; K
+Q: What does a robber mean by "Hold up!"?
+A: Hands up | How much is it? | Adult video | Please die
+
+#4138
+; JP: ＮＨＫに払わなければいけない物は何？ | 受信料 / 入場料 / テラ銭 / 足
+; R
+Q: What are Japanese viewers required to pay to NHK?
+A: Viewing fee | Entrance fee | Gambling fee | Their legs
+
+#4139
+; JP: ＮＨＫの衛星放送は現在、いくつ　チャンネルがある？ | ２ / ４ / ５ / ３
+; R - as of 1995
+Q: How many satellite channels does NHK have?
+A: 2 | 4 | 5 | 3
+
+#4140
+; JP: 生物工学を英語に直すと、　　　　[?][?]テクノロジーという？ | バイオ / エアロ / ホーリー / メテオ
+; K
+Q: What is biological engineering called? "____technology"
+A: Bio | Aero | Holy | Meteo
+
+#4141
+; JP: 小さな火事の事を何という？ | ボヤ / ホヤ / ボロ / コカジ
+; R - puns: boya, hoya (sea squirt), boro (rag), kokaji
+Q: What is a small fire called in Japanese?
+A: Boya | Hoya | Boro | Kokaji
+
+#4142
+; JP: 神主が神に向かって唱える言葉を　何という？ | ノリト / ワカメト / タマゴト / コキリコ
+; R - puns: nori, wakame, tamago
+Q: What is a Shinto priest's prayer to the gods called?
+A: Norito | Wakameto | Tamagoto | Kokiriko
+
+#4143
+; JP: 日本製の品物には「[?][?]・イン・　ジャパン」と書いてある？ | メイド / ボーイ / フロム / ゴシュジン
+; K
+Q: Japanese products are marked "____ in Japan".
+A: Made | Boy | From | Master
+
+#4144
+; JP: 木の年齢を調べる時に見る物は？ | 年輪 / 動輪 / 竹輪 / 絶倫
+; K
+Q: What do you look at to find the age of a tree?
+A: Growth rings | Drive wheels | Fish cake | Stamina
+
+#4145
+; JP: バームクーヘンは何に似せて作った物？ | 木の年輪 / たまねぎ / 土星の帯 / スクリュー
+; K
+Q: What is the German cake Baumkuchen made to look like?
+A: Tree rings | An onion | Saturn's rings | A propeller
+
+#4146
+; JP: 砂の落ちる速度で、時間の経過を　知る時計を何という？ | 砂時計 / 日時計 / クォーツ / 花時計
+; K
+Q: Which clock tells time by falling sand?
+A: Hourglass | Sundial | Quartz | Flower clock
+
+#4147
+; JP: ボクシングでこめかみの事を　　　何という？ | テンプル / チン / キドニー / ジョー
+; K
+Q: In boxing, what is the side of the forehead called?
+A: Temple | Chin | Kidney | Jaw
+
+#4148
+; JP: 船が停泊する時に降ろす物は？ | いかり / わらい / おこり / よろこび
+; C - pun: ikari is both "anchor" and "anger"; the others are laughter, rage and joy
+Q: What does a ship drop when it stops at sea?
+A: Anchor | Laughter | Anger | Joy
+
+#4149
+; JP: 次のうち、飛行機の運行を指す　　言葉はどれ？ | フライト / ブライト / クリープ / ニド
+; K - the last two are coffee creamer and baby formula brands
+Q: Which word means an airplane's trip?
+A: Flight | Bright | Creap | Nido
+
+#4150
+; JP: 子供がかじる親の体の一部はどこ？ | すね / 眼球 / 頭 / 尻
+; R - "gnawing a parent's shins" = living off your parents
+Q: Which part of their parents do freeloading kids "gnaw"?
+A: Shins | Eyeballs | Head | Rear end
+
+#4151
+; JP: ワインを注ぐ容器を何という？ | デキャンター / ヤカン / キュウス / ドビン
+; K
+Q: Which container is wine poured into before serving?
+A: Decanter | Kettle | Teapot | Clay teapot
+
+#4152
+; JP: ダーウィンが発表したのは、　　　次のうちどれ？ | 進化論 / 参加論 / 深海論 / 真価論
+; K - puns: shinkaron, sankaron, shinkairon, shinkaron
+Q: Which theory did Darwin publish?
+A: Evolution | Participation | Deep sea | True value
+
+#4153
+; JP: 物の例えで、ものすごく嫌いな人がまとわりついた時に走る物は何？ | むしず / ひやあせ / 緋 / おしず
+; R - mushizu, stomach acid, "runs" when you loathe someone
+Q: What "runs" when someone you loathe clings to you?
+A: Stomach acid | Cold sweat | Scarlet | Oshizu
+
+#4154
+; JP: 紙で、鶴や風船を折って作る事を　何という？ | 折り紙 / ちり紙 / 紙すき / 紙きり
+; K
+Q: What is the art of folding paper cranes and balloons?
+A: Origami | Tissue paper | Paper making | Paper cutting
+
+#4155
+; JP: 大きい場合は“セキ”と数え小さい場合は“ソウ”と数える物は何？ | 船 / さざえ / ワカメ / イクラ
+; R
+Q: What is counted with "seki" if big and "so" if small?
+A: Ships | Turban shells | Seaweed | Salmon roe
+
+#4156
+; JP: それ以上、物質が溶けない状態を　何という？ | 飽和状態 / 平和状態 / 小康状態 / 安定状態
+; K
+Q: When no more of a substance will dissolve, a solution is?
+A: Saturated | Peaceful | In remission | Stable
+
+#4157
+; JP: 音楽を使わずに、人の声だけで歌う技法の事を何という？ | アカペラ / アコスモ / アルーチェ / アファミリア
+; K - puns on Mazda cars: the Capella, Cosmo, Luce and Familia
+Q: What is singing with voices only and no instruments called?
+A: A cappella | A Cosmo | A Luce | A Familia
+
+#4158
+; JP: 次のうち、アメリカの温度の表示はどれ？ | 華氏 / 平氏 / 源氏 / 北条氏
+; C - pun: kashi (Fahrenheit) and the Heike, Genji and Hojo clans
+Q: Which temperature scale is used in the US?
+A: Fahrenheit | Heike | Genji | Hojo
+
+#4159
+; JP: 漫才師が観客を笑わせようと　　　仕込んでくる物は？ | ネタ / タネ / ハト / 凶器
+; R
+Q: What do manzai comics prepare to make the audience laugh?
+A: Neta (gags) | Tane (seeds) | Doves | Weapons
+
+#4160
+; JP: しょじょ寺の狸が集まる晩は？ | 月夜 / 闇夜 / 正月 / お盆
+; R
+Q: When do the tanuki of Shojoji temple gather in the song?
+A: Moonlit night | Dark night | New Year's | Obon
+
+#4161
+; JP: 郷に入りては何に従えという？ | 郷 / 郷ひろみ / 郷秀樹 / 若人あきら
+; R - go ni itte wa go ni shitagae; the others are celebrities named Go and a Go impersonator
+Q: "When you enter a village (go), obey the ____."
+A: Village (go) | Hiromi Go | Hideki Go | Akira Wakando
+
+#4162
+; JP: 上岡龍太郎、西村知美らが、　　　ノルウェーで持って走った物は？ | 聖火 / たいまつ / 爆弾 / 聖子
+; R - the 1994 Lillehammer Olympics
+Q: What did Ryutaro Kamioka and others run with in Norway?
+A: Olympic flame | A torch | A bomb | Seiko
+
+#4163
+; JP: 帝王切開の事を英語では[?][?]カットという？ | シーザー / ナポレオン / ブルータス / ショート
+; K
+Q: What is C-section short for? "____ section"
+A: Caesarean | Napoleon | Brutus | Short
+
+#4164
+; JP: そばが次々に投げ込まれてくる事で有名な岩手県の名物料理は？ | わんこそば / にゃんこそば / もうこそば / どんこそば
+; R
+Q: Which Iwate noodles are tossed into your bowl nonstop?
+A: Wanko soba | Nyanko soba | Moko soba | Donko soba
+
+#4165
+; JP: ９４年に日本人二人目のノーベル文学賞を受賞した作家は？ | 大江健三郎 / 井上靖 / 幸田露伴 / 小林秀雄
+; R
+Q: Who was the second Japanese to win the literature Nobel?
+A: Kenzaburo Oe | Yasushi Inoue | Rohan Koda | Hideo Kobayashi
+
+#4166
+; JP: 日本マクドナルドではハンバーガーを作ってから何分経つと捨てる？ | １０分 / １５分 / ５分 / ２０分
+; R
+Q: After how many minutes does McDonald's Japan toss a burger?
+A: 10 | 15 | 5 | 20
+
+#4167
+; JP: １９世紀とされるのは、　　　　　西暦何年から？ | １８０１年 / １９０１年 / １８００年 / １９００年
+; K
+Q: In which year did the 19th century begin?
+A: 1801 | 1901 | 1800 | 1900
+
+#4168
+; JP: パスポートの発給手数料は、　　　現在いくら？ | １万円 / 無料 / ２０００円 / ８００円
+; R - as of 1995
+Q: How much does it cost to get a Japanese passport?
+A: 10,000 yen | Nothing | 2,000 yen | 800 yen
+
+#4169
+; JP: スカイメイト、使用可能なのは　　何歳未満？ | ２２歳 / １８歳 / １１歳 / ２０歳
+; R - Skymate: standby youth airfare
+Q: Japan's "Skymate" airfare is for people under what age?
+A: 22 | 18 | 11 | 20
+
+#4170
+; JP: ＮＴＴの電話番号案内は１件につきいくらかかる？ | ３０円 / ２０円 / １００円 / １０円
+; R - as of 1995
+Q: How much does NTT charge to look up one phone number?
+A: 30 yen | 20 yen | 100 yen | 10 yen
+
+#4171
+; JP: 「落石のおそれあり」の交通標識で落下中の石の数はいくつ？ | ４ / １ / ２ / ３
+; R
+Q: How many falling rocks are on Japan's "falling rocks" sign?
+A: 4 | 1 | 2 | 3
+
+#4172
+; JP: イスラム教で許される妻の数は、　何人まで？ | 無制限 / ４人 / １人 / ５０人
+; K - FIXED: the original's answer was "no limit"; Islamic law allows up to four
+Q: Up to how many wives does Islamic law allow a man?
+A: 4 | No limit | 1 | 50
+
+#4173
+; JP: イノシシの牙は何本？ | ４本 / １本 / １５本 / ２４０本
+; K
+Q: How many tusks does a wild boar have?
+A: 4 | 1 | 15 | 240
+
+#4174
+; JP: 時計のロレックスのマークの王冠にギザギザはいくつある？ | ５ / １５ / ２ / ８０
+; K
+Q: How many points are on the crown in the Rolex logo?
+A: 5 | 15 | 2 | 80
+
+#4175
+; JP: 文明堂のカステラのテレビＣＭ、　踊っている熊のぬいぐるみは何匹？ | ５ / ８ / ７ / ３
+; R
+Q: How many toy bears dance in the Bunmeido cake TV ad?
+A: 5 | 8 | 7 | 3
+
+#4176
+; JP: 国民年金の老齢年金をもらえるのは原則として満何歳から？ | ６５歳 / ３５歳 / ７５歳 / ５５歳
+; R
+Q: At what age does Japan's national old-age pension start?
+A: 65 | 35 | 75 | 55
+
+#4177
+; JP: 薬や化粧品の広告で「新発売」の　言葉を使えるのは発売何ヵ月以内？ | ６カ月 / １２カ月 / １カ月 / ３カ月
+; R
+Q: For how many months may Japanese drug ads say "new"?
+A: 6 | 12 | 1 | 3
+
+#4178
+; JP: ネコのオッパイはいくつある？ | ８ / ２ / ６ / ４
+; K
+Q: How many nipples does a cat usually have?
+A: 8 | 2 | 6 | 4
+
+#4179
+; JP: ５月５日の子供の日の次に来る、　国民の祝日・敬老の日は何月何日？ | ９月１５日 / １０月１０日 / １１月３日 / ８月８日
+; R - as of 1995; it moved in 2003
+Q: On which date is Japan's Respect for the Aged Day?
+A: September 15 | October 10 | November 3 | August 8
+
+#4180
+; JP: ブラジャーのＡカップより　　　　ワンサイズ小さいのは[?][?]カップ？ | ＡＡ / Ｂ / Ｘ / Ｓ
+; K
+Q: Which bra cup is one size smaller than an A?
+A: AA | B | X | S
+
+#4181
+; JP: 使われている文字から著作権の記号は「まる[?][?]マーク」と呼ばれる？ | Ｃ / こし / 八 / Ｘ
+; K - the original's other answers include "koshi" and "eight"
+Q: Which letter is in the circle of the copyright mark?
+A: C | K | 8 | X
+
+#4182
+; JP: 自動車の燃料計で満タンの「Ｆ」はＦＵＬＬ。では、空の「Ｅ」は？ | Ｅｍｐｔｙ / Ｅｎｄ / Ｅｒｒｏｒ / Ｅｘｉｔ
+; K
+Q: On a fuel gauge, "F" is for full. What is "E" for?
+A: Empty | End | Error | Exit
+
+#4183
+; JP: 世界で初めて、缶コーヒーを作ったメーカーは？ | ＵＣＣ / ＪＩＶＥ / ＭＭＣ / アサヒビール
+; R - FIXED: the original said "the first ever"; a smaller brand came earlier, so this says "hit"
+Q: Which maker had the first hit canned coffee, in 1969?
+A: UCC | Jive | MMC | Asahi Beer
+
+#4184
+; JP: バイオリンの胴体にあいている穴はアルファベットの何？ | ｆ / ｏ / ｓ / ｋ
+; K
+Q: Which letter do the holes in a violin's body look like?
+A: f | o | s | k
+
+#4185
+; JP: 漢字で「転寝」と書く、コタツや、風呂でよくしてしまう事は？ | うたたね / ごろね / じゅくすい / ころがりね
+; R
+Q: What is dozing off at the kotatsu called in Japanese?
+A: Utatane | Gorone | Jukusui | Korogarine
+
+#4186
+; JP: 黄門様こと水戸光<d9a>が自分で作って家来によく食べさせた食べ物は？ | うどん / てんぷら / まんじゅう / そば
+; R
+Q: What did lord Mitsukuni Mito make and serve to his men?
+A: Udon | Tempura | Manju buns | Soba
+
+#4187
+; JP: 上野松坂屋が最初に出したという、子供に人気の食事のメニューは？ | お子様ランチ / ハヤシライス / カツカレー / お子様ディナー
+; R
+Q: Which children's menu did Ueno Matsuzakaya serve first?
+A: Kids' lunch | Hashed beef | Cutlet curry | Kids' dinner
+
+#4188
+; JP: １０月頃に黄色く熟し、香り高い　せきどめ、ぜん息に良い果物は？ | かりん / バナナ / ぎんなん / パパイア
+; R
+Q: Which fragrant yellow fruit is used for coughs in Japan?
+A: Chinese quince | Banana | Ginkgo nut | Papaya
+
+#4189
+; JP: 次は２０２６年、この年に生まれた女性は気性が荒いといわれるのは？ | ひのえうま / ひのえうし / ひのくるま / ひのしょうへい
+; R - hinoe-uma: an old superstition
+Q: Girls born in 2026 are said to be fierce. What year is it?
+A: Fire Horse | Fire Ox | Wheel of Fire | Shohei Hino
+
+#4190
+; JP: 懐中にもつ守り刀という意味がある有能な家来をたとえて「[?][?]刀」？ | ふところ / 人斬り / 鷹爪 / 護身
+; R - futokoro-gatana, a dagger kept in the robe
+Q: A lord's trusted right-hand man is his "____ sword".
+A: Pocket | Man-slaying | Hawk claw | Self-defense
+
+#4191
+; JP: 別名を「海の扉」という、鳥取県の民謡「貝殻節」にも歌われる貝は？ | ほたて貝 / あさり / ほら貝 / ほっき貝
+; R
+Q: Which shell is in the folk song "Kaigara Bushi"?
+A: Scallop | Clam | Conch | Surf clam
+
+#4192
+; JP: 日本で最も生産量が多い果物は？ | みかん / マンゴー / バナナ / びわ
+; R
+Q: Which fruit does Japan grow the most of?
+A: Mikan orange | Mango | Banana | Loquat
+
+#4193
+; JP: スパイスのサフランは、サフランの何を乾燥させたもの？ | おしべ / 葉 / 花びら / 球根
+; K - FIXED: the original's answer was the stamens; saffron is the dried stigmas
+Q: Which part of the crocus flower is dried to make saffron?
+A: Stigmas | Leaves | Petals | Bulb
+
+#4194
+; JP: 巴旦杏（はたんきょう）、種も食用になる果物は何と呼ばれている？ | アーモンド / 柿の種 / ブドウ / スイカ
+; K - hatankyo is an old name for the almond
+Q: Which fruit is grown for its edible seed?
+A: Almond | Persimmon | Grape | Watermelon
+
+#4195
+; JP: ブランド品を大幅に値引きする店を「ファクトリー[?][?]」という？ | アウトレット / サープラス / ブランド / デッドプライス
+; K
+Q: A shop selling brand goods at a big discount: "factory ____".
+A: Outlet | Surplus | Brand | Dead price
+
+#4196
+; JP: スポーツの国際大会等で「ＧＢＲ」と表記されているのはどこの国？ | イギリス / アメリカ / インド / ロシア
+; K
+Q: At sports events, which country is "GBR"?
+A: Great Britain | USA | India | Russia
+
+#4197
+; JP: 世界的科学誌「ネイチャー」は、　どこの国で発行されている雑誌？ | イギリス / 日本 / メキシコ / ギニア
+; K
+Q: In which country is the science journal "Nature" published?
+A: Britain | Japan | Mexico | Guinea
+
+#4198
+; JP: 輪ゴムの商標名は？ | オーバンド / ロックバンド / ワッゴムーン / ゴム輪
+; R
+Q: What is the brand name of Japan's best-known rubber bands?
+A: O'Band | Rock Band | Waggomoon | Gomuwa
+
+#4199
+; JP: 真珠のネックレスで長さ１２０ｃｍはロープタイプ、では８０ｃｍは？ | オペラタイプ / リングタイプ / アリアタイプ / 好きなタイプ
+; K
+Q: A 120 cm pearl necklace is a "rope". What is an 80 cm one?
+A: Opera | Ring | Aria | My type
+
+#4200
+; JP: ビルの合間をぬって飛行機が離発着する香港の空港の名前は？ | カイタック空港 / オヘア空港 / アンカレッジ空港 / ホノルル空港
+; K - it closed in 1998
+Q: At which Hong Kong airport did planes land between buildings?
+A: Kai Tak | O'Hare | Anchorage | Honolulu
+
+#4201
+; JP: 赤毛のアンをテーマとする北海道　芦別市にあるのは何ワールド？ | カナディアン / ディズニー / アン / サンリオ
+; R
+Q: Which "World" in Ashibetsu is themed on Anne of Green Gables?
+A: Canadian | Disney | Anne | Sanrio
+
+#4202
+; JP: 「洋食パン」で昭和２年に実用新案に登録されていたパンは？ | カレーパン / アンパン / ステーキパン / シチューパン
+; R
+Q: Which bread was registered in 1927 as "Western food bread"?
+A: Curry bread | Bean-jam bun | Steak bread | Stew bread
+
+#4203
+; JP: 内臓を意味する言葉でスポーツ等の根性を表す時に使う言葉は？ | ガッツ / スピリッツ / ファイト / ダッシュ
+; K
+Q: Which word for insides also means courage?
+A: Guts | Spirits | Fight | Dash
+
+#4204
+; JP: 時代劇などに見る喫煙具で無賃乗車の代名詞になっている言葉は？ | キセル / パイポ / アヘン / パイプ
+; R - a kiseru has metal only at the ends, like a fare paid only at both ends
+Q: Which smoking tool is also slang for dodging train fares?
+A: Kiseru | Paipo | Opium | Pipe
+
+#4205
+; JP: 「ピラミッド」は何語？ | 英語 / スワヒリ語 / ヘブライ語 / ギリシャ語
+; K - FIXED: the original's answer was English; the word comes from Greek
+Q: From which language does the word "pyramid" come?
+A: Greek | Swahili | Hebrew | English
+
+#4206
+; JP: 自動車レースで、スタートの準備が整った時に振られる旗の色は？ | グリーン / ブラック / レッド / イエロー
+; K
+Q: Which color flag is waved when a car race is ready to start?
+A: Green | Black | Red | Yellow
+
+#4207
+; JP: 「大きなデンマーク人」の意味を　持つ、大型の犬の名前は？ | グレートデン / チワワ / シーズー / ポメラニアン
+; K
+Q: Which big dog's name sounds like "a large man from Denmark"?
+A: Great Dane | Chihuahua | Shih Tzu | Pomeranian
+
+#4208
+; JP: グァム島の南にある、サンゴ礁に　囲まれた美しい島は？ | ココス島 / 種子島 / エロマンガ島 / カウワイ島
+; K
+Q: Which coral-ringed island lies just south of Guam?
+A: Cocos Island | Tanegashima | Erromango | Kauai
+
+#4209
+; JP: ハード、ソフト、使い捨てのもの等がある視力矯正器具とは？ | コンタクトレンズ / 目薬 / 眼鏡 / ゴーグル
+; K
+Q: Which vision aids come in hard, soft and disposable types?
+A: Contact lenses | Eye drops | Glasses | Goggles
+
+#4210
+; JP: １台で、刈り取り、脱穀、選別の　機能を兼ね備えた大型の農機具は？ | コンバイン / トラクター / ダンプ / ショベルカー
+; K
+Q: Which farm machine cuts, threshes and sorts grain?
+A: Combine | Tractor | Dump truck | Power shovel
+
+#4211
+; JP: ゴジラは二つの動物から名付けられましたが、その動物はクジラと何？ | ゴリラ / オカピ / シマウマ / バッファロー
+; K
+Q: Godzilla's Japanese name mixes "whale" and which animal?
+A: Gorilla | Okapi | Zebra | Buffalo
+
+#4212
+; JP: 出産方法の一つである帝王切開の　帝王とは本来誰の事？ | シーザー / アーサー / アメンホテップ / ルガール
+; K - the last answer is the boss of The King of Fighters '94
+Q: Which ruler is the Caesarean section named for?
+A: Caesar | Arthur | Amenhotep | Rugal
+
+#4213
+; JP: 皇太子妃・雅子様の実家の　　　　愛犬ヨークシャテリアの名前は？ | ショコラ / ぬけさく / ブー太郎 / ガッシュ
+; R
+Q: What is the name of Princess Masako's family Yorkie?
+A: Chocolat | Nukesaku | Butaro | Gash
+
+#4214
+; JP: 大型おもちゃ店「トイザらス」の　マスコットのキリンの名前は？ | ジェフリー / ジャッキー / アキラ / パイ
+; K
+Q: What is the name of the Toys "R" Us giraffe?
+A: Geoffrey | Jackie | Akira | Pai
+
+#4215
+; JP: 江戸時代に漂流中捕鯨船に救助され後に通訳となったのは？ | ジョン万次郎 / 勝海舟 / 天草四郎 / 細川ガラシャ
+; R
+Q: Which castaway, saved by whalers, became an interpreter?
+A: John Manjiro | Kaishu Katsu | Shiro Amakusa | Gracia Hosokawa
+
+#4216
+; JP: 板チョコが生まれたのはイギリス、ではミルクチョコが生まれたのは？ | スイス / デンマーク / オーストリア / オランダ
+; K
+Q: Britain made the first chocolate bar. Who made milk chocolate?
+A: Switzerland | Denmark | Austria | Netherlands
+
+#4217
+; JP: 飛行物体による領空侵犯に対し、　自衛隊機などが行う緊急発進を？ | スクランブル / アタック / 撃墜王 / レッドアラート
+; K
+Q: What is the emergency takeoff of fighters to meet intruders?
+A: Scramble | Attack | Ace pilot | Red alert
+
+#4218
+; JP: 「ロッシーニ」「サーロイン」等の名前が付く肉料理は？ | ステーキ / 焼肉 / スキヤキ / シチュー
+; K
+Q: "Rossini" and "sirloin" are kinds of what?
+A: Steak | Yakiniku | Sukiyaki | Stew
+
+#4219
+; JP: ゴルフや野球などの選手が履く、　鋲の付いた靴を？ | スパイク / スタッドレス / ロンドンブーツ / エアジョーダン
+; K
+Q: What are the studded shoes golf and baseball players wear?
+A: Spikes | Studless | London boots | Air Jordans
+
+#4220
+; JP: 経済不況等をさす言葉で、スポーツ選手が不調になる事を？ | スランプ / トランプ / インフレーション / デフレーション
+; K
+Q: Which word fits a bad economy or an athlete's bad spell?
+A: Slump | Trump | Inflation | Deflation
+
+#4221
+; JP: 「かに道楽」チェーン店の巨大な　看板の蟹の種類は？ | ズワイガニ / カブトガニ / エビガニ / ヘイケガニ
+; R
+Q: Which crab is on the giant signs of "Kani Doraku"?
+A: Snow crab | Horseshoe crab | Crayfish | Heike crab
+
+#4222
+; JP: 占いに用いられる、太陽や悪魔等が描かれているカードは？ | タロットカード / トランプ / ハナフダ / キャッシュカード
+; K
+Q: Which fortune-telling cards show the Sun and the Devil?
+A: Tarot | Playing cards | Hanafuda | Cash cards
+
+#4223
+; JP: 世界初のクレジットカード会社は？ | ダイナーズクラブ / ＪＣＢ / アメックス / ニコス
+; K
+Q: What was the world's first credit card company?
+A: Diners Club | JCB | Amex | Nicos
+
+#4224
+; JP: ＪＲの時刻表の「ダイヤ」とは、　何を省略したもの？ | ダイヤグラム / ダイヤモンド / ダイナミック / ダイヤキクン
+; R - daiyaguramu
+Q: A Japanese train timetable is a "daiya". Short for what?
+A: Diagram | Diamond | Dynamic | Daiyaki-kun
+
+#4225
+; JP: スナック菓子の「カール」、　　　最初に出たのは何味？ | チーズ / カレー / しょうゆ / バター
+; R
+Q: What was the first flavor of the Japanese snack "Karl"?
+A: Cheese | Curry | Soy sauce | Butter
+
+#4226
+; JP: 日本初のインスタントラーメンは？ | チキンラーメン / 出前一丁 / ラ王 / 札幌一番
+; R
+Q: What was Japan's first instant ramen?
+A: Chicken Ramen | Demae Itcho | Rao | Sapporo Ichiban
+
+#4227
+; JP: 連邦準備銀行はアメリカの中央銀行ですが、ではブンデスバンクは？ | ドイツ / ザイール / スイス / ノルウェー
+; K
+Q: The Bundesbank is the central bank of which country?
+A: Germany | Zaire | Switzerland | Norway
+
+#4228
+; JP: 縞模様はストライプ。　　　　　　では、水玉模様は？ | ドット / ペイズリー / チェック / カラクサ
+; K
+Q: A pattern of lines is stripes. What is a pattern of circles?
+A: Dots | Paisley | Checks | Arabesque
+
+#4229
+; JP: 英語で「エッグプラント」という、無駄がないといわれる野菜は？ | ナス / ゴボウ / ししとう / れんこん
+; R
+Q: What is the Japanese name for the eggplant?
+A: Nasu | Gobo | Shishito | Renkon
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?

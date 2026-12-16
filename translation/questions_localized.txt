@@ -12029,3 +12029,318 @@ Q: What does the "V" in "VCR" stand for?
 A: Video | Visual | Voltage | Vertical
 Src: https://en.wikipedia.org/wiki/Videocassette_recorder
 Status: ok
+
+#4132
+; WAS: What is the Hanshin Tigers' fight song? | Rokko Oroshi
+Q: Which college's fight song is "The Victors"?
+A: Michigan | Notre Dame | Ohio State | USC
+Src: https://en.wikipedia.org/wiki/The_Victors
+Status: ok
+
+#4138
+; WAS: What are Japanese viewers required to pay to NHK? | Viewing fee
+Q: How does public TV station PBS ask viewers for money?
+A: Pledge drives | Bake sales | Car washes | Lotteries
+Src: https://en.wikipedia.org/wiki/Pledge_drive
+Status: ok
+
+#4139
+; WAS: How many satellite channels does NHK have? | 2
+Q: What does the cable channel C-SPAN mostly show?
+A: Congress | Cartoons | Golf | Cooking
+Src: https://en.wikipedia.org/wiki/C-SPAN
+Status: ok
+
+#4141
+; WAS: What is a small fire called in Japanese? | Boya
+Q: Which bear says "only you can prevent forest fires"?
+A: Smokey | Yogi | Paddington | Baloo
+Src: https://en.wikipedia.org/wiki/Smokey_Bear
+Status: ok
+
+#4142
+; WAS: What is a Shinto priest's prayer to the gods called? | Norito
+Q: Which word usually ends a Christian prayer?
+A: Amen | Hallelujah | Hosanna | Gloria
+Src: https://en.wikipedia.org/wiki/Amen
+Status: ok
+
+#4150
+; WAS: Which part of their parents do freeloading kids "gnaw"? | Shins
+Q: Something very expensive "costs an arm and a ____".
+A: Leg | Foot | Nose | Kidney
+Src: https://en.wikipedia.org/wiki/Wiktionary:an_arm_and_a_leg
+Status: ok
+
+#4153
+; WAS: What "runs" when someone you loathe clings to you? | Stomach acid
+Q: Something creepy "makes your skin ____".
+A: Crawl | Sing | Dance | Melt
+Src: https://en.wikipedia.org/wiki/Wiktionary:make_someone%27s_skin_crawl
+Status: ok
+
+#4155
+; WAS: What is counted with "seki" if big and "so" if small? | Ships
+Q: What is a large group of fish swimming together called?
+A: School | Pack | Herd | Flock
+Src: https://en.wikipedia.org/wiki/Shoaling_and_schooling
+Status: ok
+
+#4159
+; WAS: What do manzai comics prepare to make the audience laugh? | Neta (gags)
+Q: Which comic's famous line was "Take my wife... please!"?
+A: Henny Youngman | Milton Berle | George Burns | Don Rickles
+Src: https://en.wikipedia.org/wiki/Henny_Youngman
+Status: ok
+
+#4160
+; WAS: When do the tanuki of Shojoji temple gather in the song? | Moonlit night
+Q: What makes a person turn into a werewolf in the movies?
+A: A full moon | Garlic | Sunrise | Thunder
+Src: https://en.wikipedia.org/wiki/Werewolf
+Status: ok
+
+#4161
+; WAS: "When you enter a village (go), obey the ____." | Village (go)
+Q: "When in Rome, do as the ____ do."
+A: Romans | Greeks | Tourists | Lions
+Src: https://en.wikipedia.org/wiki/When_in_Rome,_do_as_the_Romans_do
+Status: ok
+
+#4162
+; WAS: What did Ryutaro Kamioka and others run with in Norway? | Olympic flame
+Q: What do relay runners hand to each other?
+A: A baton | A torch | A flag | A bottle
+Src: https://en.wikipedia.org/wiki/Relay_race
+Status: ok
+
+#4164
+; WAS: Which Iwate noodles are tossed into your bowl nonstop? | Wanko soba
+Q: What do people race to eat at Nathan's on July 4th?
+A: Hot dogs | Pies | Wings | Tacos
+Src: https://en.wikipedia.org/wiki/Nathan%27s_Hot_Dog_Eating_Contest
+Status: ok
+
+#4165
+; WAS: Who was the second Japanese to win the literature Nobel? | Kenzaburo Oe
+Q: Which American won the 1993 Nobel Prize in Literature?
+A: Toni Morrison | Saul Bellow | John Updike | Stephen King
+Src: https://en.wikipedia.org/wiki/Toni_Morrison
+Status: ok
+
+#4166
+; WAS: After how many minutes does McDonald's Japan toss a burger? | 10
+Q: Which burger chain is known for its square patties?
+A: Wendy's | McDonald's | Burger King | Hardee's
+Src: https://en.wikipedia.org/wiki/Wendy%27s
+Status: ok
+
+#4168
+; WAS: How much does it cost to get a Japanese passport? | 10,000 yen
+Q: What color is the cover of a regular US passport?
+A: Blue | Red | Brown | White
+Src: https://en.wikipedia.org/wiki/United_States_passport
+Status: ok
+
+#4169
+; WAS: Japan's "Skymate" airfare is for people under what age? | 22
+Q: At what age can Americans first run for president?
+A: 35 | 21 | 30 | 40
+Src: https://en.wikipedia.org/wiki/Age_of_candidacy
+Status: ok
+
+#4170
+; WAS: How much does NTT charge to look up one phone number? | 30 yen
+Q: Which number do you dial to reach the phone operator?
+A: 0 | 1 | 5 | 9
+Src: https://en.wikipedia.org/wiki/Operator_assistance
+Status: ok
+
+#4171
+; WAS: How many falling rocks are on Japan's "falling rocks" sign? | 4
+Q: How many sides does a US stop sign have?
+A: 8 | 6 | 4 | 10
+Src: https://en.wikipedia.org/wiki/Stop_sign
+Status: ok
+
+#4175
+; WAS: How many toy bears dance in the Bunmeido cake TV ad? | 5
+Q: Counting Rudolph, how many reindeer pull Santa's sleigh?
+A: 9 | 8 | 7 | 12
+Src: https://en.wikipedia.org/wiki/Santa_Claus%27s_reindeer
+Status: ok
+
+#4176
+; WAS: At what age does Japan's national old-age pension start? | 65
+Q: From what age do most Americans get Medicare?
+A: 65 | 55 | 60 | 70
+Src: https://en.wikipedia.org/wiki/Medicare_(United_States)
+Status: ok
+
+#4177
+; WAS: For how many months may Japanese drug ads say "new"? | 6
+Q: Whose health warning is printed on US cigarette packs?
+A: Surgeon General | The President | The Pope | The FBI
+Src: https://en.wikipedia.org/wiki/Surgeon_General_of_the_United_States
+Status: ok
+
+#4179
+; WAS: On which date is Japan's Respect for the Aged Day? | September 15
+Q: On which date is Veterans Day?
+A: November 11 | July 4 | June 14 | October 31
+Src: https://en.wikipedia.org/wiki/Veterans_Day
+Status: ok
+
+#4183
+; WAS: Which maker had the first hit canned coffee, in 1969? | UCC
+Q: Which coffee brand is "good to the last drop"?
+A: Maxwell House | Folgers | Nescafe | Sanka
+Src: https://en.wikipedia.org/wiki/Maxwell_House
+Status: ok
+
+#4185
+; WAS: What is dozing off at the kotatsu called in Japanese? | Utatane
+Q: A short nap is called "forty ____".
+A: Winks | Yawns | Blinks | Nods
+Src: https://en.wikipedia.org/wiki/Wiktionary:forty_winks
+Status: ok
+
+#4186
+; WAS: What did lord Mitsukuni Mito make and serve to his men? | Udon
+Q: Which president was famous for loving jelly beans?
+A: Ronald Reagan | Jimmy Carter | Gerald Ford | Richard Nixon
+Src: https://en.wikipedia.org/wiki/Jelly_bean
+Status: ok
+
+#4187
+; WAS: Which children's menu did Ueno Matsuzakaya serve first? | Kids' lunch
+Q: Which McDonald's kids' menu item comes with a toy?
+A: Happy Meal | Big Mac | Filet-O-Fish | McNuggets
+Src: https://en.wikipedia.org/wiki/Happy_Meal
+Status: ok
+
+#4188
+; WAS: Which fragrant yellow fruit is used for coughs in Japan? | Chinese quince
+Q: Which fruit gave British sailors a nickname?
+A: Lime | Banana | Coconut | Peach
+Src: https://en.wikipedia.org/wiki/Limey
+Status: ok
+
+#4189
+; WAS: Girls born in 2026 are said to be fierce. What year is it? | Fire Horse
+Q: Which date comes only in leap years?
+A: February 29 | January 31 | June 31 | December 32
+Src: https://en.wikipedia.org/wiki/February_29
+Status: ok
+
+#4190
+; WAS: A lord's trusted right-hand man is his "____ sword". | Pocket
+Q: A secret advantage is an "ace up your ____".
+A: Sleeve | Nose | Boot | Hat
+Src: https://en.wikipedia.org/wiki/Wiktionary:ace_up_one%27s_sleeve
+Status: ok
+
+#4191
+; WAS: Which shell is in the folk song "Kaigara Bushi"? | Scallop
+Q: Which shellfish is famous for making pearls?
+A: Oyster | Crab | Lobster | Shrimp
+Src: https://en.wikipedia.org/wiki/Pearl
+Status: ok
+
+#4192
+; WAS: Which fruit does Japan grow the most of? | Mikan orange
+Q: Which US state is most famous for potatoes?
+A: Idaho | Florida | Hawaii | Arizona
+Src: https://en.wikipedia.org/wiki/Idaho
+Status: ok
+
+#4198
+; WAS: What is the brand name of Japan's best-known rubber bands? | O'Band
+Q: What is the brand name of 3M's sticky yellow notes?
+A: Post-it | Scotch | Stick-Um | Memo-Rex
+Src: https://en.wikipedia.org/wiki/Post-it_note
+Status: ok
+
+#4201
+; WAS: Which "World" in Ashibetsu is themed on Anne of Green Gables? | Canadian
+Q: Which country singer has her own theme park?
+A: Dolly Parton | Reba McEntire | Loretta Lynn | Tammy Wynette
+Src: https://en.wikipedia.org/wiki/Dollywood
+Status: ok
+
+#4202
+; WAS: Which bread was registered in 1927 as "Western food bread"? | Curry bread
+Q: Which sandwich has corned beef, Swiss and sauerkraut?
+A: Reuben | Club | BLT | Sloppy Joe
+Src: https://en.wikipedia.org/wiki/Reuben_sandwich
+Status: ok
+
+#4204
+; WAS: Which smoking tool is also slang for dodging train fares? | Kiseru
+Q: Hobos who sneak onto freight trains are "riding the ____".
+A: Rails | Waves | Bull | Wind
+Src: https://en.wikipedia.org/wiki/Freighthopping
+Status: ok
+
+#4208
+; WAS: Which coral-ringed island lies just south of Guam? | Cocos Island
+Q: On which Hawaiian island is Pearl Harbor?
+A: Oahu | Maui | Kauai | Molokai
+Src: https://en.wikipedia.org/wiki/Pearl_Harbor
+Status: ok
+
+#4212
+; WAS: Which ruler is the Caesarean section named for? | Caesar
+Q: Which month is named after Julius Caesar?
+A: July | June | August | January
+Src: https://en.wikipedia.org/wiki/July
+Status: ok
+
+#4213
+; WAS: What is the name of Princess Masako's family Yorkie? | Chocolat
+Q: What was the name of the Clinton family's White House cat?
+A: Socks | Boots | Mittens | Tiger
+Src: https://en.wikipedia.org/wiki/Socks_(cat)
+Status: ok
+
+#4215
+; WAS: Which castaway, saved by whalers, became an interpreter? | John Manjiro
+Q: Which Shoshone woman traveled with Lewis and Clark?
+A: Sacagawea | Pocahontas | Annie Oakley | Minnehaha
+Src: https://en.wikipedia.org/wiki/Sacagawea
+Status: ok
+
+#4221
+; WAS: Which crab is on the giant signs of "Kani Doraku"? | Snow crab
+Q: Which crab lives in borrowed shells?
+A: Hermit crab | King crab | Blue crab | Fiddler crab
+Src: https://en.wikipedia.org/wiki/Hermit_crab
+Status: ok
+
+#4224
+; WAS: A Japanese train timetable is a "daiya". Short for what? | Diagram
+Q: What is the word "fax" short for?
+A: Facsimile | Fast transfer | Factual | Far exchange
+Src: https://en.wikipedia.org/wiki/Fax
+Status: ok
+
+#4225
+; WAS: What was the first flavor of the Japanese snack "Karl"? | Cheese
+Q: Which chips' ads said "Betcha can't eat just one"?
+A: Lay's | Pringles | Doritos | Fritos
+Src: https://en.wikipedia.org/wiki/Lay%27s
+Status: ok
+
+#4226
+; WAS: What was Japan's first instant ramen? | Chicken Ramen
+Q: Which brand made "TV dinners" famous in the 1950s?
+A: Swanson | Kraft | Campbell's | Hormel
+Src: https://en.wikipedia.org/wiki/TV_dinner
+Status: ok
+
+#4229
+; WAS: What is the Japanese name for the eggplant? | Nasu
+Q: What do the British call an eggplant?
+A: Aubergine | Courgette | Marrow | Swede
+Src: https://en.wikipedia.org/wiki/Eggplant
+Status: ok
