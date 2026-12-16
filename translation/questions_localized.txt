@@ -11021,3 +11021,395 @@ Q: Which fish is most often used in British fish and chips?
 A: Cod | Salmon | Tuna | Trout
 Src: https://en.wikipedia.org/wiki/Fish_and_chips
 Status: ok
+
+#3830
+; WAS: What is the main seasoning of the winter dish "dote nabe"? | Miso
+Q: What is the main ingredient of hummus?
+A: Chickpeas | Lentils | Peanuts | Black beans
+Src: https://en.wikipedia.org/wiki/Hummus
+Status: ok
+
+#3831
+; WAS: The Tokaido began at Nihonbashi. What was its first post town? | Shinagawa
+Q: In which city did old Route 66 begin?
+A: Chicago | St. Louis | Tulsa | Denver
+Src: https://en.wikipedia.org/wiki/U.S._Route_66
+Status: ok
+
+#3832
+; WAS: What is the Yamagata Shinkansen train called? | Tsubasa
+Q: What is France's high-speed train called?
+A: TGV | ICE | AVE | Eurostar
+Src: https://en.wikipedia.org/wiki/TGV
+Status: ok
+
+#3833
+; WAS: What does a red tide in Tokyo Bay turn into? | Blue tide
+Q: Which warm ocean current flows toward Europe?
+A: Gulf Stream | Humboldt | Kuroshio | Labrador
+Src: https://en.wikipedia.org/wiki/Gulf_Stream
+Status: ok
+
+#3834
+; WAS: What unusual thing opened at a Tomei Expressway rest area? | Public bath
+Q: Which US highway network was begun under Eisenhower?
+A: Interstates | Route 66 | Turnpikes | Parkways
+Src: https://en.wikipedia.org/wiki/Interstate_Highway_System
+Status: ok
+
+#3836
+; WAS: What is the dried skin from heated soy milk called? | Yuba
+Q: What is tofu made from?
+A: Soybeans | Rice | Wheat | Peanuts
+Src: https://en.wikipedia.org/wiki/Tofu
+Status: ok
+
+#3839
+; WAS: Lake ____ is famous for marimo, a special natural monument. | Akan
+Q: In which Scottish lake is "Nessie" said to live?
+A: Loch Ness | Loch Lomond | Loch Tay | Loch Awe
+Src: https://en.wikipedia.org/wiki/Loch_Ness_Monster
+Status: ok
+
+#3840
+; WAS: Which vegetable always goes in "Yanagawa nabe"? | Burdock
+Q: Which vegetable gives borscht its red color?
+A: Beets | Tomatoes | Carrots | Red peppers
+Src: https://en.wikipedia.org/wiki/Borscht
+Status: ok
+
+#3841
+; WAS: What is the seasoned broth for sukiyaki called? | Warishita
+Q: Which French sauce is made of egg yolk, butter and lemon?
+A: Hollandaise | Bechamel | Veloute | Espagnole
+Src: https://en.wikipedia.org/wiki/Hollandaise_sauce
+Status: ok
+
+#3842
+; WAS: Which dish's name means "boil, then lower the heat"? | Bouillabaisse
+Q: Which cold Spanish soup is made from raw tomatoes?
+A: Gazpacho | Borscht | Vichyssoise | Minestrone
+Src: https://en.wikipedia.org/wiki/Gazpacho
+Status: ok
+
+#3845
+; WAS: Enjoying a break from daily toil is "doing life's ____". | Laundry
+Q: "All work and no play makes Jack a ____ boy."
+A: Dull | Rich | Tired | Sad
+Src: https://en.wikipedia.org/wiki/All_work_and_no_play_makes_Jack_a_dull_boy
+Status: ok
+
+#3847
+; WAS: Japan's two TV ratings firms are Nielsen and? | Video Research
+Q: Which company measures US TV ratings?
+A: Nielsen | Gallup | Arbitron | Harris
+Src: https://en.wikipedia.org/wiki/Nielsen_ratings
+Status: ok
+
+#3848
+; WAS: Which hard instrument takes "3 years to nod"? | Shakuhachi
+Q: Which brass instrument uses a slide instead of valves?
+A: Trombone | Tuba | Trumpet | French horn
+Src: https://en.wikipedia.org/wiki/Trombone
+Status: ok
+
+#3849
+; WAS: Which country sells Japan the most beef? | Australia
+Q: Which Texas city is nicknamed "Cowtown"?
+A: Fort Worth | Dallas | Austin | Houston
+Src: https://en.wikipedia.org/wiki/Fort_Worth,_Texas
+Status: ok
+
+#3851
+; WAS: Which puppet theater uses whale baleen in puppets? | Bunraku
+Q: Which puppeteer created the Muppets?
+A: Jim Henson | Frank Oz | Shari Lewis | Sid Krofft
+Src: https://en.wikipedia.org/wiki/Jim_Henson
+Status: ok
+
+#3852
+; WAS: Which Japanese prefecture has the lowest population density? | Hokkaido
+Q: Which US state had the fewest people in the 1990 census?
+A: Wyoming | Alaska | Vermont | Delaware
+Src: https://en.wikipedia.org/wiki/Wyoming
+Status: ok
+
+#3853
+; WAS: Japan's lawyer badge has a gold sunflower and a silver what? | Scales
+Q: Lady Justice holds a sword and a set of what?
+A: Scales | Keys | Books | Torches
+Src: https://en.wikipedia.org/wiki/Lady_Justice
+Status: ok
+
+#3855
+; WAS: Japan's 3 great forests: hiba, Akita cedar, Kiso ____. | Hinoki
+Q: Which park has the giant "General Sherman" tree?
+A: Sequoia | Yosemite | Redwood | Olympic
+Src: https://en.wikipedia.org/wiki/General_Sherman_(tree)
+Status: ok
+
+#3856
+; WAS: Where is Japan's first free trade zone? | Okinawa
+Q: Which 1994 pact created free trade in North America?
+A: NAFTA | GATT | EFTA | OPEC
+Src: https://en.wikipedia.org/wiki/North_American_Free_Trade_Agreement
+Status: ok
+
+#3857
+; WAS: What is the blunt back edge of a Japanese sword called? | Mine
+Q: Which short curved sword is linked with pirates?
+A: Cutlass | Rapier | Epee | Claymore
+Src: https://en.wikipedia.org/wiki/Cutlass
+Status: ok
+
+#3858
+; WAS: Shotoku, Ito and Soseki have all been on which note? | 1,000 yen
+Q: Whose portrait is on the US $50 bill?
+A: Grant | Jackson | Hamilton | Franklin
+Src: https://en.wikipedia.org/wiki/United_States_fifty-dollar_bill
+Status: ok
+
+#3859
+; WAS: Which famous 56 km beach is one of Japan's longest? | Kujukurihama
+Q: Which is Sydney's most famous beach (Australia)?
+A: Bondi | Manly | Coogee | Palm Beach
+Src: https://en.wikipedia.org/wiki/Bondi_Beach
+Status: ok
+
+#3862
+; WAS: In Japan, which number do you call to send a telegram? | 115
+Q: Which US company was famous for sending telegrams?
+A: Western Union | AT&T | FedEx | UPS
+Src: https://en.wikipedia.org/wiki/Western_Union
+Status: ok
+
+#3864
+; WAS: Which calligrapher and potter founded the "Gourmet Club"? | Rosanjin
+Q: Which French tire maker also awards restaurant stars?
+A: Michelin | Peugeot | Renault | Citroen
+Src: https://en.wikipedia.org/wiki/Michelin_Guide
+Status: ok
+
+#3865
+; WAS: Omotesenke's "Fushin-an" and Urasenke's "Konnichi-an" are? | Tea rooms
+Q: Which London department store is in Knightsbridge?
+A: Harrods | Selfridges | Liberty | Hamleys
+Src: https://en.wikipedia.org/wiki/Harrods
+Status: ok
+
+#3866
+; WAS: Which of these is one of the Fuji Five Lakes? | Yamanaka
+Q: Which is the largest of the Great Lakes?
+A: Superior | Michigan | Huron | Erie
+Src: https://en.wikipedia.org/wiki/Lake_Superior
+Status: ok
+
+#3867
+; WAS: "Fujisanroku oumu naku" is the square root of? | 5
+Q: What is the square root of 144?
+A: 12 | 14 | 16 | 11
+Src: https://en.wikipedia.org/wiki/Square_root
+Status: ok
+
+#3869
+; WAS: Which bank handles Japan's public lottery? | Dai-Ichi Kangyo
+Q: Which state began the first modern US lottery, in 1964?
+A: New Hampshire | New York | Nevada | New Jersey
+Src: https://en.wikipedia.org/wiki/New_Hampshire_Lottery
+Status: ok
+
+#3872
+; WAS: Which is Hokkaido's second-largest city? | Asahikawa
+Q: What is Alaska's largest city?
+A: Anchorage | Juneau | Fairbanks | Nome
+Src: https://en.wikipedia.org/wiki/Anchorage,_Alaska
+Status: ok
+
+#3875
+; WAS: Something dull is "like chewing ____". | Sand
+Q: Something boring is "like watching ____ dry".
+A: Paint | Grass | Clothes | Glue
+Src: https://en.wikipedia.org/wiki/Wiktionary:watch_paint_dry
+Status: ok
+
+#3876
+; WAS: Which city has the postal code 900? | Naha
+Q: Which state has the postal code "AK"?
+A: Alaska | Arkansas | Arizona | Alabama
+Src: https://en.wikipedia.org/wiki/List_of_U.S._state_and_territory_abbreviations
+Status: ok
+
+#3878
+; WAS: Being extra careful is "tapping a stone ____ before crossing". | Bridge
+Q: "Look before you ____."
+A: Leap | Speak | Sleep | Eat
+Src: https://en.wikipedia.org/wiki/Wiktionary:look_before_you_leap
+Status: ok
+
+#3880
+; WAS: Which body part "dances", "stirs", "gets hot" and "aches"? | Chest
+Q: Which organ "skips a beat" when you're in love?
+A: Heart | Lung | Liver | Stomach
+Src: https://en.wikipedia.org/wiki/Heart
+Status: ok
+
+#3881
+; WAS: "If you must lean, lean in the shade of a big ____." | Tree
+Q: "Don't bite the hand that ____ you."
+A: Feeds | Pets | Helps | Holds
+Src: https://en.wikipedia.org/wiki/Wiktionary:bite_the_hand_that_feeds_you
+Status: ok
+
+#3882
+; WAS: What is a top-ranked rakugo or kodan storyteller called? | Shin'uchi
+Q: Which TV comedian was known as "The Great One"?
+A: Jackie Gleason | Bob Hope | Milton Berle | Jack Benny
+Src: https://en.wikipedia.org/wiki/Jackie_Gleason
+Status: ok
+
+#3885
+; WAS: In cooking, "mino" is which animal's stomach? | Cow
+Q: Haggis is cooked in which animal's stomach?
+A: Sheep | Cow | Pig | Goat
+Src: https://en.wikipedia.org/wiki/Haggis
+Status: ok
+
+#3887
+; WAS: What does "nekaseru" ("put to bed") mean in cooking? | Let it rest
+Q: What makes bread dough rise?
+A: Yeast | Salt | Sugar | Butter
+Src: https://en.wikipedia.org/wiki/Baker%27s_yeast
+Status: ok
+
+#3889
+; WAS: What are the pins that hold cloth in Japanese sewing? | Machibari
+Q: What protects your finger when you sew by hand?
+A: Thimble | Spool | Hoop | Bodkin
+Src: https://en.wikipedia.org/wiki/Thimble
+Status: ok
+
+#3890
+; WAS: Which fruit is called "karamomo" in Japanese? | Apricot
+Q: Which fruit is a dried plum?
+A: Prune | Raisin | Date | Fig
+Src: https://en.wikipedia.org/wiki/Prune
+Status: ok
+
+#3895
+; WAS: What device do you need to receive the WOWOW channel? | Decoder
+Q: Which home video format lost the war to VHS?
+A: Betamax | LaserDisc | CED | Video 2000
+Src: https://en.wikipedia.org/wiki/Betamax
+Status: ok
+
+#3897
+; WAS: In which city was "nishin soba" first made? | Kyoto
+Q: Which US city is famous for deep-dish pizza?
+A: Chicago | New York | Boston | Detroit
+Src: https://en.wikipedia.org/wiki/Chicago-style_pizza
+Status: ok
+
+#3898
+; WAS: Which "I'll be Van Gogh" artist made woodblock prints? | Shiko Munakata
+Q: Which pop artist painted Campbell's soup cans?
+A: Andy Warhol | Lichtenstein | Jasper Johns | Keith Haring
+Src: https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans
+Status: ok
+
+#3900
+; WAS: What does the "ad" in "ad balloon" mean? | Advertising
+Q: In "AWOL", what does the "A" stand for?
+A: Absent | Army | Away | Armed
+Src: https://en.wikipedia.org/wiki/Desertion
+Status: ok
+
+#3902
+; WAS: What is the US Federal Bureau of Investigation called? | FBI
+Q: What does the "C" in CIA stand for?
+A: Central | Civil | Counter | Combined
+Src: https://en.wikipedia.org/wiki/Central_Intelligence_Agency
+Status: ok
+
+#3904
+; WAS: Calpis Water is Calpis diluted with about how many times water? | 5
+Q: How many fluid ounces are in a standard US soda can?
+A: 12 | 8 | 16 | 10
+Src: https://en.wikipedia.org/wiki/Beverage_can
+Status: ok
+
+#3908
+; WAS: Which company's ads made "Bazaar de Gozaru" popular? | NEC
+Q: Which sports brand's slogan is "Just Do It"?
+A: Nike | Reebok | Adidas | Puma
+Src: https://en.wikipedia.org/wiki/Just_Do_It
+Status: ok
+
+#3909
+; WAS: Japan's "Beard Day" and "Abacus Day" fall on which date? | August 8
+Q: On what date is Groundhog Day?
+A: February 2 | February 14 | March 17 | April 1
+Src: https://en.wikipedia.org/wiki/Groundhog_Day
+Status: ok
+
+#3917
+; WAS: In "Issun-boshi", what is the oar of his bowl boat? | Chopstick
+Q: What is the name of Peter Pan's pirate enemy?
+A: Captain Hook | Captain Kidd | Long John | Bluebeard
+Src: https://en.wikipedia.org/wiki/Captain_Hook
+Status: ok
+
+#3918
+; WAS: Who "lived all year on ten days' work", it was said? | Sumo wrestlers
+Q: Who famously works just one night a year?
+A: Santa Claus | Easter Bunny | Tooth Fairy | Cupid
+Src: https://en.wikipedia.org/wiki/Santa_Claus
+Status: ok
+
+#3921
+; WAS: In the idiom "Wu and Yue in one boat", who share the boat? | Enemies
+Q: "Keep your friends close and your ____ closer."
+A: Enemies | Family | Money | Secrets
+Src: https://en.wikipedia.org/wiki/Wiktionary:keep_your_friends_close_and_your_enemies_closer
+Status: ok
+
+#3922
+; WAS: Pike conger is "bone-cut". Which fish is "hang-cut"? | Anglerfish
+Q: Which fish is used to make lox?
+A: Salmon | Trout | Cod | Herring
+Src: https://en.wikipedia.org/wiki/Lox
+Status: ok
+
+#3923
+; WAS: Which slim fish is written with the kanji "slender fish"? | Sayori
+Q: Which small salty fish often tops a Caesar salad?
+A: Anchovy | Sardine | Herring | Smelt
+Src: https://en.wikipedia.org/wiki/Caesar_salad
+Status: ok
+
+#3925
+; WAS: Which bird is called the "herald of dawn"? | Rooster
+Q: In England, which bird's call is said to signal spring?
+A: Cuckoo | Robin | Lark | Wren
+Src: https://en.wikipedia.org/wiki/Common_cuckoo
+Status: ok
+
+#3926
+; WAS: In "oya no nanahikari", what are the "seven lights"? | Prestige
+Q: A rich kid is "born with a silver ____ in his mouth".
+A: Spoon | Fork | Coin | Ring
+Src: https://en.wikipedia.org/wiki/Silver_spoon
+Status: ok
+
+#3928
+; WAS: Which Japanese police division handles theft? | Division 3
+Q: Which US agency was first set up to fight counterfeiting?
+A: Secret Service | FBI | IRS | DEA
+Src: https://en.wikipedia.org/wiki/United_States_Secret_Service
+Status: ok
+
+#3929
+; WAS: Food with "fast legs" in Japanese is food that does what? | Spoils fast
+Q: Milk that has gone bad has turned what?
+A: Sour | Bitter | Salty | Sweet
+Src: https://en.wikipedia.org/wiki/Soured_milk
+Status: ok

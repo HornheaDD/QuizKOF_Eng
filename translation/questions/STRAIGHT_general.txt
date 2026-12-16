@@ -1866,6 +1866,606 @@ A: Ghosts | Zombies | Horror | Scary image
 Q: Which fish is the star of Ishikari hot pot?
 A: Salmon | Cod | Squid | Tuna
 
+#3830
+; JP: 冬の味覚「どて鍋」に使われる主な調味料といえば？ | 味噌 / 塩 / 砂糖 / 醤油
+; R
+Q: What is the main seasoning of the winter dish "dote nabe"?
+A: Miso | Salt | Sugar | Soy sauce
+
+#3831
+; JP: 東海道五十三次の起点は、江戸の　日本橋。では、最初の宿場は？ | 品川 / 横浜 / 新橋 / 八王子
+; R
+Q: The Tokaido began at Nihonbashi. What was its first post town?
+A: Shinagawa | Yokohama | Shinbashi | Hachioji
+
+#3832
+; JP: 東京−山形を乗り換えなしで結ぶ、山形新幹線の列車名は？ | つばさ / ざおう / あおぞら / れっか
+; R
+Q: What is the Yamagata Shinkansen train called?
+A: Tsubasa | Zao | Aozora | Rekka
+
+#3833
+; JP: 東京湾で異常発生中の「赤潮」が、さらに発達したものは？ | 青潮 / 親潮 / 朝潮 / 渦潮
+; R
+Q: What does a red tide in Tokyo Bay turn into?
+A: Blue tide | Oyashio | Asashio | Whirlpool
+
+#3834
+; JP: 東名高速のサービスエリアに、　　オープンしたユニークなものは？ | 銭湯 / 遊園地 / エステサロン / プール
+; R - not verified
+Q: What unusual thing opened at a Tomei Expressway rest area?
+A: Public bath | Amusement park | Beauty salon | Pool
+
+#3835
+; JP: 豆をよく煎り蒸気の気圧を利用して一気にいれた濃いコーヒーを？ | エスプレッソ / カプチーノ / カフェ・オレ / アメリカン
+; K
+Q: What is strong coffee brewed fast with steam pressure?
+A: Espresso | Cappuccino | Cafe au lait | American
+
+#3836
+; JP: 豆乳を熱して表面に出来る薄い膜を干して作った食品を？ | 湯葉 / かんぴょう / くずきり / ぜらちん
+; R
+Q: What is the dried skin from heated soy milk called?
+A: Yuba | Kanpyo | Kuzukiri | Gelatin
+
+#3837
+; JP: 同一人物が、二つの場所で同時に　現れる現象を、ドイツ語で？ | ドッペルゲンガー / デジャヴ / ツインズ / バームクーヘン
+; K - JP joke answer: Baumkuchen
+Q: Which German word is for one's ghostly double?
+A: Doppelganger | Deja vu | Twins | Baumkuchen
+
+#3838
+; JP: 特定の主張、テーマを基調にして　作られた遊園地を？ | テーマパーク / レジャーパーク / コンセプトパーク / イメージパーク
+; K
+Q: What is an amusement park built around one theme called?
+A: Theme park | Leisure park | Concept park | Image park
+
+#3839
+; JP: 特別天然記念物になっている、　　「まりも」は、[?][?]湖が有名？ | 阿寒 / 白樺 / 屈斜路 / 琵琶
+; R
+Q: Lake ____ is famous for marimo, a special natural monument.
+A: Akan | Shirakaba | Kussharo | Biwa
+
+#3840
+; JP: 鍋物に使われる野菜で、「柳川鍋」に付き物といえば？ | ゴボウ / ホウレンソウ / ダイコン / ニンニク
+; R
+Q: Which vegetable always goes in "Yanagawa nabe"?
+A: Burdock | Spinach | Daikon | Garlic
+
+#3841
+; JP: すき焼き等で使われる調味汁を　　何という？ | 割りした / 割りうえ / 割りかん / 割りざん
+; R
+Q: What is the seasoned broth for sukiyaki called?
+A: Warishita | Wariue | Warikan | Warizan
+
+#3842
+; JP: 南仏の料理で「煮立ってきたら火を弱める」が語源となったのは？ | ブイヤベース / パエリヤ / カレーライス / ポークソテー
+; K
+Q: Which dish's name means "boil, then lower the heat"?
+A: Bouillabaisse | Paella | Curry rice | Pork saute
+
+#3843
+; JP: 主に南米に棲息する動物で「ヨロイネズミ」ともいわれるのは？ | アルマジロ / アリクイ / レミング / シマネズミ
+; K
+Q: Which South American animal is also called the "armored rat"?
+A: Armadillo | Anteater | Lemming | Striped mouse
+
+#3844
+; JP: 南米原産のアオギリ科の植物で、　チョコレートの原料になるものは？ | カカオ / ココナッツ / コーヒー / アオギリ
+; K
+Q: Which South American plant is the raw material for chocolate?
+A: Cacao | Coconut | Coffee | Phoenix tree
+
+#3845
+; JP: 日頃の苦労から解放されて気ままに楽しむことを「命の[?][?]」という？ | 洗濯 / 掃除 / 垢落し / 陰干し
+; R
+Q: Enjoying a break from daily toil is "doing life's ____".
+A: Laundry | Cleaning | Scrubbing | Airing
+
+#3846
+; JP: ノーベル文学賞、日本で最初の授賞者といえば？ | 川端康成 / 井伏鱒二 / 安部公房 / 大江健三郎
+; K
+Q: Who was Japan's first Nobel Prize winner in Literature?
+A: Y. Kawabata | Masuji Ibuse | Kobo Abe | Kenzaburo Oe
+
+#3847
+; JP: 日本のテレビ視聴率を調べる　　　二大調査機関。ニールセンと？ | ビデオ・リサーチ / ホームビデオ / レンタルビデオ / ビデオ・ジャパン
+; R
+Q: Japan's two TV ratings firms are Nielsen and?
+A: Video Research | Home Video | Rental Video | Video Japan
+
+#3848
+; JP: 難しさから「首ふり３年コロ８年」といわれる、日本楽器は？ | 尺八 / 大正琴 / 三味線 / 男太鼓
+; R
+Q: Which hard instrument takes "3 years to nod"?
+A: Shakuhachi | Taishogoto | Shamisen | Taiko
+
+#3849
+; JP: 日本への牛肉輸入先１位の国は？ | オーストラリア / 韓国 / アメリカ / インド
+; R - not verified
+Q: Which country sells Japan the most beef?
+A: Australia | South Korea | USA | India
+
+#3850
+; JP: 日本の警察犬として、最も活躍している犬の種類は？ | シェパード / マルチーズ / ハスキー / プチワラ
+; C
+Q: Which dog breed works most often for Japan's police?
+A: Shepherd | Maltese | Husky | Puchiwara
+
+#3851
+; JP: 日本の伝統芸能の一つでセミクジラのヒゲが使われる人形劇は？ | 文楽 / 指人形 / 操り人形 / バービー人形
+; R
+Q: Which puppet theater uses whale baleen in puppets?
+A: Bunraku | Finger puppets | Marionettes | Barbie dolls
+
+#3852
+; JP: 日本の都道府県で、最も人工密度が低いのはどこ？ | 北海道 / 島根県 / 鳥取県 / 岩手県
+; R
+Q: Which Japanese prefecture has the lowest population density?
+A: Hokkaido | Shimane | Tottori | Iwate
+
+#3853
+; JP: 日本の弁護士バッジのデザインは、金色のヒマワリと、銀色の何？ | はかり / つるぎ / やじろべえ / いなずま
+; R
+Q: Japan's lawyer badge has a gold sunflower and a silver what?
+A: Scales | Sword | Balance toy | Lightning
+
+#3854
+; JP: 日本への輸入が全面禁止となった、ベッコウをとるための動物は？ | タイマイ / ゾウガメ / サイ / ゾウ
+; K
+Q: Japan banned imports of which tortoiseshell animal?
+A: Hawksbill | Giant tortoise | Rhino | Elephant
+
+#3855
+; JP: 日本三大美林といえば、青森ヒバ、秋田スギと、木曽[?][?]？ | ヒノキ / エノキ / イノキ / ホオノキ
+; R
+Q: Japan's 3 great forests: hiba, Akita cedar, Kiso ____.
+A: Hinoki | Enoki | Inoki | Honoki
+
+#3856
+; JP: 日本初の「自由貿易地域」が　　　あるのは？ | 沖縄 / 横須賀 / 釧路 / 長崎
+; R
+Q: Where is Japan's first free trade zone?
+A: Okinawa | Yokosuka | Kushiro | Nagasaki
+
+#3857
+; JP: 日本刀で、刃の反対側の　　　　　切れない部分を何という？ | 峰 / 丘 / 背 / 山
+; R
+Q: What is the blunt back edge of a Japanese sword called?
+A: Mine | Oka | Se | Yama
+
+#3858
+; JP: 日本武尊、聖徳太子、伊藤博文、　夏目<d6b>石が肖像に使われた紙幣は？ | 千円札 / 百円札 / 十円札 / 五百円札
+; R
+Q: Shotoku, Ito and Soseki have all been on which note?
+A: 1,000 yen | 100 yen | 10 yen | 500 yen
+
+#3859
+; JP: 日本有数の、約５６キロの長い砂浜を持つ海岸線の名は？ | 九十九里浜 / 湘南海岸 / 青島海岸 / 白浜
+; R
+Q: Which famous 56 km beach is one of Japan's longest?
+A: Kujukurihama | Shonan | Aoshima | Shirahama
+
+#3860
+; JP: 白衣の天使ナイチンゲールが、　　自ら志願して従軍したのは何戦争？ | クリミア戦争 / ベトナム戦争 / トロイ戦争 / 第２次世界大戦
+; K
+Q: In which war did Florence Nightingale volunteer to serve?
+A: Crimean War | Vietnam War | Trojan War | World War II
+
+#3861
+; JP: 髪の毛の表面を覆っている、　　　ウロコ状のものを何という？ | キューティクル / コラーゲン / ウロコレン / ウロコ
+; K
+Q: What are the scales covering the surface of a hair?
+A: Cuticle | Collagen | Scalelene | Scales
+
+#3862
+; JP: 番号案内は１０４、時報は１１７、では電報を頼むときは？ | １１５ / １１９ / １１０ / １１２
+; R
+Q: In Japan, which number do you call to send a telegram?
+A: 115 | 119 | 110 | 112
+
+#3863
+; JP: 飛行機などが、航路を間違えて他の飛行機と異常接近することを？ | ニアミス / エアミス / ボンミス / ティラミス
+; K - JP joke answer: tiramisu
+Q: What is a plane straying close to another plane called?
+A: Near miss | Air miss | Bon miss | Tiramisu
+
+#3864
+; JP: 美食趣味がこうじて「美食倶楽部」を創設した日本の書家、陶芸家は？ | 北大路魯山人 / 海原雄山 / 山本益宏 / 雁屋哲
+; R
+Q: Which calligrapher and potter founded the "Gourmet Club"?
+A: Rosanjin | Yuzan Kaibara | M. Yamamoto | Tetsu Kariya
+
+#3865
+; JP: 表千家「不審庵」裏千家「今日庵」といえば何？ | 茶室 / 和室 / 別荘 / 洋室
+; R
+Q: Omotesenke's "Fushin-an" and Urasenke's "Konnichi-an" are?
+A: Tea rooms | Japanese rooms | Villas | Western rooms
+
+#3866
+; JP: 富士五湖といえば、河口湖、西湖、精進湖、本栖湖ともう一つは？ | 山中湖 / 諏訪湖 / 十和田湖 / 芦ノ湖
+; R
+Q: Which of these is one of the Fuji Five Lakes?
+A: Yamanaka | Suwa | Towada | Ashi
+
+#3867
+; JP: 「フジサンロクニオウムナク」は、ルートいくつの平方根の憶え方？ | ５ / ２ / ３ / ９
+; R
+Q: "Fujisanroku oumu naku" is the square root of?
+A: 5 | 2 | 3 | 9
+
+#3868
+; JP: カトリックの国で開催され、　　　別名カーニバルとも呼ばれるのは？ | 謝肉祭 / イースター / 復活祭 / 学園祭
+; C
+Q: Which Catholic festival is "shanikusai" in Japanese?
+A: Carnival | Easter | Lent | School fair
+
+#3869
+; JP: 宝くじを扱う銀行は？ | 第一勧銀 / 住友銀行 / さくら銀行 / 三菱銀行
+; R
+Q: Which bank handles Japan's public lottery?
+A: Dai-Ichi Kangyo | Sumitomo | Sakura | Mitsubishi
+
+#3870
+; JP: 衛星放送の略称はＢＳ。　　　　　では、通信衛星の略称は？ | ＣＳ / ＳＯＳ / ＧＳ / ＴＶ
+; K
+Q: Broadcast satellite is BS. Communications satellite?
+A: CS | SOS | GS | TV
+
+#3871
+; JP: 訪問販売などで購入契約をした後、その契約を解除できる制度を？ | クーリング・オフ / クリア・オフ / アポイント・オフ / テイク・オフ
+; K
+Q: What lets you cancel a door-to-door sale after signing?
+A: Cooling-off | Clear-off | Appoint-off | Take-off
+
+#3872
+; JP: 北海道で２番目に人口の多い市は？ | 旭川市 / 松戸市 / 根室市 / 市川市
+; R
+Q: Which is Hokkaido's second-largest city?
+A: Asahikawa | Matsudo | Nemuro | Ichikawa
+
+#3873
+; JP: 牧場などによく見られる、穀物や　飼料等を貯蔵しておくための塔を？ | サイロ / カイロ / メイロ / ワイロ
+; K - JP wrong answers are rhymes: heater, maze, bribe
+Q: What tower on a farm stores grain or feed?
+A: Silo | Kairo | Meiro | Wairo
+
+#3874
+; JP: 満月から、次の満月になるまでの　日数は？ | 約３０日 / 約半年 / 約３カ月 / 約１年
+; K
+Q: How many days from one full moon to the next?
+A: About 30 | About 6 months | About 3 months | About 1 year
+
+#3875
+; JP: 味気ないことを形容して、　　　　「[?][?]を噛むよう」という？ | 砂 / ガム / 歯 / 舌
+; R
+Q: Something dull is "like chewing ____".
+A: Sand | Gum | Teeth | Tongue
+
+#3876
+; JP: 郵便番号「９００」の都市はどこ？ | 那覇市 / 函館市 / 青森市 / 秋田市
+; R
+Q: Which city has the postal code 900?
+A: Naha | Hakodate | Aomori | Akita
+
+#3877
+; JP: 洋菓子のケーキの上などにのせる、銀色の粒を何という？ | アラザン / ジンタン / アラジン / アルギンＺ
+; C
+Q: What are the little silver balls on cakes called?
+A: Dragees | Jintan | Aladdin | Algin Z
+
+#3878
+; JP: 用心の上に用心をすると言う意味で「[?][?]を叩いて渡る」？ | 石橋 / 木橋 / 手 / 釣り橋
+; R
+Q: Being extra careful is "tapping a stone ____ before crossing".
+A: Bridge | Wooden bridge | Hand | Rope bridge
+
+#3879
+; JP: 正解は「１番」です。１番を押してみませんか？ | １番 / ２番 / ３番 / ４番
+; K - JP joke question, kept as is
+Q: The answer is "1". Why not press 1?
+A: 1 | 2 | 3 | 4
+
+#3880
+; JP: 踊ったり、騒いだり、熱くなったり痛んだりする体の一部は？ | 胸 / 尻 / 目 / 股
+; R
+Q: Which body part "dances", "stirs", "gets hot" and "aches"?
+A: Chest | Butt | Eyes | Thighs
+
+#3881
+; JP: 頼るなら、大きな組織がよいと言う意味で、「寄らば、[?][?]の陰」？ | 大樹 / うどの大木 / 大輪 / 巨人
+; R
+Q: "If you must lean, lean in the shade of a big ____."
+A: Tree | Useless tree | Bloom | Giant
+
+#3882
+; JP: 落語や講談で、一座の主たる格の、芸人を？ | 真打 / 火打ち / 劇場主 / 座長
+; R
+Q: What is a top-ranked rakugo or kodan storyteller called?
+A: Shin'uchi | Hiuchi | Theater boss | Troupe head
+
+#3883
+; JP: 理科の実験、ネスラー試薬によって検出されるものは？ | アンモニア / 塩 / 酢 / ラドン温泉
+; K
+Q: What does Nessler's reagent detect in a lab test?
+A: Ammonia | Salt | Vinegar | Radon spa
+
+#3884
+; JP: 旅客機の「ブラックボックス」とはタイムレコーダーと何の通称？ | ボイスレコーダー / ビデオレコーダー / ラジオレコーダー / ＣＤプレーヤー
+; C - FIXED: JP calls the other recorder a "time recorder"
+Q: A "black box" is a flight data and ____ recorder.
+A: Voice | Video | Radio | CD
+
+#3885
+; JP: 料理で「ミノ」といったら、　　　何の動物の胃袋？ | ウシ / ブタ / ニワトリ / ミノムシ
+; R
+Q: In cooking, "mino" is which animal's stomach?
+A: Cow | Pig | Chicken | Bagworm
+
+#3886
+; JP: 料理で普通、小さじ一杯といったら[?][?]ｃｃのこと？ | ５ / ７ / １０ / ３
+; K
+Q: In cooking, a teaspoon is usually how many cc?
+A: 5 | 7 | 10 | 3
+
+#3887
+; JP: 料理用語で「寝かせる」といえば？ | 熟成させる / 蒸らす / 冷やす / 腐らせる
+; R
+Q: What does "nekaseru" ("put to bed") mean in cooking?
+A: Let it rest | Steam it | Chill it | Let it rot
+
+#3888
+; JP: 冷蔵庫内で、「活性炭」が悪臭を　吸い取るとどうなる？ | 重くなる / ふくらむ / 色が変わる / 爆発する
+; K
+Q: What happens to fridge charcoal as it soaks up smells?
+A: Gets heavier | Swells | Changes color | Explodes
+
+#3889
+; JP: 和裁をする時、布がずれないように止める針のことを？ | まちばり / はばかり / からいばり / きくばり
+; R
+Q: What are the pins that hold cloth in Japanese sewing?
+A: Machibari | Habakari | Karaibari | Kikubari
+
+#3890
+; JP: 和名を「からもも」という果物は？ | アンズ / ライチ / ビワ / <d77>子の実
+; R
+Q: Which fruit is called "karamomo" in Japanese?
+A: Apricot | Lychee | Loquat | Coconut
+
+#3891
+; JP: 腕の数が１１〜１６本もあるヒトデで、珊瑚礁を食い荒すのは？ | オニヒトデ / グルメヒトデ / ヒトデナシ / タコヒトデ
+; K
+Q: Which coral-eating starfish has 11 to 16 arms?
+A: Crown-of-thorns | Gourmet star | Heartless star | Octo-star
+
+#3892
+; JP: ほ乳類の中で、唯一翼を持ち自分の力で空を飛べる動物は？ | コウモリ / ムササビ / モモンガ / かものはし
+; K
+Q: Which is the only mammal that can truly fly on its own wings?
+A: Bat | Flying squirrel | Sugar glider | Platypus
+
+#3893
+; JP: 「６気筒」とは、何を６個備えた　エンジン？ | シリンダー / キャブレター / ターボ / ガソリンタンク
+; K
+Q: A "6-cylinder" engine has six of what?
+A: Cylinders | Carburetors | Turbos | Gas tanks
+
+#3894
+; JP: 「ＵＦＯキャッチャー」が　　　　つかむものは？ | ぬいぐるみ / 夢 / 豆腐 / うなぎ
+; C - JP joke answers: dreams, tofu, eels
+Q: What does a "UFO Catcher" crane game grab?
+A: Stuffed toys | Dreams | Tofu | Eels
+
+#3895
+; JP: 「ＷＯＷＯＷ」を受信するために、必要な暗号解読機を何という？ | デコーダー / バーテンダー / レコーダー / 中村式暗号翻訳機
+; R - JP joke answer: "Nakamura cipher translator"
+Q: What device do you need to receive the WOWOW channel?
+A: Decoder | Bartender | Recorder | Nakamura gizmo
+
+#3896
+; JP: 「しんぶんし」などのように上から読んでも下から読んでも同じ文を？ | 回文 / さかさ文 / トマト文 / しりとり文
+; K
+Q: What is a sentence that reads the same forward and backward?
+A: Palindrome | Reverse text | Tomato text | Chain text
+
+#3897
+; JP: 「にしんそば」が最初に作られた、都市は？ | 京都 / 福山 / 札幌 / 名古屋
+; R
+Q: In which city was "nishin soba" first made?
+A: Kyoto | Fukuyama | Sapporo | Nagoya
+
+#3898
+; JP: 「わだばゴッホになる」と宣言し、「板画」で名声を博した版画家は？ | 棟方志功 / 山下清 / 池田満寿夫 / 石坂浩二
+; R
+Q: Which "I'll be Van Gogh" artist made woodblock prints?
+A: Shiko Munakata | K. Yamashita | Masuo Ikeda | Koji Ishizaka
+
+#3899
+; JP: 猛毒アコニチン・メサコニチンを　含む、キンポウゲ科の草は？ | トリカブト / ドクダミ / ベニテングダケ / ヒャクネンソウ
+; K
+Q: Which poisonous buttercup-family plant contains aconitine?
+A: Aconite | Dokudami | Fly agaric | Zinnia
+
+#3900
+; JP: アドバルーンの「アド」の意味は？ | 広告 / 風船 / 大きい / 空
+; R
+Q: What does the "ad" in "ad balloon" mean?
+A: Advertising | Balloon | Big | Sky
+
+#3901
+; JP: 「アポロ１１号」で人類として、　初めて月面に立った宇宙飛行士は？ | アームストロング / 毛利衛 / マナロフ / ガガーリン
+; K
+Q: Who was the first person to walk on the Moon?
+A: Armstrong | Mamoru Mohri | Manarov | Gagarin
+
+#3902
+; JP: 「アメリカ連邦捜査局」といえば、通称何と呼ばれる？ | ＦＢＩ / ＣＩＡ / ＫＧＢ / ＭＩ５
+; K
+Q: What is the US Federal Bureau of Investigation called?
+A: FBI | CIA | KGB | MI5
+
+#3903
+; JP: 「オーム」といえば電気抵抗の単位では、「アンペア」は何の単位？ | 電流 / 電圧 / 圧力 / 分子密度
+; K
+Q: The ohm is a unit of resistance. What does the ampere measure?
+A: Current | Voltage | Pressure | Density
+
+#3904
+; JP: 「カルピスウォーター」はカルピスを水で何倍に薄めたもの？ | 約５倍 / 約２倍 / 約１、５倍 / 約３倍
+; R
+Q: Calpis Water is Calpis diluted with about how many times water?
+A: 5 | 2 | 1.5 | 3
+
+#3905
+; JP: 「ニッポニア・ニッポン」の学名を持つ日本の特別天然記念物は？ | トキ / マリモ / 西表ヤマネコ / ヤンバルクイナ
+; K
+Q: Which special natural monument's Latin name is "Nipponia nippon"?
+A: Crested ibis | Marimo | Iriomote cat | Okinawa rail
+
+#3906
+; JP: ネコ、トラ、イタチが名前に付く、海の生物といえば？ | サメ / クジラ / クラゲ / オットセイ
+; K
+Q: Which sea animal has kinds named "cat", "tiger" and "weasel"?
+A: Shark | Whale | Jellyfish | Fur seal
+
+#3907
+; JP: 「ハシブト」「ハシボソ」などの　種類がいる鳥は？ | カラス / スズメ / フクロウ / ダチョウ
+; K
+Q: Which bird comes in large-billed and carrion types?
+A: Crow | Sparrow | Owl | Ostrich
+
+#3908
+; JP: 「バザールでござーる」で人気の　ＣＭは、どこの企業？ | ＮＥＣ / 高島屋 / 富士通 / ＮＴＴ
+; R
+Q: Which company's ads made "Bazaar de Gozaru" popular?
+A: NEC | Takashimaya | Fujitsu | NTT
+
+#3909
+; JP: 「ヒゲの日」と「そろばんの日」は同じ日ですが、それは何月何日？ | ８月８日 / ７月７日 / １０月１０日 / ９月９日
+; R
+Q: Japan's "Beard Day" and "Abacus Day" fall on which date?
+A: August 8 | July 7 | October 10 | September 9
+
+#3910
+; JP: 空から降る「ヒョウ」と「アラレ」気象学上、何によって区別する？ | 粒の直径 / 季節 / 味 / 模様
+; K
+Q: Meteorology tells hail from graupel by what?
+A: Size | Season | Taste | Pattern
+
+#3911
+; JP: 「ボリショイサーカス」で、次のうちスケートボードに乗る動物は？ | クマ / ハイエナ / ゾウ / カメ
+; K
+Q: In the Bolshoi Circus, which animal rides a skateboard?
+A: Bear | Hyena | Elephant | Turtle
+
+#3912
+; JP: 「ムラサキウマゴヤシ」という、　ビタミン豊富なモヤシ状の野菜を？ | アルファルファ / ステムレタス / サラダタマネギ / ベータカロチン
+; K
+Q: What is the vitamin-rich sprout also called "purple medic"?
+A: Alfalfa | Stem lettuce | Salad onion | Beta-carotene
+
+#3913
+; JP: 「メビウスの環」のように表裏がないドイツの数学者が発見した壷は？ | クラインの壷 / 魔法の壷 / タン壷 / 便壷
+; K - JP joke answers: spittoon, chamber pot
+Q: Which one-sided "bottle" is like a Mobius strip?
+A: Klein bottle | Magic pot | Spittoon | Chamber pot
+
+#3914
+; JP: 「モーターシティー」の名を持つ自動車で有名なミシガン州の都市は？ | デトロイド / リバプール / コペンハーゲン / シシリア
+; K
+Q: Which Michigan car city is called the "Motor City"?
+A: Detroit | Liverpool | Copenhagen | Sicily
+
+#3915
+; JP: 「ワープロ」の「ワー」は「ワード」の略。では「プロ」は何の略？ | プロセッサー / プロッター / プロフェッション / プロロロロォ〜
+; K - JP joke answer: "Prorororo~"
+Q: "Wapuro" is short for "word processor". What is "puro"?
+A: Processor | Plotter | Profession | Prorororo~
+
+#3916
+; JP: 「愛国者」という意味を持つ、アメリカ軍の地対空ミサイルといえば？ | パトリオット / ランボー / ブロンソン / トラッド
+; K - JP wrong answers: Rambo, Bronson, Trad
+Q: Which US missile's name means "lover of country"?
+A: Patriot | Rambo | Bronson | Trad
+
+#3917
+; JP: 「一寸法師」では、おわんの船に何の<d64>？ | 箸 / みみかき / 楊子 / 桜の枝
+; R
+Q: In "Issun-boshi", what is the oar of his bowl boat?
+A: Chopstick | Ear pick | Toothpick | Cherry twig
+
+#3918
+; JP: 「一年を十日で暮らす良い男」と言われていた職業は？ | 相撲取り / 農業 / 芸能人 / 警察官
+; R
+Q: Who "lived all year on ten days' work", it was said?
+A: Sumo wrestlers | Farmers | Entertainers | Police
+
+#3919
+; JP: 「寒さの影響」というイタリア語が語源の病気は？ | インフルエンザ / ヘルニア / ジフテリア / マラリア
+; K
+Q: Which illness's name comes from Italian for "influence of cold"?
+A: Influenza | Hernia | Diphtheria | Malaria
+
+#3920
+; JP: 「危険な犬」としてイギリスが輸入を禁止した日本の犬といえば？ | 土佐犬 / コマ犬 / 秋田犬 / ウナギ犬
+; K
+Q: Which Japanese dog did Britain ban as a "dangerous dog"?
+A: Tosa | Komainu | Akita | Unagi-inu
+
+#3921
+; JP: 故事成語の「呉越同舟」。同じ舟に乗り合わせるのは？ | 敵味方 / 親子 / 男女 / うさぎとかめ
+; R
+Q: In the idiom "Wu and Yue in one boat", who share the boat?
+A: Enemies | Parent & child | Man and woman | Hare & tortoise
+
+#3922
+; JP: 「骨切り」といえばハモのさばき方、では「つるし切り」される魚は？ | アンコウ / フグ / ナマズ / マゴチ
+; R
+Q: Pike conger is "bone-cut". Which fish is "hang-cut"?
+A: Anglerfish | Fugu | Catfish | Flathead
+
+#3923
+; JP: 「細魚」と書く、文字通り細い魚は？ | サヨリ / サンマ / タチウオ / ドジョウ
+; R
+Q: Which slim fish is written with the kanji "slender fish"?
+A: Sayori | Sanma | Tachiuo | Dojo
+
+#3924
+; JP: 「七夕」に関する星は、ベガと何？ | アルタイル / アトランタ / ガイル / エドモント
+; K - JP wrong answers include Guile and Edmond (Street Fighter II)
+Q: The Tanabata stars are Vega and?
+A: Altair | Atlanta | Guile | Edmond
+
+#3925
+; JP: 「春告鳥」といえばウグイスですが、朝を告げる「明告鳥」は？ | ニワトリ / カラス / スズメ / カッコウ
+; R
+Q: Which bird is called the "herald of dawn"?
+A: Rooster | Crow | Sparrow | Cuckoo
+
+#3926
+; JP: 「親の七光」の「七光」とは何の光？ | 威光 / 頭の光 / 日光 / 後光
+; R
+Q: In "oya no nanahikari", what are the "seven lights"?
+A: Prestige | Bald head | Sunlight | Halo
+
+#3927
+; JP: 「赤道」の意味をもつ、まさに赤道直下の国は？ | エクアドル / モーリタニア / リトアニア / モナコ
+; K
+Q: Which country on the equator is named after it?
+A: Ecuador | Mauritania | Lithuania | Monaco
+
+#3928
+; JP: 「窃盗」「盗難」「通貨偽造」といった犯罪を担当しているのは？ | 捜査三課 / 捜査一課 / 防犯課 / 警<d65>課
+; R
+Q: Which Japanese police division handles theft?
+A: Division 3 | Division 1 | Crime Prev. | Security
+
+#3929
+; JP: 「足が速い」とは、食べ物がどうなることをいう？ | 腐り易い / おいしくなる / 足の部分が旨い / からい
+; R
+Q: Food with "fast legs" in Japanese is food that does what?
+A: Spoils fast | Tastes better | Has tasty legs | Is spicy
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?
