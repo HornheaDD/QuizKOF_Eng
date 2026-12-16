@@ -11707,3 +11707,325 @@ Q: Which device do police use to check a driver's breath?
 A: Breathalyzer | Polygraph | Radar gun | Stethoscope
 Src: https://en.wikipedia.org/wiki/Breathalyzer
 Status: ok
+
+#4033
+; WAS: Where do you pay at a Japanese public bath? | Bandai
+Q: Who collects the fares on a passenger train?
+A: Conductor | Engineer | Porter | Brakeman
+Src: https://en.wikipedia.org/wiki/Conductor_(rail)
+Status: ok
+
+#4034
+; WAS: Even experts slip up: "Even a ____ can get swept away." | Kappa
+Q: "Pride goes before a ____."
+A: Fall | Lion | Storm | Feast
+Src: https://en.wikipedia.org/wiki/Wiktionary:pride_goes_before_a_fall
+Status: ok
+
+#4036
+; WAS: In Japan, what are trains heading toward Tokyo called? | Up trains
+Q: Which way do even-numbered US interstates mostly run?
+A: East-west | North-south | In loops | Coast only
+Src: https://en.wikipedia.org/wiki/Interstate_Highway_System
+Status: ok
+
+#4038
+; WAS: Which river do the Japanese say you cross when you die? | Sanzu
+Q: In Greek myth, which river do the dead cross?
+A: Styx | Nile | Rubicon | Tiber
+Src: https://en.wikipedia.org/wiki/Styx
+Status: ok
+
+#4039
+; WAS: What is Japanese showbiz slang for a wig? | Zura
+Q: Which of these is a slang word for a man's toupee?
+A: Rug | Lamp | Shovel | Curtain
+Src: https://en.wikipedia.org/wiki/Toupee
+Status: ok
+
+#4043
+; WAS: What is the cloth a Buddhist monk wears over his robe? | Kesa
+Q: What is a nun's traditional outfit called?
+A: Habit | Kilt | Toga | Kimono
+Src: https://en.wikipedia.org/wiki/Religious_habit
+Status: ok
+
+#4044
+; WAS: Which of these do Buddhist monks tap while chanting? | Wooden fish
+Q: What are the beads Catholics use to count prayers called?
+A: Rosary | Abacus | Choker | Locket
+Src: https://en.wikipedia.org/wiki/Rosary
+Status: ok
+
+#4045
+; WAS: What are the ads that hang inside Japanese trains called? | Hanging ads
+Q: What are the giant ads along the highway called?
+A: Billboards | Brochures | Banners | Classifieds
+Src: https://en.wikipedia.org/wiki/Billboard
+Status: ok
+
+#4049
+; WAS: Why did Urashima Taro turn into an old man? | Opened a box
+Q: How many years did Rip Van Winkle sleep?
+A: 20 | 100 | 7 | 50
+Src: https://en.wikipedia.org/wiki/Rip_Van_Winkle
+Status: ok
+
+#4050
+; WAS: Which of these eats the male after mating? | Mantis
+Q: Which of these sometimes eats the male after mating?
+A: Mantis | Cricket | Butterfly | Ladybug
+Src: https://en.wikipedia.org/wiki/Mantis
+Status: ok
+
+#4051
+; WAS: Which forest at the foot of Mt. Fuji is a "sea of trees"? | Aokigahara
+Q: In which English forest did Robin Hood hide out?
+A: Sherwood | Epping | Dean | New Forest
+Src: https://en.wikipedia.org/wiki/Sherwood_Forest
+Status: ok
+
+#4058
+; WAS: Which seasoned nori maker's ad says "read it from the top..."? | Yamamotoyama
+Q: Which of these words reads the same backward?
+A: Racecar | Airplane | Sailboat | Bicycle
+Src: https://en.wikipedia.org/wiki/Palindrome
+Status: ok
+
+#4059
+; WAS: What is a casual gossip session called in Japanese? | Well-side chat
+Q: Office workers swap gossip around the water ____.
+A: Cooler | Slide | Bed | Balloon
+Src: https://en.wikipedia.org/wiki/Water_dispenser
+Status: ok
+
+#4060
+; WAS: Which country did "Iron Lady" Margaret Thatcher lead? | Britain
+Q: Which US city is nicknamed "the Steel City"?
+A: Pittsburgh | Cleveland | Baltimore | Milwaukee
+Src: https://en.wikipedia.org/wiki/Pittsburgh
+Status: ok
+
+#4064
+; WAS: Which baby clothes maker has a famous women's judo team? | Miki House
+Q: Which brand of baby food has a baby's face on the jar?
+A: Gerber | Heinz | Campbell's | Kellogg's
+Src: https://en.wikipedia.org/wiki/Gerber_Products_Company
+Status: ok
+
+#4065
+; WAS: How is "Golden Week" said in pure Japanese? | Ogon shukan
+Q: Which holiday weekend is the unofficial start of US summer?
+A: Memorial Day | Labor Day | Flag Day | Columbus Day
+Src: https://en.wikipedia.org/wiki/Memorial_Day
+Status: ok
+
+#4066
+; WAS: Japanese semaphore flags are red and which color? | White
+Q: Which code uses dots and dashes?
+A: Morse | Braille | Semaphore | Bar code
+Src: https://en.wikipedia.org/wiki/Morse_code
+Status: ok
+
+#4067
+; WAS: What is vinegared rice wrapped in fried tofu called? | Inari-zushi
+Q: What is usually inside a "pig in a blanket"?
+A: A sausage | A pickle | An egg | A potato
+Src: https://en.wikipedia.org/wiki/Pigs_in_blankets
+Status: ok
+
+#4072
+; WAS: Which mythical Chinese beast is also a Japanese beer? | Kirin
+Q: Which beer is famous for its Clydesdale horses?
+A: Budweiser | Miller | Coors | Heineken
+Src: https://en.wikipedia.org/wiki/Budweiser_Clydesdales
+Status: ok
+
+#4073
+; WAS: Sidney Sheldon's novels in Japan are called "____ translations". | Super
+Q: Which model posed for hundreds of romance novel covers?
+A: Fabio | Marky Mark | Ricky Martin | Lorenzo Lamas
+Src: https://en.wikipedia.org/wiki/Fabio_Lanzoni
+Status: ok
+
+#4077
+; WAS: What is Japan's old public telephone company called now? | NTT
+Q: What did Federal Express shorten its name to in 1994?
+A: FedEx | FedCo | FX | Fed-Up
+Src: https://en.wikipedia.org/wiki/FedEx
+Status: ok
+
+#4078
+; WAS: At a Japanese barber, what is an "aipaa"? | Iron perm
+Q: Which haircut is "business in front, party in back"?
+A: Mullet | Mohawk | Crew cut | Bowl cut
+Src: https://en.wikipedia.org/wiki/Mullet_(haircut)
+Status: ok
+
+#4080
+; WAS: About what time is the old Japanese hour "ushimitsu"? | 2 a.m.
+Q: Which hour is often called "the witching hour"?
+A: Midnight | Noon | 6 p.m. | 9 p.m.
+Src: https://en.wikipedia.org/wiki/Witching_hour
+Status: ok
+
+#4081
+; WAS: What is a sudden evening shower called in Japanese? | Yudachi
+Q: What are the balls of ice that fall in a storm called?
+A: Hail | Sleet | Frost | Slush
+Src: https://en.wikipedia.org/wiki/Hail
+Status: ok
+
+#4085
+; WAS: What is the famous treat of the Kawasaki Daishi temple? | Kuzu-mochi
+Q: Which US city is famous for its sourdough bread?
+A: San Francisco | Miami | Dallas | Atlanta
+Src: https://en.wikipedia.org/wiki/Sourdough
+Status: ok
+
+#4086
+; WAS: At a sushi bar, what is "gari"? | Pickled ginger
+Q: What is a "cup of joe"?
+A: Coffee | Tea | Soup | Beer
+Src: https://en.wikipedia.org/wiki/Wiktionary:cup_of_joe
+Status: ok
+
+#4090
+; WAS: Thugs call burning someone with a cigarette what? | Konjo-yaki
+Q: Which bully's prank yanks up your underwear?
+A: Wedgie | Noogie | Swirly | Wet willy
+Src: https://en.wikipedia.org/wiki/Wedgie
+Status: ok
+
+#4091
+; WAS: Which old Japanese cards show the flowers of the seasons? | Hanafuda
+Q: Which card game has you yell its name with one card left?
+A: Uno | Go Fish | Old Maid | Crazy Eights
+Src: https://en.wikipedia.org/wiki/Uno_(card_game)
+Status: ok
+
+#4092
+; WAS: Which way do the hands of a clock turn? | To the right
+Q: What is the British word for "counterclockwise"?
+A: Anticlockwise | Unclockwise | Backclockwise | Leftwise
+Src: https://en.wikipedia.org/wiki/Clockwise
+Status: ok
+
+#4093
+; WAS: What do sumo wrestlers throw before a bout? | Salt
+Q: What white powder do gymnasts rub on their hands?
+A: Chalk | Flour | Baby powder | Sugar
+Src: https://en.wikipedia.org/wiki/Magnesium_carbonate
+Status: ok
+
+#4098
+; WAS: Which phrase means to cremate the dead? | Dabi ni fusu
+Q: What is a speech in praise of someone who has died?
+A: Eulogy | Elegance | Apology | Trilogy
+Src: https://en.wikipedia.org/wiki/Eulogy
+Status: ok
+
+#4104
+; WAS: What are the taste buds on your tongue called in Japanese? | Mirai
+Q: What are the tiny sensors on your tongue called?
+A: Taste buds | Taste pals | Taste chips | Taste pins
+Src: https://en.wikipedia.org/wiki/Taste_bud
+Status: ok
+
+#4107
+; WAS: Which of these plants is it illegal to grow in Japan? | Opium poppy
+Q: Which flower does opium come from?
+A: Poppy | Rose | Tulip | Orchid
+Src: https://en.wikipedia.org/wiki/Opium
+Status: ok
+
+#4108
+; WAS: What is the formal Japanese word for "petal"? | Kaben
+Q: Which flower's petals tell you "loves me, loves me not"?
+A: Daisy | Cactus | Holly | Dandelion
+Src: https://en.wikipedia.org/wiki/He_loves_me..._he_loves_me_not
+Status: ok
+
+#4109
+; WAS: What is the official name of a Japanese horse racing ticket? | Win-horse vote
+Q: What is usually printed in the center of a US bingo card?
+A: Free space | Wild card | Jackpot | Lucky 7
+Src: https://en.wikipedia.org/wiki/Bingo_(American_version)
+Status: ok
+
+#4110
+; WAS: Which bills go in a Japanese wedding gift envelope? | New ones
+Q: What do you call a couple's wedding gift list at a store?
+A: Registry | Dowry | Invoice | Layaway
+Src: https://en.wikipedia.org/wiki/Bridal_registry
+Status: ok
+
+#4111
+; WAS: What is the slang for a woman whose close friends are gay men? | Okoge
+Q: Who stands beside the groom and holds the ring?
+A: Best man | Top man | Main man | Right man
+Src: https://en.wikipedia.org/wiki/Groomsman
+Status: ok
+
+#4112
+; WAS: What was called the soul of a samurai? | Sword
+Q: What was the name of King Arthur's sword?
+A: Excalibur | Durendal | Sting | Stormbringer
+Src: https://en.wikipedia.org/wiki/Excalibur
+Status: ok
+
+#4113
+; WAS: A samurai's formal wear was a haori and what? | Hakama
+Q: What is the pouch worn with a Scottish kilt called?
+A: Sporran | Tartan | Bagpipe | Haggis
+Src: https://en.wikipedia.org/wiki/Sporran
+Status: ok
+
+#4116
+; WAS: In Japan, when do men repay Valentine's Day gifts? | White Day
+Q: On which holiday do people wear green or get pinched?
+A: St. Patrick's | Easter | Halloween | Arbor Day
+Src: https://en.wikipedia.org/wiki/Saint_Patrick%27s_Day
+Status: ok
+
+#4118
+; WAS: What is it said that "even a dog won't eat"? | Couple's fight
+Q: "It takes two to ____."
+A: Tango | Waltz | Tangle | Tumble
+Src: https://en.wikipedia.org/wiki/It_Takes_Two_to_Tango
+Status: ok
+
+#4119
+; WAS: What is a word made of two or more kanji called? | Jukugo
+Q: What is a word that means the opposite of another?
+A: Antonym | Synonym | Homonym | Acronym
+Src: https://en.wikipedia.org/wiki/Opposite_(semantics)
+Status: ok
+
+#4120
+; WAS: "When the wind blows, the ____ maker gets rich." | Bucket
+Q: A wartime slogan: "Loose lips ____ ships."
+A: Sink | Float | Build | Kiss
+Src: https://en.wikipedia.org/wiki/Loose_lips_sink_ships
+Status: ok
+
+#4122
+; WAS: Which noodles are a Nagoya specialty? | Kishimen
+Q: Which US city serves its famous chili over spaghetti?
+A: Cincinnati | Houston | Seattle | Boston
+Src: https://en.wikipedia.org/wiki/Cincinnati_chili
+Status: ok
+
+#4123
+; WAS: Which of these is on the grounds of the prosecutors' office? | Post office
+Q: In which US state is the Pentagon?
+A: Virginia | Maryland | Delaware | New Jersey
+Src: https://en.wikipedia.org/wiki/The_Pentagon
+Status: ok
+
+#4124
+; WAS: What are the initials for Tokyo Disneyland? | TDL
+Q: What does the "V" in "VCR" stand for?
+A: Video | Visual | Voltage | Vertical
+Src: https://en.wikipedia.org/wiki/Videocassette_recorder
+Status: ok

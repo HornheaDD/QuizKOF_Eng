@@ -3066,6 +3066,606 @@ A: No limit | Just 1 | Up to 10 | Up to 3
 Q: What is a drunk's zigzag walk called in Japanese?
 A: Plover steps | Stealthy steps | Careful steps | Silent steps
 
+#4030
+; JP: 牛の首につける鈴を何という？ | カウベル / ベルフィーユ / ベルマーレ / ティンカーベル
+; K
+Q: What is the bell hung around a cow's neck called?
+A: Cowbell | Belfeuille | Bellmare | Tinker Bell
+
+#4031
+; JP: モルヒネの様に痛覚をマヒさせる　薬をなんという？ | 麻酔薬 / 化膿止め / せき止め / 毒薬
+; K
+Q: Drugs that numb pain, like morphine, are called what?
+A: Anesthetics | Antiseptics | Cough medicine | Poison
+
+#4032
+; JP: イソップ物語で、吠えた為に肉を　川に流してしまった動物は？ | 犬 / 馬 / カラス / ライオン
+; K
+Q: In Aesop, which animal barked and lost its meat in a river?
+A: Dog | Horse | Crow | Lion
+
+#4033
+; JP: 風呂屋で入浴料を払う所を　　　　何という？ | 番台 / やぐら / 飯台 / のぞき台
+; R
+Q: Where do you pay at a Japanese public bath?
+A: Bandai | Yagura | Handai | Peeping stand
+
+#4034
+; JP: どんな名人でも油断すると失敗するという例えで、「何の川流れ」？ | カッパ / 魚 / 浮き輪 / 死体
+; R
+Q: Even experts slip up: "Even a ____ can get swept away."
+A: Kappa | Fish | Swim ring | Corpse
+
+#4035
+; JP: 次のうち、一番アルコール度数の　高い飲物は？ | ウォッカ / 日本酒 / ビール / ジン
+; K
+Q: Which of these is usually the strongest drink?
+A: Vodka | Sake | Beer | Gin
+
+#4036
+; JP: 東京に向かう電車は何といわれる？ | のぼり / くだり / あがり / さがり
+; R - nobori; trains toward Tokyo are "up" trains
+Q: In Japan, what are trains heading toward Tokyo called?
+A: Up trains | Down trains | Rising trains | Falling trains
+
+#4037
+; JP: スケルトンの意味は？ | がいこつ / 太陽 / 裕福な / 恥ずかしい
+; K
+Q: What does the word "skeleton" mean?
+A: Bones | The sun | Wealthy | Embarrassed
+
+#4038
+; JP: 死ぬと渡るといわれている　　　　川の名前は？ | 三途の川 / 隅田川 / 荒川 / 多摩川
+; R - the other answers are real rivers in Tokyo
+Q: Which river do the Japanese say you cross when you die?
+A: Sanzu | Sumida | Arakawa | Tama
+
+#4039
+; JP: かつらの事を芸能界用語で、　　　何という？ | づら / てり / はげ / かわ
+; R - short for katsura
+Q: What is Japanese showbiz slang for a wig?
+A: Zura | Teri | Hage | Kawa
+
+#4040
+; JP: ピカソの作品で有名な女の肖像画のタイトルは？ | 泣く女 / 笑う女 / 怒る女 / 燃える女
+; K
+Q: What is the title of a famous Picasso portrait?
+A: Weeping Woman | Laughing Woman | Angry Woman | Burning Woman
+
+#4041
+; JP: 俗に、車の方向指示器の事を　　　何という？ | ウィンカー / ブレイカー / クラッシャー / タッカー
+; K
+Q: What is a car's turn signal also called?
+A: Blinker | Breaker | Crusher | Tucker
+
+#4042
+; JP: ワインについて的確にアドバイス　してくれる人の事を何という？ | ソムリエ / ソナチネ / ソンブレロ / ソイソース
+; K
+Q: Who gives you expert advice about wine?
+A: Sommelier | Sonatine | Sombrero | Soy sauce
+
+#4043
+; JP: 別名法衣という、僧侶が衣の上に　掛ける布の事を何という？ | けさ / あさ / ひる / よる
+; R - pun: kesa also means "this morning"; asa, hiru, yoru are morning, noon, night
+Q: What is the cloth a Buddhist monk wears over his robe?
+A: Kesa | Asa (morning) | Hiru (noon) | Yoru (night)
+
+#4044
+; JP: 次のうち、僧侶が経を唱えながら　叩くものはどれ？ | 木魚 / 拍子木 / 木琴 / ドラム
+; R
+Q: Which of these do Buddhist monks tap while chanting?
+A: Wooden fish | Clappers | Xylophone | Drums
+
+#4045
+; JP: 電車内に吊してある広告を、　　　何という？ | 中吊り広告 / 首吊り広告 / 宙吊り広告 / 邪魔な広告
+; R - nakazuri
+Q: What are the ads that hang inside Japanese trains called?
+A: Hanging ads | Hanged-man ads | Midair ads | Annoying ads
+
+#4046
+; JP: 絵の具を溶かす溶剤のことを　　　何という？ | テレピン / キャンバス / イーゼル / パレット
+; K
+Q: Which liquid is used to thin oil paints?
+A: Turpentine | Canvas | Easel | Palette
+
+#4047
+; JP: 気圧を表す単位ｍｂの変更後の　　単位の名前は？ | ヘクトパスカル / オクトパスカル / アクトパスカル / タクトパスカル
+; K
+Q: Which unit replaced the millibar for air pressure?
+A: Hectopascal | Octopascal | Actopascal | Taktopascal
+
+#4048
+; JP: これ以上分ける事ができないという意味の言葉は？ | アトム / トロン / クォーク / ウラン
+; K
+Q: Which word comes from "cannot be divided"?
+A: Atom | Tron | Quark | Uranium
+
+#4049
+; JP: 浦島太郎が老人になった理由は何？ | 玉手箱をあけた / 秘密をばらした / 水圧に負けた / 疲れた
+; R
+Q: Why did Urashima Taro turn into an old man?
+A: Opened a box | Told a secret | Water pressure | He got tired
+
+#4050
+; JP: 次のうち、交尾後に雄を食い殺す　生き物はどれ？ | カマキリ / コオロギ / モンシロチョウ / 和田アキ子
+; K - the last answer is singer Akiko Wada
+Q: Which of these eats the male after mating?
+A: Mantis | Cricket | White butterfly | Akiko Wada
+
+#4051
+; JP: 富士山麓に広がる森で、自殺の名所としても知られる所は“何樹海”？ | 青木ヶ原 / 赤木ヶ原 / 白木ヶ原 / 灰木ヶ原
+; R - the original also mentions its reputation for suicides; left out
+Q: Which forest at the foot of Mt. Fuji is a "sea of trees"?
+A: Aokigahara | Akagigahara | Shirakigahara | Haikigahara
+
+#4052
+; JP: 名画「種まく人」を描いた画家は？ | ミレー / マレー / ミロー / トネ
+; K
+Q: Who painted "The Sower"?
+A: Millet | Mallet | Millow | Tonet
+
+#4053
+; JP: 車に乗ったまま買えるシステムを　ドライブ[?][?]という？ | スルー / オール / プール / イン
+; K
+Q: Buying without leaving your car is called "drive-____".
+A: Thru | All | Pool | In
+
+#4054
+; JP: 食通を意味する言葉はどれ？ | グルメ / モンプチ / ディナー / メグレ
+; K
+Q: Which word means a lover of good food?
+A: Gourmet | Mon Petit | Dinner | Maigret
+
+#4055
+; JP: 競争馬に乗っている人の事を　　　何という？ | ジョッキー / ポッキー / ラッキー / ウィッキー
+; K
+Q: What do you call the rider of a racehorse?
+A: Jockey | Pocky | Lucky | Wickie
+
+#4056
+; JP: 書物の製版が中止される事を　　　何という？ | 絶版 / 勘当 / 絶縁 / 絶交
+; K - the other answers are ways of cutting off family, ties and friends
+Q: What is a book that is no longer printed said to be?
+A: Out of print | Disowned | Cut off | Unfriended
+
+#4057
+; JP: 髪の毛の根っこの部分を何という？ | 毛根 / 毛細 / 根毛 / 毛ジラミ
+; K
+Q: What is the root of a hair called?
+A: Hair root | Capillary | Root hair | Crab louse
+
+#4058
+; JP: 「上から読んでも・・・」のＣＭで有名な味付け海苔のメーカーは？ | 山本山 / 矢野屋 / いしい / 山井山
+; R - the name reads the same from top or bottom
+Q: Which seasoned nori maker's ad says "read it from the top..."?
+A: Yamamotoyama | Yanoya | Ishii | Yamaiyama
+
+#4059
+; JP: 数人が集まって、とりとめのない　話をする事を何会議という？ | 井戸端 / 囲炉裏端 / 鉄火場 / 職員
+; R - idobata kaigi
+Q: What is a casual gossip session called in Japanese?
+A: Well-side chat | Hearthside chat | Gamblers' chat | Staff meeting
+
+#4060
+; JP: 鉄の女と言われた、サッチャー女史が元首相だった国は？ | イギリス / インド / パキスタン / オランダ
+; K
+Q: Which country did "Iron Lady" Margaret Thatcher lead?
+A: Britain | India | Pakistan | Netherlands
+
+#4061
+; JP: 空からパラシュートで落下する　　スポーツを何という？ | スカイダイビング / スカイハイ / スカイバンジー / スカイボム
+; K
+Q: What is the sport of jumping from a plane with a parachute?
+A: Skydiving | Sky High | Sky bungee | Sky bomb
+
+#4062
+; JP: 飛行機の座席で一番いいのはどれ？ | ファースト / エコノミー / ビジネス / グレート
+; K
+Q: Which is the best class of seat on an airplane?
+A: First | Economy | Business | Great
+
+#4063
+; JP: プールの水を消毒するのに使われる薬品は？ | 塩素 / 窒素 / 塩酸 / 硫酸
+; K
+Q: Which chemical is used to disinfect swimming pools?
+A: Chlorine | Nitrogen | Hydrochloride | Sulfuric acid
+
+#4064
+; JP: 女子柔道部がある事で有名な、　　ベビー服メーカーは？ | ミキハウス / ピンクハウス / レモラハウス / イツキハウス
+; R
+Q: Which baby clothes maker has a famous women's judo team?
+A: Miki House | Pink House | Remora House | Itsuki House
+
+#4065
+; JP: ゴールデンウィークを日本語に　　訳すと？ | 黄金週間 / 黄金仮面 / 黄金水 / 黄金週刊
+; R - ogon shukan; the others are Golden Mask, golden water and Golden Weekly
+Q: How is "Golden Week" said in pure Japanese?
+A: Ogon shukan | Ogon kamen | Ogon-sui | Ogon shukan-shi
+
+#4066
+; JP: 手旗信号で使う手旗の色は赤色と　何色？ | 白 / 黒 / 緑 / 桃
+; R
+Q: Japanese semaphore flags are red and which color?
+A: White | Black | Green | Pink
+
+#4067
+; JP: 酢飯を油揚げで包んだ物を　　　　何という？ | いなり寿司 / バッテラ / なれ寿司 / 鮒寿司
+; R
+Q: What is vinegared rice wrapped in fried tofu called?
+A: Inari-zushi | Battera | Nare-zushi | Funa-zushi
+
+#4068
+; JP: 陸軍の服をモチーフにした　　　　ファッションを何ルックという？ | アーミー / アーマー / ネイビー / ルック
+; K
+Q: Fashion based on soldiers' clothes is the "____ look".
+A: Army | Armor | Navy | Look
+
+#4069
+; JP: 円を描く道具と、地図を見る時に　使う物に共通するのはどれ？ | コンパス / スタンス / 円定規 / センタポンチ
+; K
+Q: What draws circles, and also helps you read a map?
+A: Compass | Stance | Circle ruler | Center punch
+
+#4070
+; JP: 多数決は何主義の原則といわれる？ | 民主主義 / 共産主義 / 独裁主義 / 暴力主義
+; K
+Q: Majority rule is a principle of what?
+A: Democracy | Communism | Dictatorship | Violence
+
+#4071
+; JP: 砂漠の中にあり、水が湧き、草木の生えている場所を何という？ | オアシス / カタルシス / ネメシス / カシス
+; K
+Q: What is a place in the desert with water and plants?
+A: Oasis | Catharsis | Nemesis | Cassis
+
+#4072
+; JP: ビールの名前にもなっている中国の空想上の動物は何？ | キリン / サッポロ / エビス / モルツ
+; R
+Q: Which mythical Chinese beast is also a Japanese beer?
+A: Kirin | Sapporo | Yebisu | Malts
+
+#4073
+; JP: シドニー・シェルダンの小説は　　何訳といわれる？ | 超訳 / 爆訳 / 凄訳 / 惨訳
+; R - choyaku, "super translation", was the Japanese publisher's term
+Q: Sidney Sheldon's novels in Japan are called "____ translations".
+A: Super | Explosive | Amazing | Terrible
+
+#4074
+; JP: 占い師が手相を見る時に使うのは？ | 虫メガネ / ホロスコープ / 水晶 / 顕微鏡
+; K
+Q: What does a palm reader use to look at your hand?
+A: Magnifier | Horoscope | Crystal ball | Microscope
+
+#4075
+; JP: 蛙は何類の生物？ | 両生類 / は虫類 / 魚類 / ルイ類
+; K - the last is a pun on King Louis
+Q: What kind of animal is a frog?
+A: Amphibian | Reptile | Fish | Louis
+
+#4076
+; JP: 授業で微分・積分を習うのは、　　次のうちのいつ頃？ | 高校生 / 中学生 / 小学生 / 生後三ヶ月
+; K
+Q: When do students usually learn calculus?
+A: High school | Middle school | Grade school | 3 months old
+
+#4077
+; JP: 電信電話公社の現在の名前は？ | ＮＴＴ / ＫＤＤ / ＪＲ / ＮＤＤ
+; R
+Q: What is Japan's old public telephone company called now?
+A: NTT | KDD | JR | NDD
+
+#4078
+; JP: 床屋でアイパーといえば何の事？ | アイロンパーマ / アイスパーマ / 愛のパーマ / アイテムパーマ
+; R
+Q: At a Japanese barber, what is an "aipaa"?
+A: Iron perm | Ice perm | Love perm | Item perm
+
+#4079
+; JP: フロンガスによって破壊されつつ　ある、地球をとりまく層は？ | オゾン層 / イオン層 / ネオン層 / 電磁層
+; K
+Q: Which layer around the Earth is being destroyed by CFCs?
+A: Ozone layer | Ion layer | Neon layer | Magnetic layer
+
+#4080
+; JP: うしみつ時って現在の時刻で、　　だいたい何時？ | 午前２時 / 午後２時 / 午前５時 / 午前３時
+; R - the hour of the ox, third quarter
+Q: About what time is the old Japanese hour "ushimitsu"?
+A: 2 a.m. | 2 p.m. | 5 a.m. | 3 a.m.
+
+#4081
+; JP: 夕方、突然降り出す雨を何という？ | 夕立 / 時雨 / 五月雨 / 春雨
+; R
+Q: What is a sudden evening shower called in Japanese?
+A: Yudachi | Shigure | Samidare | Harusame
+
+#4082
+; JP: ドライマティーニに入っている　　果実は？ | オリーブ / クリ / カキ / モモ
+; K
+Q: Which fruit goes in a dry martini?
+A: Olive | Chestnut | Persimmon | Peach
+
+#4083
+; JP: 小春日和を英語でいうと、　　　　“何サマー”？ | インディアン / カリビアン / ドナ / コハル
+; K - Donna = Donna Summer
+Q: A spell of warm days in late fall is an "____ summer".
+A: Indian | Caribbean | Donna | Koharu
+
+#4084
+; JP: ラジオのダイヤルを局に合わせる事を何という？ | チューニング / エディット / トリミング / エンディング
+; K
+Q: What is adjusting a radio dial to a station called?
+A: Tuning | Editing | Trimming | Ending
+
+#4085
+; JP: 川崎大師の名物は何？ | くず餅 / くす餅 / あん餅 / 草餅
+; R
+Q: What is the famous treat of the Kawasaki Daishi temple?
+A: Kuzu-mochi | Kusu-mochi | An-mochi | Kusa-mochi
+
+#4086
+; JP: 寿司屋で“ガリ”といえば何？ | 紅ショウガ / さんま / お茶 / イカのゲソ
+; R
+Q: At a sushi bar, what is "gari"?
+A: Pickled ginger | Saury | Tea | Squid legs
+
+#4087
+; JP: 食中毒の発生件数が多い季節は？ | 夏 / 冬 / 秋 / 春
+; K
+Q: In which season is food poisoning most common?
+A: Summer | Winter | Fall | Spring
+
+#4088
+; JP: 気泡が噴出する風呂を何という？ | ジャグジー / バブジー / サウナ / 温泉
+; K
+Q: What is a bath with jets of bubbles called?
+A: Jacuzzi | Bubbzzi | Sauna | Hot spring
+
+#4089
+; JP: 激しい運動と酸素の大量摂取で、　体の脂肪を燃やす運動は何？ | エアロビクス / ファイヤビクス / ブリザドビクス / サンダービクス
+; K
+Q: Which exercise burns fat by taking in lots of oxygen?
+A: Aerobics | Firebics | Blizzardbics | Thunderbics
+
+#4090
+; JP: 相手にタバコの火を押し付ける荒技を何という？ | 根性焼き / お好み焼き / どて焼き / がまん焼き
+; R - konjo-yaki; the other answers are foods and "patience-yaki"
+Q: Thugs call burning someone with a cigarette what?
+A: Konjo-yaki | Okonomi-yaki | Dote-yaki | Gaman-yaki
+
+#4091
+; JP: 日本古来からあるカードで、季節の花の絵が描いてある物といえば？ | 花札 / いろはかるた / 株札 / 荷札
+; R
+Q: Which old Japanese cards show the flowers of the seasons?
+A: Hanafuda | Iroha karuta | Kabufuda | Baggage tags
+
+#4092
+; JP: 普通、時計はどちら回りで回る？ | 右回り / 左回り / お回り / 駒回り
+; C - o-mawari (policeman) and koma-mawari are puns on "mawari" (turning)
+Q: Which way do the hands of a clock turn?
+A: To the right | To the left | Like a cop | Like a top
+
+#4093
+; JP: 相撲の仕切りの前にまく物は何？ | 塩 / 砂糖 / コショウ / 味の素
+; R
+Q: What do sumo wrestlers throw before a bout?
+A: Salt | Sugar | Pepper | MSG
+
+#4094
+; JP: 蝶等を取る時に使う網を何という？ | 捕虫網 / 投網 / キンチョール / 網元
+; K - Kincho-ru is a bug spray
+Q: What do you use to catch butterflies?
+A: Insect net | Casting net | Bug spray | Net boss
+
+#4095
+; JP: 英語で“糸ノコギリ”という意味を持つパズルは？ | ジグソー / クロスワード / チェーンソー / クロスソード
+; K
+Q: Which puzzle is named after a kind of saw?
+A: Jigsaw | Crossword | Chainsaw | Cross sword
+
+#4096
+; JP: 全世界の砂漠の面積は、次のどの　広さと同じ位になる？ | アフリカ大陸 / 南極大陸 / 太平洋 / ユーラシア大陸
+; K
+Q: All the world's deserts together are about as big as what?
+A: Africa | Antarctica | Pacific Ocean | Eurasia
+
+#4097
+; JP: 次の動物の名前のうち、パソコンの入力装置にあるのはどれ？ | マウス / キャット / ラット / ホーク
+; K
+Q: Which animal is also a computer input device?
+A: Mouse | Cat | Rat | Hawk
+
+#4098
+; JP: 死んだ人を、手厚く葬る事を　　　何という？ | ダビにふす / ゴビにふす / ドビンにふた / ダビンチにブス
+; R - dabi ni fusu, "to cremate"; the other answers are nonsense puns
+Q: Which phrase means to cremate the dead?
+A: Dabi ni fusu | Gobi ni fusu | Dobin ni futa | Davinci ni busu
+
+#4099
+; JP: 海外の言葉を、自国の言葉に変換　する事を何という？ | 翻訳 / 超訳 / 覇訳 / 激訳
+; K
+Q: What is turning foreign words into your own language called?
+A: Translation | Super-version | Conquest | Fierce version
+
+#4100
+; JP: 歯茎に隠れている歯の部分は、　　何と呼ばれる？ | 歯根 / 臼歯 / 歯隠 / 入れ歯
+; K
+Q: What is the part of a tooth hidden in the gums called?
+A: Root | Molar | Tooth hider | False tooth
+
+#4101
+; JP: 平均的な日本人の虹彩の色は？ | ブラック / イエロー / ブルー / ホワイト
+; R - FIXED: the original's answer was "black"; the iris of most Japanese people is dark brown
+Q: What color are the irises of most Japanese people?
+A: Dark brown | Yellow | Blue | White
+
+#4102
+; JP: 唾液を分泌するのは何？ | 唾線 / 涙腺 / 汗腺 / 尿道
+; K
+Q: What makes the saliva in your mouth?
+A: Salivary gland | Tear gland | Sweat gland | Urethra
+
+#4103
+; JP: 拳銃を発射した時に、手に残るのは何反応？ | 硝煙 / ルミノール / 紫煙 / 香煙
+; K
+Q: What residue is left on your hand after firing a pistol?
+A: Gunpowder | Luminol | Tobacco smoke | Incense smoke
+
+#4104
+; JP: 舌の上にある、味を感じる器官の　名前は？ | ミライ / セイラ / フラウ / マチルダ
+; R - mirai = taste buds; all four are women from "Mobile Suit Gundam"
+Q: What are the taste buds on your tongue called in Japanese?
+A: Mirai | Sayla | Frau | Matilda
+
+#4105
+; JP: 降参の目印になる旗の種類は？ | 白旗 / 国旗 / 赤旗 / 神戸真弓会の旗
+; K
+Q: Which flag means "I surrender"?
+A: White flag | National flag | Red flag | Fan club flag
+
+#4106
+; JP: 物体が腐敗する時に発生する、　　異臭を放つガスは何？ | メタンガス / フロンガス / プロパンガス / エタンガス
+; K - FIXED: the original called it foul-smelling, but methane has no smell
+Q: Which gas is given off when things rot without air?
+A: Methane | Freon | Propane | Ethane
+
+#4107
+; JP: 次のうち、日本で栽培しては　　　いけない植物はどれ？ | ケシ / ナシ / ヒシ / アシ
+; K - opium poppies
+Q: Which of these plants is it illegal to grow in Japan?
+A: Opium poppy | Pear | Water chestnut | Reed
+
+#4108
+; JP: 花ビラを、難しい言葉に言い替えると何？ | 花弁 / 花王 / 花押 / 華の乱
+; R
+Q: What is the formal Japanese word for "petal"?
+A: Kaben | Kao | Kaou | Hana no Ran
+
+#4109
+; JP: 馬券の正式な呼び方は？ | 勝馬投票券 / 馬クジ券 / 当て馬券 / あたってくれ券
+; R
+Q: What is the official name of a Japanese horse racing ticket?
+A: Win-horse vote | Horse lottery | Decoy horse | Please-win slip
+
+#4110
+; JP: 普通、祝儀袋に入れるお札はどれ？ | 新札 / 破れた札 / 旧札 / 落書きした札
+; R
+Q: Which bills go in a Japanese wedding gift envelope?
+A: New ones | Torn ones | Old ones | Scribbled ones
+
+#4111
+; JP: オカマの男性にくっついている　　女性の事を何という？ | おこげ / おなべ / おちゃわん / おふで
+; R - okoge, "scorched rice"; the question's wording is softened
+Q: What is the slang for a woman whose close friends are gay men?
+A: Okoge | Onabe | Ochawan | Ofude
+
+#4112
+; JP: 武士の魂といわれる物で、「正宗」「村正」等が有名な物といえば？ | 刀 / 草履 / ちょんまげ / ふんどし
+; R
+Q: What was called the soul of a samurai?
+A: Sword | Sandals | Topknot | Loincloth
+
+#4113
+; JP: 武士の正装は“羽織”と何？ | はかま / おかま / なかま / ばかめ
+; R - the other answers rhyme or nearly rhyme; one slur replaced
+Q: A samurai's formal wear was a haori and what?
+A: Hakama | Karma | Nakama | Bakame
+
+#4114
+; JP: 牧場で、牧草を貯蔵しておく建物は何と呼ぶ？ | サイロ / セイロ / ワイロ / カイロ
+; K
+Q: On a farm, what is the building that stores feed called?
+A: Silo | Seiro | Wairo | Kairo
+
+#4115
+; JP: しゃべり言葉を、リズムにのせて　表現する事を何という？ | ラップ / モップ / シップ / ジャップ
+; C - a slur among the original's rhymes replaced
+Q: What is speaking in time to a rhythm called?
+A: Rap | Mop | Ship | Nap
+
+#4116
+; JP: バレンタインデーのお返しをする日を何という？ | ホワイトデー / ブルーデー / イエローデー / ブラックマンデー
+; R
+Q: In Japan, when do men repay Valentine's Day gifts?
+A: White Day | Blue Day | Yellow Day | Black Monday
+
+#4117
+; JP: サンタクロースがやってくると　　いわれる日は？ | クリスマス / 大晦日 / ハロウィン / 毎週土日
+; K
+Q: On which day is Santa Claus said to come?
+A: Christmas | New Year's Eve | Halloween | Every weekend
+
+#4118
+; JP: 物の例えで犬も食わないと言われる物は、次のうちどれ？ | 夫婦喧嘩 / 秋ナス / 目黒のサンマ / 猿
+; R
+Q: What is it said that "even a dog won't eat"?
+A: Couple's fight | Fall eggplant | Meguro saury | A monkey
+
+#4119
+; JP: 漢字が重なって、一つの意味を形成している物を何という？ | 熟語 / 敬語 / 新語 / ことわざ
+; R
+Q: What is a word made of two or more kanji called?
+A: Jukugo | Keigo | Shingo | Kotowaza
+
+#4120
+; JP: 物の例えで、風が吹くと儲かると　いわれるのは？ | 桶屋 / 本屋 / 八百屋 / 風呂屋
+; R
+Q: "When the wind blows, the ____ maker gets rich."
+A: Bucket | Book | Vegetable | Bath
+
+#4121
+; JP: 議会等で手をあげる事を何という？ | 挙手 / 拍手 / 握手 / 暴力
+; C
+Q: What is raising your hand to vote called?
+A: Show of hands | Applause | Handshake | Violence
+
+#4122
+; JP: 次のうち、名古屋が名産の麺類は？ | きしめん / うどん / そば / そうめん
+; R
+Q: Which noodles are a Nagoya specialty?
+A: Kishimen | Udon | Soba | Somen
+
+#4123
+; JP: 次のうち、検察省の敷地内に　　　ある物は？ | 郵便局 / 放送局 / 新聞社 / 美人局
+; R - the last answer, "bijinkyoku", is a kind of blackmail that ends in the kanji for "bureau"
+Q: Which of these is on the grounds of the prosecutors' office?
+A: Post office | TV station | Newspaper | Badger game
+
+#4124
+; JP: 東京ディズニーランドを略して、　アルファベットで表すと？ | ＴＤＬ / ＴＤＫ / ＴＲＦ / ＳＯＮＹ
+; R
+Q: What are the initials for Tokyo Disneyland?
+A: TDL | TDK | TRF | SONY
+
+#4125
+; JP: 次のうち、ピサの斜塔の特徴を　　表しているものはどれ？ | 傾いている / 埋もれている / 腐っている / 架空の物である
+; K
+Q: What is special about the Tower of Pisa?
+A: It leans | It's buried | It's rotten | It's imaginary
+
+#4126
+; JP: エジプトにあるスフィンクスの　　顔の部分はどんな生き物？ | 人間 / ライオン / カメ / ヘビ
+; K
+Q: What kind of face does the Great Sphinx of Egypt have?
+A: Human | Lion | Turtle | Snake
+
+#4127
+; JP: 次の食品の中で、カルシウムを　　最も多く含むのはどれ？ | 牛乳 / 酒 / 肉 / 水
+; K
+Q: Which of these has the most calcium?
+A: Milk | Sake | Meat | Water
+
+#4128
+; JP: 物体が地面に落ちる時に作用して　いる力を何という？ | 引力 / 磁力 / 遠心力 / 火事場のクソ力
+; K
+Q: Which force makes things fall to the ground?
+A: Gravity | Magnetism | Centrifugal | Adrenaline
+
+#4129
+; JP: 次のうち原子炉の燃料となるのは？ | プルトニウム / 地熱 / ヘリウム / ガソリン
+; K
+Q: Which of these is used as fuel in a nuclear reactor?
+A: Plutonium | Geothermal heat | Helium | Gasoline
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?
