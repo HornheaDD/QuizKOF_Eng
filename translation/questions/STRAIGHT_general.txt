@@ -4866,6 +4866,606 @@ A: 4 | 36 | 24 | 12
 Q: Japan's book tokens come in 100 yen and what else?
 A: 500 yen | 5,000 yen | 1,000 yen | 10,000 yen
 
+#4330
+; JP: 現在発行されている日本の硬貨で、菊の花がデザインされているのは？ | ５０円玉 / １円玉 / １０円玉 / １０００円玉
+; R
+Q: Which Japanese coin shows a chrysanthemum?
+A: 50 yen | 1 yen | 10 yen | 1,000 yen
+
+#4331
+; JP: 書き損じた官製ハガキを、新しい　ものと交換するには何円必要？ | ５ / ５０ / ３０ / タダ
+; R - as of 1995
+Q: How many yen to swap a spoiled Japanese postcard?
+A: 5 | 50 | 30 | Nothing
+
+#4332
+; JP: 「父の日」は[?][?]月の第３日曜日？ | ６ / １ / １０ / １２
+; K
+Q: Father's Day is the third Sunday of which month?
+A: June | January | October | December
+
+#4333
+; JP: ＪＲＡ・中央競馬会の当り馬券の　有効期限は何日間？ | ６０日間 / １４日間 / 当日限り / 無制限
+; R - as of 1995
+Q: For how many days can you cash a winning JRA bet ticket?
+A: 60 | 14 | Same day only | No limit
+
+#4334
+; JP: 不二屋のペコちゃんのいつまでも　変わらない年齢設定はいくつ？ | ６歳 / １歳 / ５歳 / ３歳
+; R
+Q: How old is Peko-chan, the Fujiya candy girl, forever?
+A: 6 | 1 | 5 | 3
+
+#4335
+; JP: 人の関心の冷めやすさをいった言葉で「人の噂も[?][?]日」という？ | ７５ / ３ / １０８ / ８８
+; R
+Q: "Gossip lasts only ____ days."
+A: 75 | 3 | 108 | 88
+
+#4336
+; JP: 週刊誌のサイズは、一般的にＢ５版ですが、文庫本のサイズは？ | Ａ６版 / Ａ３版 / Ｂ４版 / Ｘ３版
+; R
+Q: Japanese weeklies are B5 size. What size are pocket books?
+A: A6 | A3 | B4 | X3
+
+#4337
+; JP: 日本人に一番多い血液型は？ | Ａ型 / ＡＢ型 / Ｏ型 / Ｂ型
+; R
+Q: What is the most common blood type in Japan?
+A: A | AB | O | B
+
+#4338
+; JP: コンピューターの中央処理装置を　アルファベット３文字で書くと？ | ＣＰＵ / ＲＡＭ / ＲＯＣ / ＲＯＭ
+; K
+Q: What is the short name for a computer's main processor?
+A: CPU | RAM | ROC | ROM
+
+#4339
+; JP: バイオリンの第１弦は、　　　　　[?][?]音に調弦してある？ | Ｅ / Ｚ / Ｘ / Ｖ
+; K
+Q: What note is a violin's highest string tuned to?
+A: E | Z | X | V
+
+#4340
+; JP: アルファベット２文字で表す、　　「農協」の新しい略称は？ | ＪＡ / ＪＲ / ＪＪ / ＪＴ
+; R - Japan Agricultural Cooperatives
+Q: What is the new two-letter name of Japan's farm co-ops?
+A: JA | JR | JJ | JT
+
+#4341
+; JP: 西部劇で、ワイアット・アープや　ドク・ホリディが活躍した牧場は？ | ＯＫ牧場 / ＡＢＣ牧場 / ＫＯ牧場 / ＸＹＺ牧場
+; K
+Q: Which corral is famous for Wyatt Earp and Doc Holliday?
+A: O.K. Corral | ABC Corral | K.O. Corral | XYZ Corral
+
+#4342
+; JP: 日本のエレベーター表示で、屋上を表すアルファベット１文字は？ | Ｒ / Ｂ / Ｘ / Ｙ
+; R
+Q: Which letter means the roof in a Japanese elevator?
+A: R | B | X | Y
+
+#4343
+; JP: 地名で「潮来」は何と読む？ | いたこ / しおきた / ちょうこ / はしゆきお
+; R - an irregular reading; the others are wrong guesses
+Q: How do you read the place name {jp:潮}{jp:来}?
+A: Itako | Shiokita | Choko | Hashi Yukio
+
+#4344
+; JP: アメリカで「フットボールライス」という名で人気のある食べ物は？ | いなりずし / チャーハン / カッパ巻 / 牛どん
+; R
+Q: Which sushi is said to be called "football rice" in the US?
+A: Inari-zushi | Fried rice | Cucumber roll | Beef bowl
+
+#4345
+; JP: 地名で「指宿」とは何と読む？ | いぶすき / ゆびやど / ししゅく / さじき
+; R - an irregular reading; the others are wrong guesses
+Q: How do you read the place name {jp:指}{jp:宿}?
+A: Ibusuki | Yubiyado | Shishuku | Sajiki
+
+#4346
+; JP: 沖縄の言葉で「メンソーレ」とは、どんな意味？ | いらっしゃい / ツーンとくる / はっか / おやすみ
+; R - the other answers are menthol jokes
+Q: What does "mensore" mean in Okinawa?
+A: Welcome | It stings | Peppermint | Good night
+
+#4347
+; JP: やましいことが表面化したときに、世間のひとから指される指は？ | うしろゆび / 人差し指 / 親指 / お姉さん指
+; R - ushiro-yubi o sasareru
+Q: Which finger is pointed at people with something to hide?
+A: Behind-the-back | Index finger | Thumb | Ring finger
+
+#4348
+; JP: 蚊や蝿などを打ち払ったことで名が付いた、夏に使われる道具は？ | うちわ / クーラー / 孫の手 / かや
+; R - uchiwa, from "utsu" (to strike)
+Q: Which summer item's name came from swatting bugs with it?
+A: Round fan | Air conditioner | Back scratcher | Mosquito net
+
+#4349
+; JP: うなぎと食べ合わせが悪いと　　　いわれているものは？ | うめぼし / バリウム / アナゴ / マムシ
+; R
+Q: Which food is said to go badly with eel?
+A: Pickled plum | Barium | Conger eel | Viper
+
+#4350
+; JP: 中華料理に使われる、野菜の豆の苗（トウミョウ）は何の植物の苗？ | えんどう豆 / サボテン / スイカ / タマネギ
+; K - tou miao
+Q: The Chinese vegetable "pea shoots" comes from which plant?
+A: Peas | Cactus | Watermelon | Onion
+
+#4351
+; JP: 福笑いで、昔からお馴染みの　　　顔といえば？ | おかめ / ひょっとこ / はんにゃ / お釈迦様
+; R
+Q: Whose face is used in the New Year's game fukuwarai?
+A: Okame | Hyottoko | Hannya | Buddha
+
+#4352
+; JP: お寿司屋さん等で見かける平たくて手とフタのついた桶は？ | おかもち / たらい / おかっぴき / 足洗い
+; R - okappiki is an Edo policeman
+Q: What is the sushi delivery box with a handle and lid?
+A: Okamochi | Tarai | Okappiki | Ashi-arai
+
+#4353
+; JP: うの花という別名がある食べ物は？ | おから / 菜の花 / 湯の花 / カレーライス
+; R
+Q: Which food is also called "unohana"?
+A: Okara | Rape blossoms | Bath salts | Curry rice
+
+#4354
+; JP: 料理を作る人は板前、美男子は男前では、茶の湯の作法は何？ | お手前 / お前 / たて前 / 朝飯前
+; R - the others are words that also end in "mae"
+Q: What are the manners of the tea ceremony called?
+A: Otemae | Omae | Tatemae | Asameshi-mae
+
+#4355
+; JP: とても健康な人が病気になることを「鬼の[?][?]」？ | かく乱 / 洗濯 / 金棒 / スキップ
+; R - oni no kakuran
+Q: A healthy person falling ill is "a demon's ____".
+A: Sunstroke | Laundry | Iron club | Skip
+
+#4356
+; JP: 俗に仙人が食べていると　　　　　いわれるものは？ | かすみ / 綿あめ / 朝鮮人参 / ポッキー
+; R
+Q: What are mountain hermits said to live on?
+A: Mist | Cotton candy | Ginseng | Pocky
+
+#4357
+; JP: 酒に酔ってとりとめのない事を　　くどくど言うことを[?][?]を巻く？ | くだ / 舌 / 水 / 海苔
+; R - kuda o maku; the others can also be "rolled"
+Q: A rambling drunk is said to "roll" what?
+A: Kuda (tube) | Tongue | Water | Nori
+
+#4358
+; JP: ヒグマやツキノワグマ等の胆のうを乾燥させてつくる、漢方薬は？ | くまのい / じゃこう / 冬虫夏草 / 医者いらず
+; R
+Q: Which medicine is made from dried bear gallbladder?
+A: Kuma no i | Jako | Tochukaso | Isha-irazu
+
+#4359
+; JP: 雷が落ちないように唱える、京都の地名に由来する、おまじないは？ | くわばらくわばら / なんまいだぶ / ちちんぷいぷい / ジーザス
+; R - said to come from a place in Kyoto
+Q: What do the Japanese say to keep lightning away?
+A: Kuwabara | Nanmaida | Chichinpuipui | Jesus
+
+#4360
+; JP: お菓子作りなどに使われるキルシュは何から作られるお酒？ | さくらんぼ / オレンジ / りんご / ぶどう
+; K
+Q: What is the baking liqueur kirsch made from?
+A: Cherries | Oranges | Apples | Grapes
+
+#4361
+; JP: 着物の帯の結び方の一つにもなっている鳥の名前で、ふくら[?][?]？ | すずめ / キウイ / あほうどり / だちょう
+; R - fukura-suzume
+Q: Which bird is a plump way of tying a kimono sash named for?
+A: Sparrow | Kiwi | Albatross | Ostrich
+
+#4362
+; JP: 人間の体に必要以上に付いた　　　脂肪分や肉を、[?][?]肉という？ | ぜい / 腹 / 捨て / 余剰
+; R
+Q: Extra flesh on the body is "____-niku".
+A: Zei | Hara | Sute | Yojo
+
+#4363
+; JP: 江戸時代、「阿片」のことを、　　東北地方の地名で何と呼んでいた？ | つがる / こしのかんばい / ごしょがわら / はちろうがた
+; R - the others are a sake and places in the north
+Q: Which northern place name was Edo slang for opium?
+A: Tsugaru | Koshi no Kanbai | Goshogawara | Hachirogata
+
+#4364
+; JP: 大変忙しいことを、太鼓に合わせて踊る様子で例えた言葉は？ | てんてこ舞 / 猫の手も借りたい / ドンとこい / 腹づつみ
+; R - tentekomai
+Q: Which phrase compares being very busy to a drum dance?
+A: Tentekomai | Cat's paw | Don to koi | Haratsuzumi
+
+#4365
+; JP: 日本の各県には県の花が制定されていますが、沖縄の県花は？ | でいご / すずらん / ラベンダー / きく
+; R
+Q: What is the prefectural flower of Okinawa?
+A: Coral tree | Lily of valley | Lavender | Chrysanthemum
+
+#4366
+; JP: 九州ラーメンの特徴で白っぽく濃厚なスープは？ | とんこつ / 醤油 / 味噌 / ラー油
+; R
+Q: Which rich white soup is Kyushu ramen known for?
+A: Pork bone | Soy sauce | Miso | Chili oil
+
+#4367
+; JP: 「和製キャビア」と呼ばれ、秋田　料理等によく出るホウキ草の実は？ | とんぶり / 山<d79> / ゴマ / 銀杏
+; R
+Q: Which Akita seed is called "caviar of the field"?
+A: Tonburi | Mulberry | Sesame | Ginkgo nut
+
+#4368
+; JP: 島根県の安来節に、あわせて踊る　有名な踊りは？ | どじょうすくい / 佐渡おけさ / 阿波踊り / マイムマイム
+; R
+Q: Which dance goes with the song "Yasugi Bushi"?
+A: Loach scooping | Sado Okesa | Awa Odori | Mayim Mayim
+
+#4369
+; JP: 茶道の抹茶の入れ物を、ある植物の実に似ていることから何という？ | なつめ / すいか / かぼちゃ / ばなな
+; R
+Q: The container for matcha tea is named after which fruit?
+A: Jujube | Watermelon | Pumpkin | Banana
+
+#4370
+; JP: 秋田県男鹿半島で、大晦日に鬼面をかぶった男が家々を訪ねる行事は？ | なまはげ / 鬼ごろし / じぇいそん祭 / ねぶた
+; R - jason = the hockey-mask killer
+Q: In which Oga event do men in demon masks visit homes?
+A: Namahage | Onigoroshi | Jason Festival | Nebuta
+
+#4371
+; JP: 米などを精白する際に生じる、　　果皮や種皮などの粉状のものを？ | ぬか / カレー粉 / くずこ / メリケン粉
+; R
+Q: What is the powder left over from polishing rice?
+A: Bran | Curry powder | Kudzu starch | Wheat flour
+
+#4372
+; JP: 魚貝の入った酢みそ和えのことを？ | ぬた / チャーハン / プリン / しゃぶしゃぶ
+; R
+Q: What is seafood dressed in vinegar and miso called?
+A: Nuta | Fried rice | Pudding | Shabu-shabu
+
+#4373
+; JP: 気持ちを引き締める時に巻き、　　だらけた時にゆるむものは？ | ねじ / はちまき / バネ / 腹巻き
+; R - neji ga yurumu
+Q: What "gets loose" when you are slacking off?
+A: A screw | A headband | A spring | A belly band
+
+#4374
+; JP: 東北三大祭といえば、竿灯、七夕ともう一つは？ | ねぶた / 葵祭 / 東北カーニバル / 八郎潟干拓祭
+; R
+Q: Tohoku's big 3 festivals: Kanto, Tanabata and?
+A: Nebuta | Aoi Festival | Tohoku Carnival | Hachirogata
+
+#4375
+; JP: 役人等にお金で便宜をはかってもらうことを俗に「何をかがせる」？ | はなぐすり / ニンニク / 香水 / おなら
+; R - hanagusuri, "nose medicine"
+Q: To bribe an official is to let him "sniff" what?
+A: Nose medicine | Garlic | Perfume | A fart
+
+#4376
+; JP: コールマン、カストロ、カイゼル、といえば、顔の何の名称？ | ひげ / まゆげ / もみあげ / 鼻毛
+; K
+Q: Colman, Castro and Kaiser are styles of what?
+A: Facial hair | Eyebrows | Sideburns | Nose hair
+
+#4377
+; JP: 火を吹くときの顔つきから転じ、　踊りにも使われる滑稽なお面は？ | ひょっとこ / おかめ / はんにゃ / なまはげ
+; R
+Q: Which funny mask shows a man blowing on a fire?
+A: Hyottoko | Okame | Hannya | Namahage
+
+#4378
+; JP: 釣り上げた魚を入れておく、竹等で編んだカゴのことを？ | びく / てぐす / うき / さお
+; K
+Q: What is the basket for the fish you catch called?
+A: Creel | Line | Float | Rod
+
+#4379
+; JP: 沖縄特産のカラフルな模様で、　　知られる染物を何という？ | びんがた / つぼがた / ぼとるがた / ひょうたんがた
+; R - the others are containers: pot, bottle, gourd
+Q: What is the colorful dyed cloth of Okinawa called?
+A: Bingata | Tsubogata | Bottle-gata | Hyotan-gata
+
+#4380
+; JP: 顧客や財産を招くという縁起物と　して、お店等に飾られる猫を？ | まねき / おいで / ちょっと / みけ
+; R
+Q: Which cat figure in shops brings in customers?
+A: Beckoning cat | Come-here cat | Hey-you cat | Calico cat
+
+#4381
+; JP: 国民の休日で４月２９日は何の日？ | みどりの日 / 天皇誕生日 / 子供の日 / 敬老感謝の日
+; R - as of 1995; now Showa Day
+Q: Which Japanese holiday is April 29?
+A: Greenery Day | Emperor's B-day | Children's Day | Elders' Day
+
+#4382
+; JP: 水の表面のこと「水面（すいめん）」を訓読みすると？ | みなも / みずめん / すいも / すもう
+; R
+Q: What is the native Japanese reading of "water surface"?
+A: Minamo | Mizumen | Suimo | Sumo
+
+#4383
+; JP: 俗に、食べると物忘れがひどく　　なるといわれる野菜は何？ | みょうが / トマト / しょうが / しいたけ
+; R
+Q: Which vegetable is said to make you forgetful?
+A: Myoga ginger | Tomato | Ginger | Shiitake
+
+#4384
+; JP: ボストン、ティアドロップ型などの種類のある、身につける物といえば | めがね / 靴 / 手袋 / 腹巻き
+; K
+Q: Boston and teardrop are shapes of what?
+A: Glasses | Shoes | Gloves | Belly bands
+
+#4385
+; JP: タイルを貼るときにできる　　　　継目を何という？ | めじ / きれつ / ひび / すじ
+; K
+Q: What are the lines between tiles called?
+A: Joints | Fissures | Cracks | Creases
+
+#4386
+; JP: 給仕人が椀にそばを次々投げ入れる岩手県の郷土料理は？ | わんこそば / にゃんこそば / ばんこそば / てんこそば
+; R - the same question as #4164
+Q: Which Iwate noodles are tossed into your bowl one by one?
+A: Wanko soba | Nyanko soba | Banko soba | Tenko soba
+
+#4387
+; JP: 米作日本一は新潟県、ではアメリカで収穫高が、一番の州は？ | アーカンソー州 / ニューヨーク州 / コロラド州 / ハワイ州
+; K
+Q: Which US state grows the most rice?
+A: Arkansas | New York | Colorado | Hawaii
+
+#4388
+; JP: 四国の四万十川などに生息する、　赤い目をして大型になる魚は？ | アカメ / フトッチョ / シマント / エイヒレ
+; R
+Q: Which big red-eyed fish lives in the Shimanto River?
+A: Akame (red eye) | Futoccho | Shimanto | Ray fin
+
+#4389
+; JP: 真珠の生産で知られる志摩半島で、真珠の養殖に使われている貝は？ | アコヤ貝 / ほら貝 / サザエ / あわび
+; R
+Q: Which shellfish is used to grow pearls in Shima?
+A: Akoya oyster | Conch | Turban shell | Abalone
+
+#4390
+; JP: 次のうち淡水魚でないのは？ | アジ / ドジョウ / コイ / フナ
+; K
+Q: Which of these is NOT a freshwater fish?
+A: Horse mackerel | Loach | Carp | Crucian carp
+
+#4391
+; JP: 細かくサラサラした雪を、粉末状の鎮静剤の名前を取って何という？ | アスピリンスノー / 龍角散雪 / 塩雪 / セデススノー
+; R - the others are Japanese medicines and salt
+Q: Fine dry snow is named after which powder?
+A: Aspirin | Ryukakusan | Salt | Sedes
+
+#4392
+; JP: ニガヨモギなどを入れ蒸留したアルコール分７０％近いリキュールは？ | アブサン / ウォッカ / テキーラ / ブランデー
+; K
+Q: Which strong liqueur is flavored with wormwood?
+A: Absinthe | Vodka | Tequila | Brandy
+
+#4393
+; JP: アダムとイブの子供といえば、　　長男はカイン、では次男の名前は？ | アベル / 次郎 / ゴモラ / ソドム
+; K
+Q: Adam and Eve's first son was Cain. Who was the second?
+A: Abel | Jiro | Gomorrah | Sodom
+
+#4394
+; JP: 歩く姿が不格好なために名が付いた英語で、アルバトロスという鳥は？ | アホウドリ / シャモ / 七面鳥 / ダチョウ
+; R - ahodori, "fool bird", from its clumsy walk
+Q: Which bird is the albatross?
+A: Fool bird | Gamecock | Turkey | Ostrich
+
+#4395
+; JP: 東京ディズニーランドで、飲んではいけないものは？ | アルコール / ミルク / 水銀 / ジュース
+; R - as of 1995
+Q: What can't you drink at Tokyo Disneyland?
+A: Alcohol | Milk | Mercury | Juice
+
+#4396
+; JP: 「アプリコット」という、ジャム等にして食べる果物は？ | アンズ / リンゴ / ミカン / ナス
+; R
+Q: Which fruit, often made into jam, is an apricot?
+A: Anzu | Ringo (apple) | Mikan (orange) | Nasu (eggplant)
+
+#4397
+; JP: ガウディ、ビバルディ、サマランチ猪木に共通して付く名前は？ | アントニオ / ジャイアント / パウロ / ピエール
+; K
+Q: Gaudi, Vivaldi, Samaranch and Inoki share which name?
+A: Antonio | Giant | Paulo | Pierre
+
+#4398
+; JP: 「海のアネモネ」といわれ、魚のクマノミと共生する腔腸動物は？ | イソギンチャク / ウニ / ハマグリ / クラゲ
+; K
+Q: Which sea creature do clownfish live in?
+A: Sea anemone | Sea urchin | Clam | Jellyfish
+
+#4399
+; JP: バイオリンの製造で知られる、　　都市クレモナはどこの国にある？ | イタリア / アメリカ / キューバ / チリ
+; K
+Q: Cremona is famous for violins. Which country is it in?
+A: Italy | USA | Cuba | Chile
+
+#4400
+; JP: フェラガモ、アルマーニ、ベネトンどこの国のブランド？ | イタリア / アルゼンチン / スペイン / ロシア
+; K
+Q: Ferragamo, Armani and Benetton are from which country?
+A: Italy | Argentina | Spain | Russia
+
+#4401
+; JP: カマンベールはフランスのチーズ、パルメザンはどこの国のチーズ？ | イタリア / エチオピア / フィジー / トルコ
+; K
+Q: Camembert is French. Which country makes Parmesan?
+A: Italy | Ethiopia | Fiji | Turkey
+
+#4402
+; JP: 食器で人気のリチャード・ジノリはどこの国の陶磁器？ | イタリア / オーストラリア / インド / サウジアラビア
+; K
+Q: Which country makes Richard Ginori china?
+A: Italy | Australia | India | Saudi Arabia
+
+#4403
+; JP: 北海道などに生息する、巨大になるサケ科の淡水魚は？ | イトウ / サイトウ / ゴトウ / タナカ
+; R - the others are common family names
+Q: Which giant river fish of the salmon family lives in Hokkaido?
+A: Ito | Saito | Goto | Tanaka
+
+#4404
+; JP: 清流でなければ生息できない魚は、次のうちどれ？ | イワナ / カワウソ / ニシキゴイ / カレイ
+; R
+Q: Which of these can live only in clear streams?
+A: Char | Otter | Nishikigoi | Flounder
+
+#4405
+; JP: 世界で生産される米の約２割はジャポニカ種、では残りの約８割は？ | インディカ米 / カリフォルニア米 / 雑種 / モチゴメ種
+; K
+Q: About 20% of the world's rice is japonica. What is the rest?
+A: Indica | California | Mixed breeds | Sticky rice
+
+#4406
+; JP: お釈迦様の生誕地は現在のネパールでは、亡くなったのは？ | インド / アメリカ / カメルーン / フランス
+; K
+Q: Buddha was born in what is now Nepal. Where did he die?
+A: India | USA | Cameroon | France
+
+#4407
+; JP: コーヒーでマンデリン、トアルコ・トラジャといえばどこの国の品種？ | インドネシア / ハワイ / 北朝鮮 / ドイツ
+; K
+Q: Mandheling and Toraja coffee come from which country?
+A: Indonesia | Hawaii | North Korea | Germany
+
+#4408
+; JP: スペイン料理で、よく使われる　　「アンギラス」は、何の魚の稚魚？ | ウナギ / ドジョウ / アンコウ / サンショウウオ
+; K
+Q: Spanish "angulas" are the young of which fish?
+A: Eel | Loach | Monkfish | Salamander
+
+#4409
+; JP: ヨーロッパとアジアの境目とされるロシア共和国にある山脈は？ | ウラル山脈 / 阿蘇山脈 / ヒマラヤ山脈 / ロッキー山脈
+; K
+Q: Which Russian mountains divide Europe and Asia?
+A: Urals | Aso | Himalayas | Rockies
+
+#4410
+; JP: オーストラリアの観光名所で、　　世界最大の一枚岩は？ | エアーズロック / ブリスベーン / アボリジニ / モアイ
+; K
+Q: What is the giant rock in the middle of Australia?
+A: Ayers Rock | Brisbane | Aborigine | Moai
+
+#4411
+; JP: 車が衝突した時、瞬間的に袋を　　ふくらませて乗員を守る仕掛は？ | エアバッグ / アドバルーン / セイフバッグ / ライフガード
+; K
+Q: Which car safety device inflates in a crash?
+A: Airbag | Ad balloon | Safe bag | Lifeguard
+
+#4412
+; JP: 郵政省の広告付きハガキの　　　　愛称を何という？ | エコーハガキ / やまびこ / 広告くん / ヤッホーハガキ
+; R
+Q: What are Japan's postcards with ads on them called?
+A: Echo cards | Yamabiko | Ad-kun | Yoo-hoo cards
+
+#4413
+; JP: 特に、ブドウの葉を食べさせた食用カタツムリのことを何という？ | エスカルゴ / ストロガノフ / コキール / マイマイカブリ
+; K
+Q: What are edible snails called in French cooking?
+A: Escargot | Stroganoff | Coquille | Snail beetle
+
+#4414
+; JP: 首都はサンサルバドル、国名が　　「救世主」を意味する中米の国は？ | エルサルバドル / ブラジル / メキシコ / カナダ
+; K
+Q: Which country's name means "The Savior"?
+A: El Salvador | Brazil | Mexico | Canada
+
+#4415
+; JP: １８８９年のパリ万博記念に作られたシャンドマルス公園に建つ塔は？ | エッフェル塔 / ピサの斜塔 / ツウテンの塔 / 凱旋門
+; K
+Q: Which tower was built for the 1889 Paris Expo?
+A: Eiffel Tower | Tower of Pisa | Tsutenkaku | Arc de Triomphe
+
+#4416
+; JP: 生活費の中で、飲食費の占める　　比率を何という？ | エンゲル係数 / エンジェル係数 / ベンガル係数 / サンダル係数
+; K
+Q: The share of a budget spent on food is whose coefficient?
+A: Engel's | Angel's | Bengal's | Sandal's
+
+#4417
+; JP: 舞台や映画の出演者を決めるために行う俳優の選考会を英語で？ | オーディション / クジビキ / ドラフト / ウンダメシ
+; K
+Q: What is a tryout for a role in a play or film called?
+A: Audition | Lottery | Draft | Fortune
+
+#4418
+; JP: オーケストラで、楽器の音合わせに使用される楽器は？ | オーボエ / シンバル / シンセ / ピッコロ
+; K
+Q: Which instrument does an orchestra tune to?
+A: Oboe | Cymbals | Synthesizer | Piccolo
+
+#4419
+; JP: 電気抵抗を計る単位は？ | オーム / インコ / カナリア / カラス
+; C - pun: omu is both "ohm" and "parrot"
+Q: Which unit measures electrical resistance?
+A: Ohm (omu) | Parakeet | Canary | Crow
+
+#4420
+; JP: 言われた事をそっくりそのまま返答することを、「何返し」という？ | オウム / ツバメ / アヒル / ヤンバルクイナ
+; K
+Q: Repeating someone's words is acting like which bird?
+A: Parrot | Swallow | Duck | Okinawa rail
+
+#4421
+; JP: 糸を引くため「畑の納豆」と、　　呼ばれるアオイ科の野菜は？ | オクラ / 里イモ / じゅんさい / くされ豆
+; R
+Q: Which slimy vegetable is "the natto of the field"?
+A: Okra | Taro | Water shield | Rotten beans
+
+#4422
+; JP: 会議等の観察者のことを英語で？ | オブザーバー / スーパーバイザー / パネラー / チャネラー
+; K
+Q: What is a person who only watches a meeting called?
+A: Observer | Supervisor | Panelist | Channeler
+
+#4423
+; JP: 寿司屋の用語で「サガヤ」といえば何のこと？ | オボロ / しょうゆ / お茶 / ビール
+; R
+Q: What is "sagaya" in sushi bar slang?
+A: Oboro (shrimp) | Soy sauce | Tea | Beer
+
+#4424
+; JP: 「サボる」という言葉の語源に　　なった、サボとはどこの国の言葉？ | オランダ / 中国 / ブラジル / カナダ
+; K - FIXED: the original's answer was the Netherlands; "sabot" is French
+Q: "Sabotage" comes from "sabot", a word in which language?
+A: French | Chinese | Portuguese | Japanese
+
+#4425
+; JP: ワープロの画面などで、入力する　ための位置を示すマークは？ | カーソル / バックスペース / ココダー / リターン
+; K
+Q: What shows where you are typing on a computer screen?
+A: Cursor | Backspace | Over-here | Return
+
+#4426
+; JP: 結婚式も行われる、シダの洞窟で　有名なハワイの島は？ | カウアイ島 / グァム島 / バリ島 / プーケット島
+; K
+Q: Which Hawaiian island has the Fern Grotto?
+A: Kauai | Guam | Bali | Phuket
+
+#4427
+; JP: 「グルヌイユ」というフランス料理に欠かせない生き物は？ | カエル / エスカルゴ / ゲンゴロウ / スズメ
+; K
+Q: What animal is in the French dish "grenouille"?
+A: Frog | Snail | Diving beetle | Sparrow
+
+#4428
+; JP: 成虫になると、すぐ死に、短命で　はかない物の例えとなる虫は？ | カゲロウ / カブトムシ / ゾウムシ / オニヤンマ
+; K
+Q: Which insect lives only briefly as an adult?
+A: Mayfly | Rhino beetle | Weevil | Dragonfly
+
+#4429
+; JP: 牛乳に含まれるタンパク質で、　　三文判などの材料になるのは何？ | カゼイン / 象牙 / みかげいし / アクリル
+; K - the original says cheap name seals are made of it
+Q: Which milk protein can be made into a plastic?
+A: Casein | Ivory | Granite | Acrylic
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?

@@ -12729,3 +12729,465 @@ Q: Which US bill has Thomas Jefferson on it?
 A: $2 | $1 | $5 | $20
 Src: https://en.wikipedia.org/wiki/United_States_two-dollar_bill
 Status: ok
+
+#4330
+; WAS: Which Japanese coin shows a chrysanthemum? | 50 yen
+Q: Whose face is on the US dime?
+A: F. Roosevelt | G. Washington | A. Lincoln | John F. Kennedy
+Src: https://en.wikipedia.org/wiki/Dime_(United_States_coin)
+Status: ok
+
+#4331
+; WAS: How many yen to swap a spoiled Japanese postcard? | 5
+Q: How many cents was a US first-class stamp in 1995?
+A: 32 | 25 | 29 | 39
+Src: https://en.wikipedia.org/wiki/History_of_United_States_postage_rates
+Status: ok
+
+#4333
+; WAS: For how many days can you cash a winning JRA bet ticket? | 60
+Q: How many days are in a leap year?
+A: 366 | 365 | 364 | 360
+Src: https://en.wikipedia.org/wiki/Leap_year
+Status: ok
+
+#4334
+; WAS: How old is Peko-chan, the Fujiya candy girl, forever? | 6
+Q: In which year did the first Barbie doll go on sale?
+A: 1959 | 1949 | 1969 | 1975
+Src: https://en.wikipedia.org/wiki/Barbie
+Status: ok
+
+#4335
+; WAS: "Gossip lasts only ____ days." | 75
+Q: Andy Warhol said everyone would be famous for how long?
+A: 15 minutes | A day | A week | One song
+Src: https://en.wikipedia.org/wiki/15_Minutes_of_Fame
+Status: ok
+
+#4336
+; WAS: Japanese weeklies are B5 size. What size are pocket books? | A6
+Q: US letter paper is 8.5 inches wide. How long is it?
+A: 11 inches | 14 inches | 10 inches | 12 inches
+Src: https://en.wikipedia.org/wiki/Letter_(paper_size)
+Status: ok
+
+#4337
+; WAS: What is the most common blood type in Japan? | A
+Q: Which blood type is the "universal donor"?
+A: O negative | AB positive | A positive | B negative
+Src: https://en.wikipedia.org/wiki/Blood_type
+Status: ok
+
+#4340
+; WAS: What is the new two-letter name of Japan's farm co-ops? | JA
+Q: What does the "Y" in "YMCA" stand for?
+A: Young | Yearly | Youth | Yankee
+Src: https://en.wikipedia.org/wiki/YMCA
+Status: ok
+
+#4341
+; WAS: Which corral is famous for Wyatt Earp and Doc Holliday? | O.K. Corral
+Q: In which town was Wild Bill Hickok shot at a card game?
+A: Deadwood | Tombstone | Dodge City | Abilene
+Src: https://en.wikipedia.org/wiki/Wild_Bill_Hickok
+Status: ok
+
+#4342
+; WAS: Which letter means the roof in a Japanese elevator? | R
+Q: In an elevator, what does the "L" button usually mean?
+A: Lobby | Lower | Left | Laundry
+Src: https://en.wikipedia.org/wiki/Lobby_(room)
+Status: ok
+
+#4343
+; WAS: How do you read the place name 潮来? | Itako
+Q: In which US state is Des Moines?
+A: Iowa | Illinois | Idaho | Indiana
+Src: https://en.wikipedia.org/wiki/Des_Moines,_Iowa
+Status: ok
+
+#4344
+; WAS: Which sushi is said to be called "football rice" in the US? | Inari-zushi
+Q: Buffalo wings are the wings of which animal?
+A: Chicken | Buffalo | Turkey | Duck
+Src: https://en.wikipedia.org/wiki/Buffalo_wing
+Status: ok
+
+#4345
+; WAS: How do you read the place name 指宿? | Ibusuki
+Q: How do New Yorkers say "Houston Street"?
+A: HOW-ston | HEW-ston | HOO-ston | HUS-ton
+Src: https://en.wikipedia.org/wiki/Houston_Street
+Status: ok
+
+#4346
+; WAS: What does "mensore" mean in Okinawa? | Welcome
+Q: How do you say "thank you" in Hawaiian?
+A: Mahalo | Aloha | Luau | Hula
+Src: https://en.wikipedia.org/wiki/Mahalo
+Status: ok
+
+#4347
+; WAS: Which finger is pointed at people with something to hide? | Behind-the-back
+Q: A thief caught in the act is caught "red-____".
+A: Handed | Faced | Eyed | Nosed
+Src: https://en.wikipedia.org/wiki/Wiktionary:red-handed
+Status: ok
+
+#4348
+; WAS: Which summer item's name came from swatting bugs with it? | Round fan
+Q: Which glowing blue gadget kills insects on the porch?
+A: Bug zapper | Lava lamp | Night light | Walkie-talkie
+Src: https://en.wikipedia.org/wiki/Bug_zapper
+Status: ok
+
+#4349
+; WAS: Which food is said to go badly with eel? | Pickled plum
+Q: How long do moms say to wait after eating before you swim?
+A: 30 minutes | 5 minutes | 3 hours | A day
+Src: https://en.wikipedia.org/wiki/Swimming_after_eating
+Status: ok
+
+#4351
+; WAS: Whose face is used in the New Year's game fukuwarai? | Okame
+Q: What do kids pin the tail on at parties?
+A: The donkey | The pig | The cat | The elephant
+Src: https://en.wikipedia.org/wiki/Pin_the_tail_on_the_donkey
+Status: ok
+
+#4352
+; WAS: What is the sushi delivery box with a handle and lid? | Okamochi
+Q: What do you ask for to take restaurant leftovers home?
+A: A doggy bag | A lunch pail | A tackle box | A goody bag
+Src: https://en.wikipedia.org/wiki/Doggy_bag
+Status: ok
+
+#4353
+; WAS: Which food is also called "unohana"? | Okara
+Q: What is "head cheese" made from?
+A: A pig's head | Cheddar | Goat's milk | Tofu
+Src: https://en.wikipedia.org/wiki/Head_cheese
+Status: ok
+
+#4354
+; WAS: What are the manners of the tea ceremony called? | Otemae
+Q: Which finger do fancy tea drinkers stick out?
+A: The pinky | The thumb | The index | The ring
+Src: https://en.wikipedia.org/wiki/Little_finger
+Status: ok
+
+#4355
+; WAS: A healthy person falling ill is "a demon's ____". | Sunstroke
+Q: A very healthy person is "fit as a ____".
+A: Fiddle | Piano | Drum | Trumpet
+Src: https://en.wikipedia.org/wiki/Wiktionary:fit_as_a_fiddle
+Status: ok
+
+#4356
+; WAS: What are mountain hermits said to live on? | Mist
+Q: In Greek myth, what do the gods eat?
+A: Ambrosia | Olives | Grapes | Baklava
+Src: https://en.wikipedia.org/wiki/Ambrosia
+Status: ok
+
+#4357
+; WAS: A rambling drunk is said to "roll" what? | Kuda (tube)
+Q: A very drunk person is "three sheets to the ____".
+A: Wind | Sea | Moon | Bed
+Src: https://en.wikipedia.org/wiki/Wiktionary:three_sheets_to_the_wind
+Status: ok
+
+#4358
+; WAS: Which medicine is made from dried bear gallbladder? | Kuma no i
+Q: Which fake cure did Old West salesmen sell?
+A: Snake oil | Bear grease | Cod liver oil | Castor oil
+Src: https://en.wikipedia.org/wiki/Snake_oil
+Status: ok
+
+#4359
+; WAS: What do the Japanese say to keep lightning away? | Kuwabara
+Q: What do Americans say when someone sneezes?
+A: Bless you | Good luck | Cheers | Break a leg
+Src: https://en.wikipedia.org/wiki/Response_to_sneezing
+Status: ok
+
+#4361
+; WAS: Which bird is a plump way of tying a kimono sash named for? | Sparrow
+Q: "Windsor" and "half-Windsor" are ways to tie what?
+A: A necktie | Shoelaces | An apron | A scarf
+Src: https://en.wikipedia.org/wiki/Windsor_knot
+Status: ok
+
+#4362
+; WAS: Extra flesh on the body is "____-niku". | Zei
+Q: The fat around your waist is called "love ____".
+A: Handles | Letters | Boats | Seats
+Src: https://en.wikipedia.org/wiki/Love_handles
+Status: ok
+
+#4363
+; WAS: Which northern place name was Edo slang for opium? | Tsugaru
+Q: What is "Texas tea"?
+A: Oil | Beer | Hot sauce | Iced tea
+Src: https://en.wikipedia.org/wiki/Wiktionary:Texas_tea
+Status: ok
+
+#4364
+; WAS: Which phrase compares being very busy to a drum dance? | Tentekomai
+Q: A hard worker is "busy as a ____".
+A: Bee | Cat | Sloth | Snail
+Src: https://en.wikipedia.org/wiki/Wiktionary:busy_as_a_bee
+Status: ok
+
+#4365
+; WAS: What is the prefectural flower of Okinawa? | Coral tree
+Q: What is the state flower of Texas?
+A: Bluebonnet | Yellow rose | Sunflower | Magnolia
+Src: https://en.wikipedia.org/wiki/Bluebonnet_(plant)
+Status: ok
+
+#4366
+; WAS: Which rich white soup is Kyushu ramen known for? | Pork bone
+Q: Which clam chowder is made with tomatoes?
+A: Manhattan | New England | Boston | Nantucket
+Src: https://en.wikipedia.org/wiki/Clam_chowder
+Status: ok
+
+#4367
+; WAS: Which Akita seed is called "caviar of the field"? | Tonburi
+Q: What is caviar traditionally served on?
+A: Blinis | Waffles | Nachos | Pretzels
+Src: https://en.wikipedia.org/wiki/Blini
+Status: ok
+
+#4368
+; WAS: Which dance goes with the song "Yasugi Bushi"? | Loach scooping
+Q: In which dance do wedding guests flap their arms?
+A: Chicken Dance | Electric Slide | Hokey Pokey | Macarena
+Src: https://en.wikipedia.org/wiki/Chicken_Dance
+Status: ok
+
+#4369
+; WAS: The container for matcha tea is named after which fruit? | Jujube
+Q: What is the knitted cover that keeps a teapot warm?
+A: Cozy | Mitten | Coaster | Doily
+Src: https://en.wikipedia.org/wiki/Tea_cosy
+Status: ok
+
+#4370
+; WAS: In which Oga event do men in demon masks visit homes? | Namahage
+Q: On which night do kids in costumes ask for candy?
+A: Halloween | Christmas Eve | New Year's Eve | Easter
+Src: https://en.wikipedia.org/wiki/Trick-or-treating
+Status: ok
+
+#4371
+; WAS: What is the powder left over from polishing rice? | Bran
+Q: What comes with raisins in a famous cereal?
+A: Bran | Oats | Puffed rice | Corn
+Src: https://en.wikipedia.org/wiki/Raisin_bran
+Status: ok
+
+#4372
+; WAS: What is seafood dressed in vinegar and miso called? | Nuta
+Q: Which dish is raw fish "cooked" in lime juice?
+A: Ceviche | Chowder | Gefilte fish | Sashimi
+Src: https://en.wikipedia.org/wiki/Ceviche
+Status: ok
+
+#4373
+; WAS: What "gets loose" when you are slacking off? | A screw
+Q: A crazy person has "a screw ____".
+A: Loose | Tight | Rusty | Driver
+Src: https://en.wikipedia.org/wiki/Wiktionary:have_a_screw_loose
+Status: ok
+
+#4374
+; WAS: Tohoku's big 3 festivals: Kanto, Tanabata and? | Nebuta
+Q: Which city hosts the Rose Parade on New Year's Day?
+A: Pasadena | Miami | Portland | Phoenix
+Src: https://en.wikipedia.org/wiki/Rose_Parade
+Status: ok
+
+#4375
+; WAS: To bribe an official is to let him "sniff" what? | Nose medicine
+Q: To bribe someone is to "grease his ____".
+A: Palm | Elbow | Hair | Wheels
+Src: https://en.wikipedia.org/wiki/Wiktionary:grease_someone%27s_palm
+Status: ok
+
+#4376
+; WAS: Colman, Castro and Kaiser are styles of what? | Facial hair
+Q: Which Civil War general were sideburns named after?
+A: Burnside | Sherman | Custer | McClellan
+Src: https://en.wikipedia.org/wiki/Ambrose_Burnside
+Status: ok
+
+#4377
+; WAS: Which funny mask shows a man blowing on a fire? | Hyottoko
+Q: What do the smiling and crying masks stand for?
+A: The theater | The circus | The law | The weather
+Src: https://en.wikipedia.org/wiki/Sock_and_buskin
+Status: ok
+
+#4379
+; WAS: What is the colorful dyed cloth of Okinawa called? | Bingata
+Q: Which hippie fashion has swirls of bright color?
+A: Tie-dye | Pinstripe | Houndstooth | Argyle
+Src: https://en.wikipedia.org/wiki/Tie-dye
+Status: ok
+
+#4380
+; WAS: Which cat figure in shops brings in customers? | Beckoning cat
+Q: Which pink plastic bird stands on American lawns?
+A: Flamingo | Swan | Parrot | Ostrich
+Src: https://en.wikipedia.org/wiki/Plastic_flamingo
+Status: ok
+
+#4381
+; WAS: Which Japanese holiday is April 29? | Greenery Day
+Q: On which date is Earth Day?
+A: April 22 | March 17 | May 5 | June 14
+Src: https://en.wikipedia.org/wiki/Earth_Day
+Status: ok
+
+#4382
+; WAS: What is the native Japanese reading of "water surface"? | Minamo
+Q: What does the abbreviation "lb." stand for?
+A: Pound | Liter | Label | Long bone
+Src: https://en.wikipedia.org/wiki/Pound_(mass)
+Status: ok
+
+#4383
+; WAS: Which vegetable is said to make you forgetful? | Myoga ginger
+Q: Which animal "never forgets"?
+A: An elephant | A goldfish | A squirrel | A mule
+Src: https://en.wikipedia.org/wiki/Elephant_cognition
+Status: ok
+
+#4385
+; WAS: What are the lines between tiles called? | Joints
+Q: What fills the gaps between bathroom tiles?
+A: Grout | Putty | Spackle | Primer
+Src: https://en.wikipedia.org/wiki/Grout
+Status: ok
+
+#4386
+; WAS: Which Iwate noodles are tossed into your bowl one by one? | Wanko soba
+Q: In "IHOP", what does the "P" stand for?
+A: Pancakes | Pies | Potatoes | Pizza
+Src: https://en.wikipedia.org/wiki/IHOP
+Status: ok
+
+#4388
+; WAS: Which big red-eyed fish lives in the Shimanto River? | Akame (red eye)
+Q: Which river fish is named for its "whiskers"?
+A: Catfish | Dogfish | Goatfish | Lionfish
+Src: https://en.wikipedia.org/wiki/Catfish
+Status: ok
+
+#4389
+; WAS: Which shellfish is used to grow pearls in Shima? | Akoya oyster
+Q: What is the birthstone for April?
+A: Diamond | Ruby | Emerald | Opal
+Src: https://en.wikipedia.org/wiki/Birthstone
+Status: ok
+
+#4391
+; WAS: Fine dry snow is named after which powder? | Aspirin
+Q: What do skiers call light, fresh, dry snow?
+A: Powder | Slush | Mogul | Crust
+Src: https://en.wikipedia.org/wiki/Powder_snow
+Status: ok
+
+#4394
+; WAS: Which bird is the albatross? | Fool bird
+Q: A nagging burden is "an albatross around your ____".
+A: Neck | Waist | Ankle | House
+Src: https://en.wikipedia.org/wiki/Albatross_(metaphor)
+Status: ok
+
+#4395
+; WAS: What can't you drink at Tokyo Disneyland? | Alcohol
+Q: Which snack isn't sold at Disney's US parks?
+A: Chewing gum | Popcorn | Ice cream | Churros
+Src: https://en.wikipedia.org/wiki/Disneyland
+Status: ok
+
+#4396
+; WAS: Which fruit, often made into jam, is an apricot? | Anzu
+Q: Which fruit is like a peach without the fuzz?
+A: Nectarine | Plum | Mango | Kiwi
+Src: https://en.wikipedia.org/wiki/Nectarine
+Status: ok
+
+#4397
+; WAS: Gaudi, Vivaldi, Samaranch and Inoki share which name? | Antonio
+Q: Gaudi, Vivaldi and Banderas share which first name?
+A: Antonio | Carlos | Paulo | Pedro
+Src: https://en.wikipedia.org/wiki/Antonio
+Status: ok
+
+#4402
+; WAS: Which country makes Richard Ginori china? | Italy
+Q: Which country is Waterford crystal from?
+A: Ireland | Italy | Sweden | Canada
+Src: https://en.wikipedia.org/wiki/Waterford_Crystal
+Status: ok
+
+#4403
+; WAS: Which giant river fish of the salmon family lives in Hokkaido? | Ito
+Q: Which fish swims upstream and leaps falls to spawn?
+A: Salmon | Cod | Halibut | Swordfish
+Src: https://en.wikipedia.org/wiki/Salmon_run
+Status: ok
+
+#4404
+; WAS: Which of these can live only in clear streams? | Char
+Q: Which fish puffs itself up like a ball?
+A: Blowfish | Trout | Piranha | Eel
+Src: https://en.wikipedia.org/wiki/Tetraodontidae
+Status: ok
+
+#4412
+; WAS: What are Japan's postcards with ads on them called? | Echo cards
+Q: "Neither snow nor rain" stops which workers?
+A: Mail carriers | Milkmen | Cab drivers | Plumbers
+Src: https://en.wikipedia.org/wiki/United_States_Postal_Service_creed
+Status: ok
+
+#4415
+; WAS: Which tower was built for the 1889 Paris Expo? | Eiffel Tower
+Q: Which tower was built for Seattle's 1962 World's Fair?
+A: Space Needle | Sears Tower | CN Tower | Coit Tower
+Src: https://en.wikipedia.org/wiki/Space_Needle
+Status: ok
+
+#4416
+; WAS: The share of a budget spent on food is whose coefficient? | Engel's
+Q: What do you leave on the table for a good server?
+A: A tip | A bill | A coupon | A deposit
+Src: https://en.wikipedia.org/wiki/Gratuity
+Status: ok
+
+#4419
+; WAS: Which unit measures electrical resistance? | Ohm (omu)
+Q: A horse's height is measured in which unit?
+A: Hands | Feet | Hooves | Heads
+Src: https://en.wikipedia.org/wiki/Hand_(unit)
+Status: ok
+
+#4421
+; WAS: Which slimy vegetable is "the natto of the field"? | Okra
+Q: Which vegetable thickens Louisiana gumbo?
+A: Okra | Corn | Squash | Cabbage
+Src: https://en.wikipedia.org/wiki/Gumbo
+Status: ok
+
+#4423
+; WAS: What is "sagaya" in sushi bar slang? | Oboro (shrimp)
+Q: In a BLT, what is the "L"?
+A: Lettuce | Liver | Lemon | Lobster
+Src: https://en.wikipedia.org/wiki/BLT
+Status: ok
