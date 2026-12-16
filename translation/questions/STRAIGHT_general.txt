@@ -5466,6 +5466,606 @@ A: Mayfly | Rhino beetle | Weevil | Dragonfly
 Q: Which milk protein can be made into a plastic?
 A: Casein | Ivory | Granite | Acrylic
 
+#4430
+; JP: 清酒「黄桜」のイメージキャラは？ | カッパ / 座敷わらし / ツチノコ / 雪男
+; R
+Q: What is the mascot of Kizakura sake?
+A: Kappa | House spirit | Tsuchinoko | Yeti
+
+#4431
+; JP: 薄切りパンやクラッカーの上に　　チーズや肉等を乗せた前菜を？ | カナッペ / フラッペ / イナカッペ / ドウスッペ
+; K - the others rhyme with canape
+Q: Which appetizer is cheese or meat on a cracker?
+A: Canape | Frappe | Inakappe | Dosuppe
+
+#4432
+; JP: 冬至の日に食べると、縁起の良い　野菜は？ | カボチャ / スイカ / タケノコ / ダイコン
+; R
+Q: Which vegetable is lucky to eat on the winter solstice?
+A: Pumpkin | Watermelon | Bamboo shoot | Daikon
+
+#4433
+; JP: グリーンランドのイヌイットが、　使用しているカヌーの形は？ | カヤック / カナディアン / ホバークラフト / ディンギー
+; K
+Q: Which type of canoe do the Inuit of Greenland use?
+A: Kayak | Canadian | Hovercraft | Dinghy
+
+#4434
+; JP: 世界第２位の高峰Ｋ２、さて、　　この「Ｋ」とは何の事？ | カラコルム / キングコング / キラーカーン / キンキン
+; K - Killer Khan is a wrestler
+Q: What does the "K" in the mountain K2 stand for?
+A: Karakoram | King Kong | Killer Khan | Kinkin
+
+#4435
+; JP: 日本サッカー協会のマークに　　　描かれている鳥は何？ | カラス / タカ / トンビ / ハヤブサ
+; R
+Q: Which bird is on the Japan Football Association's badge?
+A: Crow | Hawk | Kite | Falcon
+
+#4436
+; JP: 日本の三大珍味とは、コノワタ、　ウニと、何？ | カラスミ / クサヤ / 納豆 / すきやき
+; R - the third delicacy is mullet roe
+Q: Japan's 3 delicacies: sea cucumber guts, urchin and?
+A: Karasumi | Kusaya | Natto | Sukiyaki
+
+#4437
+; JP: オーストラリアのカンタス航空の　尾翼に描かれている動物は？ | カンガルー / パンダ / ペンギン / ウォンバット
+; K
+Q: Which animal is on the tail of Qantas planes?
+A: Kangaroo | Panda | Penguin | Wombat
+
+#4438
+; JP: 昔、西洋で使われていた羽根ペンはどんな鳥の羽根を使っていた？ | ガチョウ / クジャク / ブンチョウ / ペンギン
+; K
+Q: Which bird's feathers were mostly used for quill pens?
+A: Goose | Peacock | Java sparrow | Penguin
+
+#4439
+; JP: テレビやラジオで、番組を制作して他の地域の局に供給する放送局を？ | キーステーション / ローカル局 / ディレクター / ディスカウンター
+; R
+Q: Which TV station supplies shows to the others?
+A: Key station | Local station | Director | Discounter
+
+#4440
+; JP: 世界三大珍味の一つ「トリュフ」は何の一種？ | キノコ / 果物 / 虫 / チョコレート
+; K
+Q: What kind of food is a truffle?
+A: Fungus | Fruit | Insect | Chocolate
+
+#4441
+; JP: スリップのように肩ひもがついた　胸から腰までの女性の下着を？ | キャミソール / ズロース / コルセット / ペチコート
+; K
+Q: Which women's top has thin straps and ends at the waist?
+A: Camisole | Drawers | Corset | Petticoat
+
+#4442
+; JP: 砂漠をラクダなどに荷物を積んで、旅をする隊商のことを、英語で？ | キャラバン / キャメル / キャラメル / キャビン
+; K
+Q: What is a group crossing the desert with camels called?
+A: Caravan | Camel | Caramel | Cabin
+
+#4443
+; JP: 女性の服装で、半ズボンの丈を　　延ばし裾を広げた様なスカートを？ | キュロット / フレア / 又割れ / プリーツ
+; K
+Q: Which skirt is really a pair of wide shorts?
+A: Culottes | Flared | Split-crotch | Pleated
+
+#4444
+; JP: 「人はパンのみに生くるにあらず」と言った人は？ | キリスト / 聖徳太子 / ナポレオン / 塩田丸男
+; K - the last answer is a Japanese food critic
+Q: Who said "Man shall not live by bread alone"?
+A: Jesus | Prince Shotoku | Napoleon | Maruo Shioda
+
+#4445
+; JP: ギリシャ語で「巨人」という意味の１０億倍を表す接頭語は？ | ギガ / ギリ / ギバ / ギフ
+; K
+Q: Which prefix, Greek for "giant", means a billion?
+A: Giga | Giri | Giba | Gifu
+
+#4446
+; JP: バイエルはピアノの教則本ですが、カルカッシといえば何の教則本？ | ギター / カスタネット / 尺八 / ティンパニー
+; K
+Q: Beyer wrote lessons for piano. Carcassi's are for what?
+A: Guitar | Castanets | Shakuhachi | Timpani
+
+#4447
+; JP: １９５５年にイギリスのビール会社が世界のＮｏ１を集めた記録集は？ | ギネスブック / 聖書 / ブックメイカー / ビール百科辞典
+; K
+Q: Which record book did a British Isles brewer start in 1955?
+A: Guinness Book | The Bible | Bookmaker | Beer Almanac
+
+#4448
+; JP: 美術用語では画廊を意味し、ゴルフ競技では観衆のことをいう言葉は？ | ギャラリー / ファン / サロン / サポーター
+; K
+Q: Which word means an art showroom and a golf crowd?
+A: Gallery | Fans | Salon | Supporters
+
+#4449
+; JP: 飛行機の客室をキャビンというが、食事を準備する為の調理室は？ | ギャレー / スチュアード / ククール / パブ
+; K
+Q: What is the kitchen on an airplane called?
+A: Galley | Steward | Cuckool | Pub
+
+#4450
+; JP: 仏語で「切り取った紙」という、　乗車券と宿泊券等を合わせた物を？ | クーポン / チケット / ペーパー / マガジン
+; K
+Q: Which word for a travel voucher is French for "cut piece"?
+A: Coupon | Ticket | Paper | Magazine
+
+#4451
+; JP: 日本料理で「有馬」はサンショウを使ったもの、では「吉野」は？ | クズ / 桜 / フグ / キャビア
+; R - places famous for an ingredient
+Q: In Japanese cooking, "Arima" means sansho. And "Yoshino"?
+A: Kudzu | Cherry | Blowfish | Caviar
+
+#4452
+; JP: エジプト・ギザにある世界最大の　ピラミッドは、誰の墓？ | クフ王 / クレオパトラ / 織田信長 / 塩田丸男
+; K
+Q: Whose tomb is the biggest pyramid at Giza, Egypt?
+A: Khufu | Cleopatra | Nobunaga Oda | Maruo Shioda
+
+#4453
+; JP: 「少年よ大志を抱け」と言った、　アメリカの教育・科学者は？ | クラーク / ジェイソン / ボルト / リンカーン
+; R - William S. Clark, in Sapporo
+Q: Which American teacher said "Boys, be ambitious"?
+A: Clark | Jason | Bolt | Lincoln
+
+#4454
+; JP: 落合恵子が開いている子供向けの　本の専門店の名前は？ | クレヨンハウス / ミキハウス / マガジンハウス / ミルキーハウス
+; R
+Q: What is Keiko Ochiai's children's bookshop called?
+A: Crayon House | Miki House | Magazine House | Milky House
+
+#4455
+; JP: 化粧落しに用いる油性クリームを　一般に何クリームという？ | クレンジング / 栄養 / 生 / ソフト
+; K
+Q: Which kind of cream is used to take off makeup?
+A: Cleansing | Nourishing | Fresh | Soft-serve
+
+#4456
+; JP: アメリカ合衆国国民になるために　必要な外国人登録カードは？ | グリーンカード / イエローカード / レッドカード / ホワイトカード
+; K
+Q: Which card lets a foreigner live and work in the US?
+A: Green card | Yellow card | Red card | White card
+
+#4457
+; JP: デンマークの領土である、　　　　世界最大の島は？ | グリーンランド / ガラパゴス / エトロフ / シコタン
+; K
+Q: Which Danish territory is the world's largest island?
+A: Greenland | Galapagos | Etorofu | Shikotan
+
+#4458
+; JP: ゴルフ場のコース使用料の事を　　なんという？ | グリーンフィー / キャディフィー / アルフィー / ゴルフィー
+; K - The Alfee is a rock band
+Q: What is the charge for playing a golf course?
+A: Green fee | Caddie fee | The Alfee | Golfee
+
+#4459
+; JP: 猿の鳴き声の様な男性合唱に合わせて踊る、バリ島のダンスを？ | ケチャック / ケチャップ / コサック / モンキーダンス
+; K
+Q: Which Bali dance has a chorus of men chanting like monkeys?
+A: Kecak | Ketchup | Cossack | Monkey dance
+
+#4460
+; JP: 童話の主人公「ピーターパン」の銅像が建つロンドンの名所は何公園？ | ケンジントン / ワシントン / クリントン / チャールストン
+; K
+Q: In which London park is the statue of Peter Pan?
+A: Kensington | Washington | Clinton | Charleston
+
+#4461
+; JP: ダービーとフライドチキンで、　　おなじみのアメリカの州は？ | ケンタッキー州 / マクドナルド州 / デニーズ州 / ピザーラ州
+; K
+Q: Which US state is known for its Derby and fried chicken?
+A: Kentucky | McDonald's | Denny's | Pizza-La
+
+#4462
+; JP: 新聞や雑誌などの校正用の仮の印刷のことを何という？ | ゲラ刷り / ガラ刷り / ギリ刷り / 一本刷り
+; K
+Q: What is a trial print used for proofreading called?
+A: Galley proof | Gallery proof | Gilly proof | Single proof
+
+#4463
+; JP: ドイツを指す英語「ジャーマニー」の語源となった民族といえば？ | ゲルマン民族 / フン族 / ジャーマン一族 / ケルト人
+; K
+Q: Which people gave Germany its English name?
+A: Germanic tribes | Huns | The Germans | Celts
+
+#4464
+; JP: キリスト教の聖典は「聖書」、　　では、イスラム教は？ | コーラン / 旧約聖書 / ネクロノミコン / アヴェスタ
+; K - the third answer is H.P. Lovecraft's fictional book
+Q: Christianity has the Bible. What is Islam's holy book?
+A: Koran | Old Testament | Necronomicon | Avesta
+
+#4465
+; JP: １９０２年に「ランタン」を　　　開発した、米国の会社は？ | コールマン / Ｌ．Ｌ．ビーン / ウールリッチ / マルハチ真綿
+; K
+Q: Which US company is known for its camping lanterns?
+A: Coleman | L.L. Bean | Woolrich | Maruhachi
+
+#4466
+; JP: 婦人用の胸、胴、肩などに付ける　小さな花飾りを何という？ | コサージュ / ワッペン / 勲章 / おし花
+; K
+Q: What is a small flower decoration worn on a dress?
+A: Corsage | Patch | Medal | Pressed flower
+
+#4467
+; JP: インドネシアの島の名前が付いた、世界最大のトカゲは[?][?]ドラゴン？ | コモド / イースター / バレンチノ / ポポロ
+; K
+Q: The world's largest lizard is the "____ dragon".
+A: Komodo | Easter | Valentino | Popolo
+
+#4468
+; JP: 血液の中に含まれる、黄色い脂肪の一種を？ | コレステロール / ヘモグロビン / ペプチド / サッカリン
+; K
+Q: Which fatty substance is found in the blood?
+A: Cholesterol | Hemoglobin | Peptide | Saccharin
+
+#4469
+; JP: １８５４年に発見され、アジア型とエルトール型がある病原菌は？ | コレラ菌 / インフルエンザ菌 / マラリア菌 / ペスト菌
+; K
+Q: Which germ has "Asiatic" and "El Tor" types?
+A: Cholera | Influenza | Malaria | Plague
+
+#4470
+; JP: 若者に人気の職業、ツアコンの　　「コン」とは、何を略したもの？ | コンダクター / コントローラー / コンセプター / コンジローム
+; R - tsua-kon; the last answer is a disease
+Q: "Tsuakon" is a tour job. What is "kon" short for?
+A: Conductor | Controller | Conceptor | Condyloma
+
+#4471
+; JP: 有名人が本を出す時、本人の代わりに本を書く人は「何ライター」？ | ゴースト / スナッチ / ダミー / リザーブ
+; K
+Q: A star's secret book author is a "____ writer".
+A: Ghost | Snatch | Dummy | Reserve
+
+#4472
+; JP: 英語で「コックローチ」、日本語に直すと？ | ゴキブリ / コガネムシ / タガネムシ / 白アリ
+; R
+Q: What is a cockroach called in Japanese?
+A: Gokiburi | Koganemushi | Taganemushi | Shiroari
+
+#4473
+; JP: ヘブライ語で「頭蓋骨」を意味し、キリストが張り付けにされた丘は？ | ゴルゴダの丘 / マルコメの丘 / ゴタンダの丘 / ゴルゴアの丘
+; K - marukome is a miso brand; Gotanda is in Tokyo
+Q: On which hill, Hebrew for "skull", was Jesus crucified?
+A: Golgotha | Marukome | Gotanda | Golgoa
+
+#4474
+; JP: 水の都ベニスの、主たる交通機関　である、黒塗りの船は？ | ゴンドラ / 潜水艦 / 蒸気船 / ゴムボート
+; K
+Q: What are the black boats of Venice called?
+A: Gondolas | Submarines | Steamboats | Rubber boats
+
+#4475
+; JP: 子供達に人気の催しでリングリングボリショイといえば？ | サーカス / マジック / リングス / 大道芸
+; K - Rings is a fighting promotion
+Q: Ringling and Bolshoi are famous names in what?
+A: Circuses | Magic shows | Rings | Street shows
+
+#4476
+; JP: 自転車の腰掛ける部分を何という？ | サドル / ペダル / ハンドル / オドル
+; K
+Q: What is the seat of a bicycle called?
+A: Saddle | Pedal | Handlebars | Dancer
+
+#4477
+; JP: レオナルド・ダ・ヴィンチが、　　最も愛した弟子の名前は？ | サライ / ダリ / モロン / ピカソ
+; K
+Q: Which pupil was Leonardo da Vinci's favorite?
+A: Salai | Dali | Moron | Picasso
+
+#4478
+; JP: 野鳥を保護している森林等のことを「聖域」という意味の言葉で？ | サンクチュアリ / ヘブン / アルカディア / ヌーディスト村
+; K
+Q: What is a protected place for wild birds called?
+A: Sanctuary | Heaven | Arcadia | Nudist village
+
+#4479
+; JP: 米海軍のアクロバットチームは　　ブルーエンジェルス、では空軍は？ | サンダーバーズ / レッドインパルス / スカーレット / ライジングサン
+; K
+Q: The US Navy has the Blue Angels. What has the Air Force?
+A: Thunderbirds | Red Impulse | Scarlet | Rising Sun
+
+#4480
+; JP: １９９３年に千葉県にオープンした特異な外観の人工スキー場は？ | ザウス / ナエバ / ザウルス / ギーゴ
+; R - SSAWS
+Q: What was the giant indoor ski slope opened in Chiba in 1993?
+A: SSAWS | Naeba | Zaurus | Gigo
+
+#4481
+; JP: 追いつ追われつの接戦を、　　　　[?][?]ゲームという？ | シーソー / ブランコ / クルージング / すべり台
+; K
+Q: A close match where the lead keeps changing is a "____ game".
+A: Seesaw | Swing | Cruising | Slide
+
+#4482
+; JP: 梅干しを漬ける時、赤紫色の色を　つける為に使われる植物は何の葉？ | しそ / 紅葉 / チューリップ / いちょう
+; R
+Q: Which plant's leaves turn pickled plums red?
+A: Shiso | Maple | Tulip | Ginkgo
+
+#4483
+; JP: 世界を股にかける犯罪組織マフィアが生まれたイタリアの島は？ | シチリア島 / クレタ島 / マンハッタン島 / コルシカ島
+; K
+Q: On which Italian island was the Mafia born?
+A: Sicily | Crete | Manhattan | Corsica
+
+#4484
+; JP: １９２８年に「電気カミソリ」を　発明したアメリカ人は？ | シック / ロックフェラー / ゾーリンゲン / ブラウン
+; K
+Q: Which American invented the electric razor in 1928?
+A: Schick | Rockefeller | Solingen | Braun
+
+#4485
+; JP: 番組録画が、楽になるＧコード。　この「Ｇ」とは何という言葉の略？ | ジェムスター / グッド / グレート / ガンバル
+; R - VCR Plus+ in the US
+Q: What is the "G" in Japan's G-Code for taping TV shows?
+A: Gemstar | Good | Great | Ganbaru
+
+#4486
+; JP: 絵画の技法で実際にあるのは？ | ジステンバー画法 / コレラ画法 / マラリア画法 / エイズ画法
+; K - the others are diseases too
+Q: Which of these is a real painting technique?
+A: Distemper | Cholera | Malaria | AIDS
+
+#4487
+; JP: 香水や漢方薬に使われる「ムスク」どんな動物から、とれる香料？ | ジャコウジカ / ツキノワグマ / インドゾウ / シマウマ
+; K
+Q: The perfume scent musk comes from which animal?
+A: Musk deer | Moon bear | Indian elephant | Zebra
+
+#4488
+; JP: サメの仲間で最小のサメはツラナガコビトザメ、では最大のサメは？ | ジンベイザメ / シュモクザメ / ホオジロザメ / コバンザメ
+; K
+Q: What is the biggest of all sharks?
+A: Whale shark | Hammerhead | Great white | Remora
+
+#4489
+; JP: アーミーナイフで有名な「ビクトリノックス」はどこの国の会社？ | スイス / イギリス / エジプト / ポルトガル
+; K
+Q: Army knife maker Victorinox is from which country?
+A: Switzerland | Britain | Egypt | Portugal
+
+#4490
+; JP: コンピューターディスプレイの画面が上下左右に動く事を？ | スクロール / ランニング / パンニング / スプラッシュ
+; K
+Q: What is moving a computer display up or down called?
+A: Scrolling | Running | Panning | Splashing
+
+#4491
+; JP: 言葉を組み合わせる、「がい骨」　という意味のパズルは？ | スケルトン / クロスワード / ボーンヘッド / Ｔ・ボーン
+; R
+Q: Which Japanese word puzzle is named after bones?
+A: Skeleton | Crossword | Bonehead | T-Bone
+
+#4492
+; JP: 日本各地の海に生息し、シーバス　とも呼ばれる魚は？ | スズキ / ミヨシ / タナカ / ナガイ
+; R - all four are common family names
+Q: What is the sea bass called in Japanese?
+A: Suzuki | Miyoshi | Tanaka | Nagai
+
+#4493
+; JP: 宇野千代が１９３６年に発刊した、日本初の女性ファッション誌は？ | スタイル / ａｎａｎ / 女性画報 / Ｈａｎａｋｏ
+; R
+Q: Which fashion magazine did Chiyo Uno start in 1936?
+A: Style | anan | Josei Gaho | Hanako
+
+#4494
+; JP: 両者の違いの大きさを比<d9d>した　　言葉で「月と[?][?]」？ | スッポン / ワニガメ / ミドリガメ / スッポンポン
+; R - both are round, but...
+Q: Two very different things are "the Moon and a ____".
+A: Softshell | Snapper turtle | Pond turtle | Naked person
+
+#4495
+; JP: 鏡台の前などに使われる背もたれのない椅子を何という？ | ストゥール / 太鼓椅子 / 太巻き / ソファー
+; K
+Q: What is a seat with no back called?
+A: Stool | Drum chair | Fat sushi roll | Sofa
+
+#4496
+; JP: バイオリン三大名器といわれているのは、カルネリ、アマティーニと？ | ストラディバリ / ストラディパリ / ストテディバリ / ストラディバソ
+; K
+Q: The top 3 violin makers: Guarneri, Amati and?
+A: Stradivari | Stradipari | Stratedivari | Stradivaso
+
+#4497
+; JP: 「広がったもの」という意味の　　ジャムや肉のペースト等の事を？ | スプレッド / オープン / スペッス / パテ
+; K
+Q: What is jam or paste put on bread called?
+A: Spread | Open | Spess | Pate
+
+#4498
+; JP: 「なるようになるさ」という意味の「ケ・セラ・セラ」は何語？ | スペイン語 / イタリア語 / ヒンズー語 / タガログ語
+; K - "Italian" among the wrong answers changed to "Thai", since a similar phrase exists in Italian
+Q: "Que sera, sera" is based on which language?
+A: Spanish | Thai | Hindi | Tagalog
+
+#4499
+; JP: 公害の一つで、煙の「スモーク」と霧の「フォッグ」の合成語は？ | スモッグ / フォーク / スモーフォ / スモーフォッグ
+; K
+Q: Which word mixes "smoke" and "fog"?
+A: Smog | Fork | Smofo | Smofog
+
+#4500
+; JP: まぐろの最も油ののった所をトロ、では赤身の部分は？ | ズケ / ナカオチ / オオトロ / アカ
+; R
+Q: Fatty tuna is "toro". What is lean red tuna called?
+A: Zuke | Nakaochi | Otoro | Aka
+
+#4501
+; JP: 毛皮に珍重される「黒テン」を　　英語で何という？ | セーブル / ミンク / ショール / パンサー
+; K
+Q: Which dark fur is prized for coats?
+A: Sable | Mink stole | Shawl | Panther
+
+#4502
+; JP: ゼリーなどに使われる、動物の皮や骨に含まれるタンパク質は？ | ゼラチン / コレステロール / カンテン / アミラーゼ
+; K
+Q: Which protein from skin and bones is used in jelly?
+A: Gelatin | Cholesterol | Agar | Amylase
+
+#4503
+; JP: コーヒーカップやティーカップと　ワンセットになった受け皿の事を？ | ソーサー / ボウル / カッププレート / コースター
+; K
+Q: What is the small plate under a teacup called?
+A: Saucer | Bowl | Cup plate | Coaster
+
+#4504
+; JP: 「醤油」のことを英語で[?][?]ソースと呼ぶ？ | ソイ / ナンプラー / ウスター / オイスター
+; K
+Q: What is "shoyu" called in English? "____ sauce"
+A: Soy | Fish | Worcester | Oyster
+
+#4505
+; JP: ファーストキャットとも呼ばれる、クリントン大統領家の猫の名前は？ | ソックス / キャップ / シューズ / ヒラリー
+; K
+Q: What is the name of the Clintons' White House cat?
+A: Socks | Cap | Shoes | Hillary
+
+#4506
+; JP: レストランやバー等でアルコールの入っていない飲物を総称して？ | ソフトドリンク / リキュール / カクテル / オードブル
+; K
+Q: What are drinks with no alcohol called?
+A: Soft drinks | Liqueurs | Cocktails | Hors d'oeuvres
+
+#4507
+; JP: 食後のデザートにでてくるシャー　ベットをフランス語では何と言う？ | ソルベ / モンブラン / メレンゲ / ミルフィーユ
+; K
+Q: What is the French word for sherbet?
+A: Sorbet | Mont Blanc | Meringue | Mille-feuille
+
+#4508
+; JP: キャンプで屋根のようにはるシートのことを？ | タープ / トーフ / ベップ / シュラフ
+; C - puns: tofu and the city of Beppu
+Q: What is the sheet stretched overhead at a camp?
+A: Tarp | Tofu | Beppu | Sleeping bag
+
+#4509
+; JP: 第一次南極越冬隊に飼われていた　猫の名前は？ | タケシ / タロ / ジロ / チョーさん
+; R - the second and third answers were dogs there
+Q: What was the cat of Japan's first Antarctic winter team?
+A: Takeshi | Taro | Jiro | Cho-san
+
+#4510
+; JP: 自動車に付いている計器でエンジンの回転数を示すものを何という？ | タコメーター / イカメーター / モウヤメーター / スルメーター
+; K - pun: tako is also "octopus"; ika is "squid"
+Q: Which car gauge shows the engine's speed?
+A: Tachometer | Squidometer | Nomoremeter | Dometer
+
+#4511
+; JP: レギュラー、ロング、キングなどの種類がある<d9e>好品は？ | タバコ / コーヒー / 酒 / ガム
+; K
+Q: Regular, long and king are sizes of what?
+A: Cigarettes | Coffee | Liquor | Gum
+
+#4512
+; JP: 口が大きく、歯が強く「大口魚」と呼ばれる、魚へんに雪と書く魚は？ | タラ / サケ / マス / マンボウ
+; R
+Q: Which fish is written with the kanji "fish" plus "snow"?
+A: Cod | Salmon | Trout | Sunfish
+
+#4513
+; JP: 中華料理のメニューで、「湯麺」と書いてあるのは？ | タンメン / ギョウザ / ユーメン / パイタン
+; R
+Q: How do you read this Chinese menu item: {jp:湯}{jp:麺}?
+A: Tanmen | Gyoza | Yumen | Paitan
+
+#4514
+; JP: 日本語で「はい」、英語では　　　「イエス」、ではロシア語では？ | ダー / ウイウイ / ウピィ / ムッキー
+; K
+Q: English has "yes". What is the Russian word for it?
+A: Da | Oui oui | Whoopee | Mukkii
+
+#4515
+; JP: イカの種類で、一番体長の　　　　大きなものは？ | 大王イカ / 下足番イカ / 殿様イカ / 奥女中イカ
+; K - the others are joke squid: shoe-keeper, lord and palace maid
+Q: Which is the largest kind of squid?
+A: Giant squid | Doorman squid | Lordly squid | Maid squid
+
+#4516
+; JP: ＮＴＴが１９８９年に開始した、　有料情報提供サービスは？ | ダイヤルＱ２ / ドニーチョ / テレホンクラブ / テレじょうず
+; R
+Q: Which pay-per-call phone service did NTT start in 1989?
+A: Dial Q2 | Doniccho | Telephone club | Tele-jozu
+
+#4517
+; JP: 振子や針金を使い、水脈や金脈を　あてる方法を何という？ | ダウジング / テレキネシス / サイコキネシス / ダウンサイジング
+; K
+Q: What is finding water with a rod or pendulum called?
+A: Dowsing | Telekinesis | Psychokinesis | Downsizing
+
+#4518
+; JP: ロンドンの名物にもなっている　　２階建てバスは何と呼ばれている？ | ダブルデッカー / ツインバス / ビックママ / レッドタフガイ
+; K
+Q: What are London's famous two-story buses called?
+A: Double-deckers | Twin buses | Big mamas | Red tough guys
+
+#4519
+; JP: 男女が、頬をすりよせて踊る　　　ダンスは次のうちどれ？ | チークダンス / ほおずりロック / バンジージャンプ / モンキーワルツ
+; R
+Q: What do the Japanese call a slow dance, face to face?
+A: Cheek dance | Nuzzle rock | Bungee jump | Monkey waltz
+
+#4520
+; JP: ターザンが連れている猿の名前は？ | チーター / エテ吉 / バブルス / 塩田丸男
+; K - the last answer is a Japanese food critic
+Q: What is the name of Tarzan's chimpanzee?
+A: Cheetah | Etekichi | Bubbles | Maruo Shioda
+
+#4521
+; JP: 頭に巻く「ターバン」を意味する　トルコ語から名付けられた花は？ | チューリップ / チェリー / ローズ / サンフラワー
+; K
+Q: Which flower's name comes from a word for "turban"?
+A: Tulip | Cherry | Rose | Sunflower
+
+#4522
+; JP: 眠り病を伝染させるアフリカ原産のハエは？ | ツェツェバエ / ギンバエ / ショウジョウバエ / クロバエ
+; K
+Q: Which African fly spreads sleeping sickness?
+A: Tsetse fly | Greenbottle | Fruit fly | Blowfly
+
+#4523
+; JP: 牛乳などでよく使われていた、　　四面体の紙容器は？ | テトラパック / ペットボトル / タッパー / テトラポット
+; K
+Q: Which four-sided paper pack was used for milk?
+A: Tetra Pak | PET bottle | Tupperware | Tetrapod
+
+#4524
+; JP: フィリピンの民族衣装で、ドレスの袖が立ったスタイルのものを？ | テルノ / チマ・チョゴリ / チロルハット / テイテイ
+; K
+Q: Which Filipino dress has stiff, raised sleeves?
+A: Terno | Chima jeogori | Tyrolean hat | Teitei
+
+#4525
+; JP: 共働きで、子供を持たない世帯を　意味する言葉は？ | ディンクス / フラック / ドゲザー / ゼノ
+; K
+Q: What do you call working couples with no children?
+A: DINKs | Fracks | Dogezers | Zenos
+
+#4526
+; JP: 月刊はマンスリー、日刊はデイリーでは、週刊は？ | ウィークリー / タイムリー / オンリー / チュンリー
+; K - the last two are nonsense
+Q: Every month is monthly, every day is daily. Every week?
+A: Weekly | Timely | Only | Chunly
+
+#4527
+; JP: ワイン、リキュールなどを入れる　卓上用のガラス容器は？ | デカンタ / トックリ / タンツボ / コツツボ
+; K
+Q: Which glass container holds wine at the table?
+A: Decanter | Sake flask | Spittoon | Funeral urn
+
+#4528
+; JP: インテリアとしても用いられる鳥をおびき寄せる為の鳥の模型を？ | デコイ / カザミドリ / デコパージュ / フィギュア
+; K
+Q: What is a model bird used to attract real ones called?
+A: Decoy | Weathercock | Decoupage | Figurine
+
+#4529
+; JP: コーヒーカップで普通のよりも　　小型のものを何という？ | デミタスカップ / マグカップ / ナビスコカップ / ペイカップ
+; K
+Q: What is an extra small coffee cup called?
+A: Demitasse | Mug | Nabisco Cup | Pay cup
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?

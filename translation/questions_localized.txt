@@ -13191,3 +13191,199 @@ Q: In a BLT, what is the "L"?
 A: Lettuce | Liver | Lemon | Lobster
 Src: https://en.wikipedia.org/wiki/BLT
 Status: ok
+
+#4430
+; WAS: What is the mascot of Kizakura sake? | Kappa
+Q: Which cereal is "magically delicious"?
+A: Lucky Charms | Froot Loops | Trix | Corn Pops
+Src: https://en.wikipedia.org/wiki/Lucky_Charms
+Status: ok
+
+#4432
+; WAS: Which vegetable is lucky to eat on the winter solstice? | Pumpkin
+Q: Which pie is a must at Thanksgiving dinner?
+A: Pumpkin | Key lime | Cherry | Lemon meringue
+Src: https://en.wikipedia.org/wiki/Pumpkin_pie
+Status: ok
+
+#4433
+; WAS: Which type of canoe do the Inuit of Greenland use? | Kayak
+Q: What is a dome-shaped house made of snow called?
+A: Igloo | Tepee | Yurt | Wigwam
+Src: https://en.wikipedia.org/wiki/Igloo
+Status: ok
+
+#4435
+; WAS: Which bird is on the Japan Football Association's badge? | Crow
+Q: Which bird is on the front of a Froot Loops box?
+A: Toucan | Pelican | Rooster | Owl
+Src: https://en.wikipedia.org/wiki/Toucan_Sam
+Status: ok
+
+#4436
+; WAS: Japan's 3 delicacies: sea cucumber guts, urchin and? | Karasumi
+Q: The French delicacy "foie gras" is made from what?
+A: Goose liver | Snail eggs | Frog legs | Beef tongue
+Src: https://en.wikipedia.org/wiki/Foie_gras
+Status: ok
+
+#4437
+; WAS: Which animal is on the tail of Qantas planes? | Kangaroo
+Q: Which airline did Howard Hughes once own?
+A: TWA | Pan Am | Delta | Eastern
+Src: https://en.wikipedia.org/wiki/Howard_Hughes
+Status: ok
+
+#4439
+; WAS: Which TV station supplies shows to the others? | Key station
+Q: What does the "A" in the TV network ABC stand for?
+A: American | Atlantic | Allied | Associated
+Src: https://en.wikipedia.org/wiki/American_Broadcasting_Company
+Status: ok
+
+#4451
+; WAS: In Japanese cooking, "Arima" means sansho. And "Yoshino"? | Kudzu
+Q: Which spice gives curry powder its yellow color?
+A: Turmeric | Cinnamon | Paprika | Nutmeg
+Src: https://en.wikipedia.org/wiki/Turmeric
+Status: ok
+
+#4453
+; WAS: Which American teacher said "Boys, be ambitious"? | Clark
+Q: Who said "Ask not what your country can do for you"?
+A: John F. Kennedy | Richard Nixon | Harry Truman | Jimmy Carter
+Src: https://en.wikipedia.org/wiki/Inauguration_of_John_F._Kennedy
+Status: ok
+
+#4454
+; WAS: What is Keiko Ochiai's children's bookshop called? | Crayon House
+Q: Which kids' magazine stars Goofus and Gallant?
+A: Highlights | Cricket | Ranger Rick | Jack and Jill
+Src: https://en.wikipedia.org/wiki/Goofus_and_Gallant
+Status: ok
+
+#4470
+; WAS: "Tsuakon" is a tour job. What is "kon" short for? | Conductor
+Q: What is the "con" in "con man" short for?
+A: Confidence | Convict | Connection | Contract
+Src: https://en.wikipedia.org/wiki/Scam
+Status: ok
+
+#4472
+; WAS: What is a cockroach called in Japanese? | Gokiburi
+Q: Which insect can live for days without its head?
+A: Cockroach | Housefly | Ladybug | Bee
+Src: https://en.wikipedia.org/wiki/Cockroach
+Status: ok
+
+#4480
+; WAS: What was the giant indoor ski slope opened in Chiba in 1993? | SSAWS
+Q: In which US state are the ski resorts Vail and Aspen?
+A: Colorado | Utah | Vermont | Montana
+Src: https://en.wikipedia.org/wiki/Vail_Ski_Resort
+Status: ok
+
+#4482
+; WAS: Which plant's leaves turn pickled plums red? | Shiso
+Q: Which plant drives cats wild?
+A: Catnip | Ragweed | Clover | Poison ivy
+Src: https://en.wikipedia.org/wiki/Catnip
+Status: ok
+
+#4485
+; WAS: What is the "G" in Japan's G-Code for taping TV shows? | Gemstar
+Q: What does the "H" in "VHS" stand for?
+A: Home | High | Hybrid | Hitachi
+Src: https://en.wikipedia.org/wiki/VHS
+Status: ok
+
+#4491
+; WAS: Which Japanese word puzzle is named after bones? | Skeleton
+Q: How many colors are on a Rubik's Cube?
+A: 6 | 4 | 8 | 9
+Src: https://en.wikipedia.org/wiki/Rubik%27s_Cube
+Status: ok
+
+#4492
+; WAS: What is the sea bass called in Japanese? | Suzuki
+Q: Which fish has the same name as a low-voiced guitar?
+A: Bass | Tuna | Perch | Pike
+Src: https://en.wikipedia.org/wiki/Bass_(fish)
+Status: ok
+
+#4493
+; WAS: Which fashion magazine did Chiyo Uno start in 1936? | Style
+Q: Anna Wintour became editor of which magazine in 1988?
+A: Vogue | Elle | Cosmopolitan | Glamour
+Src: https://en.wikipedia.org/wiki/Anna_Wintour
+Status: ok
+
+#4494
+; WAS: Two very different things are "the Moon and a ____". | Softshell
+Q: Two opposites are "as different as night and ____".
+A: Day | Fog | Morning | Knight
+Src: https://en.wikipedia.org/wiki/Wiktionary:night_and_day
+Status: ok
+
+#4500
+; WAS: Fatty tuna is "toro". What is lean red tuna called? | Zuke
+Q: Which steak is cut from the tenderloin?
+A: Filet mignon | T-bone | Flank steak | Chuck steak
+Src: https://en.wikipedia.org/wiki/Filet_mignon
+Status: ok
+
+#4505
+; WAS: What is the name of the Clintons' White House cat? | Socks
+Q: How many stripes are on the US flag?
+A: 13 | 12 | 15 | 50
+Src: https://en.wikipedia.org/wiki/Flag_of_the_United_States
+Status: ok
+
+#4509
+; WAS: What was the cat of Japan's first Antarctic winter team? | Takeshi
+Q: Which sled dog finished the 1925 serum run to Nome?
+A: Balto | Rin Tin Tin | Lassie | Laika
+Src: https://en.wikipedia.org/wiki/Balto
+Status: ok
+
+#4512
+; WAS: Which fish is written with the kanji "fish" plus "snow"? | Cod
+Q: What kind of fish is StarKist's Charlie?
+A: Tuna | Salmon | Sardine | Cod
+Src: https://en.wikipedia.org/wiki/Charlie_the_Tuna
+Status: ok
+
+#4513
+; WAS: How do you read this Chinese menu item: 湯麺? | Tanmen
+Q: In "chow mein", what does "mein" mean?
+A: Noodles | Rice | Chicken | Soup
+Src: https://en.wikipedia.org/wiki/Chow_mein
+Status: ok
+
+#4516
+; WAS: Which pay-per-call phone service did NTT start in 1989? | Dial Q2
+Q: Which area code was used for pay-per-call numbers?
+A: 900 | 800 | 212 | 555
+Src: https://en.wikipedia.org/wiki/Premium-rate_telephone_number
+Status: ok
+
+#4518
+; WAS: What are London's famous two-story buses called? | Double-deckers
+Q: What do the British call a truck?
+A: Lorry | Lift | Tram | Pram
+Src: https://en.wikipedia.org/wiki/Truck
+Status: ok
+
+#4519
+; WAS: What do the Japanese call a slow dance, face to face? | Cheek dance
+Q: In which dance do you bend back and go under a bar?
+A: Limbo | Twist | Conga | Polka
+Src: https://en.wikipedia.org/wiki/Limbo_(dance)
+Status: ok
+
+#4527
+; WAS: Which glass container holds wine at the table? | Decanter
+Q: What do you use to open a bottle of wine?
+A: Corkscrew | Crowbar | Nutcracker | Can opener
+Src: https://en.wikipedia.org/wiki/Corkscrew
+Status: ok
