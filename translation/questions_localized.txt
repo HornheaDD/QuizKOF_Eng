@@ -12362,7 +12362,7 @@ Status: ok
 #4238
 ; WAS: The fashion magazine "anan" was named after what animal? | A panda
 Q: Which magazine is famous for its yellow border?
-A: Natnl. Geographic | Time | Newsweek | Life
+A: Natl Geographic | Time | Newsweek | Life
 Src: https://en.wikipedia.org/wiki/National_Geographic
 Status: ok
 
