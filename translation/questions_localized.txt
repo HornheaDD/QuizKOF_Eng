@@ -11413,3 +11413,297 @@ Q: Milk that has gone bad has turned what?
 A: Sour | Bitter | Salty | Sweet
 Src: https://en.wikipedia.org/wiki/Soured_milk
 Status: ok
+
+#3934
+; WAS: Which lucky charm is sold at the "Tori no Ichi" fair? | Rake
+Q: Which animal's foot is carried as a good luck charm?
+A: Rabbit | Chicken | Fox | Squirrel
+Src: https://en.wikipedia.org/wiki/Rabbit%27s_foot
+Status: ok
+
+#3937
+; WAS: How many holes can a 105-unit phone card get, at most? | 7
+Q: How many buttons are on a standard touch-tone phone?
+A: 12 | 10 | 9 | 16
+Src: https://en.wikipedia.org/wiki/Push-button_telephone
+Status: ok
+
+#3939
+; WAS: Which of these do you call when your car breaks down? | JAF
+Q: Which US auto club do you call when your car breaks down?
+A: AAA | NRA | AARP | FAA
+Src: https://en.wikipedia.org/wiki/American_Automobile_Association
+Status: ok
+
+#3941
+; WAS: What is someone who never sticks with anything called? | 3-day monk
+Q: Someone who spoils everyone's fun is a "party ____".
+A: Pooper | Animal | Favor | Line
+Src: https://en.wikipedia.org/wiki/Wiktionary:party_pooper
+Status: ok
+
+#3942
+; WAS: What is eating at a diner and leaving without paying called? | Dine and dash
+Q: What is eating at a diner and leaving without paying called?
+A: Dine and dash | Hit and run | Bait and switch | Grab and go
+Src: https://en.wikipedia.org/wiki/Dine_and_dash
+Status: ok
+
+#3947
+; WAS: In Kansai and Nagoya, "kashiwa" is which meat? | Chicken
+Q: Venison is the meat of which animal?
+A: Deer | Sheep | Goat | Rabbit
+Src: https://en.wikipedia.org/wiki/Venison
+Status: ok
+
+#3948
+; WAS: Which oden item is like chikuwa, but made of wheat dough? | Chikuwabu
+Q: Which pasta comes in flat sheets baked in layers?
+A: Lasagna | Ravioli | Rigatoni | Fettuccine
+Src: https://en.wikipedia.org/wiki/Lasagna
+Status: ok
+
+#3951
+; WAS: What is the Japanese verb for washing rice? | Togu (polish)
+Q: Pasta cooked "al dente" is still a little what?
+A: Firm | Sweet | Frozen | Salty
+Src: https://en.wikipedia.org/wiki/Al_dente
+Status: ok
+
+#3952
+; WAS: Which paper slips at shrines tell your fortune? | Omikuji
+Q: Which toy answers yes-or-no questions when you shake it?
+A: Magic 8 Ball | Etch A Sketch | Simon | Lite-Brite
+Src: https://en.wikipedia.org/wiki/Magic_8_Ball
+Status: ok
+
+#3953
+; WAS: What was Momotaro born from? | A peach
+Q: In the fairy tale, what did Jack trade his cow for?
+A: Magic beans | A golden goose | A harp | An axe
+Src: https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk
+Status: ok
+
+#3957
+; WAS: "Three people together have the wisdom of ____." | Monju
+Q: "Too many cooks spoil the ____."
+A: Broth | Roast | Party | Cake
+Src: https://en.wikipedia.org/wiki/Wiktionary:too_many_cooks_spoil_the_broth
+Status: ok
+
+#3958
+; WAS: Which dried squid is a popular snack with drinks? | Surume
+Q: Which dried meat strips are a popular road trip snack?
+A: Jerky | Spam | Pastrami | Bologna
+Src: https://en.wikipedia.org/wiki/Jerky
+Status: ok
+
+#3960
+; WAS: What is last-minute study before a test called? | Night pickling
+Q: What is last-minute study before a test called?
+A: Cramming | Skimming | Flunking | Doodling
+Src: https://en.wikipedia.org/wiki/Cramming_(education)
+Status: ok
+
+#3963
+; WAS: In Japan, which number gives you the weather forecast? | 177
+Q: In the US, which number do you dial for phone directory help?
+A: 411 | 911 | 611 | 311
+Src: https://en.wikipedia.org/wiki/4-1-1
+Status: ok
+
+#3964
+; WAS: How is America written in kanji? | 米国
+Q: What does the "K" in "UK" stand for?
+A: Kingdom | Kent | Knights | Kinsmen
+Src: https://en.wikipedia.org/wiki/United_Kingdom
+Status: ok
+
+#3965
+; WAS: What is the show where a trainer has a monkey do tricks? | Saru-mawashi
+Q: Which street musician is often shown with a pet monkey?
+A: Organ grinder | Piper | Fiddler | One-man band
+Src: https://en.wikipedia.org/wiki/Street_organ
+Status: ok
+
+#3966
+; WAS: In Japan, whose phone number prefix is 001? | KDD
+Q: Which phone company was split into the "Baby Bells" in 1984?
+A: AT&T | Sprint | MCI | GTE
+Src: https://en.wikipedia.org/wiki/Breakup_of_the_Bell_System
+Status: ok
+
+#3971
+; WAS: Patience pays: "____ years sitting on a stone." | Three
+Q: "Rome wasn't built in a ____."
+A: Day | Week | Year | Hurry
+Src: https://en.wikipedia.org/wiki/Rome_wasn%27t_built_in_a_day
+Status: ok
+
+#3973
+; WAS: On land you use a map. What do you use at sea? | Chart
+Q: What is a map used by sailors called?
+A: Chart | Graph | Blueprint | Log
+Src: https://en.wikipedia.org/wiki/Nautical_chart
+Status: ok
+
+#3977
+; WAS: Which animal is on the Ferrari emblem? | Horse
+Q: Which animal roars in the MGM movie logo?
+A: Lion | Tiger | Puma | Panther
+Src: https://en.wikipedia.org/wiki/Leo_the_Lion_(MGM)
+Status: ok
+
+#3981
+; WAS: Which animal made news in Japan with an arrow in its back? | Duck
+Q: What kind of animal is Koko, who learned sign language?
+A: Gorilla | Dolphin | Parrot | Elephant
+Src: https://en.wikipedia.org/wiki/Koko_(gorilla)
+Status: ok
+
+#3982
+; WAS: In cho-han dice, "han" is "odd". What is "cho" short for? | Chodo (exact)
+Q: In dice, what is a roll of two ones called?
+A: Snake eyes | Boxcars | Lucky seven | Hard eight
+Src: https://en.wikipedia.org/wiki/Snake_eyes
+Status: ok
+
+#3986
+; WAS: What did Dr. Yasuo Suehiro study? | Fish
+Q: Which animals did Jane Goodall study in Africa?
+A: Chimps | Gorillas | Orangutans | Bonobos
+Src: https://en.wikipedia.org/wiki/Jane_Goodall
+Status: ok
+
+#3988
+; WAS: What is the hair that grows down in front of the ears? | Sideburns
+Q: What is the hair that grows down in front of the ears?
+A: Sideburns | Goatee | Mullet | Bangs
+Src: https://en.wikipedia.org/wiki/Sideburns
+Status: ok
+
+#3991
+; WAS: Which islands are famous for Darwin's theory of evolution? | Galapagos
+Q: Which island is the natural home of lemurs?
+A: Madagascar | Borneo | Tasmania | Iceland
+Src: https://en.wikipedia.org/wiki/Lemur
+Status: ok
+
+#3992
+; WAS: What is the machine that grinds coffee beans called? | Mill
+Q: What do you call the machine that grinds pepper or coffee?
+A: Mill | Press | Still | Churn
+Src: https://en.wikipedia.org/wiki/Burr_mill
+Status: ok
+
+#3994
+; WAS: What are the small potted trees also popular in America? | Bonsai
+Q: Which clay figure grows green "hair"?
+A: Chia Pet | Pet Rock | Troll doll | Gumby
+Src: https://en.wikipedia.org/wiki/Chia_Pet
+Status: ok
+
+#3995
+; WAS: Riddle: before a test you don't climb it, you "bet" on it. | Yama (mountain)
+Q: Riddle: what gets wetter the more it dries?
+A: A towel | A sponge | The sun | A raincoat
+Src: https://en.wikipedia.org/wiki/Towel
+Status: ok
+
+#3998
+; WAS: Which two letters stand for Fuji TV? | CX
+Q: What does the "N" in NBC stand for?
+A: National | Network | New York | Northern
+Src: https://en.wikipedia.org/wiki/NBC
+Status: ok
+
+#3999
+; WAS: At a sushi bar, "sabi-nuki" means sushi without what? | Wasabi
+Q: A drink served "on the rocks" comes with what?
+A: Ice | Salt | Olives | A straw
+Src: https://en.wikipedia.org/wiki/Wiktionary:on_the_rocks
+Status: ok
+
+#4005
+; WAS: Which germ makes natto sticky? | Natto bacteria
+Q: What makes the holes in Swiss cheese?
+A: Gas bubbles | Mice | Drills | Salt
+Src: https://en.wikipedia.org/wiki/Swiss_cheese
+Status: ok
+
+#4007
+; WAS: Which sign tells you to take off your shoes? | No shoes
+Q: "No shirt, no shoes, no ____."
+A: Service | Problem | Money | Entry
+Src: https://en.wikipedia.org/wiki/No_shirt,_no_shoes,_no_service
+Status: ok
+
+#4008
+; WAS: Which oden item is a ball of mashed sardines? | Tsumire
+Q: What are fried Southern "hush puppies" made of?
+A: Cornmeal | Potato | Sausage | Crab
+Src: https://en.wikipedia.org/wiki/Hushpuppy
+Status: ok
+
+#4010
+; WAS: Which June-July rains are said to skip Hokkaido? | Plum rains
+Q: "April showers bring May ____."
+A: Flowers | Floods | Mud | Bees
+Src: https://en.wikipedia.org/wiki/April_shower
+Status: ok
+
+#4014
+; WAS: A boiled egg has a white and what else? | Yolk ("kimi")
+Q: What is the yellow part of an egg called?
+A: Yolk | Yoke | Yak | Yam
+Src: https://en.wikipedia.org/wiki/Yolk
+Status: ok
+
+#4015
+; WAS: What is a carefully sheltered daughter called in Japan? | Girl in a box
+Q: A favorite child is "the apple of your ____".
+A: Eye | Heart | Tree | Pie
+Src: https://en.wikipedia.org/wiki/Apple_of_the_eye
+Status: ok
+
+#4016
+; WAS: In manzai comedy, one is the "boke". What is the other? | Tsukkomi
+Q: What is the drum sound played after a joke called?
+A: Rimshot | Drumroll | Paradiddle | Backbeat
+Src: https://en.wikipedia.org/wiki/Sting_(percussion)
+Status: ok
+
+#4017
+; WAS: What did eel and yakitori shops save first in air raids? | Their sauce
+Q: How many herbs and spices are in KFC's secret recipe?
+A: 11 | 7 | 15 | 57
+Src: https://en.wikipedia.org/wiki/KFC_Original_Recipe
+Status: ok
+
+#4019
+; WAS: What did old Edo firemen carry to a fire as their marker? | Matoi banner
+Q: Which dog breed is the traditional firehouse mascot?
+A: Dalmatian | Beagle | Boxer | Great Dane
+Src: https://en.wikipedia.org/wiki/Dalmatian_dog
+Status: ok
+
+#4021
+; WAS: Which Hawaiian instrument does comic Shinji Maki play? | Ukulele
+Q: Which instrument did Tiny Tim play on his 1968 hit?
+A: Ukulele | Banjo | Harmonica | Accordion
+Src: https://en.wikipedia.org/wiki/Tiny_Tim_(musician)
+Status: ok
+
+#4023
+; WAS: What is "atsuage" made from? | Tofu
+Q: What is the main ingredient of guacamole?
+A: Avocado | Green peppers | Lettuce | Peas
+Src: https://en.wikipedia.org/wiki/Guacamole
+Status: ok
+
+#4029
+; WAS: What is a drunk's zigzag walk called in Japanese? | Plover steps
+Q: Which device do police use to check a driver's breath?
+A: Breathalyzer | Polygraph | Radar gun | Stethoscope
+Src: https://en.wikipedia.org/wiki/Breathalyzer
+Status: ok

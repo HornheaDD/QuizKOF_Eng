@@ -2466,6 +2466,606 @@ A: Division 3 | Division 1 | Crime Prev. | Security
 Q: Food with "fast legs" in Japanese is food that does what?
 A: Spoils fast | Tastes better | Has tasty legs | Is spicy
 
+#3930
+; JP: 「対共産圏輸出統制委員会」の略称は？ | ココム / ガット / ナムコ / アセアン
+; K
+Q: The committee on exports to Communist nations was called?
+A: COCOM | GATT | Namco | ASEAN
+
+#3931
+; JP: 「代金前払い」方式のカードの　　ことを[?][?]カードという？ | プリペイド / キャッシング / リボルディング / メンバーズ
+; K
+Q: What do you call a card that you pay for in advance?
+A: Prepaid | Cash advance | Revolving | Members
+
+#3932
+; JP: 英語の「大西洋」の語源になった、伝説の大陸は？ | アトランティス / ムー / パンゲア / ユーラシア
+; K
+Q: Which legendary continent shares its name with the Atlantic?
+A: Atlantis | Mu | Pangaea | Eurasia
+
+#3933
+; JP: 南アメリカ大陸を南北に貫く、　　「段々畑」の意味をもつ山脈を？ | アンデス山脈 / ロッキー山脈 / ヒマラヤ山脈 / パタゴニア山脈
+; K
+Q: Which South American range's name may mean "terraces"?
+A: Andes | Rockies | Himalayas | Patagonia
+
+#3934
+; JP: 「酉の市」で売られる縁起物は？ | 熊手 / 破魔矢 / 鶏頭草 / 風見鳥
+; R - Tori-no-ichi (rooster fair)
+Q: Which lucky charm is sold at the "Tori no Ichi" fair?
+A: Rake | Arrow | Cockscomb | Weathercock
+
+#3935
+; JP: 「宝石」という語源を持つ宝石は？ | オパール / サファイア / パール / キャッツアイ
+; K - Sanskrit upala
+Q: Which gem's name comes from a word for "precious stone"?
+A: Opal | Sapphire | Pearl | Cat's eye
+
+#3936
+; JP: 「万有引力の法則」を発見した、　物理学者は？ | ニュートン / アインシュタイン / ホーキンス / ガリレオ
+; K
+Q: Which physicist discovered the law of universal gravitation?
+A: Newton | Einstein | Hawking | Galileo
+
+#3937
+; JP: １０５度数のテレホンカード。　　使用すると開く穴は最高いくつ？ | ７個 / ５個 / １０個 / ８個
+; R
+Q: How many holes can a 105-unit phone card get, at most?
+A: 7 | 5 | 10 | 8
+
+#3938
+; JP: １２世紀に考案された四角壁の上に丸屋根をのせる教会建築の様式は？ | ロマネスク様式 / ねぎぼうず様式 / ゴシック様式 / キュービズム様式
+; K - the original's "onion style" is a joke answer
+Q: Which 12th-century church style set round domes on square walls?
+A: Romanesque | Onion | Gothic | Cubist
+
+#3939
+; JP: 次のうち、車が故障した時に呼ぶのはどれ？ | ＪＡＦ / ＪＡＳ / ＪＡＬ / ＪＡＭ
+; R - Japan Automobile Federation; the others are airlines and an anime song group
+Q: Which of these do you call when your car breaks down?
+A: JAF | JAS | JAL | JAM
+
+#3940
+; JP: 結婚するという約束を何という？ | コンヤク / ニュウセキ / オミアイ / ニュウエキ
+; K
+Q: What is a promise to get married called?
+A: Engagement | Registration | Matchmaking | Bathing
+
+#3941
+; JP: 俗に長続きしない人の事を指す言葉はどれ？ | 三日坊主 / てるてる坊主 / 腕白坊主 / なまぐさ坊主
+; R - mikka bozu; all four answers are kinds of "bozu" (monk, boy)
+Q: What is someone who never sticks with anything called?
+A: 3-day monk | Rain-charm monk | Naughty boy | Worldly monk
+
+#3942
+; JP: 食堂で食事をした後、清算せずに　逃げる事を何という？ | 食い逃げ / やり逃げ / 悔い逃げ / メジロパーマー
+; C - the last answer is a racehorse that won by running away from the field
+Q: What is eating at a diner and leaving without paying called?
+A: Dine and dash | Hit and run | Regret and run | Mejiro Palmer
+
+#3943
+; JP: フランスの首都はパリ、では　　　アメリカの首都は？ | ワシントン / ニューヨーク / ロサンゼルス / ハワイ
+; K
+Q: The capital of France is Paris. What is the US capital?
+A: Washington | New York | Los Angeles | Hawaii
+
+#3944
+; JP: フランスの首都はどこ？ | パリ / ローマ / ロンドン / シドニー
+; K
+Q: What is the capital of France?
+A: Paris | Rome | London | Sydney
+
+#3945
+; JP: 英語でゼブラゾーンといわれている交通帯は？ | 横断歩道 / 歩道橋 / 進入禁止区域 / しまうま注意
+; K
+Q: What is a "zebra zone" on a road?
+A: Crosswalk | Footbridge | No entry zone | Zebra warning
+
+#3946
+; JP: 次のうち、英語が公用語の国は？ | アメリカ / ロシア / フランス / ドイツ
+; K
+Q: In which of these countries is English the main language?
+A: USA | Russia | France | Germany
+
+#3947
+; JP: 関西や名古屋で、かしわといえば　何の肉？ | 鶏 / 鹿 / 豚 / 人
+; R
+Q: In Kansai and Nagoya, "kashiwa" is which meat?
+A: Chicken | Venison | Pork | Human
+
+#3948
+; JP: うどん粉を練って作った“ちくわ”に似た、おでんの具は？ | ちくわぶ / はんぺん / つみれ / がんも
+; R
+Q: Which oden item is like chikuwa, but made of wheat dough?
+A: Chikuwabu | Hanpen | Tsumire | Ganmo
+
+#3949
+; JP: 釣り糸を巻く時に使う道具の名は？ | リール / ボビン / ウィンチ / 糸巻戦車
+; K - the last answer is a giant tank in the original
+Q: What is the tool that winds up fishing line called?
+A: Reel | Bobbin | Winch | Spool tank
+
+#3950
+; JP: 結婚式や式典で、会場の前に行って話す事を何という？ | スピーチ / Ｍ．Ｃ / 演説 / トーク
+; K
+Q: What do you call a talk given to the guests at a wedding?
+A: Speech | M.C. | Campaign | Chat
+
+#3951
+; JP: 米を洗う事を別の言い方で米を　　どうするという？ | とぐ / きる / さく / もむ
+; R
+Q: What is the Japanese verb for washing rice?
+A: Togu (polish) | Kiru (cut) | Saku (tear) | Momu (rub)
+
+#3952
+; JP: 神社等にあり、人の運勢を　　　　占う物といえば？ | おみくじ / とみくじ / 破魔矢 / 石
+; R
+Q: Which paper slips at shrines tell your fortune?
+A: Omikuji | Tomikuji | Hamaya | Stones
+
+#3953
+; JP: 桃太郎は何から生まれた？ | 桃 / 竹 / 太郎 / 女性
+; R
+Q: What was Momotaro born from?
+A: A peach | Bamboo | Taro | A woman
+
+#3954
+; JP: 走行中の車と車の間の距離を　　　何という？ | 車間距離 / 車感距離 / 体感距離 / リーチ
+; K
+Q: What is the gap between two moving cars called?
+A: Car distance | Car sense | Felt distance | Reach
+
+#3955
+; JP: 白衣の天使といえばどんな職業の人を指す言葉？ | 看護婦 / スチュワーデス / アナウンサー / 葬儀屋
+; K
+Q: Which job is known as the "angel in white"?
+A: Nurse | Stewardess | TV announcer | Undertaker
+
+#3956
+; JP: お酒に入っている成分で、人を　　酔わせる物はといえば？ | アルコール / フェロモン / アンコール / ニコチン
+; K
+Q: Which ingredient in liquor makes people drunk?
+A: Alcohol | Pheromone | Encore | Nicotine
+
+#3957
+; JP: 俗に、三人よれば何の知恵と　　　言われる？ | 文殊 / 鎮守 / おばあちゃん / じゃりんこ
+; R - Monju is the bodhisattva of wisdom
+Q: "Three people together have the wisdom of ____."
+A: Monju | A local god | Grandma | Brats
+
+#3958
+; JP: イカを干した物で、酒のつまみに　よく用いられる物といえば？ | スルメ / ウルメ / イカメシ / メザシ
+; R
+Q: Which dried squid is a popular snack with drinks?
+A: Surume | Urume | Ikameshi | Mezashi
+
+#3959
+; JP: 予防接種とは、何を予防する　　　為のもの？ | ウィルス感染 / 仮病 / 心の病 / 金欠病
+; K
+Q: What do vaccinations protect you from?
+A: Viruses | Fake illness | Heartache | Being broke
+
+#3960
+; JP: 俗に、試験前にあわてて勉強する　事を何という？ | 一夜漬け / 三日坊主 / 千枚漬け / 朝漬け
+; C - ichiya-zuke; the original's other answers are pickles and "three-day monk"
+Q: What is last-minute study before a test called?
+A: Night pickling | 3-day monk | Slice pickling | Quick pickling
+
+#3961
+; JP: デパート等にある動く階段を　　　何という？ | エスカレーター / エレベーター / カタパルト / ベルトコンベアー
+; K
+Q: What are the moving stairs in department stores called?
+A: Escalator | Elevator | Catapult | Conveyor belt
+
+#3962
+; JP: 唇を彩るのに使われる化粧品は？ | 口紅 / ほお紅 / マニキュア / カロヤン・ハイ
+; K - Karoyan High is a hair tonic
+Q: Which makeup is used to color the lips?
+A: Lipstick | Blush | Nail polish | Karoyan High
+
+#3963
+; JP: 天気予報は何番？ | １７７ / １１７ / １１９ / １１０
+; R
+Q: In Japan, which number gives you the weather forecast?
+A: 177 | 117 | 119 | 110
+
+#3964
+; JP: アメリカを漢字で書くと？ | 米国 / 亜国 / 利国 / 加国
+; R
+Q: How is America written in kanji?
+A: {jp:米}{jp:国} | {jp:亜}{jp:国} | {jp:利}{jp:国} | {jp:加}{jp:国}
+
+#3965
+; JP: 猿を操って、芸をさせる事を　　　何という？ | 猿回し / 猿すべり / 猿芝居 / 猿秀吉
+; R - the other answers are saru- puns
+Q: What is the show where a trainer has a monkey do tricks?
+A: Saru-mawashi | Saru-suberi | Saru-shibai | Saru-Hideyoshi
+
+#3966
+; JP: 電話番号で００１番といえば、　　どこの番号？ | ＫＤＤ / ＮＴＴ / 第二電電 / フリーダイヤル
+; R
+Q: In Japan, whose phone number prefix is 001?
+A: KDD | NTT | DDI | Toll-free
+
+#3967
+; JP: 駐車違反の車を引っ張っていく車は何という？ | レッカー車 / レンタカー / 救急車 / パトカー
+; K
+Q: What hauls away illegally parked cars?
+A: Tow truck | Rental car | Ambulance | Police car
+
+#3968
+; JP: ほ乳類の名前のついている歯は？ | けん歯 / うま歯 / むし歯 / けい歯
+; C - kenshi, "dog tooth"
+Q: Which tooth is named after a mammal?
+A: Canine (dog) | Horse tooth | Bug tooth | Firefly tooth
+
+#3969
+; JP: 俗に、一番遅く生える４本の奥歯を何という？ | 親知らず / 子知らず / 時知らず / 恥知らず
+; C - oya-shirazu, "unknown to parents"
+Q: The last four back teeth to grow in are "unknown to" whom?
+A: Parents | Children | Time | Shame
+
+#3970
+; JP: 赤ん坊にミルクを飲ませる道具を　何という？ | ほにゅう瓶 / コーラの瓶 / 魔法瓶 / しびん
+; K
+Q: What is used to feed milk to a baby?
+A: Baby bottle | Coke bottle | Thermos | Bedpan
+
+#3971
+; JP: 辛抱すれば必ず成功するという事の例えで「石の上にも何年」？ | 三年 / 百年 / 万年 / 千年
+; R
+Q: Patience pays: "____ years sitting on a stone."
+A: Three | A hundred | Ten thousand | A thousand
+
+#3972
+; JP: 知能指数をアルファベット２文字に略すと？ | ＩＱ / ＣＳ / ＩＤ / ＢＳ
+; K
+Q: What is the abbreviation for "intelligence quotient"?
+A: IQ | CS | ID | BS
+
+#3973
+; JP: 陸で使うのは地図。では、海で　　使うものは？ | かいず / うず / ぼうず / くいず
+; C - the answers all end in -zu: kaizu, uzu, bozu, kuizu
+Q: On land you use a map. What do you use at sea?
+A: Chart | Whirlpool | Monk | Quiz
+
+#3974
+; JP: シェル石油のシンボルマークは？ | 貝殻 / 猿 / 犬 / 銃弾
+; K
+Q: What is the symbol of the Shell oil company?
+A: Seashell | Monkey | Dog | Bullet shell
+
+#3975
+; JP: 一方通行の標識。矢印の部分は　　何色？ | 白 / 黒 / 赤 / ピンク
+; K
+Q: What color is the arrow on a one-way sign?
+A: White | Black | Red | Pink
+
+#3976
+; JP: 次のうち、賞状や絵などを壁に　　掛ける時に使う物はどれ？ | 額縁 / 花瓶 / カーペット / 本棚
+; K
+Q: Which of these is used to hang pictures on a wall?
+A: Frame | Vase | Carpet | Bookshelf
+
+#3977
+; JP: フェラーリのエンブレムに描かれている動物は？ | 馬 / 牛 / 虎 / 豚
+; K
+Q: Which animal is on the Ferrari emblem?
+A: Horse | Bull | Tiger | Pig
+
+#3978
+; JP: ドイツにある最高速度無制限の　　一般車走行用の道路を何という？ | アウトバーン / ランナウェイ / リミットレス / テストコース
+; K
+Q: What is the German highway with no speed limit called?
+A: Autobahn | Runaway | Limitless | Test course
+
+#3979
+; JP: アメリカの自動車メーカーは、　　次のうちどれ？ | フォード / ボルボ / ポルシェ / ランボルギーニ
+; K
+Q: Which of these is an American car maker?
+A: Ford | Volvo | Porsche | Lamborghini
+
+#3980
+; JP: レンタルビデオを期日までに返却　しないと取られるのは何？ | 延滞金 / 権利金 / 保証金 / 命
+; K
+Q: What must you pay if you return a rental video late?
+A: Late fee | Key money | Deposit | Your life
+
+#3981
+; JP: 背中に矢が刺さっていた為に　　　大騒ぎになった生き物は？ | カモ / ウシ / イヌ / ネコ
+; R - the 1993 "arrow duck" of Tokyo
+Q: Which animal made news in Japan with an arrow in its back?
+A: Duck | Cow | Dog | Cat
+
+#3982
+; JP: 賭博で使われる丁半。半は半端、　では丁は何を略した？ | ちょうど / ちょうじり / ちょうちょ / ちょっと待った
+; R - cho-han dice: cho = even
+Q: In cho-han dice, "han" is "odd". What is "cho" short for?
+A: Chodo (exact) | Chojiri | Chocho | Chotto matta
+
+#3983
+; JP: 盲腸の手術。さて取ってしまう　　部分の名前は？ | 虫垂 / Ｓ字結腸 / 小腸 / 大腸
+; K
+Q: Which part is removed in an appendicitis operation?
+A: Appendix | Sigmoid colon | Small intestine | Large intestine
+
+#3984
+; JP: ストレスがたまるとかかりやすい　病気は？ | 胃かいよう / ギックリ腰 / 脱臼 / ものもらい
+; K
+Q: Which illness is often linked to stress?
+A: Stomach ulcer | Slipped disc | Dislocation | Stye
+
+#3985
+; JP: 一般的に妊娠２〜３カ月で起こる、吐き気や食欲不振の事を何という？ | つわり / つごもり / ひじり / ひじき
+; K
+Q: The nausea of early pregnancy is called "morning ____".
+A: Sickness | New Year's Eve | Holy man | Seaweed
+
+#3986
+; JP: 末広恭雄博士といえば、何の研究でしられる人？ | 魚 / ミミズ / タイヨウ / 宇宙人
+; R
+Q: What did Dr. Yasuo Suehiro study?
+A: Fish | Earthworms | The Sun | Aliens
+
+#3987
+; JP: 風邪をひいた時にいくのは　　　　何科の医者？ | 内科 / 歯科 / 整形外科 / 産婦人科
+; K
+Q: Which doctor do you see when you catch a cold?
+A: Internist | Dentist | Orthopedist | Obstetrician
+
+#3988
+; JP: 耳の前に生え下がった髪の毛を　　何という？ | もみあげ / みみげ / あぶらげ / 紀世彦ヘアー
+; K - the last answer is singer Kiyohiko Ozaki, known for his sideburns
+Q: What is the hair that grows down in front of the ears?
+A: Sideburns | Ear hair | Fried tofu | Kiyohiko hair
+
+#3989
+; JP: 板を敷き詰めた床の事を何という？ | フローリング / ボーリング / カラーリング / チャネリング
+; K
+Q: What is a floor covered with wooden boards called?
+A: Flooring | Bowling | Coloring | Channeling
+
+#3990
+; JP: 巨大なモアイ像の立ち並ぶ、　　　島の名前は？ | イースター島 / モンスター島 / トースター島 / 多々良島
+; K
+Q: Which island is known for its giant Moai statues?
+A: Easter Island | Monster Island | Toaster Island | Tatara Island
+
+#3991
+; JP: ダーウィンが進化論の発見をした　島として有名な島は？ | ガラパゴス島 / ストラゴス島 / グランパス島 / 多々良島
+; K
+Q: Which islands are famous for Darwin's theory of evolution?
+A: Galapagos | Stragos | Grampus | Tatara
+
+#3992
+; JP: コーヒーをひく機械を何という？ | ミル / カル / ネル / ヨル
+; C - the others are nonsense rhymes
+Q: What is the machine that grinds coffee beans called?
+A: Mill | Bill | Till | Nil
+
+#3993
+; JP: 付近を通る船や飛行機が行方不明になる、魔の三角地帯といえば？ | バミューダ / パンタロン / Ｔバック / Ｏバック
+; K
+Q: Which "Triangle" is known for ships and planes vanishing?
+A: Bermuda | Pantaloon | T-back | O-back
+
+#3994
+; JP: アメリカでも大人気な、鑑賞用に　鉢植えした草木の事を何という？ | ぼんさい / じゅんさい / かんさい / てんさい
+; K
+Q: What are the small potted trees also popular in America?
+A: Bonsai | Junsai | Kansai | Tensai
+
+#3995
+; JP: とんち問題です。テスト前には登らずに、かける物といえば？ | やま / さと / かわ / かわづ
+; R - yama o kakeru: to guess what will be on a test
+Q: Riddle: before a test you don't climb it, you "bet" on it.
+A: Yama (mountain) | Sato (village) | Kawa (river) | Kawazu (frog)
+
+#3996
+; JP: 人に恐怖感を与える、こわ〜い　　小説の事を何という？ | ホラー / テラー / ミラー / ミイラー
+; K
+Q: What are scary novels called?
+A: Horror | Terror | Mirror | Mummy
+
+#3997
+; JP: 日本の円に相当するアメリカの　　通貨単位は？ | ドル / ペソ / マルク / ポンド
+; K
+Q: Japan has the yen. What is the US currency?
+A: Dollar | Peso | Mark | Pound
+
+#3998
+; JP: フジテレビをアルファベット二文字で表すと？ | ＣＸ / ＢＸ / ＤＸ / ＥＸ
+; R
+Q: Which two letters stand for Fuji TV?
+A: CX | BX | DX | EX
+
+#3999
+; JP: 寿司屋で“サビぬき”といったら、何をなくす事？ | わさび / 米 / のり / 愛想
+; R
+Q: At a sushi bar, "sabi-nuki" means sushi without what?
+A: Wasabi | Rice | Seaweed | Friendliness
+
+#4000
+; JP: ハンバーグに入れる時の玉ネギの　切り方は？ | みじんぎり / せんぎり / わぎり / たんざくぎり
+; K
+Q: How do you cut the onions that go into a hamburger patty?
+A: Minced | Shredded | Round slices | Flat strips
+
+#4001
+; JP: “くのいち”とはどんな忍者を　　意味する言葉？ | 女 / 子供 / オカマ / ホモ
+; C - two slurs among the original's wrong answers replaced
+Q: What kind of ninja is a "kunoichi"?
+A: Female | Child | Elderly | Retired
+
+#4002
+; JP: 普通、プリンの上にかかっている、甘いこげ茶色の部分の名前は？ | カラメル / アンコ / とんかつソース / ジャム
+; K
+Q: What is the sweet brown sauce on top of a custard pudding?
+A: Caramel | Bean paste | Tonkatsu sauce | Jam
+
+#4003
+; JP: 次のうち、スペイン語で男の人を　呼ぶ時に使う言葉はどれ？ | セニョール / セニョリータ / ボニータ / サー
+; K
+Q: In Spanish, which word is used to address a man?
+A: Senor | Senorita | Bonita | Sir
+
+#4004
+; JP: 次のうちスペインの天才建築家は？ | ガウディ / アウディ / ラウディ / ラファエロ
+; K
+Q: Which of these was a genius Spanish architect?
+A: Gaudi | Audi | Rowdy | Raphael
+
+#4005
+; JP: 納豆がネバネバするのは、　　　　何菌の作用？ | ナットウ菌 / サルモネラ菌 / ビフィズス菌 / イースト菌
+; R
+Q: Which germ makes natto sticky?
+A: Natto bacteria | Salmonella | Bifidus | Yeast
+
+#4006
+; JP: 足の裏のくぼんだ所の呼び方は？ | 土ふまず / うなじ / 土つかず / もみあげ
+; K
+Q: What is the hollow part of the sole of your foot called?
+A: Arch | Nape | Heel | Sideburn
+
+#4007
+; JP: 靴であがってはいけないという　　意味を表す言葉は？ | 土足厳禁 / 満員御礼 / 非常口 / 火気厳禁
+; R
+Q: Which sign tells you to take off your shoes?
+A: No shoes | Full house | Emergency exit | No open flame
+
+#4008
+; JP: おでんの具に使用する、いわしを　つぶして丸めた物を何という？ | つみれ / がんも / はんぺん / ばくだん
+; R
+Q: Which oden item is a ball of mashed sardines?
+A: Tsumire | Ganmo | Hanpen | Bakudan
+
+#4009
+; JP: 女性に多い“骨租そう症”は何が　不足する病気？ | カルシウム / カリウム / アルミニウム / 情熱
+; K
+Q: Osteoporosis, common in women, is a lack of what?
+A: Calcium | Potassium | Aluminum | Passion
+
+#4010
+; JP: 北海道にはないと言われる、　　　６〜７月の長雨を何という？ | 梅雨 / 竹雨 / 松雨 / 酸性雨
+; R - tsuyu is written "plum rain"
+Q: Which June-July rains are said to skip Hokkaido?
+A: Plum rains | Bamboo rains | Pine rains | Acid rain
+
+#4011
+; JP: 世界一の高さの山は？ | エベレスト / キリマンジャロ / カラコルム / 高見山
+; K - the last answer is a sumo wrestler
+Q: What is the highest mountain in the world?
+A: Everest | Kilimanjaro | Karakoram | Takamiyama
+
+#4012
+; JP: おかきや、せんべいの原料は何？ | 米 / とうもろこし / 大豆 / じゃがいも
+; K
+Q: What are Japanese "senbei" crackers made from?
+A: Rice | Corn | Soybeans | Potatoes
+
+#4013
+; JP: ＳＦ小説で時間旅行をする為の　　機械を何と呼ぶ？ | タイムマシーン / タイプライター / タイムカプセル / ロケット
+; K
+Q: Which machine in sci-fi novels takes you to other times?
+A: Time machine | Typewriter | Time capsule | Rocket
+
+#4014
+; JP: ゆで卵の中に入っているのは、　　白身と何？ | きみ / あなた / かれ / おまえ
+; C - pun: kimi means both "yolk" and "you"
+Q: A boiled egg has a white and what else?
+A: Yolk ("kimi") | You ("anata") | Him ("kare") | You ("omae")
+
+#4015
+; JP: 大事に育てた娘の事を何という？ | 箱入り娘 / 壷入り娘 / 生娘 / 猫娘
+; R
+Q: What is a carefully sheltered daughter called in Japan?
+A: Girl in a box | Girl in a jar | Innocent girl | Cat girl
+
+#4016
+; JP: 漫才のコンビ、ボケと何？ | つっこみ / つっぱり / あほ / なす
+; R
+Q: In manzai comedy, one is the "boke". What is the other?
+A: Tsukkomi | Tsuppari | Aho | Nasu
+
+#4017
+; JP: 鰻屋や焼鳥屋の命で空襲時には　　持って逃げたといわれる物は？ | たれ / これ / それ / あれ
+; R
+Q: What did eel and yakitori shops save first in air raids?
+A: Their sauce | This | That | That over there
+
+#4018
+; JP: マリー・アントワネットを処刑したので有名な死刑執行器はどれ？ | ギロチン / ワクチン / カロチン / キッチン
+; K
+Q: Which device was used to execute Marie Antoinette?
+A: Guillotine | Vaccine | Carotene | Kitchen
+
+#4019
+; JP: 昔の町火消しが目印として、火事の現場で持っていた物は？ | まとい / うちわ / 消火爆弾 / かしら
+; R
+Q: What did old Edo firemen carry to a fire as their marker?
+A: Matoi banner | Fan | Fire bomb | Their chief
+
+#4020
+; JP: 音楽で使う、正しいテンポを刻む　道具は？ | メトロノーム / メトロライウ / メトロポリタン / メトロドワーフ
+; K
+Q: Which device keeps the correct tempo in music?
+A: Metronome | Metro Raiu | Metropolitan | Metro Dwarf
+
+#4021
+; JP: 牧伸二が漫談で使う楽器で、ハワイ民謡にかかせないものといえば？ | ウクレレ / シンバル / カスタネット / バンジョー
+; R - comedian Shinji Maki
+Q: Which Hawaiian instrument does comic Shinji Maki play?
+A: Ukulele | Cymbals | Castanets | Banjo
+
+#4022
+; JP: ゴルフボールにある円形のくぼみを何という？ | ディンプル / スポット / ディンク / ペタング
+; K
+Q: What are the round dents on a golf ball called?
+A: Dimples | Spots | Dinks | Petangs
+
+#4023
+; JP: 厚あげは何を加工したもの？ | 豆腐 / はんぺん / 高野豆腐 / こんにゃく
+; R
+Q: What is "atsuage" made from?
+A: Tofu | Hanpen | Koya-dofu | Konnyaku
+
+#4024
+; JP: 吸い上げたお湯で、コーヒーを作るガラス製の道具の名前は何？ | サイフォン / テレフォン / シロフォン / ビブラフォン
+; K
+Q: Which glass coffee maker draws up the hot water?
+A: Siphon | Telephone | Xylophone | Vibraphone
+
+#4025
+; JP: 次のうち、左利きの人を指す　　　言葉はどれ？ | サウスポー / サウザンポー / サザンポー / アランポー
+; K
+Q: Which word means a left-handed person?
+A: Southpaw | Thousand-paw | Southern-paw | Alan Poe
+
+#4026
+; JP: 西遊記に登場する石から生まれた　猿の妖怪といえば？ | 孫悟空 / 猪八戎 / 沙悟浄 / 孫悟飯
+; K
+Q: Which monkey in "Journey to the West" was born from a stone?
+A: Son Goku | Cho Hakkai | Sa Gojo | Son Gohan
+
+#4027
+; JP: 絵の具の色をすべて混ぜると何色に近くなる？ | 黒 / 緑 / 白 / 赤
+; K
+Q: If you mix all your paints, which color do you get close to?
+A: Black | Green | White | Red
+
+#4028
+; JP: デニーズでコーヒーを注文すると　何杯までお代わりできる？ | 飲めるだけ / １杯だけ / １０杯まで / ３杯まで
+; K
+Q: How many coffee refills can you have at Denny's?
+A: No limit | Just 1 | Up to 10 | Up to 3
+
+#4029
+; JP: 典型的な酔っぱらいの歩き方は？ | ちどり足 / しのび足 / さし足 / ぬき足
+; R - chidori-ashi, "plover steps"
+Q: What is a drunk's zigzag walk called in Japanese?
+A: Plover steps | Stealthy steps | Careful steps | Silent steps
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?
