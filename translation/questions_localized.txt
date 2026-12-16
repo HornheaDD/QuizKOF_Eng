@@ -12344,3 +12344,388 @@ Q: What do the British call an eggplant?
 A: Aubergine | Courgette | Marrow | Swede
 Src: https://en.wikipedia.org/wiki/Eggplant
 Status: ok
+
+#4232
+; WAS: Fukaya in Saitama is famous for growing which vegetable? | Negi onions
+Q: Which US state is famous for sweet Vidalia onions?
+A: Georgia | Texas | Ohio | Oregon
+Src: https://en.wikipedia.org/wiki/Vidalia_onion
+Status: ok
+
+#4233
+; WAS: At "Mutsugoro's Animal Kingdom", which are there the most of? | Cats
+Q: Which big cats are the stars of Siegfried & Roy's show?
+A: Tigers | Cheetahs | Jaguars | Cougars
+Src: https://en.wikipedia.org/wiki/Siegfried_%26_Roy
+Status: ok
+
+#4238
+; WAS: The fashion magazine "anan" was named after what animal? | A panda
+Q: Which magazine is famous for its yellow border?
+A: Natnl. Geographic | Time | Newsweek | Life
+Src: https://en.wikipedia.org/wiki/National_Geographic
+Status: ok
+
+#4239
+; WAS: What was Japan's first home-made dog food called? | Vita-One
+Q: Which cat food is advertised by Morris the Cat?
+A: 9Lives | Friskies | Fancy Feast | Whiskas
+Src: https://en.wikipedia.org/wiki/Morris_the_Cat
+Status: ok
+
+#4241
+; WAS: What does the Acecook pig hold in his right hand? | A frying pan
+Q: What does Mr. Peanut wear over one eye?
+A: A monocle | An eye patch | A telescope | A bandage
+Src: https://en.wikipedia.org/wiki/Mr._Peanut
+Status: ok
+
+#4248
+; WAS: What are the slits at the back of a jacket called? | Vents (Benz)
+Q: What are the folded flaps on the front of a jacket called?
+A: Lapels | Cuffs | Hems | Pleats
+Src: https://en.wikipedia.org/wiki/Lapel
+Status: ok
+
+#4253
+; WAS: What is ANA's jumbo jet painted like a whale called? | Marine Jumbo
+Q: Which airline has a kangaroo on its planes?
+A: Qantas | Delta | KLM | Lufthansa
+Src: https://en.wikipedia.org/wiki/Qantas
+Status: ok
+
+#4256
+; WAS: Which burger chain has the most shops in Japan? | Mos Burger
+Q: Which burger chain's slogan is "Have it your way"?
+A: Burger King | McDonald's | Wendy's | White Castle
+Src: https://en.wikipedia.org/wiki/Burger_King
+Status: ok
+
+#4257
+; WAS: Which green's name is Arabic for "vegetable of kings"? | Molokhia
+Q: Which vegetable did President Bush say he hated?
+A: Broccoli | Spinach | Carrots | Cabbage
+Src: https://en.wikipedia.org/wiki/George_H._W._Bush_broccoli_comments
+Status: ok
+
+#4265
+; WAS: Which formal gown do women of Japan's imperial family wear? | Low-neck gown
+Q: What does a bride toss to the single women?
+A: Her bouquet | Her ring | Her shoes | The cake
+Src: https://en.wikipedia.org/wiki/Flower_bouquet
+Status: ok
+
+#4267
+; WAS: How do you read this Chinese menu item: 雲呑? | Wonton
+Q: Which Chinese dumpling is served in soup?
+A: Wonton | Baozai | Chow mein | Fortune cookie
+Src: https://en.wikipedia.org/wiki/Wonton
+Status: ok
+
+#4268
+; WAS: Which company sold Japan's first canned oolong tea? | Ito En
+Q: Which soft drink was first sold as "Brad's Drink"?
+A: Pepsi | Dr Pepper | 7UP | Mountain Dew
+Src: https://en.wikipedia.org/wiki/Pepsi
+Status: ok
+
+#4269
+; WAS: Haiku are counted with "ku". How are waka poems counted? | Shu
+Q: How many lines does a limerick have?
+A: 5 | 3 | 7 | 14
+Src: https://en.wikipedia.org/wiki/Limerick_(poetry)
+Status: ok
+
+#4270
+; WAS: Sloppy study is like which pickles? | Overnight
+Q: A badly thought-out idea is "half-____".
+A: Baked | Moon | Price | Pint
+Src: https://en.wikipedia.org/wiki/Wiktionary:half-baked
+Status: ok
+
+#4271
+; WAS: Which Tokyo sweet shop first made ama-natto beans? | Eitaro
+Q: Which company makes Oreo cookies?
+A: Nabisco | Keebler | Hostess | Hershey
+Src: https://en.wikipedia.org/wiki/Oreo
+Status: ok
+
+#4272
+; WAS: What is the real title of the "Akao Mame-tan" word book? | Basic English
+Q: Which study guides have yellow and black covers?
+A: CliffsNotes | Golden Books | Yellow Pages | Hardy Boys
+Src: https://en.wikipedia.org/wiki/CliffsNotes
+Status: ok
+
+#4273
+; WAS: Which author is known for "Yakuza Wives"? | Shoko Ieda
+Q: Who wrote the novel "Valley of the Dolls"?
+A: J. Susann | Danielle Steel | Jackie Collins | Judith Krantz
+Src: https://en.wikipedia.org/wiki/Valley_of_the_Dolls_(novel)
+Status: ok
+
+#4274
+; WAS: Enshu, Misho and Ohara are schools of what? | Flower design
+Q: What do Fred Astaire studios teach?
+A: Dancing | Cooking | Acting | Painting
+Src: https://en.wikipedia.org/wiki/Fred_Astaire_Dance_Studios
+Status: ok
+
+#4275
+; WAS: Seahorse is "sea horse" in kanji. How is dolphin written? | Sea pig
+Q: What is a baby dolphin called?
+A: A calf | A pup | A kit | A foal
+Src: https://en.wikipedia.org/wiki/Dolphin
+Status: ok
+
+#4277
+; WAS: Which old Japanese capital is a sister city of Paris? | Kyoto
+Q: Which US city is the "City of Brotherly Love"?
+A: Philadelphia | Boston | Baltimore | New York
+Src: https://en.wikipedia.org/wiki/Philadelphia
+Status: ok
+
+#4278
+; WAS: Which is JR's only all-sleeper express train? | Ginga
+Q: Which famous train ran from Paris to Istanbul?
+A: Orient Express | Flying Scotsman | Super Chief | Blue Train
+Src: https://en.wikipedia.org/wiki/Orient_Express
+Status: ok
+
+#4279
+; WAS: Which aquarium held Japan's first dolphin show, in 1957? | Enoshima
+Q: Which theme parks are known for their killer whale shows?
+A: SeaWorld | Six Flags | Busch Gardens | Cedar Point
+Src: https://en.wikipedia.org/wiki/SeaWorld
+Status: ok
+
+#4280
+; WAS: Which Hyogo ballpark was built in 1924? | Koshien
+Q: Which is the oldest ballpark in the major leagues?
+A: Fenway Park | Astrodome | Tiger Stadium | Yankee Stadium
+Src: https://en.wikipedia.org/wiki/Fenway_Park
+Status: ok
+
+#4281
+; WAS: What color are license plates on Japanese work minicars? | Black
+Q: What color are New York City's taxis?
+A: Yellow | Black | Green | White
+Src: https://en.wikipedia.org/wiki/Taxis_of_New_York_City
+Status: ok
+
+#4284
+; WAS: Which bank made Japan's first cash card? | Sumitomo Bank
+Q: Which bank's symbol is a stagecoach?
+A: Wells Fargo | Chase | Citibank | Bank of America
+Src: https://en.wikipedia.org/wiki/Wells_Fargo
+Status: ok
+
+#4285
+; WAS: The youth fashion "shibukaji" is short for what? | Shibuya casual
+Q: The "preppy" look is named after what?
+A: Prep schools | Pep rallies | Prepaid cards | Pepper
+Src: https://en.wikipedia.org/wiki/Preppy
+Status: ok
+
+#4286
+; WAS: "Even a demon is pretty at 18, and cheap tea at its ____." | First brew
+Q: "Life begins at ____."
+A: 40 | 18 | 21 | 65
+Src: https://en.wikipedia.org/wiki/Life_Begins_at_Forty
+Status: ok
+
+#4287
+; WAS: What is the boy on the "Demae Itcho" ramen pack called? | Demae Boy
+Q: Which cereal has a sea captain on the box?
+A: Cap'n Crunch | Lucky Charms | Trix | Cheerios
+Src: https://en.wikipedia.org/wiki/Cap%27n_Crunch
+Status: ok
+
+#4288
+; WAS: Miura daikon radishes come from which prefecture? | Kanagawa
+Q: Which US state is best known for its lobsters?
+A: Maine | Kansas | Florida | Utah
+Src: https://en.wikipedia.org/wiki/Maine
+Status: ok
+
+#4289
+; WAS: Ikenobo and Sogetsu are schools of what? | Ikebana
+Q: What is the Japanese art of "ikebana"?
+A: Flower design | Sword making | Tea brewing | Paper folding
+Src: https://en.wikipedia.org/wiki/Ikebana
+Status: ok
+
+#4290
+; WAS: What was Princess Kiko's family name before she married? | Kawashima
+Q: What was Princess Diana's last name before she married?
+A: Spencer | Ferguson | Parker | Windsor
+Src: https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales
+Status: ok
+
+#4291
+; WAS: What is the ceremony where nurses get their first cap? | Capping
+Q: What do graduates toss into the air?
+A: Their caps | Their shoes | Their books | Confetti
+Src: https://en.wikipedia.org/wiki/Square_academic_cap
+Status: ok
+
+#4292
+; WAS: In Edo Castle, where was the shogun the only man allowed? | The Ooku
+Q: In which Vatican chapel are new popes elected?
+A: Sistine Chapel | Pauline Chapel | Lady Chapel | Rosslyn Chapel
+Src: https://en.wikipedia.org/wiki/Sistine_Chapel
+Status: ok
+
+#4293
+; WAS: Who drew "Shukan Shincho" covers from 1956 until he died? | Rokuro Taniuchi
+Q: Who painted over 300 Saturday Evening Post covers?
+A: Norman Rockwell | Andy Warhol | Grant Wood | Peter Max
+Src: https://en.wikipedia.org/wiki/Norman_Rockwell
+Status: ok
+
+#4294
+; WAS: Which manga artist won the People's Honor Award? | M. Hasegawa
+Q: Which newspaper comic won a Pulitzer Prize in 1975?
+A: Doonesbury | Garfield | Blondie | Peanuts
+Src: https://en.wikipedia.org/wiki/Doonesbury
+Status: ok
+
+#4295
+; WAS: A partial residence record is a "shohon". A full one? | Tohon
+Q: At the end of a letter, what does "cc" stand for?
+A: Carbon copy | Care of | Case closed | Club card
+Src: https://en.wikipedia.org/wiki/Carbon_copy
+Status: ok
+
+#4296
+; WAS: What did Edo Japan call the Portuguese and Spanish? | South barbarian
+Q: What did pirates call the Spanish silver dollar?
+A: Piece of eight | Doubloon | Guinea | Farthing
+Src: https://en.wikipedia.org/wiki/Spanish_dollar
+Status: ok
+
+#4299
+; WAS: What was smuggling called in the Edo period? | Nukeni
+Q: What were liquor smugglers of the 1920s called?
+A: Bootleggers | Moonwalkers | Rustlers | Highwaymen
+Src: https://en.wikipedia.org/wiki/Rum-running
+Status: ok
+
+#4300
+; WAS: "Ba bi bu" sounds are dakuon. What are "pa pi pu"? | Han-dakuon
+Q: Which letter is "sometimes" a vowel?
+A: Y | H | R | X
+Src: https://en.wikipedia.org/wiki/Y
+Status: ok
+
+#4301
+; WAS: What was the top pick when Japan first named its trains? | Fuji
+Q: Which test space shuttle was named after a Star Trek ship?
+A: Enterprise | Voyager | Columbia | Galileo
+Src: https://en.wikipedia.org/wiki/Space_Shuttle_Enterprise
+Status: ok
+
+#4303
+; WAS: Which prefecture produces the most milk in Japan? | Hokkaido
+Q: Which state is "America's Dairyland"?
+A: Wisconsin | Iowa | Nebraska | Vermont
+Src: https://en.wikipedia.org/wiki/Wisconsin
+Status: ok
+
+#4304
+; WAS: Spilled water won't return to the what? | Tray
+Q: "Don't cry over spilled ____."
+A: Milk | Wine | Ink | Soup
+Src: https://en.wikipedia.org/wiki/Wiktionary:don%27t_cry_over_spilt_milk
+Status: ok
+
+#4305
+; WAS: What is the box a sumo wrestler keeps his apron in? | Akeni
+Q: What does a boxer wear as he walks to the ring?
+A: A robe | A tuxedo | A raincoat | Pajamas
+Src: https://en.wikipedia.org/wiki/Robe
+Status: ok
+
+#4306
+; WAS: What was Japan's first life insurance company? | Meiji Life
+Q: Which insurance company says you're "in good hands"?
+A: Allstate | State Farm | Geico | Prudential
+Src: https://en.wikipedia.org/wiki/Allstate
+Status: ok
+
+#4307
+; WAS: What is trimming the edges of vegetables before simmering? | Mentori
+Q: What is cutting food into small cubes called?
+A: Dicing | Mincing | Grating | Peeling
+Src: https://en.wikipedia.org/wiki/Dice_(cooking)
+Status: ok
+
+#4309
+; WAS: Without a seal, which inked mark do the Japanese use? | Thumbprint
+Q: What mark did people who couldn't write sign with?
+A: An X | An O | A star | A circle
+Src: https://en.wikipedia.org/wiki/Signature
+Status: ok
+
+#4311
+; WAS: Which maker first used the name "karaoke"? | Clarion
+Q: What does the Japanese word "karaoke" mean?
+A: Empty orchestra | Loud night | Drunk singer | Happy voice
+Src: https://en.wikipedia.org/wiki/Karaoke
+Status: ok
+
+#4314
+; WAS: In 1994, how many years had passed since Kyoto was founded? | 1,200
+Q: What did Americans call the country's 200th birthday?
+A: Bicentennial | Centennial | Millennium | Jubilee
+Src: https://en.wikipedia.org/wiki/United_States_Bicentennial
+Status: ok
+
+#4315
+; WAS: For how many months can you claim a Japanese lottery prize? | 12
+Q: How many dollars are in "a grand"?
+A: 1,000 | 100 | 10,000 | 500
+Src: https://en.wikipedia.org/wiki/Wiktionary:grand
+Status: ok
+
+#4316
+; WAS: On which date is the Emperor's birthday holiday? | December 23
+Q: In which month is Presidents' Day?
+A: February | April | June | October
+Src: https://en.wikipedia.org/wiki/Presidents%27_Day
+Status: ok
+
+#4320
+; WAS: At what age does Japan's crown prince come of age? | 18
+Q: At what age can Americans legally buy alcohol?
+A: 21 | 18 | 20 | 25
+Src: https://en.wikipedia.org/wiki/National_Minimum_Drinking_Age_Act
+Status: ok
+
+#4321
+; WAS: In which year did Tokyo Disneyland open? | 1983
+Q: In which year did the first Disneyland open?
+A: 1955 | 1965 | 1945 | 1971
+Src: https://en.wikipedia.org/wiki/Disneyland
+Status: ok
+
+#4322
+; WAS: How many founders does a Japanese corporation need? | 1
+Q: How many people sit on a full US criminal trial jury?
+A: 12 | 10 | 9 | 15
+Src: https://en.wikipedia.org/wiki/Jury_trial
+Status: ok
+
+#4328
+; WAS: How many of Japan's 77 active volcanoes are rated class A? | 4
+Q: Which US volcano erupted on May 18, 1980?
+A: Mt. St. Helens | Mt. Rainier | Mt. Hood | Mauna Loa
+Src: https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens
+Status: ok
+
+#4329
+; WAS: Japan's book tokens come in 100 yen and what else? | 500 yen
+Q: Which US bill has Thomas Jefferson on it?
+A: $2 | $1 | $5 | $20
+Src: https://en.wikipedia.org/wiki/United_States_two-dollar_bill
+Status: ok

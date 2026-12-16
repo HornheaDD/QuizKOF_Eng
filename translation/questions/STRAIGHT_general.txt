@@ -4266,6 +4266,606 @@ A: Dots | Paisley | Checks | Arabesque
 Q: What is the Japanese name for the eggplant?
 A: Nasu | Gobo | Shishito | Renkon
 
+#4230
+; JP: 英の植民地管理官、ヨーク公に　　ちなんで名のついた米国の都市は？ | ニューヨーク / ロサンゼルス / シアトル / シカゴ
+; K
+Q: Which US city was named after England's Duke of York?
+A: New York | Los Angeles | Seattle | Chicago
+
+#4231
+; JP: 卵、肉兼用プロマスロック、産卵用の白色レグホンといえばどんな鳥？ | ニワトリ / ダチョウ / ペンギン / ツバメ
+; K
+Q: Plymouth Rock and White Leghorn are breeds of which bird?
+A: Chicken | Ostrich | Penguin | Swallow
+
+#4232
+; JP: 埼玉県深谷市が有名な産地で、青、白、万能などの種類がある野菜は？ | ネギ / 大根 / ジャガイモ / もやし
+; R
+Q: Fukaya in Saitama is famous for growing which vegetable?
+A: Negi onions | Daikon | Potatoes | Bean sprouts
+
+#4233
+; JP: ムツゴロウ動物王国で１００匹以上いる一番多い動物は？ | ネコ / クマ / サル / イヌ
+; R
+Q: At "Mutsugoro's Animal Kingdom", which are there the most of?
+A: Cats | Bears | Monkeys | Dogs
+
+#4234
+; JP: フライドチキンで、有名なカーネルおやじの本名は、[?][?]サンダース？ | ハーランド / ケンタッキー / マイケル / デーモンヒル
+; K
+Q: What is the first name of KFC's Colonel Sanders?
+A: Harland | Kentucky | Michael | Damon Hill
+
+#4235
+; JP: ツタンカーメンの黄金マスク、額に飾られている動物はコブラと何？ | ハゲタカ / ライオン / オカピー / トラ
+; K
+Q: Besides a cobra, what is on the brow of King Tut's gold mask?
+A: Vulture | Lion | Okapi | Tiger
+
+#4236
+; JP: イギリスで「パンダ・カー」と　　呼ばれる日本と同配色の車は？ | パトカー / タクシー / 消防車 / 精神病院用車
+; K
+Q: Which British vehicle is nicknamed a "panda car"?
+A: Police car | Taxi | Fire engine | Ambulance
+
+#4237
+; JP: フランス語で「ちょうちょ」という意味を持つ耳の大きな犬の名前は？ | パピヨン / シーズー / ダックスフンド / スピッツ
+; K
+Q: Which big-eared dog's name is French for "butterfly"?
+A: Papillon | Shih Tzu | Dachshund | Spitz
+
+#4238
+; JP: ファッション誌「ａｎａｎ」は、　もともと何の名前から付けられた？ | パンダ / ネコ / キリン / コアラ
+; R
+Q: The fashion magazine "anan" was named after what animal?
+A: A panda | A cat | A giraffe | A koala
+
+#4239
+; JP: 日本で製造販売された、　　　　　最初のドッグフードの名前は？ | ビタワン / モンプチ / カルカン / 鳥の頭
+; R
+Q: What was Japan's first home-made dog food called?
+A: Vita-One | Mon Petit | Kal Kan | Tori no Atama
+
+#4240
+; JP: コンピューターは、全ての情報を　何という単位で取り扱う？ | ビット / バット / ネット / チョット
+; K
+Q: What is the smallest unit of computer data called?
+A: Bit | Bat | Net | Chotto
+
+#4241
+; JP: エースコックのトレードマークの　ブタが右手に持っているものは？ | フライパン / たばこ / 真珠 / 生首
+; R
+Q: What does the Acecook pig hold in his right hand?
+A: A frying pan | A cigarette | A pearl | A severed head
+
+#4242
+; JP: ラプラタ河の河口に発達した、　　アルゼンチンの首都は？ | ブエノスアイレス / リオデジャネイロ / ハバナ / リスボン
+; K
+Q: What is the capital of Argentina?
+A: Buenos Aires | Rio de Janeiro | Havana | Lisbon
+
+#4243
+; JP: テレビの受像管を発明したのは？ | ブラウン / チャールズ / ハーロック / プミポン国王
+; K - the last answer was the king of Thailand
+Q: Who invented the cathode-ray tube used in TVs?
+A: Braun | Charles | Harlock | King Bhumibol
+
+#4244
+; JP: 現在のスペイン王家は、[?][?]家？ | ブルボン / ハプスブルク / モンタギュー / キャピレット
+; K
+Q: Which royal house does the king of Spain belong to?
+A: Bourbon | Habsburg | Montague | Capulet
+
+#4245
+; JP: 特殊な毛の刈り込みをした犬で、　元は水鳥を捕まえる為の犬とは？ | プードル / ブルドック / ダックスフンド / シェパード
+; K
+Q: Which fancy-clipped dog was bred to fetch waterfowl?
+A: Poodle | Bulldog | Dachshund | Shepherd
+
+#4246
+; JP: ミジンコやミドリムシなど、　　　水中に住む微生物を何という？ | プランクトン / アメーバー / ウイルス / チルドレン
+; K
+Q: What are the tiny living things that drift in water called?
+A: Plankton | Amoebas | Viruses | Children
+
+#4247
+; JP: 最大の魚、ジンベイザメの主食は？ | プランクトン / 人間 / ウニ / 海草
+; K
+Q: What does the biggest fish, the whale shark, mainly eat?
+A: Plankton | Humans | Sea urchins | Seaweed
+
+#4248
+; JP: ジャケットなどの脇や後ろの裾の　切れ込みを何という？ | ベンツ / ポルシェ / ロールス / 富士重工
+; C - pun: bentsu is both "vents" and "Benz"
+Q: What are the slits at the back of a jacket called?
+A: Vents (Benz) | Porsches | Rolls | Subarus
+
+#4249
+; JP: アメリカの補助通貨単位はセント、ではイギリスの補助通貨単位は？ | ペンス / ペソ / ウォン / クローネ
+; K
+Q: The US has cents. What small coins does Britain have?
+A: Pence | Peso | Won | Krone
+
+#4250
+; JP: 女の人魚はマーメイド。　　　　　では、男の人魚は何という？ | マーマン / マーキン / マージン / マーチャン
+; K
+Q: A female is a mermaid. What is a male called?
+A: Merman | Merkin | Margin | Merchan
+
+#4251
+; JP: 売上世界一のたばこの銘柄は？ | マルボロ / いこい / マイルドセブン / キャメル
+; K
+Q: What is the world's best-selling cigarette brand?
+A: Marlboro | Ikoi | Mild Seven | Camel
+
+#4252
+; JP: 香港から西へ６４ｋｍの所にある　「東洋のカジノ」と言われる所は？ | マカオ / ハバナ / 斉州島 / 香港
+; K
+Q: Which city 64 km from Hong Kong is known for its casinos?
+A: Macau | Havana | Jeju Island | Hong Kong
+
+#4253
+; JP: 全日空のクジラが描かれている　　飛行機を[?][?]ジャンボという？ | マリン / ホエール / ブルー / サマー
+; R
+Q: What is ANA's jumbo jet painted like a whale called?
+A: Marine Jumbo | Whale Jumbo | Blue Jumbo | Summer Jumbo
+
+#4254
+; JP: ミノムシは何という虫の幼虫？ | ミノガ / ミノチョウ / ミノセミ / ミノグモ
+; K
+Q: A bagworm grows up to be what?
+A: A moth | A butterfly | A cicada | A spider
+
+#4255
+; JP: 「キティちゃん」の双子の　　　　妹の名前は？ | ミミィちゃん / マミィちゃん / ミティちゃん / こてっちゃん
+; K
+Q: What is the name of Hello Kitty's twin sister?
+A: Mimmy | Mammy | Mitty | Kotetchan
+
+#4256
+; JP: 日本で最も店舗数が多い、　　　　ハンバーガーチェーン店は？ | モスバーガー / ロッテリア / マクドナルド / ドムドム
+; R - as of the early 1990s
+Q: Which burger chain has the most shops in Japan?
+A: Mos Burger | Lotteria | McDonald's | Dom Dom
+
+#4257
+; JP: アラブ語で「王様の食べる野菜」　という意味の栄養価の高い野菜は？ | モロヘイヤ / キャベツ / ワサビ / ハクサイ
+; R - an Egyptian green that was a health-food fad in Japan
+Q: Which green's name is Arabic for "vegetable of kings"?
+A: Molokhia | Cabbage | Wasabi | Napa cabbage
+
+#4258
+; JP: アメリカズカップは何のレース？ | ヨット / マラソン / カヌー / 競歩
+; K
+Q: The America's Cup is a race of what?
+A: Yachts | Runners | Canoes | Walkers
+
+#4259
+; JP: メキシコやブラジルなどの中南米の国々の事を[?][?]アメリカという？ | ラテン / ゲルマン / アフロ / インディアナ
+; K
+Q: Mexico, Brazil and their neighbors are "____ America".
+A: Latin | Germanic | Afro | Indiana
+
+#4260
+; JP: 車輪のスポークの中心にみたてた　拠点空港の事を何という？ | ハブ空港 / スポーク空港 / スーパー空港 / 大車輪空港
+; K
+Q: What is an airport at the center of many routes called?
+A: Hub | Spoke | Super | Giant wheel
+
+#4261
+; JP: フランスの産婦人科医の名が付く　心理学を応用した無痛分娩法は？ | ラマーズ法 / カリギュラ法 / ナポレオン法 / オギノ式
+; K
+Q: Which childbirth method is named after a French doctor?
+A: Lamaze | Caligula | Napoleon | Ogino
+
+#4262
+; JP: 「カリオカ」とは、どこの都市で　生まれ育った人のこと？ | リオデジャネイロ / メキシコ / ロサンゼルス / マニラ
+; K
+Q: A "Carioca" is a person from which city?
+A: Rio de Janeiro | Mexico City | Los Angeles | Manila
+
+#4263
+; JP: ムササビは、[?][?]科の動物？ | リス / クマ / フクロウ / ムササビ
+; K
+Q: Flying squirrels belong to which animal family?
+A: Squirrels | Bears | Owls | Flying things
+
+#4264
+; JP: １９２９年に米国空軍に正式に採用されたサングラスのブランドは？ | レイバン / ラルフローレン / モスキーノ / ヴィトン
+; K - FIXED: the original said "adopted by the US Air Force in 1929"; the glasses date from the 1930s
+Q: Which sunglasses were first made for US military pilots?
+A: Ray-Ban | Ralph Lauren | Moschino | Vuitton
+
+#4265
+; JP: 皇室の女性が着る礼服を何という？ | ローブデコルテ / 留め袖 / タキシード / グランジ
+; R - robe decolletee
+Q: Which formal gown do women of Japan's imperial family wear?
+A: Low-neck gown | Tomesode kimono | Tuxedo | Grunge
+
+#4266
+; JP: ＴＶドラマや映画などの撮影場所を探すことを、俗に何という？ | ロケハン / ＡＤ / マエセツ / タイアップ
+; K
+Q: What is searching for places to film a movie called?
+A: Scouting | AD work | Warm-up | Tie-in
+
+#4267
+; JP: 中華のメニューでよく見る「雲呑」これは何と読む？ | ワンタン / タンメン / シュウマイ / ハルマキ
+; R
+Q: How do you read this Chinese menu item: {jp:雲}{jp:呑}?
+A: Wonton | Tanmen | Shumai | Spring roll
+
+#4268
+; JP: 日本で初めて、缶入りウーロン茶を発売したメーカーは？ | 伊藤園 / 永谷園 / ポッカコーヒー / ＵＣＣ
+; R
+Q: Which company sold Japan's first canned oolong tea?
+A: Ito En | Nagatanien | Pokka Coffee | UCC
+
+#4269
+; JP: 俳句は一句、では和歌は何という？ | 一首 / 一唄 / 一番 / 一口
+; R
+Q: Haiku are counted with "ku". How are waka poems counted?
+A: Shu | Uta | Ban | Kuchi
+
+#4270
+; JP: いい加減な勉強を刃に例えて「付け焼き刃」、では漬物に例えると？ | 一夜漬け / ぬか漬け / 千枚漬け / 樽漬け
+; R - ichiya-zuke, overnight pickles
+Q: Sloppy study is like which pickles?
+A: Overnight | Rice bran | Thousand-slice | Barrel
+
+#4271
+; JP: 明治初期、甘納豆を初めて作った、東京日本橋の和菓子屋は？ | 栄太楼 / ナビスコ / 三越 / 亀屋万年堂
+; R
+Q: Which Tokyo sweet shop first made ama-natto beans?
+A: Eitaro | Nabisco | Mitsukoshi | Kameya
+
+#4272
+; JP: 英単語集「赤尾のマメ単」の　　　正式名称は？ | 英語基本単語集 / 赤尾の試験英語 / 豆英語辞典 / 試験に出る英単語
+; R - "mame" means bean, or tiny
+Q: What is the real title of the "Akao Mame-tan" word book?
+A: Basic English | Akao's Exams | Bean Dictionary | Exam Words
+
+#4273
+; JP: 「極道の妻たち」などの作品で知られる女性作家は？ | 家田荘子 / 群よう子 / 鷺沢　萌 / 藤堂志津子
+; R
+Q: Which author is known for "Yakuza Wives"?
+A: Shoko Ieda | Yoko Mure | Megumu Sagisawa | Shizuko Todo
+
+#4274
+; JP: 遠州・未生・小原といったら　　　何の流派？ | 華道 / 料理 / 茶道 / お琴
+; R
+Q: Enshu, Misho and Ohara are schools of what?
+A: Flower design | Cooking | Tea ceremony | Koto
+
+#4275
+; JP: 海馬と書くのは、たつのおとしご。では、「イルカ」はどう書く？ | 海豚 / 海星 / 海蛸 / 海猫
+; R
+Q: Seahorse is "sea horse" in kanji. How is dolphin written?
+A: Sea pig | Sea star | Sea octopus | Sea cat
+
+#4276
+; JP: 船体の外側に備え付けた、羽根車を回転させて進む船を何という？ | 外輪船 / 回転船 / 輪船 / 水車船
+; K
+Q: What is a ship driven by big wheels on its sides called?
+A: Paddle steamer | Spinning ship | Wheel ship | Watermill ship
+
+#4277
+; JP: パリ・ボストン・フィレンツェなどと姉妹都市関係の日本の古都は？ | 京都 / 金沢 / 水戸 / 奈良
+; R
+Q: Which old Japanese capital is a sister city of Paris?
+A: Kyoto | Kanazawa | Mito | Nara
+
+#4278
+; JP: ＪＲ唯一の全車寝台の急行は？ | 銀河 / ＭＡＸ / 明星 / あけぼの
+; R
+Q: Which is JR's only all-sleeper express train?
+A: Ginga | MAX | Myojo | Akebono
+
+#4279
+; JP: 昭和３２年、日本で最初にイルカのショーを行った水族館は？ | 江ノ島 / サンシャイン / 葛西臨海 / 八景島
+; R
+Q: Which aquarium held Japan's first dolphin show, in 1957?
+A: Enoshima | Sunshine | Kasai Rinkai | Hakkeijima
+
+#4280
+; JP: 大正１３年の甲子（きぬのえ）に　つくられた兵庫の球場は？ | 甲子園球場 / 後楽園球場 / 神宮球場 / 川崎球場
+; R
+Q: Which Hyogo ballpark was built in 1924?
+A: Koshien | Korakuen | Jingu | Kawasaki
+
+#4281
+; JP: 営業用の軽自動車の　　　　　　　ナンバープレートの色は？ | 黒 / 金 / 銀 / 赤
+; R
+Q: What color are license plates on Japanese work minicars?
+A: Black | Gold | Silver | Red
+
+#4282
+; JP: 欧米ではクレセント・ムーンと呼び日本では弓張月というのは？ | 三日月 / 臨月 / 満月 / 半月
+; K - FIXED: the original also equated it with "yumihari-zuki", which is a half moon
+Q: Which phase of the Moon is a thin curved sliver?
+A: Crescent | Last month | Full moon | Half moon
+
+#4283
+; JP: 飛行機の発明で知られる、　　　　ライト兄弟の職業は何だった？ | 自転車屋 / 煙突掃除 / ビン洗い / 酒屋
+; K
+Q: What was the job of the Wright brothers?
+A: Bicycle makers | Chimney sweeps | Bottle washers | Liquor sellers
+
+#4284
+; JP: 日本で初めてキャッシュカード　　をつくった銀行は？ | 住友銀行 / トマト銀行 / さくら銀行 / 大日本銀行
+; R
+Q: Which bank made Japan's first cash card?
+A: Sumitomo Bank | Tomato Bank | Sakura Bank | Dai-Nippon Bank
+
+#4285
+; JP: 若者のファッション「渋カジ」、　略さずに言うと？ | 渋谷カジュアル / 渋谷カレッジ / 渋いかんじ / 渋い彼女
+; R
+Q: The youth fashion "shibukaji" is short for what?
+A: Shibuya casual | Shibuya college | A cool feeling | A cool girl
+
+#4286
+; JP: 若い女性を番茶や煎茶に例えた言葉で「鬼も十八、番茶も[?][?]」？ | 出花 / 出がらし / 摘みごろ / 苦い
+; R
+Q: "Even a demon is pretty at 18, and cheap tea at its ____."
+A: First brew | Last brew | Picking time | Bitterest
+
+#4287
+; JP: ラーメン「出前一丁」のパッケージに書かれている男の子の名前は？ | 出前ぼうや / ラー油君 / おかもちジョー / スティーブ
+; R
+Q: What is the boy on the "Demae Itcho" ramen pack called?
+A: Demae Boy | Chili Oil Kid | Okamochi Joe | Steve
+
+#4288
+; JP: 桜島大根は鹿児島、聖護院大根は　京都だが、三浦大根は何県？ | 神奈川県 / 青森県 / 北海道 / 山口県
+; R
+Q: Miura daikon radishes come from which prefecture?
+A: Kanagawa | Aomori | Hokkaido | Yamaguchi
+
+#4289
+; JP: 池の坊、草月流とは何の流派？ | 生け花 / 書道 / お茶 / スーパーカブキ
+; R - Super Kabuki: flashy modern kabuki
+Q: Ikenobo and Sogetsu are schools of what?
+A: Ikebana | Calligraphy | Tea | Super Kabuki
+
+#4290
+; JP: 秋篠宮妃・紀子様の旧姓は？ | 川嶋 / 小和田 / 中村 / 高木
+; R
+Q: What was Princess Kiko's family name before she married?
+A: Kawashima | Owada | Nakamura | Takagi
+
+#4291
+; JP: 看護婦が被るナースキャップが、　初めて貰える日を[?][?]式という？ | 戴帽 / 卒業 / 看護 / 授賞
+; R
+Q: What is the ceremony where nurses get their first cap?
+A: Capping | Graduation | Nursing | Award
+
+#4292
+; JP: 江戸城にあって将軍以外の男子は　禁制と言われた場所は？ | 大奥 / 天守閣 / 厩 / 宝塚
+; R
+Q: In Edo Castle, where was the shogun the only man allowed?
+A: The Ooku | The keep | The stables | Takarazuka
+
+#4293
+; JP: 昭和３１年「週刊新潮」創刊時から死亡するまで表紙を描いたのは？ | 谷内六郎 / ピカソ / 東郷青児 / 岡本太郎
+; R
+Q: Who drew "Shukan Shincho" covers from 1956 until he died?
+A: Rokuro Taniuchi | Picasso | Seiji Togo | Taro Okamoto
+
+#4294
+; JP: 国民栄誉賞を授賞した、ただ一人のマンガ家は？ | 長谷川町子 / 千代の富士 / 山下泰裕 / 藤子不二雄
+; R - as of 1995; "won by only one manga artist"
+Q: Which manga artist won the People's Honor Award?
+A: M. Hasegawa | Chiyonofuji | Y. Yamashita | Fujiko Fujio
+
+#4295
+; JP: 住民票の一部を写すと抄本。　　　では、全部を写すと？ | 謄本 / 戸籍帳 / 写し / 全本
+; R
+Q: A partial residence record is a "shohon". A full one?
+A: Tohon | Kosekicho | Utsushi | Zenpon
+
+#4296
+; JP: 江戸時代にポルトガル人や、　　　スペイン人のことを何と呼んだ？ | 南蛮人 / 渡来人 / 外国人 / 北京人
+; R
+Q: What did Edo Japan call the Portuguese and Spanish?
+A: South barbarian | Settlers | Foreigners | Beijing people
+
+#4297
+; JP: 英語で「ハング・オーバー」、酒を飲み過ぎた翌日に起こる症状を？ | 二日酔い / 下痢 / クマ / 出社拒否
+; K
+Q: What do you have the day after drinking too much?
+A: A hangover | Diarrhea | Dark circles | Fear of work
+
+#4298
+; JP: ４サイクルエンジンの４つの行程といえば、吸気、圧縮、排気と何？ | 爆発 / ぶっとび / 火災 / 誘爆
+; K
+Q: Four-stroke engine: intake, compression, exhaust and?
+A: Combustion | Blast-off | House fire | Chain blast
+
+#4299
+; JP: 江戸時代、法を犯して密貿易をすることをなんといった？ | 抜け荷 / 密輸 / 袖の下 / 猫ばば
+; R
+Q: What was smuggling called in the Edo period?
+A: Nukeni | Mitsuyu | Sode no shita | Nekobaba
+
+#4300
+; JP: バビブベボは、濁音。　　　　　　では、パピプペポは？ | 半濁音 / 丸濁音 / ハ行濁音 / 破裂濁音
+; R
+Q: "Ba bi bu" sounds are dakuon. What are "pa pi pu"?
+A: Han-dakuon | Maru-dakuon | Ha-dakuon | Haretsu-dakuon
+
+#4301
+; JP: 日本で始めての列車の愛称公募時、応募が一番多く、採用されたのは？ | 富士 / つばめ / あさひ / ゆうづる
+; R
+Q: What was the top pick when Japan first named its trains?
+A: Fuji | Tsubame | Asahi | Yuzuru
+
+#4302
+; JP: 売れている商品と、売れていない　商品を組み合わせて売ることを？ | 抱き合せ / ブッキング / タッグマッチ / ダブルス
+; K
+Q: What is selling a hot product together with a slow one?
+A: Bundling | Booking | Tag match | Doubles
+
+#4303
+; JP: 牛乳の生産高第２位の都道府県は、千葉県。では、第１位は？ | 北海道 / 兵庫県 / 沖縄県 / 京都府
+; R
+Q: Which prefecture produces the most milk in Japan?
+A: Hokkaido | Hyogo | Okinawa | Kyoto
+
+#4304
+; JP: 太公望が、復縁を求める妻に言った言葉は、「覆水[?][?]に返らず」？ | 盆 / 家 / 湯呑み / 桶
+; R
+Q: Spilled water won't return to the what?
+A: Tray | House | Teacup | Bucket
+
+#4305
+; JP: 力士の化粧回しや、着替えを入れる長方形の箱を何という？ | 明荷 / 稲荷 / 力士バッグ / おか持ち
+; R
+Q: What is the box a sumo wrestler keeps his apron in?
+A: Akeni | Inari | Rikishi Bag | Okamochi
+
+#4306
+; JP: 日本最初の生命保険会社の名前は？ | 明治生命 / 平成生命 / 国民生命 / 長寿生命
+; R
+Q: What was Japan's first life insurance company?
+A: Meiji Life | Heisei Life | Kokumin Life | Longevity Life
+
+#4307
+; JP: 大根等の野菜を煮て崩さないように角をとることを何という？ | 面取り / 乱取り / 角取り / 端取り
+; R
+Q: What is trimming the edges of vegetables before simmering?
+A: Mentori | Randori | Kadotori | Hashitori
+
+#4308
+; JP: 「ＵＳミリタリーアカデミー」、　または「ウエストポイント」とは？ | 陸軍士官学校 / 海軍士官学校 / 防衛大学校 / 戦闘研究所
+; K
+Q: What does West Point train people to be?
+A: Army officers | Navy officers | Defense staff | Combat testers
+
+#4309
+; JP: ハンコが無い時に親指に朱肉を付けハンコ代わりに押すものを？ | <d9c>印 / 赤印 / 指印 / 肉印
+; R
+Q: Without a seal, which inked mark do the Japanese use?
+A: Thumbprint | Red seal | Finger seal | Meat seal
+
+#4310
+; JP: 猫の品種名にも名を残すアビシニアとは、どこの国の昔の名？ | エチオピア / チュニジア / タンザニア / ギニア
+; K
+Q: Abyssinian cats: "Abyssinia" is an old name for which country?
+A: Ethiopia | Tunisia | Tanzania | Guinea
+
+#4311
+; JP: 初めて「カラオケ」という　　　　名前を使ったメーカーはどこ？ | クラリオン / ソニー / サンスイ / オンデン
+; R
+Q: Which maker first used the name "karaoke"?
+A: Clarion | Sony | Sansui | Onden
+
+#4312
+; JP: 各種データベースにアクセスし、　素早く情報を見つけ出す技術者を？ | サーチャー / オペレーター / ピッチャー / スイッチャー
+; K
+Q: What is an expert who finds facts in databases called?
+A: Searcher | Operator | Pitcher | Switcher
+
+#4313
+; JP: ベネトンの創始者、Ｒ・ベネトンが２０歳で、初めて売った服は？ | セーター / カットソー / 下着 / ジーンズ
+; K
+Q: What did Benetton's founder first sell, at age 20?
+A: Sweaters | T-shirts | Underwear | Jeans
+
+#4314
+; JP: 京都は、１９９４年で　　　　　　建都何年にあたる？ | １２００年 / １０００年 / １３００年 / １０万年
+; R
+Q: In 1994, how many years had passed since Kyoto was founded?
+A: 1,200 | 1,000 | 1,300 | 100,000
+
+#4315
+; JP: 宝くじの賞金、支払い期限は　　　何ヵ月？ | １２カ月 / １カ月 / 無制限 / ３カ月
+; R
+Q: For how many months can you claim a Japanese lottery prize?
+A: 12 | 1 | No limit | 3
+
+#4316
+; JP: 国民の休日である天皇誕生日は、　何月何日？ | １２月２３日 / １２月１日 / ４月２９日 / １月１５日
+; R - Emperor Akihito, in 1995
+Q: On which date is the Emperor's birthday holiday?
+A: December 23 | December 1 | April 29 | January 15
+
+#4317
+; JP: 少年野球、リトルリーグの年齢制限は８歳から何歳まで？ | １２歳 / ９歳 / １８歳 / ２５歳
+; K - as of 1995
+Q: Little League baseball is for ages 8 to what?
+A: 12 | 9 | 18 | 25
+
+#4318
+; JP: アナログ式の時計で、長針は短針の[?][?]倍の速さで動いている？ | １２ / ２４ / ６０ / ２５６
+; K
+Q: A minute hand is how many times as fast as an hour hand?
+A: 12 | 24 | 60 | 256
+
+#4319
+; JP: １ダースといえば１２個の事ですが１グロスとは何個のこと？ | １４４ / １２０ / １８ / １２８
+; K
+Q: A dozen is 12. How many is a gross?
+A: 144 | 120 | 18 | 128
+
+#4320
+; JP: 皇太子の成年は何歳？ | １８歳 / ８歳 / ３２歳 / １５歳
+; R
+Q: At what age does Japan's crown prince come of age?
+A: 18 | 8 | 32 | 15
+
+#4321
+; JP: 東京ディズニーランドが、オープンしたのは何年？ | １９８３年 / １９８５年 / １９７８年 / １９８８年
+; R
+Q: In which year did Tokyo Disneyland open?
+A: 1983 | 1985 | 1978 | 1988
+
+#4322
+; JP: 株式会社を設立するためには、　　最低何人の発起人が必要？ | １人 / ７人 / １００人 / １２８人
+; R
+Q: How many founders does a Japanese corporation need?
+A: 1 | 7 | 100 | 128
+
+#4323
+; JP: 面積の単位で、１ヘクタールは、　何平方ｍのこと？ | １万 / ３３３３ / １００ / １０
+; K
+Q: How many square meters are in one hectare?
+A: 10,000 | 3,333 | 100 | 10
+
+#4324
+; JP: 「母の日」は５月の何番目の日曜？ | ２ / ４ / １ / ３
+; K
+Q: Mother's Day is on which Sunday in May?
+A: 2nd | 4th | 1st | 3rd
+
+#4325
+; JP: ビールビンのギザギザの数は、　　決められているが、それはいくつ？ | ２１個 / １６個 / １８個 / １５個
+; K
+Q: How many teeth does a beer bottle cap have?
+A: 21 | 16 | 18 | 15
+
+#4326
+; JP: 世界で、ディズニーランドの　　　テーマパークはいくつある？ | ４ / １ / ２２９ / ５８
+; K - as of 1995: California, Florida, Tokyo and Paris
+Q: How many Disney resorts are there around the world?
+A: 4 | 1 | 229 | 58
+
+#4327
+; JP: 心臓には、いくつの部屋がある？ | ４ / ２ / １ / ８
+; K
+Q: How many chambers does the heart have?
+A: 4 | 2 | 1 | 8
+
+#4328
+; JP: 日本には全部で７７の活火山がありますが、そのうちＡ級火山はいくつ | ４ / ３６ / ２４ / １２
+; R - as of 1995
+Q: How many of Japan's 77 active volcanoes are rated class A?
+A: 4 | 36 | 24 | 12
+
+#4329
+; JP: 日本の図書券は２種類あります。　１００円券と、[?][?]円券？ | ５００ / ５０００ / １０００ / １００００
+; R
+Q: Japan's book tokens come in 100 yen and what else?
+A: 500 yen | 5,000 yen | 1,000 yen | 10,000 yen
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?
