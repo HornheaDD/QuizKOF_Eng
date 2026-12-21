@@ -13957,7 +13957,7 @@ Status: ok
 
 #4721
 ; WAS: What is a tale of what happened afterward called? | Gojitsudan
-Q: A group of panda is called a/an ____.
+Q: A group of pandas is called a/an ____.
 A: Embarrassment | Murder | Clowder | Quiver
 Src: https://en.wiktionary.org/wiki/embarrassment
 Status: ok

@@ -92,9 +92,11 @@ def main():
     td = parse_entries(os.path.join(ROOT, 'translation', 'dialogue.txt'))
 
     # codes still needed by Japanese text that stays -> not available for pair tiles
+    # (question slots the picker never reaches are filled below, so their Japanese is dropped too)
+    reachable = {i for idx in genre_tiers(d).values() for i in idx}
     keep = set()
     for i, (q, a) in enumerate(qs):
-        if i not in tq and not demo: keep.update(q); [keep.update(x) for x in a]
+        if i not in tq and i in reachable and not demo: keep.update(q); [keep.update(x) for x in a]
     for i, s in enumerate(ds):
         if i not in td: keep.update(s)
     reserved = set(range(0, 0x6C + 62 + 1))       # symbols/digits/Latin: may be used by fixed UI
@@ -178,7 +180,14 @@ def main():
     if errors:
         print('\n'.join(errors)); sys.exit(1)
 
-    # real space use, before any demo filling: untranslated slots keep their Japanese
+    # slots the picker never reaches (gaps between tier blocks, the tail of the bank) are never asked:
+    # fill them with the smallest translated question so their Japanese needs no font codes
+    size = lambda q: len(q[0]) + sum(len(a) for a in q[1])
+    smallest = qs[min(tq, key=lambda j: size(qs[j]))]
+    for i in range(len(qs)):
+        if i not in tq and i not in reachable: qs[i] = smallest
+
+    # real space use, before any demo filling: untranslated reachable slots keep their Japanese
     real_free = tb.POOL_END - tb.write_banks(bytearray(d), qs, ds)['end']
 
     if demo:
@@ -193,7 +202,7 @@ def main():
         orig = {i: size(q) for i, q in enumerate(qs)}
         k = 0
         for i in range(len(qs)):
-            if i in tq: continue
+            if i in tq or i not in reachable: continue
             g, t = slot.get(i, (None, None))
             pool = [j for j in done if slot.get(j) == (g, t)] or [j for j in done if slot.get(j, (None,))[0] == g] or done
             fit = [j for j in pool if size(qs[j]) <= orig[i]]

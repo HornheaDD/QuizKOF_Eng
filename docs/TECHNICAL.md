@@ -207,6 +207,10 @@ pointer - this pointer); the pointer tables can live anywhere below 0x100000. Un
 same genre+tier (else same genre, else any), so the game shows only English questions and no Japanese
 question text keeps kanji codes reserved. Demo only: it repeats questions.
 
+Every build (demo or not) fills the 661 slots the picker never reaches (gaps between tier blocks and
+#6032-6068) with a copy of the smallest translated question, so their Japanese reserves no font codes.
+Without this the full build runs out of pair tiles.
+
 ## Graphic text (not in the text banks)
 - Attract story crawl: 20x11 sprite block from a packed map at 0x34113 (+ closing line, 20x1 map at 0x340F3), one
   glyph tile per Japanese character (0x3C13-0x3C4F), blank 0x3A96, palette byte 9. Same map format as the title
