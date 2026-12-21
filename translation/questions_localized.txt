@@ -15095,3 +15095,472 @@ Q: Kansas City is mostly in which state?
 A: Missouri | Kansas | Iowa | Nebraska
 Src: https://en.wikipedia.org/wiki/Kansas_City,_Missouri
 Status: ok
+
+#5048
+; WAS: Which prefecture produces the most crude oil? | Niigata
+Q: Which US state produced the most oil in 1995?
+A: Texas | Ohio | Florida | Maine
+Src: https://en.wikipedia.org/wiki/Petroleum_in_the_United_States
+Status: ok
+
+#5049
+; WAS: How many tatami mats is a standard tea room? | 4.5
+Q: How many squares are on a chessboard?
+A: 64 | 36 | 81 | 100
+Src: https://en.wikipedia.org/wiki/Chessboard
+Status: ok
+
+#5050
+; WAS: Which vegetable's Japanese name comes from French? | Bell pepper
+Q: Which bread's name means "little wand" in French?
+A: Baguette | Focaccia | Yeast Roll | Carrot Cake
+Src: https://en.wiktionary.org/wiki/baguette
+Status: ok
+
+#5051
+; WAS: Headwind's opposite is tailwind. What is "gyakufu"'s opposite? | Junpu
+Q: "It's an ill wind that blows nobody any ____."
+A: Good | Hats | Leaves | Kisses
+Src: https://en.wiktionary.org/wiki/it's_an_ill_wind_that_blows_nobody_any_good
+Status: ok
+
+#5052
+; WAS: What is the Enoden railway's one-day pass called? | Noriori-kun
+Q: What is San Francisco's transit system with trains called?
+A: BART | MARTA | The L | Muni Metro
+Src: https://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit
+Status: ok
+
+#5053
+; WAS: Which Edo kabuki hero gave his name to a sushi set? | Sukeroku
+Q: Whose midnight ride did Longfellow write a poem about?
+A: Paul Revere | Davy Crockett | Daniel Boone | Kit Carson
+Src: https://en.wikipedia.org/wiki/Paul_Revere's_Ride
+Status: ok
+
+#5054
+; WAS: What was a shogun's or lord's own doctor called? | Gotenni
+Q: Who is "America's doctor", head of public health?
+A: Surgeon General | Chief Medic | Doc Holliday | Dr. Ruth
+Src: https://en.wikipedia.org/wiki/Surgeon_General_of_the_United_States
+Status: ok
+
+#5055
+; WAS: An Edo daimyo was a lord of at least how many koku? | 10,000
+Q: How many dollars is a "C-note"?
+A: 100 | 1,000 | 10 | 50
+Src: https://en.wikipedia.org/wiki/Slang_terms_for_money
+Status: ok
+
+#5056
+; WAS: Which illness was called "the Edo sickness"? | Beriberi
+Q: Which illness did sailors get from lacking vitamin C?
+A: Scurvy | Rabies | Malaria | Gout
+Src: https://en.wikipedia.org/wiki/Scurvy
+Status: ok
+
+#5057
+; WAS: Which Edo doctor did Japan's first surgery under anesthesia? | Seishu Hanaoka
+Q: Which gas did dentists first use to put patients to sleep?
+A: Laughing gas | Helium | Neon | Oxygen
+Src: https://en.wikipedia.org/wiki/Nitrous_oxide
+Status: ok
+
+#5058
+; WAS: Sanpei-jiru soup, named after its creator, is from where? | Hokkaido
+Q: Which soup is made with clams, potatoes and milk in Boston?
+A: Clam chowder | Gumbo | Borscht | Minestrone
+Src: https://en.wikipedia.org/wiki/Clam_chowder
+Status: ok
+
+#5061
+; WAS: What is the black name block at each Diet member's seat called? | Shimeihyo
+Q: What does a judge bang to keep order in court?
+A: Gavel | Drum | Pan | Bell
+Src: https://en.wikipedia.org/wiki/Gavel
+Status: ok
+
+#5062
+; WAS: Who manages Japan's quasi-national parks? | Prefectures
+Q: Which national park was the world's first, in 1872?
+A: Yellowstone | Yosemite | Grand Canyon | Everglades
+Src: https://en.wikipedia.org/wiki/Yellowstone_National_Park
+Status: ok
+
+#5063
+; WAS: Doppo's story "Musashino" is set in today's what? | Shibuya
+Q: Which San Francisco area was hippie central in 1967?
+A: Haight-Ashbury | Chinatown | Nob Hill | North Beach
+Src: https://en.wikipedia.org/wiki/Haight-Ashbury
+Status: ok
+
+#5064
+; WAS: Which black firefly with a cross on its chest is Japan's largest? | Genji
+Q: Which insect chirps by rubbing its wings together?
+A: Cricket | Ladybug | Moth | Ant
+Src: https://en.wikipedia.org/wiki/Cricket_(insect)
+Status: ok
+
+#5066
+; WAS: Which of these is a sake made on Sado Island? | Ekubo
+Q: "Bing" and "Rainier" are kinds of which fruit?
+A: Cherry | Apple | Pear | Grape
+Src: https://en.wikipedia.org/wiki/Bing_cherry
+Status: ok
+
+#5069
+; WAS: In which Kyoto shop was Ryoma Sakamoto killed? | Omiya
+Q: In which Dallas building's window did Oswald wait?
+A: Book Depository | City Hall | Bank tower | Bus station
+Src: https://en.wikipedia.org/wiki/Texas_School_Book_Depository
+Status: ok
+
+#5070
+; WAS: What is the clear head cartilage of salmon or whale called? | Hizu
+Q: What is the soft fat on a whale called?
+A: Blubber | Jelly | Lard | Butter
+Src: https://en.wikipedia.org/wiki/Blubber
+Status: ok
+
+#5071
+; WAS: What kind of ice cream does Sapporo's "Misch House" sell? | Crab
+Q: Which ice cream has chocolate, vanilla and strawberry?
+A: Neapolitan | Rocky Road | Tutti-frutti | Spumoni
+Src: https://en.wikipedia.org/wiki/Neapolitan_ice_cream
+Status: ok
+
+#5072
+; WAS: Mitsubishi's recycled pencil is made from what? | Old paper
+Q: What are aluminum cans most often recycled into?
+A: New cans | Paper | Glass | Pencils
+Src: https://en.wikipedia.org/wiki/Aluminum_can
+Status: ok
+
+#5073
+; WAS: "Mountain whale" is boar meat. Who is "mountain dad"? | Bear
+Q: What is a female chicken called?
+A: Pullet | Chick | Bird | Cock
+Src: https://en.wiktionary.org/wiki/pullet
+Status: ok
+
+#5074
+; WAS: What is the Yamagata Shinkansen called? | Tsubasa
+Q: What kind of spike joined the first US cross-country railroad?
+A: Golden | Silver | Iron | Diamond
+Src: https://en.wikipedia.org/wiki/Golden_spike
+Status: ok
+
+#5075
+; WAS: What is the hottest a disposable hand warmer gets? | 70 C
+Q: At what temperature does water boil at sea level?
+A: 212 F | 100 F | 180 F | 300 F
+Src: https://en.wikipedia.org/wiki/Boiling_point
+Status: ok
+
+#5076
+; WAS: Which berries do kids use as a snow rabbit's eyes? | Nanten
+Q: What do kids usually use for a snowman's nose?
+A: A carrot | A pickle | A banana | An apple
+Src: https://en.wikipedia.org/wiki/Snowman
+Status: ok
+
+#5077
+; WAS: Who signs the order to carry out an execution in Japan? | Justice Min.
+Q: Who signs a bill into law in the US?
+A: The President | Chief Justice | Speaker | Vice President
+Src: https://en.wikipedia.org/wiki/Signing_statement
+Status: ok
+
+#5078
+; WAS: Which of these schools was founded last? | Waseda
+Q: Which Ivy League university is the oldest?
+A: Harvard | Yale | Princeton | Columbia
+Src: https://en.wikipedia.org/wiki/Harvard_University
+Status: ok
+
+#5079
+; WAS: Which word comes from a way of playing the shamisen? | Hade (flashy)
+Q: Which word comes from the ancient Greek theater?
+A: Tragedy | Pizza | Gossip | Yoyo
+Src: https://en.wikipedia.org/wiki/Tragedy
+Status: ok
+
+#5080
+; WAS: Which of these is a real American beer? | Rock'n'Roll
+Q: Which American beer says it's "the King of Beers"?
+A: Budweiser | Coors | Miller | Pabst
+Src: https://en.wikipedia.org/wiki/Budweiser
+Status: ok
+
+#5081
+; WAS: Which of these fish really exists? | Ronin-aji
+Q: Which of these is a real fish?
+A: Lionfish | Bearfish | Moosefish | Otterfish
+Src: https://en.wikipedia.org/wiki/Lionfish
+Status: ok
+
+#5082
+; WAS: Which of these fish really exists? | Montsuki-hagi
+Q: Which of these is a real fish?
+A: Clownfish | Jesterfish | Mimefish | Jugglerfish
+Src: https://en.wikipedia.org/wiki/Amphiprioninae
+Status: ok
+
+#5083
+; WAS: Which of these is a real four-character idiom? | Kishi kaisei
+Q: "A penny saved is a penny ____."
+A: Earned | Spent | Lost | Found
+Src: https://en.wiktionary.org/wiki/a_penny_saved_is_a_penny_earned
+Status: ok
+
+#5085
+; WAS: Which of these prime ministers was once a Socialist? | Zenko Suzuki
+Q: Which US president was once a Hollywood actor?
+A: Ronald Reagan | Gerald Ford | Jimmy Carter | Richard Nixon
+Src: https://en.wikipedia.org/wiki/Ronald_Reagan
+Status: ok
+
+#5086
+; WAS: Which of these was a female emperor? | Saimei
+Q: Who was the first woman on the US Supreme Court?
+A: S. D. O'Connor | R. B. Ginsburg | Hillary Clinton | Janet Reno
+Src: https://en.wikipedia.org/wiki/Sandra_Day_O'Connor
+Status: ok
+
+#5087
+; WAS: What share of Japanese want to be told if they have cancer? | About 60%
+Q: About what share of Americans owned a home in 1995?
+A: About 65% | About 40% | About 85% | About 20%
+Src: https://en.wikipedia.org/wiki/Homeownership_in_the_United_States
+Status: ok
+
+#5088
+; WAS: In which sport is Ryutaro Hashimoto a 5th dan? | Kendo
+Q: Which US president was a college football star at Michigan?
+A: Gerald Ford | Ronald Reagan | Jimmy Carter | Bill Clinton
+Src: https://en.wikipedia.org/wiki/Gerald_Ford
+Status: ok
+
+#5089
+; WAS: Which statue did the Statue of Liberty "marry"? | Columbus
+Q: In which harbor does the Statue of Liberty stand?
+A: New York | Boston | Baltimore | Seattle
+Src: https://en.wikipedia.org/wiki/Statue_of_Liberty
+Status: ok
+
+#5091
+; WAS: Which is a real sake from Kagoshima? | Chintarari
+Q: Which is a real Kentucky bourbon?
+A: Jim Beam | Jim Dandy | Jim Bob | Jim Nasium
+Src: https://en.wikipedia.org/wiki/Jim_Beam
+Status: ok
+
+#5092
+; WAS: What is used to kill liverwort growing in a lawn? | Vinegar
+Q: What is sprinkled on icy sidewalks in winter?
+A: Rock salt | Sugar | Pepper | Flour
+Src: https://en.wikipedia.org/wiki/Road_salt
+Status: ok
+
+#5095
+; WAS: At a sushi shop, what is "amaebi"? | Northern shrimp
+Q: What are small, sweet shrimp from Maine called?
+A: Northern shrimp | Jumbo shrimp | Tiger prawns | Krill
+Src: https://en.wikipedia.org/wiki/Pandalus_borealis
+Status: ok
+
+#5099
+; WAS: Mt. Koya banned women. Which temple welcomed them? | Muroji
+Q: Which US college admitted women first, in 1837?
+A: Oberlin | Harvard | Yale | West Point
+Src: https://en.wikipedia.org/wiki/Oberlin_College
+Status: ok
+
+#5100
+; WAS: In shogi, a bishop turns into a "dragon horse". A rook? | Dragon king
+Q: In chess, what does a pawn usually become on the last row?
+A: A queen | A king | Nothing | A pawn
+Src: https://en.wikipedia.org/wiki/Promotion_(chess)
+Status: ok
+
+#5101
+; WAS: In shogi, a piece you can take any time is a "____ piece". | Pawned
+Q: In chess, what is it called to capture a pawn "in passing"?
+A: En passant | Castling | Check | Gambit
+Src: https://en.wikipedia.org/wiki/En_passant
+Status: ok
+
+#5102
+; WAS: Which bird's "patience bag has burst" in Issa's haiku? | Shrike
+Q: Which bird did Ben Franklin prefer as the US national bird?
+A: Turkey | Robin | Pigeon | Owl
+Src: https://en.wikipedia.org/wiki/Wild_turkey
+Status: ok
+
+#5103
+; WAS: "Making a dog smell kyara" is pointless. What is kyara? | Incense wood
+Q: "Don't cast your ____ before swine."
+A: Pearls | Bread | Coins | Nets
+Src: https://en.wiktionary.org/wiki/cast_pearls_before_swine
+Status: ok
+
+#5104
+; WAS: Which began to mark Emperor Showa's enthronement? | Radio exercises
+Q: Which famous TV show began on NBC in 1952, for mornings?
+A: Today | 60 Minutes | Tonight | Nightline
+Src: https://en.wikipedia.org/wiki/Today_(American_TV_program)
+Status: ok
+
+#5105
+; WAS: About how many kinds of food does Ueno Zoo use? | 70
+Q: What do koalas eat almost nothing but?
+A: Eucalyptus | Bamboo | Ants | Berries
+Src: https://en.wikipedia.org/wiki/Koala
+Status: ok
+
+#5106
+; WAS: What trick does Ueno Zoo's monkey "Hibari" do for food? | Clapping
+Q: Which San Diego killer whale was a big star at SeaWorld?
+A: Shamu | Flipper | Willy | Moby
+Src: https://en.wikipedia.org/wiki/Shamu
+Status: ok
+
+#5107
+; WAS: Which fruit helps hangovers and gives a preservative? | Persimmon
+Q: Which tomato-and-vodka drink is a "hair of the dog" cure?
+A: Bloody Mary | Screwdriver | Margarita | Mint Julep
+Src: https://en.wikipedia.org/wiki/Bloody_Mary_(cocktail)
+Status: ok
+
+#5110
+; WAS: Newspaper coupons can give at most what discount? | 50%
+Q: What is the US sales tax in Oregon?
+A: 0% | 5% | 10% | 15%
+Src: https://en.wikipedia.org/wiki/Sales_taxes_in_the_United_States
+Status: ok
+
+#5111
+; WAS: Which was a real prize from Morinaga's Chocoball? | Green turtle
+Q: Which snack has had a toy prize in the box since 1912?
+A: Cracker Jack | Twinkies | Oreos | Doritos
+Src: https://en.wikipedia.org/wiki/Cracker_Jack
+Status: ok
+
+#5112
+; WAS: "Mizoochi", the pit of the stomach, is which animal's tail? | Pigeon
+Q: What is the bony bump at the front of a man's throat called?
+A: Adam's apple | Eve's pear | Noah's nose | Cain's chin
+Src: https://en.wikipedia.org/wiki/Adam's_apple
+Status: ok
+
+#5113
+; WAS: What do Yuji Oda, Eisaku Yoshida and T. Karasawa share? | Blood type
+Q: What do Clark Kent and Bruce Wayne have in common?
+A: Secret identity | Same city | Same job | Same car
+Src: https://en.wikipedia.org/wiki/Secret_identity
+Status: ok
+
+#5119
+; WAS: Tokyo's airport code is TYO. What is Okinawa's? | OKA
+Q: What is the airport code of Los Angeles?
+A: LAX | LOS | LAA | LAN
+Src: https://en.wikipedia.org/wiki/Los_Angeles_International_Airport
+Status: ok
+
+#5124
+; WAS: How long is a giant roll of toilet paper at Narita Airport? | About 1,000 m
+Q: How tall is the Statue of Liberty from base to torch?
+A: About 46 m | About 10 m | About 100 m | About 200 m
+Src: https://en.wikipedia.org/wiki/Statue_of_Liberty
+Status: ok
+
+#5125
+; WAS: Ozawa and Hashimoto both graduated from which university? | Keio
+Q: Which Ivy League university is in New Haven, Connecticut?
+A: Yale | Harvard | Princeton | Cornell
+Src: https://en.wikipedia.org/wiki/Yale_University
+Status: ok
+
+#5128
+; WAS: How many star signs share an animal with the Chinese zodiac? | 2
+Q: Which Chinese zodiac animal is 1995?
+A: Pig | Dragon | Monkey | Horse
+Src: https://en.wikipedia.org/wiki/Pig_(zodiac)
+Status: ok
+
+#5131
+; WAS: What is the age limit for the JOCV volunteers today? | 39
+Q: What is the minimum age to be US president?
+A: 35 | 30 | 40 | 21
+Src: https://en.wikipedia.org/wiki/President_of_the_United_States
+Status: ok
+
+#5133
+; WAS: What is striking flint to bless someone setting out? | Kiribi
+Q: What do you throw at newlyweds as they leave the church?
+A: Rice | Flour | Pennies | Pies
+Src: https://en.wikipedia.org/wiki/Wedding
+Status: ok
+
+#5134
+; WAS: "Kids are children of the wind." Adults are children of what? | Fire
+Q: "Children should be seen and not ____."
+A: Heard | Fed | Washed | Spanked
+Src: https://en.wiktionary.org/wiki/children_should_be_seen_and_not_heard
+Status: ok
+
+#5135
+; WAS: In which country was the old kids' show "Boo Foo Woo" set? | Mexico
+Q: In which country was the cartoon "Speedy Gonzales" set?
+A: Mexico | Spain | Brazil | Peru
+Src: https://en.wikipedia.org/wiki/Speedy_Gonzales
+Status: ok
+
+#5136
+; WAS: Within how many days must a birth be registered in Japan? | 14
+Q: Which famous card does a US baby get to work and pay taxes?
+A: Social Security | Green card | Library card | Credit card
+Src: https://en.wikipedia.org/wiki/Social_Security_number
+Status: ok
+
+#5137
+; WAS: Which prewar group used cooking aprons as a uniform? | Women's Defense
+Q: Which WWII poster heroine said "We Can Do It!"?
+A: Rosie | Betty | Wanda | Lucy
+Src: https://en.wikipedia.org/wiki/Rosie_the_Riveter
+Status: ok
+
+#5139
+; WAS: What are the flowers offered to the dead at a funeral? | Choka
+Q: Which white flowers are traditional at funerals?
+A: Lilies | Sunflowers | Dandelions | Cacti
+Src: https://en.wikipedia.org/wiki/Lilium
+Status: ok
+
+#5141
+; WAS: "A year of many fireflies brings ____." | Floods
+Q: "Red sky at night, sailor's ____."
+A: Delight | Fright | Light | Night
+Src: https://en.wikipedia.org/wiki/Red_sky_at_morning
+Status: ok
+
+#5142
+; WAS: Which body part is nicknamed the "sexy diamond"? | Calves
+Q: Which body part is "the windows to the soul"?
+A: Eyes | Hands | Feet | Teeth
+Src: https://en.wiktionary.org/wiki/the_eyes_are_the_window_to_the_soul
+Status: ok
+
+#5143
+; WAS: Which meat is slangily called "ketobashi"? | Horse
+Q: Veal is the meat of what?
+A: Calf | Lamb | Piglet | Duck
+Src: https://en.wikipedia.org/wiki/Veal
+Status: ok
+
+#5145
+; WAS: "Many dreams often come to ____." | Nothing
+Q: "Be careful what you ____ for."
+A: Wish | Ask | Look | Pay
+Src: https://en.wiktionary.org/wiki/be_careful_what_you_wish_for
+Status: ok

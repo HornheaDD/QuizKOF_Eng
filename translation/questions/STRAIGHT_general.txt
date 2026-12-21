@@ -9067,6 +9067,606 @@ A: Wakayama | Hokkaido | Nagasaki | Okinawa
 Q: Koriyama is in Fukushima. Where is Yamato-Koriyama?
 A: Nara | Tokyo | Kyoto | Hokkaido
 
+#5046
+; JP: 結婚してから２５年目は「銀婚式」では３０年目は？ | 真珠婚式 / オパール婚式 / 珊瑚婚式 / 金婚式
+; K
+Q: The 25th anniversary is silver. What is the 30th?
+A: Pearl | Opal | Coral | Gold
+
+#5047
+; JP: 気体分子が高度で電離した状態の事を何という？ | プラズマ / イナズマ / レトルト / チルド
+; K
+Q: What is a gas whose molecules are highly ionized called?
+A: Plasma | Lightning | Retort | Chilled
+
+#5048
+; JP: 原油採取量が最も多い都道府県は？ | 新潟県 / 山形県 / 秋田県 / 石川県
+; R
+Q: Which prefecture produces the most crude oil?
+A: Niigata | Yamagata | Akita | Ishikawa
+
+#5049
+; JP: 現在の茶室はある広さを標準としているが、その広さは何畳？ | ４畳半 / ３畳 / ６畳 / ２畳
+; R
+Q: How many tatami mats is a standard tea room?
+A: 4.5 | 3 | 6 | 2
+
+#5050
+; JP: 語源がフランス語の野菜は？ | ピーマン / パセリ / キャベツ / ゴボウ
+; R - "piman", from the French "piment"
+Q: Which vegetable's Japanese name comes from French?
+A: Bell pepper | Parsley | Cabbage | Burdock
+
+#5051
+; JP: 向い風の反対は追い風ですが、逆風の反対を何という？ | 順風 / 春風 / 清風 / 送風
+; R
+Q: Headwind's opposite is tailwind. What is "gyakufu"'s opposite?
+A: Junpu | Shunpu | Seifu | Sofu
+
+#5052
+; JP: 江ノ電の「一日フリー乗車券」の　名称は？ | のりおくん / のってけさん / のれそうくん / のりこさん
+; R
+Q: What is the Enoden railway's one-day pass called?
+A: Noriori-kun | Notteke-san | Noresou-kun | Noriko-san
+
+#5053
+; JP: 江戸歌舞伎の人気者で、寿司の　　詰合せの名前にもなっているのは？ | 助六 / 元禄 / 六郎 / 清六
+; R
+Q: Which Edo kabuki hero gave his name to a sushi set?
+A: Sukeroku | Genroku | Rokuro | Seiroku
+
+#5054
+; JP: 江戸時代、大名や将軍のおかかえの医者のことを何と言った？ | 御典医 / 名医 / 大名医 / 代官医
+; R
+Q: What was a shogun's or lord's own doctor called?
+A: Gotenni | Meii | Daimyoi | Daikan'i
+
+#5055
+; JP: 江戸時代で、大名と言えば[?][?]万石以上の領国を持つものを指す？ | １ / １０ / １００ / ０．１
+; R
+Q: An Edo daimyo was a lord of at least how many koku?
+A: 10,000 | 100,000 | 1,000,000 | 1,000
+
+#5056
+; JP: 江戸時代に「江戸わずらい」といわれた病気は？ | 脚気 / 天然痘 / コレラ / 糖尿病
+; R
+Q: Which illness was called "the Edo sickness"?
+A: Beriberi | Smallpox | Cholera | Diabetes
+
+#5057
+; JP: 江戸時代の医者で日本初の麻酔手術を成功させたといわれる人は？ | 華岡青州 / 野口秀世 / 平賀源内 / ブラックジャック
+; R
+Q: Which Edo doctor did Japan's first surgery under anesthesia?
+A: Seishu Hanaoka | Hideyo Noguchi | Gennai Hiraga | Black Jack
+
+#5058
+; JP: 考えだした人の名前が付いた三平汁はどこの都道府県の郷土料理？ | 北海道 / 沖縄県 / 長崎県 / 高知県
+; R
+Q: Sanpei-jiru soup, named after its creator, is from where?
+A: Hokkaido | Okinawa | Nagasaki | Kochi
+
+#5059
+; JP: 香辛料「クローブ」は、[?][?]科の　植物？ | フトモモ / フクラハギ / クルブシ / ツマサキ
+; K - the wrong answers are body parts that sound similar
+Q: The spice clove belongs to which plant family?
+A: Myrtle | Calf | Ankle | Tiptoe
+
+#5060
+; JP: 高い尖塔アーチを基本にした１２世紀中頃のヨーロッパの建築様式を？ | ゴシック様式 / ジャポニズム様式 / ロココ様式 / ポップアート様式
+; K
+Q: Which 12th-century European style used tall pointed arches?
+A: Gothic | Japonisme | Rococo | Pop art
+
+#5061
+; JP: 国会の議員席にある名前が書かれた黒い四角柱の正式名称を？ | 氏名標 / 名前の塔 / 本名標 / 議員標
+; R
+Q: What is the black name block at each Diet member's seat called?
+A: Shimeihyo | Name tower | Real-name block | Member block
+
+#5062
+; JP: 国定公園を管理しているのは？ | 所在の都道府県 / 国土庁 / 環境庁 / 市町村
+; R
+Q: Who manages Japan's quasi-national parks?
+A: Prefectures | Land Agency | Environment Ag. | Towns
+
+#5063
+; JP: 国木田独歩の小説「武蔵野」の　　「武蔵野」は現在のどこ？ | 渋谷 / 上野 / 池袋 / 新宿
+; R
+Q: Doppo's story "Musashino" is set in today's what?
+A: Shibuya | Ueno | Ikebukuro | Shinjuku
+
+#5064
+; JP: 黒い色で胸に十字形の紋がある、　日本で最も大きいホタルは？ | ゲンジボタル / ヘイケホタル / トクガワホタル / 富士屋ホタル
+; R
+Q: Which black firefly with a cross on its chest is Japan's largest?
+A: Genji | Heike | Tokugawa | Fujiya
+
+#5065
+; JP: 根拠のない噂話の意味の「デマ」を略さずに正式に言うと？ | デマゴギー / デマカセー / デマダヨー / デマデス
+; K
+Q: "Dema", Japanese for a false rumor, is short for what?
+A: Demagogy | Demakase | Demadayo | Demadesu
+
+#5066
+; JP: 次のうち、佐渡ヶ島で造られている日本酒は？ | えくぼ / いぼ / やえば / ふたえ
+; R - ekubo = dimple; the others are wart, snaggletooth and double eyelid
+Q: Which of these is a sake made on Sado Island?
+A: Ekubo | Ibo | Yaeba | Futae
+
+#5067
+; JP: 最も面積の狭い星座は？ | 南十字星 / コンパス座 / 子馬座 / ねずみ座
+; K
+Q: Which is the smallest constellation?
+A: Southern Cross | Compass | Little Horse | Mouse
+
+#5068
+; JP: 次のうち、最愛の恋人に贈っては　いけない花は？ | 黄色いバラ / 赤いバラ / 白いバラ / 黒いバラ
+; K
+Q: Which flower should you NOT give to your true love?
+A: Yellow rose | Red rose | White rose | Black rose
+
+#5069
+; JP: 坂本竜馬が最後を遂げたのは京都の何というお店？ | 近江屋 / 池田屋 / 寺田屋 / 大黒屋
+; R
+Q: In which Kyoto shop was Ryoma Sakamoto killed?
+A: Omiya | Ikedaya | Teradaya | Daikokuya
+
+#5070
+; JP: 鮭や鯨などの頭部の半透明の軟骨を何と呼ぶ？ | 氷頭 / 水晶頭 / 油頭 / 寒天頭
+; R
+Q: What is the clear head cartilage of salmon or whale called?
+A: Hizu | Suishozu | Aburazu | Kantenzu
+
+#5071
+; JP: 札幌の店「ミッシュハウス」で、　売っているアイスクリームは？ | カニ入りアイス / イカ入りアイス / タコ入りアイス / ウニ入りアイス
+; R
+Q: What kind of ice cream does Sapporo's "Misch House" sell?
+A: Crab | Squid | Octopus | Sea urchin
+
+#5072
+; JP: 三菱鉛筆から発売されたリサイクル鉛筆。何を再生したもの？ | 古紙 / 割箸 / 空き缶 / 車のバンパー
+; R
+Q: Mitsubishi's recycled pencil is made from what?
+A: Old paper | Chopsticks | Empty cans | Car bumpers
+
+#5073
+; JP: 山くじらといえば猪の肉ですが、　山親父といえばどんな動物のこと？ | 熊 / 猿 / ゴリラ / タヌキ
+; R
+Q: "Mountain whale" is boar meat. Who is "mountain dad"?
+A: Bear | Monkey | Gorilla | Raccoon dog
+
+#5074
+; JP: 山形新幹線の愛称は？ | つばさ / つばめ / のぞみ / ざおう
+; R
+Q: What is the Yamagata Shinkansen called?
+A: Tsubasa | Tsubame | Nozomi | Zao
+
+#5075
+; JP: 使い捨てカイロの最高温度は？ | ７０度 / ６０度 / ５０度 / ４０度
+; R
+Q: What is the hottest a disposable hand warmer gets?
+A: 70 C | 60 C | 50 C | 40 C
+
+#5076
+; JP: 子供たちが作る雪ウサギの目に使うのは、一般に何と言う植物の実？ | 南天 / 梅 / さくらんぼ / リンゴ
+; R
+Q: Which berries do kids use as a snow rabbit's eyes?
+A: Nanten | Plum | Cherry | Apple
+
+#5077
+; JP: 死刑執行の執行命令書にサインする人は？ | 法務大臣 / 内閣官房長官 / 最高裁判所長官 / 内閣総理大臣
+; R
+Q: Who signs the order to carry out an execution in Japan?
+A: Justice Min. | Cabinet Sec. | Chief Justice | Prime Minister
+
+#5078
+; JP: 開校したのが最も遅いのは、　　　次のうちどれ？ | 早稲田大学 / 東京大学 / 学習院大学 / 明治大学
+; R
+Q: Which of these schools was founded last?
+A: Waseda | Univ. of Tokyo | Gakushuin | Meiji
+
+#5079
+; JP: 次のうち、三味線の演奏法からできた言葉は？ | はで / やかましい / みえ / うっとり
+; R
+Q: Which word comes from a way of playing the shamisen?
+A: Hade (flashy) | Yakamashii | Mie | Uttori
+
+#5080
+; JP: 次のうち実際にあるアメリカビールの銘柄は？ | ロックン・ロール / ヘヴィ・メタル / パンク・ロック / テクノ・ロック
+; R - unverified
+Q: Which of these is a real American beer?
+A: Rock'n'Roll | Heavy Metal | Punk Rock | Techno Rock
+
+#5081
+; JP: 次のうち、実際にいる魚は？ | ロウニンアジ / ブシアジ / チョウニンアジ / ノウミンアジ
+; R - "ronin" mackerel; the others are samurai, townsman and farmer
+Q: Which of these fish really exists?
+A: Ronin-aji | Bushi-aji | Chonin-aji | Nomin-aji
+
+#5082
+; JP: 次のうち、実際にいる魚は？ | モンツキハギ / タキシードハギ / カミシモハギ / 着流しハギ
+; R - montsuki = crested kimono; the others are tuxedo, kamishimo and kinagashi
+Q: Which of these fish really exists?
+A: Montsuki-hagi | Tuxedo-hagi | Kamishimo-hagi | Kinagashi-hagi
+
+#5083
+; JP: 次のうち、正しい四文字熟語は？ | 起死回生 / 竹脇無我 / 疑心暗記 / 意心伝心
+; R - Takewaki Muga is an actor
+Q: Which of these is a real four-character idiom?
+A: Kishi kaisei | Takewaki Muga | Gishin anki | Ishin denshin
+
+#5084
+; JP: 次のアフリカの国の中で海に面しているのは？ | ザイール / ウガンダ / ジンバブエ / ニジェール
+; K
+Q: Which of these African countries has a coastline?
+A: Zaire | Uganda | Zimbabwe | Niger
+
+#5085
+; JP: 次の総理大臣の内、一時、社会党に属していたことがあるのは？ | 鈴木善幸 / 田中角栄 / 吉田茂 / 大平正芳
+; R
+Q: Which of these prime ministers was once a Socialist?
+A: Zenko Suzuki | Kakuei Tanaka | Shigeru Yoshida | M. Ohira
+
+#5086
+; JP: 次の天皇のうち、女性の天皇は？ | 斉明天皇 / 朱雀天皇 / 冷泉天皇 / 後花園天皇
+; R
+Q: Which of these was a female emperor?
+A: Saimei | Suzaku | Reizei | Go-Hanazono
+
+#5087
+; JP: 自分自身への「ガン告知」を望んでいる日本人の割合は？ | 約６割 / 約４割 / 約８割 / ２割
+; R
+Q: What share of Japanese want to be told if they have cancer?
+A: About 60% | About 40% | About 80% | About 20%
+
+#5088
+; JP: 自民党の橋本龍太郎氏が５段の段位を持っているスポーツとは？ | 剣道 / ゲートボール / 合気道 / 柔道
+; R
+Q: In which sport is Ryutaro Hashimoto a 5th dan?
+A: Kendo | Gateball | Aikido | Judo
+
+#5089
+; JP: 自由の女神像が、結婚した相手の像は何？ | コロンブス / ケネディ / ワシントン / スーパーマン
+; R
+Q: Which statue did the Statue of Liberty "marry"?
+A: Columbus | Kennedy | Washington | Superman
+
+#5090
+; JP: 実の形でワシントン、セイロン、　ランチ等の種類がある果物は？ | パパイア / ナシ / ミカン / リンゴ
+; K - unverified
+Q: Washington, Ceylon and ranch are kinds of which fruit?
+A: Papaya | Pear | Mandarin | Apple
+
+#5091
+; JP: 実際にある鹿児島の銘酒は？ | チンタラリ / ポンポコリン / タリラリラ / スッテケテ
+; R
+Q: Which is a real sake from Kagoshima?
+A: Chintarari | Ponpokorin | Tarirari | Sutteket
+
+#5092
+; JP: 芝生の上に生えたゼニゴケを　　　駆除するのに使われるのは？ | 酢 / 砂糖 / 味噌 / しょうゆ
+; R
+Q: What is used to kill liverwort growing in a lawn?
+A: Vinegar | Sugar | Miso | Soy sauce
+
+#5093
+; JP: 酒の作り方で分けると、ウイスキーやブランデーは[?][?]酒？ | 蒸留 / 醸造 / 洋 / 純米
+; K
+Q: By how they are made, whisky and brandy are what?
+A: Distilled | Brewed | Western | Pure rice
+
+#5094
+; JP: 酒の作り方で分けると、日本酒、　ワイン、ビールは[?][?]酒？ | 醸造 / 蒸留 / 果実 / 純米
+; K
+Q: By how they are made, sake, wine and beer are what?
+A: Brewed | Distilled | Fruit | Pure rice
+
+#5095
+; JP: 寿司屋で「甘エビ」と呼ばれるのは何？ | ホッコクアカエビ / オトヒメエビ / クルマエビ / 伊勢エビ
+; R
+Q: At a sushi shop, what is "amaebi"?
+A: Northern shrimp | Princess shrimp | Kuruma prawn | Spiny lobster
+
+#5096
+; JP: 樹皮から「とりもち」を採る常緑低木のそよご（冬青）は何科の植物？ | モチノキ科 / マメ科 / ナデシコ科 / キク科
+; K
+Q: Soyogo, whose bark gives birdlime, is in which family?
+A: Holly | Bean | Pink | Daisy
+
+#5097
+; JP: 出生数と死亡数が全く同じで、増減のない状態を何という？ | 静止人口 / 水平人口 / 理想人口 / 安定人口
+; K
+Q: What is a population with births equal to deaths called?
+A: Stationary | Level | Ideal | Stable
+
+#5098
+; JP: 初の世界一周航海をしたマゼランはどこの国の人？ | ポルトガル / スーダン / 韓国 / インド
+; K
+Q: What nationality was the explorer Magellan?
+A: Portuguese | Sudanese | Korean | Indian
+
+#5099
+; JP: 女人禁制の高野山に対し女性の参拝を許し、女人高野と呼ばれた寺は？ | 室生寺 / 秋篠寺 / 不退寺 / 大和寺
+; R
+Q: Mt. Koya banned women. Which temple welcomed them?
+A: Muroji | Akishinodera | Futaiji | Yamatodera
+
+#5100
+; JP: 将棋の駒で角の裏には「竜馬」と　書いてありますが、飛車の裏には？ | 龍王 / 龍将 / 龍郎 / 龍子
+; R
+Q: In shogi, a bishop turns into a "dragon horse". A rook?
+A: Dragon king | Dragon general | Dragon boy | Dragon girl
+
+#5101
+; JP: 将棋用語で、必要な時いつでも　　取れる状態の駒は[?][?]駒？ | 質 / 貯金 / 年金 / 蔵
+; R
+Q: In shogi, a piece you can take any time is a "____ piece".
+A: Pawned | Savings | Pension | Storehouse
+
+#5102
+; JP: 一茶の句で「堪忍袋やぶれたか」と詠まれている鳥は？ | モズ / スズメ / ツル / チドリ
+; R
+Q: Which bird's "patience bag has burst" in Issa's haiku?
+A: Shrike | Sparrow | Crane | Plover
+
+#5103
+; JP: 少しも効果のないことをいう「犬に伽羅きかす」の「伽羅」とは何？ | 香木 / 酒 / 説法 / 笛
+; R
+Q: "Making a dog smell kyara" is pointless. What is kyara?
+A: Incense wood | Sake | Sermon | Flute
+
+#5104
+; JP: 昭和天皇・即位の礼の記念行事と　して始まったのは？ | ラジオ体操 / プロ野球 / 箱根駅伝 / 国民体育大会
+; R
+Q: Which began to mark Emperor Showa's enthronement?
+A: Radio exercises | Pro baseball | Hakone Ekiden | National Games
+
+#5105
+; JP: 上野動物園で扱っているエサの種類は、どれ位ある？ | 約７０種類 / 約１７０種類 / 約２７０種類 / 約１７種類
+; R
+Q: About how many kinds of food does Ueno Zoo use?
+A: 70 | 170 | 270 | 17
+
+#5106
+; JP: 上野動物園の日本ザル「ひばり」がエサをねだる時の芸は？ | 手拍子 / おじぎ / あかんべ / ダンス
+; R
+Q: What trick does Ueno Zoo's monkey "Hibari" do for food?
+A: Clapping | Bowing | Making faces | Dancing
+
+#5107
+; JP: 食べると二日酔いに効果があり加工すると防腐剤の原料になるのは？ | 柿 / キウイ / 栗 / 桃
+; R
+Q: Which fruit helps hangovers and gives a preservative?
+A: Persimmon | Kiwi | Chestnut | Peach
+
+#5108
+; JP: 食後酒を表す「ディジェスティフ」とは、ラテン語で何の意味？ | 消化促進 / 精神安定 / 血液循環 / 食欲旺盛
+; K
+Q: What does "digestif", an after-dinner drink, mean?
+A: Aids digestion | Calms nerves | Blood flow | Appetite
+
+#5109
+; JP: 食品添加物の中で、安息香酸といえば？ | 保存料 / 着色料 / 酸味料 / 甘味料
+; K
+Q: What is benzoic acid used for as a food additive?
+A: Preservative | Coloring | Acidity | Sweetener
+
+#5110
+; JP: 新聞の「クーポン広告」の割引率の限定は表示価格の何パーセント？ | ５０％ / １５％ / ３０％ / ７０％
+; R
+Q: Newspaper coupons can give at most what discount?
+A: 50% | 15% | 30% | 70%
+
+#5111
+; JP: 森永チョコボールの景品に、本当にあったのは？ | ミドリガメ / イグアナ / ワニ / マムシ
+; R
+Q: Which was a real prize from Morinaga's Chocoball?
+A: Green turtle | Iguana | Crocodile | Viper
+
+#5112
+; JP: 人間のお腹にある「みぞおち」、　漢字で書くと何の尾と書く？ | 鳩尾 / 狸尾 / 亀尾 / 狐尾
+; R
+Q: "Mizoochi", the pit of the stomach, is which animal's tail?
+A: Pigeon | Raccoon dog | Turtle | Fox
+
+#5113
+; JP: 人気俳優の織田裕二、吉田栄作、　唐沢寿明。この三人の共通点は？ | 血液型 / 星座 / 出身地 / 所属会社
+; R
+Q: What do Yuji Oda, Eisaku Yoshida and T. Karasawa share?
+A: Blood type | Star sign | Hometown | Agency
+
+#5114
+; JP: 刃物の製造で、世界的に知られる　ドイツの工業都市は？ | ゾーリンゲン / クツリンゲン / セッタリンゲン / タビリンゲン
+; K - the others are puns on shoes, sandals and socks
+Q: Which German city is famous for its knives?
+A: Solingen | Kutsulingen | Settalingen | Tabilingen
+
+#5115
+; JP: 数学の世界的賞・フィールズ賞に名を残すフィールズはどこの国の人？ | カナダ / アメリカ / イギリス / 香港
+; K
+Q: The Fields Medal is named after a man from where?
+A: Canada | USA | Britain | Hong Kong
+
+#5116
+; JP: 世界で初めて、１７５２年に近代的な動物園が開園した都市は？ | ウィーン / ロンドン / パリ / 江戸
+; K
+Q: Which city opened the first modern zoo, in 1752?
+A: Vienna | London | Paris | Edo
+
+#5117
+; JP: 世界で初めてガス会社が設立された町といえばどこ？ | ロンドン / ニューヨーク / アラスカ / 東京
+; K
+Q: In which city was the world's first gas company?
+A: London | New York | Alaska | Tokyo
+
+#5118
+; JP: 世界の主な都市空港コードでグアムは「ＧＵＭ］，では香港は？ | ＨＫＧ / ＨＢＣ / ＮＨＫ / ＦＭＷ
+; K
+Q: Guam's airport code is GUM. What is Hong Kong's?
+A: HKG | HBC | NHK | FMW
+
+#5119
+; JP: 世界の主な都市空港コードで、東京は「ＴＹＯ］，では沖縄は？ | ＯＫＡ / ＡＮＢ / ＡＢＣ / ＯＫ
+; R
+Q: Tokyo's airport code is TYO. What is Okinawa's?
+A: OKA | ANB | ABC | OK
+
+#5120
+; JP: 世界最小の本に書かれているのは？ | 童話 / 詩 / 漫画 / 戯曲
+; K - unverified
+Q: What is written in the world's smallest book?
+A: A fairy tale | Poems | A comic | A play
+
+#5121
+; JP: 世界三大美女の一人で、酢に真珠を溶かして飲んだと伝えられる人は？ | クレオパトラ / 小野小町 / 楊貴妃 / 美空ひばり
+; K
+Q: Which great beauty is said to have drunk pearls in vinegar?
+A: Cleopatra | Ono no Komachi | Yang Guifei | Hibari Misora
+
+#5122
+; JP: 世界初の動力飛行に成功したライト兄弟の兄はウィルバー、では弟は？ | オービル / 二郎 / メルセデス / イカンガー
+; K
+Q: The elder Wright brother was Wilbur. The younger?
+A: Orville | Jiro | Mercedes | Ikangaa
+
+#5123
+; JP: 成人の血液量はだいたいどれ位？ | ４〜５リットル / ２〜３リットル / ６〜７リットル / ８〜９リットル
+; K
+Q: About how much blood does an adult have?
+A: 4-5 liters | 2-3 liters | 6-7 liters | 8-9 liters
+
+#5124
+; JP: 成田空港の公衆トイレの巨大な　　トイレットペーパーの長さは？ | 約千メートル / 約百メートル / 約２千メートル / 約５百メートル
+; R
+Q: How long is a giant roll of toilet paper at Narita Airport?
+A: About 1,000 m | About 100 m | About 2,000 m | About 500 m
+
+#5125
+; JP: 政治家で小沢一郎、橋本龍太郎と　いえば[?][?]大学の出身？ | 慶応 / 早稲田 / 東京 / 京都
+; R
+Q: Ozawa and Hashimoto both graduated from which university?
+A: Keio | Waseda | Tokyo | Kyoto
+
+#5126
+; JP: 星占い。蟹座の守護星は？ | 月 / 土星 / 水星 / 海王星
+; K
+Q: In astrology, which body rules Cancer?
+A: Moon | Saturn | Mercury | Neptune
+
+#5127
+; JP: 星占い。獅子座の守護星は？ | 太陽 / 金星 / 天王星 / 月
+; K
+Q: In astrology, which body rules Leo?
+A: Sun | Venus | Uranus | Moon
+
+#5128
+; JP: 星占いの十二星座の中で、十二支と共通する数は？ | ２つ / ３つ / １つ / ４つ
+; R - Taurus/ox and Aries/sheep
+Q: How many star signs share an animal with the Chinese zodiac?
+A: 2 | 3 | 1 | 4
+
+#5129
+; JP: 生後間もない赤ちゃんの頭頂部に　ある柔らかい部分の通称は？ | 泉門 / 赤門 / 軟門 / 頭門
+; K
+Q: What is the soft spot on top of a baby's head called?
+A: Fontanel | Red gate | Soft gate | Head gate
+
+#5130
+; JP: 聖ソフィア寺院、トプカプ宮殿と　いえば、どこの観光名所？ | イスタンブール / ブカレスト / ローマ / 香港
+; K
+Q: Hagia Sophia and Topkapi Palace are sights of which city?
+A: Istanbul | Bucharest | Rome | Hong Kong
+
+#5131
+; JP: 青年海外協力隊の現在の年齢制限は満何歳まで？ | ３９歳 / ２９歳 / ４９歳 / ５９歳
+; R
+Q: What is the age limit for the JOCV volunteers today?
+A: 39 | 29 | 49 | 59
+
+#5132
+; JP: 青函トンネルは約何キロある？ | 約５４キロ / 約１４キロ / 約１５４キロ / 約４キロ
+; K
+Q: About how long is the Seikan Tunnel?
+A: 54 km | 14 km | 154 km | 4 km
+
+#5133
+; JP: 昔、旅立ちの時などに清めの火打ち石を打ち付けることを？ | 切り火 / 石つぶて / 縁起もん / 送り火
+; R
+Q: What is striking flint to bless someone setting out?
+A: Kiribi | Ishitsubute | Engimon | Okuribi
+
+#5134
+; JP: 昔から「子供は風の子」といいますが、大人は何の子と言われた？ | 火の子 / 水の子 / 酒の子 / 光の子
+; R
+Q: "Kids are children of the wind." Adults are children of what?
+A: Fire | Water | Sake | Light
+
+#5135
+; JP: 昔の子供番組「ブーフーウー」の　舞台に設定されていた南米の国は？ | メキシコ / ブラジル / オーストラリア / モンゴル
+; R
+Q: In which country was the old kids' show "Boo Foo Woo" set?
+A: Mexico | Brazil | Australia | Mongolia
+
+#5136
+; JP: 赤ちゃんの出生届は何日以内に　　出さなければならない？ | １４日以内 / ７日以内 / ２０日以内 / ３０日以内
+; R
+Q: Within how many days must a birth be registered in Japan?
+A: 14 | 7 | 20 | 30
+
+#5137
+; JP: 戦前、割烹着をユニホームとして　採用した会は？ | 大日本国防婦人会 / 全国労働者連合会 / 全日本女性の会 / 自由と平和の会
+; R
+Q: Which prewar group used cooking aprons as a uniform?
+A: Women's Defense | Workers' Union | All-Japan Women | Freedom & Peace
+
+#5138
+; JP: 全長２４０キロの世界最大の鍾乳洞があるケンタッキー州の国立公園は | マンモスケイブ / ウルトラケイブ / スーパーケイブ / ブチョウケイブ
+; K
+Q: Which Kentucky park has the world's longest cave system?
+A: Mammoth Cave | Ultra Cave | Super Cave | Butcho Cave
+
+#5139
+; JP: 葬儀などのとき、死者に供えられる生花や花輪を何という？ | 弔花 / 霊花 / 仏花 / 幽霊花
+; R
+Q: What are the flowers offered to the dead at a funeral?
+A: Choka | Reika | Butsuka | Yureika
+
+#5140
+; JP: 臓器移植手術などで臓器を提供する側の人のことを英語で何という？ | ドナー / ゾナー / オナー / ツナー
+; K
+Q: In organ transplants, what is the giver called?
+A: Donor | Zonor | Onor | Tunor
+
+#5141
+; JP: 俗に、「蛍多き年は[?][?]あり」？ | 洪水 / 噴火 / 冷夏 / 地震
+; R
+Q: "A year of many fireflies brings ____."
+A: Floods | Eruptions | Cool summer | Earthquakes
+
+#5142
+; JP: 俗に「セクシーダイヤモンド」と　呼ばれる体の部分は？ | ふくらはぎ / ふともも / おしり / 背中
+; R
+Q: Which body part is nicknamed the "sexy diamond"?
+A: Calves | Thighs | Buttocks | Back
+
+#5143
+; JP: 俗に「蹴飛」と呼ばれる肉は？ | 馬肉 / 牛肉 / 鹿肉 / 兎肉
+; R - "kicker"
+Q: Which meat is slangily called "ketobashi"?
+A: Horse | Beef | Venison | Rabbit
+
+#5144
+; JP: 俗に「千里行って千里帰る」と、　いわれる動物は？ | 虎 / 熊 / ゴリラ / カメ
+; K
+Q: Which animal "goes 1,000 ri and returns 1,000 ri"?
+A: Tiger | Bear | Gorilla | Turtle
+
+#5145
+; JP: 俗に「夢多ければ[?][?]になること　多し」と言う？ | 空 / 幸 / 金 / 実
+; R
+Q: "Many dreams often come to ____."
+A: Nothing | Happiness | Money | Fruit
+
 ; ---- General knowledge, tier 3 ----
 #5442
 Q: What is Saigon, in former South Vietnam, called now?
