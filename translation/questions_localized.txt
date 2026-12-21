@@ -17202,3 +17202,171 @@ Q: Which Scottish dish is cooked in a sheep's stomach?
 A: Haggis | Black pudding | Scotch egg | Shepherd's pie
 Src: https://en.wikipedia.org/wiki/Haggis
 Status: ok
+
+#5662
+; WAS: Which fish family does the kibinago belong to? | Round herring
+Q: Which fish is famous in Cajun "blackened" cooking?
+A: Redfish | Tuna | Salmon | Trout
+Src: https://en.wikipedia.org/wiki/Blackening_(cooking)
+Status: ok
+
+#5663
+; WAS: Which people brought asparagus to Japan? | Dutch
+Q: Which California town calls itself the garlic capital?
+A: Gilroy | Fresno | Napa | Salinas
+Src: https://en.wikipedia.org/wiki/Gilroy,_California
+Status: ok
+
+#5664
+; WAS: Which delicacy is made of sweetfish guts and salt? | Uruka
+Q: Which fish sauce did the ancient Romans love?
+A: Garum | Pesto | Tabasco | Ketchup
+Src: https://en.wikipedia.org/wiki/Garum
+Status: ok
+
+#5665
+; WAS: Which vegetable is used for senmaizuke pickles? | Shogoin turnip
+Q: Which pickled cabbage goes on a Reuben sandwich?
+A: Sauerkraut | Kimchi | Coleslaw | Relish
+Src: https://en.wikipedia.org/wiki/Reuben_sandwich
+Status: ok
+
+#5666
+; WAS: In Kanto, what is a yellowtail called just before "buri"? | Warasa
+Q: What are young eels called?
+A: Elvers | Smolts | Tadpoles | Fry
+Src: https://en.wiktionary.org/wiki/elver
+Status: ok
+
+#5667
+; WAS: What was the "French manju" sold in Tokyo in 1877? | Cream puff
+Q: Which French cream puff is often served with chocolate sauce?
+A: Profiterole | Eclair | Croissant | Brioche
+Src: https://en.wikipedia.org/wiki/Profiterole
+Status: ok
+
+#5668
+; WAS: What is rice that needs no washing before cooking called? | Musenmai
+Q: Which rice brand cooks in about five minutes?
+A: Minute Rice | Rice-A-Roni | Uncle Ben's | Zatarain's
+Src: https://en.wikipedia.org/wiki/Minute_Rice
+Status: ok
+
+#5669
+; WAS: Who came up with the "package tour"? | Cook
+Q: Who wrote the 1957 guide "Europe on $5 a Day"?
+A: Frommer | Fodor | Baedeker | Michelin
+Src: https://en.wikipedia.org/wiki/Arthur_Frommer
+Status: ok
+
+#5674
+; WAS: Where did Japan's first coffee shop, "Kahi Sakan", open? | Ueno
+Q: Which instant coffee brand comes from Nestle?
+A: Nescafe | Folgers | Maxwell House | Sanka
+Src: https://en.wikipedia.org/wiki/Nescafé
+Status: ok
+
+#5675
+; WAS: Which temple holds Tankei's Thousand-armed Kannon? | Sanjusangendo
+Q: In which church is Michelangelo's "Pieta"?
+A: St. Peter's | Notre-Dame | Westminster | St. Paul's
+Src: https://en.wikipedia.org/wiki/Pietà_(Michelangelo)
+Status: ok
+
+#5676
+; WAS: What are Fushin-an, Konnichi-an and Kankyu-an? | Tea rooms
+Q: Which White House garden hosts many press events?
+A: Rose Garden | Tulip Garden | Herb Garden | Peace Garden
+Src: https://en.wikipedia.org/wiki/White_House_Rose_Garden
+Status: ok
+
+#5677
+; WAS: In the Choju-giga scrolls, what races the rabbit at the start? | Monkey
+Q: Who wrote and drew "The Tale of Peter Rabbit"?
+A: Beatrix Potter | A. A. Milne | Lewis Carroll | Kenneth Grahame
+Src: https://en.wikipedia.org/wiki/Beatrix_Potter
+Status: ok
+
+#5678
+; WAS: The sculptor father of Kotaro Takamura was Takamura ____? | Koun
+Q: Who designed the Statue of Liberty?
+A: Bartholdi | Rodin | Eiffel | Borglum
+Src: https://en.wikipedia.org/wiki/Frédéric_Auguste_Bartholdi
+Status: ok
+
+#5679
+; WAS: Who made the photo book "Children of Chikuho"? | Ken Domon
+Q: Who took the Depression photo "Migrant Mother"?
+A: Dorothea Lange | Ansel Adams | Walker Evans | Robert Capa
+Src: https://en.wikipedia.org/wiki/Migrant_Mother
+Status: ok
+
+#5681
+; WAS: Which Islamic pattern's name means "Arab-style"? | Arabesque
+Q: Which Istanbul church became a mosque in 1453?
+A: Hagia Sophia | Blue Mosque | Topkapi | St. Mark's
+Src: https://en.wikipedia.org/wiki/Hagia_Sophia
+Status: ok
+
+#5686
+; WAS: Which shape matches the "wedges" of Mesopotamian script? | Stealth
+Q: What is ancient Mesopotamia's wedge-shaped writing called?
+A: Cuneiform | Hieroglyphs | Runes | Sanskrit
+Src: https://en.wikipedia.org/wiki/Cuneiform
+Status: ok
+
+#5690
+; WAS: What does "vita" in "vitamin" mean? | Life
+Q: Which vitamin does your body make in sunlight?
+A: D | C | A | B12
+Src: https://en.wikipedia.org/wiki/Vitamin_D
+Status: ok
+
+#5699
+; WAS: Which Japanese city has the most tropical nights? | Osaka
+Q: Which desert city is the capital of Arizona?
+A: Phoenix | Tucson | Las Vegas | Santa Fe
+Src: https://en.wikipedia.org/wiki/Phoenix,_Arizona
+Status: ok
+
+#5706
+; WAS: What is the Napoleon fish's Japanese name? | Meganemochi
+Q: What are fish eggs called?
+A: Roe | Milt | Fins | Gills
+Src: https://en.wikipedia.org/wiki/Roe
+Status: ok
+
+#5740
+; WAS: Being careless is "having your ____ stolen on a moonlit night". | Pot
+Q: Caught off guard is caught "with your ____ down".
+A: Pants | Hat | Socks | Hands
+Src: https://en.wiktionary.org/wiki/with_one's_pants_down
+Status: ok
+
+#5743
+; WAS: By old saying, a mother's fright gives her baby what? | Birthmark
+Q: By old saying, cracking your knuckles gives you what?
+A: Arthritis | Warts | Gout | Freckles
+Src: https://en.wikipedia.org/wiki/Knuckle_cracking
+Status: ok
+
+#5761
+; WAS: Which transit system links San Francisco across the bay? | BART
+Q: Which bridge links San Francisco and Oakland?
+A: Bay Bridge | Golden Gate | Brooklyn | Verrazano
+Src: https://en.wikipedia.org/wiki/San_Francisco–Oakland_Bay_Bridge
+Status: ok
+
+#5766
+; WAS: What are whitebait called in Spanish cooking? | Boquerones
+Q: What are the small dishes served at Spanish bars called?
+A: Tapas | Paella | Salsa | Churros
+Src: https://en.wikipedia.org/wiki/Tapas
+Status: ok
+
+#5777
+; WAS: Which prefecture is at about the same latitude as Baghdad? | Saga
+Q: Which imaginary line divides Earth into north and south?
+A: Equator | Prime meridian | Date line | Tropic
+Src: https://en.wikipedia.org/wiki/Equator
+Status: ok

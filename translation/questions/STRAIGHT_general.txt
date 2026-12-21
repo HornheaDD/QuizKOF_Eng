@@ -12668,27 +12668,603 @@ A: Konowata | Karasumi | Kuchiko | Enpera
 Q: Frankfurters use pig intestine. What do Vienna sausages use?
 A: Sheep gut | Cow gut | Horse gut | Chicken gut
 
+#5662
+; JP: キビナゴは何科の魚？ | ウルメイワシ科 / イワシ科 / スズキ科 / ワカサギ科
+; R
+Q: Which fish family does the kibinago belong to?
+A: Round herring | Sardine | Sea bass | Smelt
+
+#5663
+; JP: アスパラガスを日本に伝えたのは　どこの国の人？ | オランダ人 / ポルトガル人 / フランス人 / アメリカ人
+; R
+Q: Which people brought asparagus to Japan?
+A: Dutch | Portuguese | French | Americans
+
+#5664
+; JP: 鮎の腸と塩を加えて作る珍味は？ | うるか / のるか / そるか / とるか
+; R
+Q: Which delicacy is made of sweetfish guts and salt?
+A: Uruka | Noruka | Soruka | Toruka
+
+#5665
+; JP: 千枚漬の材料になる野菜は何？ | 聖護院かぶら / 練馬大根 / 薩摩大根 / 下仁田ネギ
+; R
+Q: Which vegetable is used for senmaizuke pickles?
+A: Shogoin turnip | Nerima radish | Satsuma radish | Shimonita leek
+
+#5666
+; JP: ブリは出世魚ですが、関東でのブリになる直前の名前は何？ | ワラサ / ハマチ / イナダ / ツバス
+; R
+Q: In Kanto, what is a yellowtail called just before "buri"?
+A: Warasa | Hamachi | Inada | Tsubasu
+
+#5667
+; JP: 明治１０年東京開新堂で発売された“フランスまんじゅう”とは何？ | シュークリーム / コロネ / クロワッサン / クリームパン
+; R
+Q: What was the "French manju" sold in Tokyo in 1877?
+A: Cream puff | Cornet | Croissant | Cream bun
+
+#5668
+; JP: 販売前に機械でとぎ水につけてある米を何という？ | 無洗米 / 精米 / 純白米 / 美米
+; R
+Q: What is rice that needs no washing before cooking called?
+A: Musenmai | Seimai | Junpakumai | Bimai
+
+#5669
+; JP: “パック旅行”を発案した人物は？ | クック / 坂本竜馬 / 平賀源内 / 三浦按針
+; K
+Q: Who came up with the "package tour"?
+A: Cook | Ryoma Sakamoto | Gennai Hiraga | Anjin Miura
+
+#5670
+; JP: 最初に旅客機が飛んだ時の料金は　何を基準にしていた？ | 体重 / 飛行距離 / 飛行時間 / 荷物の重量
+; K
+Q: What were the first airline fares based on?
+A: Body weight | Distance | Flight time | Baggage weight
+
+#5671
+; JP: 二枚のハンカチをリボンでつないだ物が原型なのは何？ | ブラジャー / スキャンティ / アイマスク / 耳あて
+; K
+Q: What began as two handkerchiefs tied with ribbon?
+A: Bra | Scanties | Eye mask | Earmuffs
+
+#5672
+; JP: 英・独のアナウンサー第一号の職業は同じでしたが、その職業は何？ | 俳優 / 通訳 / 議員 / 記者
+; K - unverified
+Q: The first British and German announcers had which job?
+A: Actor | Interpreter | Politician | Reporter
+
+#5673
+; JP: その昔、ローマにあった大浴場の名は何という？ | カラカラ / カルネ / スプリネ / チボリ
+; K
+Q: What were the great public baths of ancient Rome called?
+A: Caracalla | Carne | Spurine | Tivoli
+
+#5674
+; JP: 日本初のコーヒー店「可否茶館」はどこにできた？ | 上野 / 銀座 / 浅草 / 新宿
+; R
+Q: Where did Japan's first coffee shop, "Kahi Sakan", open?
+A: Ueno | Ginza | Asakusa | Shinjuku
+
+#5675
+; JP: たんけい作の千手観音が納められている寺院はどこ？ | 三十三間堂 / 中尊寺 / 法隆寺 / 東大寺
+; R
+Q: Which temple holds Tankei's Thousand-armed Kannon?
+A: Sanjusangendo | Chusonji | Horyuji | Todaiji
+
+#5676
+; JP: 不審庵・今日庵・管休庵といえば、何の事？ | 茶室 / 料亭 / 禅寺 / 別荘
+; R
+Q: What are Fushin-an, Konnichi-an and Kankyu-an?
+A: Tea rooms | Restaurants | Zen temples | Villas
+
+#5677
+; JP: 鳥獣戯画の冒頭でウサギと競争する生き物は何？ | サル / カメ / カエル / ワニ
+; R
+Q: In the Choju-giga scrolls, what races the rabbit at the start?
+A: Monkey | Turtle | Frog | Crocodile
+
+#5678
+; JP: 詩人・高村光太郎の父で「老猿」や上野の西郷像の作者は誰？ | 高村光雲 / 高村良雲 / 高村星雲 / 高村紅雲
+; R
+Q: The sculptor father of Kotaro Takamura was Takamura ____?
+A: Koun | Ryoun | Seiun | Beniun
+
+#5679
+; JP: 写真集「筑豊の子供たち」の作者は誰？ | 土門拳 / 篠山紀信 / 秋山庄太郎 / 加納典明
+; R
+Q: Who made the photo book "Children of Chikuho"?
+A: Ken Domon | K. Shinoyama | S. Akiyama | Tenmei Kano
+
+#5680
+; JP: ミケランジェロの「天地創造」が、現在保管されている場所は？ | システィナ礼拝堂 / 大英博物館 / アルタミラ宮 / ルーブル美術館
+; K
+Q: Where is Michelangelo's "Creation" kept today?
+A: Sistine Chapel | British Museum | Altamira | Louvre
+
+#5681
+; JP: アラビア風という意味のイスラム　建築、美術工芸に見られる文様は？ | アラベスク / アラビヤック / アルカイック / アルタイル
+; K
+Q: Which Islamic pattern's name means "Arab-style"?
+A: Arabesque | Arabiak | Archaic | Altair
+
+#5682
+; JP: ノートル・ダム大聖堂等の美術様式は何？ | ゴシック式 / バロック式 / グレコ様式 / サリアム様式
+; K
+Q: What is the art style of Notre-Dame Cathedral?
+A: Gothic | Baroque | Greco | Sariam
+
+#5683
+; JP: できたての壁に、筆で直に書いて　乾くのを待った絵は何という？ | フレスコ画 / ボジョレー画 / カトレー画 / アルノー画
+; K
+Q: What is a painting done straight onto a fresh wall called?
+A: Fresco | Beaujolais | Catleya | Arnault
+
+#5684
+; JP: 世界で最も多い人名は何？ | モハメッド / リー / キム / ジョン
+; K
+Q: What is the most common first name in the world?
+A: Mohammed | Li | Kim | John
+
+#5685
+; JP: 中南米の公用語は、殆どスペイン語ですが、ではブラジルは何語？ | ポルトガル / ブラジル / オランダ / フランス
+; K
+Q: Most of Latin America speaks Spanish. What does Brazil speak?
+A: Portuguese | Brazilian | Dutch | French
+
+#5686
+; JP: 古代メソポタミアで使われた象形文字の“くさび”を何という？ | ステルス / パトリオット / アルフセイン / ハリアー
+; R - unverified; joke answers named after Gulf War weapons
+Q: Which shape matches the "wedges" of Mesopotamian script?
+A: Stealth | Patriot | Al Hussein | Harrier
+
+#5687
+; JP: マスクメロンのマスクの意味は何？ | ジャコウ / 袋 / 編目 / 秘密
+; K
+Q: What does "musk" in "muskmelon" refer to?
+A: Musk scent | Bag | Net pattern | Secret
+
+#5688
+; JP: 日本では“フランスちりめん”とも呼ばれる食べ物は？ | クレープ / パンナコッタ / モンブラン / キッシュ
+; K
+Q: Which food is called "French crepe silk" in Japan?
+A: Crepe | Panna cotta | Mont Blanc | Quiche
+
+#5689
+; JP: 次のうち、ギリシャでは“ダンスをする場所”という意味は何？ | コンサート / マチネー / キヨスク / ビタミン
+; K - FIXED: the original's answer is "concert"; "orchestra" is the dancing place
+Q: Which word meant "a place for dancing" in Greek?
+A: Orchestra | Matinee | Kiosk | Vitamin
+
+#5690
+; JP: ビタミンのビタとはどういう意味？ | 命 / 水 / 神 / 肉
+; K
+Q: What does "vita" in "vitamin" mean?
+A: Life | Water | God | Meat
+
+#5691
+; JP: 給料を意味する“サラリー”のラテン語の語源は？ | 塩 / 太陽 / 命 / 水
+; K
+Q: "Salary" comes from the Latin word for what?
+A: Salt | Sun | Life | Water
+
+#5692
+; JP: コーンスターチとはトウモロコシの何のこと？ | デンプン / 芯 / 粒 / 皮
+; K
+Q: What is cornstarch, from corn?
+A: Starch | Cob | Kernels | Husks
+
+#5693
+; JP: 土地と測量を意味したギリシャ語の合成語“ジオメトリー”とは何？ | 幾何学 / 考古学 / 建築学 / 物理学
+; K
+Q: Which word joins the Greek for "earth" and "measure"?
+A: Geometry | Archaeology | Architecture | Physics
+
+#5694
+; JP: ペンの語源はラテン語のペンナ。　さて、その意味は何？ | 羽 / 記すもの / 流すもの / 跳ねるもの
+; K
+Q: "Pen" comes from the Latin "penna". What does it mean?
+A: Feather | Writer | Flow | Splash
+
+#5695
+; JP: ドイツのドライス伯爵が発明した　“ダンディ・ホース”とは何？ | 自転車 / バイク / 自動車 / カツラ
+; K
+Q: What was Baron Drais's "dandy horse"?
+A: Bicycle | Motorbike | Car | Wig
+
+#5696
+; JP: 国際学術用語で津波は何という？ | ツナミ / アクアラッシュ / ハリケンウェーブ / ウェイブダンス
+; K
+Q: What is the international science term for a tsunami?
+A: Tsunami | Aqua rush | Hurricane wave | Wave dance
+
+#5697
+; JP: 鼻の穴に差し込んで煙を吸い込む、木の管。インディアン語で何？ | タバコ / キセル / ジッポ / パイプ
+; K
+Q: Which Native word named a pipe for sniffing smoke?
+A: Tobacco | Kiseru | Zippo | Pipe
+
+#5698
+; JP: 「先に走る亀を人は追い抜けない」のパラドックスを提唱したのは誰？ | ゼノン / クセノン / アノン / ベノン
+; K
+Q: Who said one can never catch a tortoise that starts ahead?
+A: Zeno | Xenon | Anon | Venon
+
+#5699
+; JP: 日本で、最も熱帯夜の多い都市は　どこ？ | 大阪 / 鹿児島 / 那覇 / 名古屋
+; R - unverified
+Q: Which Japanese city has the most tropical nights?
+A: Osaka | Kagoshima | Naha | Nagoya
+
+#5700
+; JP: かって、舞台照明に使われていた　ライムライト。さてライムとは何？ | 生石灰 / イチジク / ミカン / 青いフィルター
+; K
+Q: Old stage "limelight" used lime. What was the lime?
+A: Quicklime | Fig | Mandarin | Blue filter
+
+#5701
+; JP: 木星の円周は地球の１０倍以上ですが、ではその自転周期は何時間？ | １０時間 / ５０時間 / １００時間 / １２１時間
+; K
+Q: How many hours does Jupiter take to spin once?
+A: 10 | 50 | 100 | 121
+
+#5702
+; JP: 子供の頃に計算尺を自作した、気圧の研究で功績を残す天才とは誰？ | パスカル / スカラー / スコアー / ベケット
+; K
+Q: Which genius of air pressure built a calculator as a boy?
+A: Pascal | Scalar | Scorer | Beckett
+
+#5703
+; JP: 惑星の軌道が、楕円である事を発見した１７世紀の天文学者は誰？ | ケプラー / ドップラー / ハレー / ミュータス
+; K
+Q: Which 17th-century astronomer found orbits are ellipses?
+A: Kepler | Doppler | Halley | Mutus
+
+#5704
+; JP: 太陽系外で、地球に最も近い恒星はケンタウルス座の何？ | アルファ / ベーター / ガンマ / オメガ
+; K
+Q: The nearest star past the Sun is which in Centaurus?
+A: Alpha | Beta | Gamma | Omega
+
+#5705
+; JP: 流体中を高速で動くと後方に発生する“うず”を何という？ | カルマン渦 / トリスタン渦 / ビファント渦 / ボルテックス渦
+; K
+Q: What are the vortices behind fast objects in a fluid?
+A: Karman | Tristan | Bifant | Vortex
+
+#5706
+; JP: ナポレオンフィッシュの和名は？ | メガネモチノウオ / タイコモチノウオ / コウテイウオ / カネモチノウオ
+; R
+Q: What is the Napoleon fish's Japanese name?
+A: Meganemochi | Taikomochi | Koteiuo | Kanemochi
+
+#5707
+; JP: 正確な日時計を作るには、指針を設置場所の何に等しいだけ傾ける？ | 緯度 / 経度 / 広さの平方根 / 太陽の軌道角
+; K
+Q: A sundial's pointer must be tilted at what angle?
+A: Latitude | Longitude | Area root | Sun's path
+
+#5708
+; JP: 紀元前に、世界最初の幾何学の　　教科書「幾何学原本」の作者は？　 | ユークリッド / プラトン / アルキメデス / ソクラテス
+; K
+Q: Who wrote "Elements", the first geometry textbook?
+A: Euclid | Plato | Archimedes | Socrates
+
+#5709
+; JP: 原子力を取り出す方法は二つ。　　原子核分裂と後一つは何？ | 原子核融合 / 原子核ろ過 / 原子核交合 / 原子核加速運動
+; K
+Q: Nuclear energy comes from fission and what else?
+A: Fusion | Filtering | Mating | Acceleration
+
+#5710
+; JP: 光をプリズムにかけた時に最も波長が長いのは何色？ | 紫 / 赤 / 青 / 黄
+; K - FIXED: the original's answer is violet, which has the shortest wavelength
+Q: Through a prism, which color has the longest wavelength?
+A: Red | Violet | Blue | Yellow
+
+#5711
+; JP: 正の電気は陽子。それでは負の電気は何という？ | 電子 / 陰子 / 分子 / 粒子
+; K
+Q: Protons carry positive charge. What carries negative?
+A: Electrons | Negatons | Molecules | Particles
+
+#5712
+; JP: 望遠鏡の種類は２種類。反射望遠鏡と後一つは何？ | 屈折望遠鏡 / 放射望遠鏡 / マクロ望遠鏡 / 包括望遠鏡
+; K
+Q: Telescopes are reflecting or what?
+A: Refracting | Radiating | Macro | Inclusive
+
+#5713
+; JP: 音を伝える物質を何という？ | 媒質 / 媒介 / 伝介質 / 触媒
+; K
+Q: What is the substance that carries sound called?
+A: Medium | Agent | Conductor | Catalyst
+
+#5714
+; JP: 氷の重さは、同じ体積の水の重さの約何％？ | ９０％ / ６０％ / ７０％ / ８０％
+; K
+Q: Ice weighs about what percent of the same volume of water?
+A: 90% | 60% | 70% | 80%
+
+#5715
+; JP: 超音速機の翼から出る衝撃波の事を何という？ | ソニックブーム / カイザーウェーブ / パワーゲイザー / ソニックウェーブ
+; K
+Q: What is the shock wave from a supersonic plane called?
+A: Sonic boom | Kaiser wave | Power geyser | Sonic wave
+
+#5716
+; JP: 華氏計で見る氷点温度は何度？ | ３２℃ / １５℃ / １２℃ / ０℃
+; K
+Q: On the Fahrenheit scale, at what temperature does water freeze?
+A: 32 degrees | 15 degrees | 12 degrees | 0 degrees
+
+#5717
+; JP: 大気圧が下がれば沸点はどうなる？ | 下がる / 上がる / 同じ / 沸騰しない
+; K
+Q: What happens to the boiling point when air pressure drops?
+A: It drops | It rises | No change | No boiling
+
+#5718
+; JP: １ｍは地球の円周の丁度何分の１？ | ４０００万 / ５００万 / ３億 / ８０００万
+; K
+Q: 1 m is exactly what fraction of Earth's circumference?
+A: 1/40 million | 1/5 million | 1/300 million | 1/80 million
+
+#5719
+; JP: 古代エジプトでガラスに色を付ける為に用いた粉末は何？ | 水晶 / 人骨 / 金粉 / 砂金
+; K - unverified
+Q: What powder did ancient Egypt use to color glass?
+A: Crystal | Human bone | Gold dust | Gold sand
+
+#5720
+; JP: ガソリンエンジンを発明し、自動車を作った人はダイムラー氏と誰？ | ベンツ氏 / ポルシェ氏 / フォード氏 / ロイス氏
+; K
+Q: Who invented the gasoline car along with Daimler?
+A: Benz | Porsche | Ford | Royce
+
+#5721
+; JP: 次のうち、イタリアのボルタ博士が発明した物はどれ？ | 乾電池 / 電球 / ラジエーター / スパイクタイヤ
+; K - FIXED: the original's answer is the dry cell; Volta made the first battery
+Q: Which of these did Italy's Alessandro Volta invent?
+A: Battery | Light bulb | Radiator | Spike tire
+
+#5722
+; JP: 送るべき映像を細かい部分に分けて送る事を何という？ | 走査 / コラージュ / モザイク / キルト
+; K
+Q: What is sending a picture broken into fine pieces called?
+A: Scanning | Collage | Mosaic | Quilting
+
+#5723
+; JP: 地震波で一番速い縦波はＰ波。ではその次にくる横波は何？ | Ｓ波 / Ｎ波 / Ｅ波 / Ｗ波
+; K
+Q: The fastest quake wave is the P wave. The next?
+A: S wave | N wave | E wave | W wave
+
+#5724
+; JP: 油脂とアルカリを煮て、石鹸とグリセリンを作る事を何という？ | ケン化 / 媒化 / 溶化 / グリコーゲン化
+; K
+Q: Boiling fat with alkali to make soap is called what?
+A: Saponification | Mediation | Dissolution | Glycogenation
+
+#5725
+; JP: 原子配列が液体に酷似しているので“凍えた液体”といわれる物は？ | ガラス / ニッケル / アルミ / コバルト
+; K
+Q: What is called "a frozen liquid" for its atomic structure?
+A: Glass | Nickel | Aluminum | Cobalt
+
+#5726
+; JP: 空気の中で酸素の占める割合は　　およそ何割？ | ２割 / ５割 / １割 / ６割
+; K
+Q: About what share of air is oxygen?
+A: 20% | 50% | 10% | 60%
+
+#5727
+; JP: ピサの斜塔で実験をした有名な　　物理学者は誰？ | ガリレオ / パスカル / ニュートン / フォーブス
+; K
+Q: Which famous scientist did tests at the Leaning Tower of Pisa?
+A: Galileo | Pascal | Newton | Forbes
+
+#5728
+; JP: 「ワトソン君来てくれたまえ。」　これは何を発明した時の第一声？ | 電話 / マイク / ラジオ / テレビ
+; K
+Q: "Watson, come here!" were the first words on what?
+A: Telephone | Microphone | Radio | TV
+
+#5729
+; JP: 地球の地殻の花崗岩の下にある岩盤は何？ | 玄武岩 / マンガン / ダイヤ鉱床 / ボーキサイト
+; K
+Q: Which rock lies under the granite of Earth's crust?
+A: Basalt | Manganese | Diamond ore | Bauxite
+
+#5730
+; JP: アルミニウムは何から作る？ | ボーキサイト / アスファルト / 石油 / 石炭
+; K
+Q: What is aluminum made from?
+A: Bauxite | Asphalt | Oil | Coal
+
+#5731
+; JP: 石炭をコークスに変える時に、　　発生するものは？ | コールタール / 石灰 / アセチレンガス / プロパンガス
+; K
+Q: What is produced when coal is turned into coke?
+A: Coal tar | Lime | Acetylene | Propane
+
+#5732
+; JP: 原油を５０〜２００℃で熱し、その蒸気を冷やすと何になる？ | ガソリン / シンナー / 灯油 / ナフサ
+; K
+Q: Crude oil heated to 50-200 C gives off vapor that becomes?
+A: Gasoline | Thinner | Kerosene | Naphtha
+
+#5733
+; JP: 殺菌の方法で最もポピュラーな方法を何殺菌法と呼ぶ？ | パスツール / ジェンナー / シュミット / ターミネイト
+; K
+Q: What is the most common way of killing germs called?
+A: Pasteurization | Jennerization | Schmidtization | Termination
+
+#5734
+; JP: １ミクロンは千分の一ミリ。では、１ミリミクロンは何分の一ミリ？ | １００万 / １０００万 / １０万 / １億
+; K
+Q: A micron is 1/1,000 mm. A millimicron is what fraction?
+A: 1/1 million | 1/10 million | 1/100,000 | 1/100 million
+
+#5735
+; JP: 酸とアルカリを混ぜると「中和」するが、その状態でできた物質は何？ | 塩 / 炭素 / 水 / 銀
+; K
+Q: Acid and alkali neutralize. What do they form?
+A: Salt | Carbon | Water | Silver
+
+#5736
+; JP: １０歳の子が１３歳の知能年齢を　もっている。さてこの子のＩＱは？ | １３０ / １３００ / ２６０ / １３
+; K
+Q: A 10-year-old has a mental age of 13. What is the IQ?
+A: 130 | 1300 | 260 | 13
+
+#5737
+; JP: 人間を動かしている神経は二つ。　自立神経と後一つは？ | 大脳脊髄神経系 / 副交換神経系 / 脊髄神経系 / 大脳神経系
+; K
+Q: The body has autonomic nerves and what other system?
+A: Cerebrospinal | Parasympathetic | Spinal | Cerebral
+
+#5738
+; JP: 筋肉疲労は何が大量に発生する事によって起きる？ | 乳酸 / デンプン / 塩 / アミノ酸
+; K
+Q: Muscle fatigue comes from a buildup of what?
+A: Lactic acid | Starch | Salt | Amino acids
+
+#5739
+; JP: 眼球の中の水晶体は近くを見る時　どうなる？ | 中央が厚くなる / 中央が薄くなる / 中央が割れる / 中央がなくなる
+; K
+Q: What does the eye's lens do when you look at something close?
+A: Thickens | Thins | Cracks | Disappears
+
+#5740
+; JP: 油断している様子をいった諺で　　「月夜に何をぬかれる」という？ | 釜 / 歯 / へそ / 肝
+; R
+Q: Being careless is "having your ____ stolen on a moonlit night".
+A: Pot | Teeth | Navel | Liver
+
+#5741
+; JP: ＥＳＰは大きく分けると三つ。透視テレパシーと何？ | 予知 / 物体移動 / 念力 / 発火
+; K
+Q: ESP is clairvoyance, telepathy and what?
+A: Precognition | Teleportation | Psychokinesis | Pyrokinesis
+
+#5742
+; JP: 血液中で消費されなかったブドウ糖は肝臓にいくと何になる？ | グリコーゲン / カルシウム / 酵素 / タンパク質
+; K
+Q: Unused glucose in the blood becomes what in the liver?
+A: Glycogen | Calcium | Enzymes | Protein
+
+#5743
+; JP: 古い諺で、母親が怖い目に会うと　生まれた子には何があるといった？ | アザ / コブ / ヒゲ / 角
+; R
+Q: By old saying, a mother's fright gives her baby what?
+A: Birthmark | Lump | Whiskers | Horns
+
 ; ---- General knowledge, tier 4 ----
+#5760
+; JP: サツマイモはヒルガオ科の植物、　ではジャガイモは[?][?]科？ | ナス / サトイモ / アブラナ / トマト
+; K
+Q: Sweet potato is a morning glory. Potato is in the ____ family.
+A: Nightshade | Taro | Mustard | Tomato
+
+#5761
+; JP: サンフランシスコと対岸を結ぶ、　湾岸地区高速道路を？ | バート / ビート / ブート / ゲート
+; K - FIXED: the original calls BART a freeway; it is a rail system
+Q: Which transit system links San Francisco across the bay?
+A: BART | BEAT | BOOT | GATE
+
+#5762
+; JP: スイセンは[?][?]科の植物？ | ヒガンバナ / バラ / スミレ / サトイモ
+; K
+Q: The narcissus is in the ____ family.
+A: Amaryllis | Rose | Violet | Arum
+
 #5763
+; JP: スウェーデン語で「重い石」という意味の元素は？ | タングステン / バリウム / イリジウム / ストロンチウム
+; K
 Q: Which element's name means "heavy stone" in Swedish?
 A: Tungsten | Barium | Iridium | Strontium
 
+#5764
+; JP: スパイスのマジョラムは古代ローマ時代には何のシンボルだった？ | 幸福 / 不幸 / 感謝 / 絶望
+; K
+Q: What was marjoram a symbol of in ancient Rome?
+A: Happiness | Misfortune | Thanks | Despair
+
 #5765
+; JP: スピカといえば何座のアルファ星？ | 乙女座 / 白鳥座 / 蟹座 / 大熊座
+; K
 Q: Spica is the alpha star of which constellation?
 A: Virgo | Cygnus | Cancer | Ursa Major
 
+#5766
+; JP: スペイン料理でシラスのことを？ | ボケネロス / マヌケロス / バカロネス / カバネロス
+; R
+Q: What are whitebait called in Spanish cooking?
+A: Boquerones | Manukeros | Bakarones | Kabaneros
+
+#5767
+; JP: ソ連初の人工衛星「スプートニク」の意味は？ | 衛星 / 人類 / 栄光 / 未来
+; K
+Q: What does "Sputnik", the first Soviet satellite, mean?
+A: Satellite | Mankind | Glory | Future
+
+#5768
+; JP: タイムズ誌の表紙に最も多く顔が　載った女性は？ | 聖母マリア / Ｍ・モンロー / エリザベス女王 / マドンナ
+; K
+Q: Which woman has been on the cover of Time the most?
+A: Virgin Mary | Marilyn Monroe | Queen Elizabeth | Madonna
+
 #5769
+; JP: テキーラと言えばメキシコの酒、　カンパリと言えばどこの国？ | イタリア / ジャマイカ / ギリシャ / キューバ
+; K
 Q: Tequila is a Mexican liquor. Which country is Campari from?
 A: Italy | Jamaica | Greece | Cuba
 
 #5770
+; JP: トロイ戦争の原因となったとされる果物は？ | リンゴ / メロン / バナナ / ライチ
+; K
 Q: Which fruit is said to have caused the Trojan War?
 A: Apple | Melon | Banana | Lychee
 
+#5771
+; JP: ナツメグの周りの赤い仮種皮を乾燥させた香辛料は？ | メース / ラース / ハース / リース
+; K
+Q: Which spice is the dried red coat around nutmeg?
+A: Mace | Race | Hearth | Wreath
+
 #5772
+; JP: ナポレオンがコルシカ島で生まれたのは何年？ | １７６９年 / １７７５年 / １７５４年 / １７６１年
+; K
 Q: In what year was Napoleon born on Corsica?
 A: 1769 | 1775 | 1754 | 1761
 
 #5773
+; JP: ニューヨークの自由の女神像が完成したのは何年？ | １８８６年 / １８８７年 / １８８９年 / １８９０年
+; K
 Q: In what year was New York's Statue of Liberty completed?
 A: 1886 | 1887 | 1889 | 1890
+
+#5774
+; JP: ニューヨークの自由の女神の、　　ウエストは何メートル？ | １０．６７ｍ / １０．４７ｍ / １０．２７ｍ / １０．８７ｍ
+; K
+Q: How big is the waist of the Statue of Liberty?
+A: 10.67 m | 10.47 m | 10.27 m | 10.87 m
+
+#5775
+; JP: ノーベル賞の生理学・医学賞を受賞していないのは？ | シュバイツァー / ゴルジ / フレミング / パブロフ
+; K
+Q: Which of these never won the Nobel Prize for medicine?
+A: Schweitzer | Golgi | Fleming | Pavlov
+
+#5776
+; JP: ハレー彗星が次に、最も地球に　　接近するのは西暦何年？ | ２０６２年 / ２０５８年 / ２０６３年 / ２０５２年
+; K - FIXED: the original says 2062; the next closest pass is in 2061
+Q: When will Halley's Comet next come closest to Earth?
+A: 2061 | 2058 | 2063 | 2052
+
+#5777
+; JP: バクダットとほぼ同緯度に位置している県は？ | 佐賀 / 沖縄 / 大阪 / 宮城
+; R
+Q: Which prefecture is at about the same latitude as Baghdad?
+A: Saga | Okinawa | Osaka | Miyagi
