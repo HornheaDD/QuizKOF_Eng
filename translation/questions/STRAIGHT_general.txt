@@ -13268,3 +13268,603 @@ A: 2061 | 2058 | 2063 | 2052
 ; R
 Q: Which prefecture is at about the same latitude as Baghdad?
 A: Saga | Okinawa | Osaka | Miyagi
+
+#5778
+; JP: バルト３国のエストニア共和国の　首都といえば？ | タリン / リガ / ビリニュス / ドルレス
+; K
+Q: What is the capital of Estonia, one of the Baltic states?
+A: Tallinn | Riga | Vilnius | Durres
+
+#5779
+; JP: ビタミンＣを最も多く含む芋は？ | サツマイモ / ジャガイモ / サトイモ / ヤマイモ
+; K
+Q: Which of these tubers has the most vitamin C?
+A: Sweet potato | Potato | Taro | Yam
+
+#5780
+; JP: フィリピンを形成している島の数はおよそどれくらい？ | 約７０００ / 約１５０ / 約１１０００ / 約１８００
+; K
+Q: About how many islands make up the Philippines?
+A: 7,000 | 150 | 11,000 | 1,800
+
+#5781
+; JP: フクロウの仲間で一番小さく「ブッポウソウ」と鳴く種類は？ | コノハズク / ブッポウソウ / フクロウ / ミミズク
+; R
+Q: Which smallest owl calls "buppouso"?
+A: Scops owl | Dollarbird | Ural owl | Eagle owl
+
+#5782
+; JP: フランス政府の公認を初めて受けたミネラルウォーターは？ | コントレックス / ビッテル / エビアン / ペリエ
+; K - unverified
+Q: Which mineral water was first approved by the French state?
+A: Contrex | Vittel | Evian | Perrier
+
+#5783
+; JP: ヘリコプターの操縦免許は何歳から取れる？ | １７歳 / １８歳 / １６歳 / ２０歳
+; R
+Q: From what age can you get a helicopter license in Japan?
+A: 17 | 18 | 16 | 20
+
+#5784
+; JP: ペンギンの種類で実際いるのは？ | マカロニペンギン / コロッケペンギン / エクレアペンギン / カレーペンギン
+; K
+Q: Which of these penguins really exists?
+A: Macaroni | Croquette | Eclair | Curry
+
+#5785
+; JP: ホモロビチッチは、どこの国の　　地震学者？ | ユーゴスラビア / フランス / アゼルバイジャン / イギリス
+; K
+Q: Which country was the seismologist Mohorovicic from?
+A: Yugoslavia | France | Azerbaijan | Britain
+
+#5786
+; JP: ホワイトハウスを最初に使用した　アメリカ大統領は？ | アダムス / ワシントン / ルーズベルト / リンカーン
+; K
+Q: Who was the first US president to live in the White House?
+A: Adams | Washington | Roosevelt | Lincoln
+
+#5787
+; JP: マメ科のコロハの種子を乾燥させた香辛料は？ | フェヌグリーク / カイエンヌペパー / アニス / カルダモン
+; K
+Q: Which spice is the dried seed of the legume "koroha"?
+A: Fenugreek | Cayenne | Anise | Cardamom
+
+#5788
+; JP: メソヒップス、プリオヒップス、　エクウス、これはどの動物の祖先？ | 馬 / 猫 / 犬 / 牛
+; K
+Q: Mesohippus, Pliohippus and Equus are ancestors of what?
+A: Horse | Cat | Dog | Cow
+
+#5789
+; JP: モモの花を県花にしているのは　　岡山県ですが、ヤマモモは[?][?]県？ | 高知 / 山口 / 和歌山 / 香川
+; R
+Q: Okayama's flower is the peach. Whose is the bayberry?
+A: Kochi | Yamaguchi | Wakayama | Kagawa
+
+#5790
+; JP: ユビザルともいわれるマダガスカル島に棲息する動物は？ | アイアイ / オイオイ / ホイホイ / テイテイ
+; K
+Q: Which Madagascar animal is also called the "finger monkey"?
+A: Aye-aye | Oi-oi | Hoi-hoi | Tei-tei
+
+#5791
+; JP: ライ麦の病気の研究中に、偶然　　発見されたドラッグは？ | ＬＳＤ / ハシシ / クラック / コカイン
+; K
+Q: Which drug was found by chance while studying a rye disease?
+A: LSD | Hashish | Crack | Cocaine
+
+#5792
+; JP: ロシア国旗の色。上から順に何色が並ぶ？ | 白・青・赤 / 赤・白・青 / 青・赤・白 / 青・白・赤
+; K
+Q: What are the Russian flag's colors, from the top?
+A: White-blue-red | Red-white-blue | Blue-red-white | Blue-white-red
+
+#5793
+; JP: ワーテルローでナポレオン率いる　仏軍と戦った同盟軍の総司令官は？ | ウェリントン公 / ケンジントン公 / ケンブリッジ公 / チャールズ公
+; K
+Q: Who led the allies against Napoleon at Waterloo?
+A: Wellington | Kensington | Cambridge | Prince Charles
+
+#5794
+; JP: ワカサギやシシャモは[?][?]科の魚？ | キュウリウオ / ゴボウウオ / カボチャウオ / スイカウオ
+; R - smelt are "cucumber fish" in Japanese
+Q: Pond smelt and shishamo are in the "____ fish" family.
+A: Cucumber | Burdock | Pumpkin | Watermelon
+
+#5795
+; JP: 囲碁で取った相手の石のことを　　何という？ | あげはま / あげいそ / あげなみ / あげいわ
+; R
+Q: In go, what are captured stones called?
+A: Agehama | Ageiso | Agenami | Ageiwa
+
+#5796
+; JP: 英の科学者ロバート・フックは、　何の観察から「細胞」を発見した？ | コルク / 大理石 / ミドリムシ / カエルの卵
+; K
+Q: Robert Hooke found "cells" by looking at what?
+A: Cork | Marble | Euglena | Frog eggs
+
+#5797
+; JP: 英語名をオータムクロッカスという「コリチカム」の和名は？ | 犬サフラン / 亀サフラン / 蛇サフラン / 象サフラン
+; R
+Q: What is the Japanese name of colchicum, the autumn crocus?
+A: Dog saffron | Turtle saffron | Snake saffron | Elephant saff.
+
+#5798
+; JP: 液晶を発見したのは、何国人？ | オーストリア人 / アメリカ人 / 日本人 / イギリス人
+; K
+Q: What nationality was the discoverer of liquid crystals?
+A: Austrian | American | Japanese | British
+
+#5799
+; JP: 演説で芭蕉の句を使ったことがあるアメリカの大統領は？ | レーガン / ブッシュ / カーター / クリントン
+; K - unverified
+Q: Which US president quoted a Basho haiku in a speech?
+A: Reagan | Bush | Carter | Clinton
+
+#5800
+; JP: 沖縄復帰２０周年の記念切手に　　描かれているのは？ | 首里城 / 守礼門 / シーサー / マンタ
+; R
+Q: What is on Okinawa's 20th-year reversion stamp?
+A: Shuri Castle | Shurei Gate | Shisa | Manta
+
+#5801
+; JP: 各都道府県の鳥に、最も多く指定　されているのは？ | ライチョウ / タンチョウ / ハクチョウ / シラサギ
+; R - unverified
+Q: Which bird is the prefectural bird of the most prefectures?
+A: Ptarmigan | Japanese crane | Swan | Egret
+
+#5802
+; JP: 漢方で、臭いをかいで身体の異常を診る方法とは？ | 聞診 / 鼻診 / 触診 / 味診
+; R
+Q: In Chinese medicine, what is diagnosis by smell called?
+A: Bunshin | Bishin | Shokushin | Mishin
+
+#5803
+; JP: 観葉植物のペペロミアは、[?][?]科の植物？ | コショウ / バラ / マツ / スギ
+; K
+Q: The houseplant peperomia is in the ____ family.
+A: Pepper | Rose | Pine | Cedar
+
+#5804
+; JP: 韓国財界で売上トップのグループ名はどこ？ | 現代 / 近代 / 古代 / 時代
+; K
+Q: Which group has the top sales in Korean business?
+A: Hyundai | Kindai | Kodai | Jidai
+
+#5805
+; JP: 紀子様が、身の回りの品々につける「お印」のデザインは？ | ひおうぎあやめ / ひおうぎぼたん / ひおうぎさくら / ひおうぎうおひ
+; R
+Q: What is the design of Princess Kiko's personal emblem?
+A: Hiogi iris | Hiogi peony | Hiogi cherry | Hiogi uohi
+
+#5806
+; JP: 琴の胴の上に立てて弦を支え、音の高低を調節するものを何という？ | 琴柱 / 琴棒 / 琴竿 / 琴軸
+; R
+Q: What is the bridge that holds up a koto's strings?
+A: Kotoji | Kotobo | Kotozao | Kotojiku
+
+#5807
+; JP: 九州で最も人口が多い市は福岡市、２番目は北九州市、では３番目は？ | 熊本市 / 長崎市 / 鹿児島市 / 別府市
+; R
+Q: Fukuoka and Kitakyushu are Kyushu's top cities. Third?
+A: Kumamoto | Nagasaki | Kagoshima | Beppu
+
+#5808
+; JP: 空を飛ぶ時に６本の足を全て広げたまま飛ぶ昆虫は？ | カブトムシ / アゲハチョウ / オニヤンマ / スズメバチ
+; K - unverified
+Q: Which insect flies with all six legs spread?
+A: Beetle | Swallowtail | Dragonfly | Hornet
+
+#5809
+; JP: 犬の種類グレー・ハウンドの原産地はどこ？ | エジプト / ハンガリー / モロッコ / イギリス
+; K
+Q: Where does the greyhound come from?
+A: Egypt | Hungary | Morocco | Britain
+
+#5810
+; JP: 現存する日本最古のピアノは、誰が持ってきたもの？ | シーボルト / ジョン万次郎 / ペリー / ザビエル
+; K
+Q: Who brought Japan's oldest surviving piano?
+A: Siebold | John Manjiro | Perry | Xavier
+
+#5811
+; JP: 古代ローマ人が「セリカ」と呼んでいた人々とは？ | 中国人 / 日本人 / カルタゴ人 / サラセン人
+; K
+Q: Who were the people the ancient Romans called "Seres"?
+A: Chinese | Japanese | Carthaginians | Saracens
+
+#5812
+; JP: 江戸時代、饅頭屋の店頭に置かれた木製の像はどんな動物？ | 馬 / 鹿 / 牛 / 狸
+; R
+Q: What animal was the wooden statue outside Edo manju shops?
+A: Horse | Deer | Cow | Tanuki
+
+#5813
+; JP: 江戸時代に輸入され「オランダセキチク」の別名をもつ花は？ | カーネーション / チューリップ / ヤグルマソウ / パンジー
+; R
+Q: Which flower, brought in the Edo era, was the "Dutch pink"?
+A: Carnation | Tulip | Cornflower | Pansy
+
+#5814
+; JP: 江戸時代の貨幣、小判の表面にきざまれている模様を何という？ | ござ目 / すじ目 / かめのこ目 / うろこ目
+; R
+Q: What is the pattern on the face of an Edo koban coin called?
+A: Gozame | Sujime | Kamenokome | Urokome
+
+#5815
+; JP: 最初の惑星位置表「ルドルフ表」を出版した人は？ | ケプラー / コペルニクス / ガリレオ / ルドルフ
+; K
+Q: Who published the "Rudolphine Tables" of the planets?
+A: Kepler | Copernicus | Galileo | Rudolph
+
+#5816
+; JP: 次のうち、カロチンを最も多く含む野菜は？ | カボチャ / キャベツ / カリフラワー / オクラ
+; K
+Q: Which of these vegetables has the most carotene?
+A: Pumpkin | Cabbage | Cauliflower | Okra
+
+#5817
+; JP: 次のうち、江戸時代に渡来してきたものは？ | サツマイモ / ヤマイモ / サトイモ / ジャガイモ
+; R
+Q: Which of these came to Japan in the Edo era?
+A: Sweet potato | Yam | Taro | Potato
+
+#5818
+; JP: 次のうち、実際にいる魚は？ | ネンブツダイ / ソウシキダイ / オキョウダイ / ボンサイダイ
+; R
+Q: Which of these fish really exists?
+A: Nenbutsudai | Soshikidai | Okyodai | Bonsaidai
+
+#5819
+; JP: 次のうち、生の状態でビタミンＣを最も多く含む野菜は？ | ブロッコリー / 芽キャベツ / にがうり / ししとうがらし
+; K - unverified
+Q: Which raw vegetable has the most vitamin C?
+A: Broccoli | Brussels sprout | Bitter melon | Shishito
+
+#5820
+; JP: 次のうち、正しい四字熟語は？ | 厚顔無恥 / 紅顔無知 / 紅顔無恥 / 厚顔無知
+; R
+Q: Which four-kanji idiom for "shameless" is correct?
+A: {jp:厚}{jp:顔}{jp:無}{jp:恥} | {jp:紅}{jp:顔}{jp:無}{jp:知} | {jp:紅}{jp:顔}{jp:無}{jp:恥} | {jp:厚}{jp:顔}{jp:無}{jp:知}
+
+#5821
+; JP: 自ら絵つきのメニューを何百点も　作ってしまったグルメ画家は？ | ロートレック / ゴッホ / セザンヌ / ピカソ
+; K
+Q: Which food-loving painter drew hundreds of menus himself?
+A: Lautrec | Van Gogh | Cezanne | Picasso
+
+#5822
+; JP: 十二支のうち、「北」を表すのは？ | 子（ね） / 丑（うし） / 寅（とら） / 亥（い）
+; K
+Q: Which of the 12 zodiac animals stands for "north"?
+A: Rat | Ox | Tiger | Boar
+
+#5823
+; JP: 初婚年齢が最も遅い都道府県は？ | 東京都 / 北海道 / 大阪府 / 熊本県
+; R
+Q: Which prefecture has the latest age of first marriage?
+A: Tokyo | Hokkaido | Osaka | Kumamoto
+
+#5824
+; JP: 小説「ドリトル先生、月へ行く」でドリトル先生を月まで運んだのは？ | 蛾 / フクロウ / ミツバチ / カブトムシ
+; K
+Q: In "Doctor Dolittle in the Moon", what carries him there?
+A: A moth | An owl | A bee | A beetle
+
+#5825
+; JP: 食用菊の品種名で本当にあるのは？ | もってのほか / こころのほか / おもいのほか / ことのほか
+; R
+Q: Which is a real edible chrysanthemum variety?
+A: Motte no Hoka | Kokoro no Hoka | Omoi no Hoka | Koto no Hoka
+
+#5826
+; JP: 人間の内臓を五臓六腑といいますが五臓の中で１番大きい臓器は？ | 肝臓 / 脾臓 / 心臓 / 腎臓
+; K
+Q: Which is the largest of the five main organs?
+A: Liver | Spleen | Heart | Kidney
+
+#5827
+; JP: 世界で最初に幼稚園ができたのは？ | ドイツ / イギリス / フランス / イタリア
+; K
+Q: In which country was the world's first kindergarten?
+A: Germany | Britain | France | Italy
+
+#5828
+; JP: 世界で最初に、自動車免許が交付　された国は？ | フランス / アメリカ / イギリス / ドイツ
+; K
+Q: Which country issued the world's first driver's licenses?
+A: France | USA | Britain | Germany
+
+#5829
+; JP: 世界で初めて、テレビＣＭが流れた番組は？ | 大リーグ中継 / オリンピック中継 / 戦争ニュース / ディズニーアニメ
+; K
+Q: During what was the world's first TV commercial shown?
+A: Baseball game | Olympics | War news | Disney cartoon
+
+#5830
+; JP: 世界で初めて「ジッパー」をバッグに使った有名ブランドは？ | エルメス / グッチ / ルイ・ヴィトン / フェンディ
+; K
+Q: Which famous brand first put a zipper on a bag?
+A: Hermes | Gucci | Louis Vuitton | Fendi
+
+#5831
+; JP: 世界の主な都市空港コードで、　　「ＹＶＲ」と表される都市は？ | バンクーバー / エドモントン / ハバナ / カルガリー
+; K
+Q: Which city's airport code is "YVR"?
+A: Vancouver | Edmonton | Havana | Calgary
+
+#5832
+; JP: 生け花で剣山を使うのは「盛花」。では、使わないのは？ | 投入 / 押入 / 立入 / 受入
+; R
+Q: "Moribana" uses a kenzan. Which style doesn't?
+A: Nageire | Oshiire | Tachiire | Ukeire
+
+#5833
+; JP: 西洋の古い迷信で、持ち主に必ず　不幸をもたらすといわれた石は？ | オパール / <d72>石 / サファイア / 猫目石
+; K
+Q: Which stone was said in the West to bring bad luck?
+A: Opal | Moonstone | Sapphire | Cat's eye
+
+#5834
+; JP: 西暦２００１年１月１日から２１世紀になりますが、この日は何曜日？ | 月曜日 / 日曜日 / 水曜日 / 金曜日
+; K
+Q: What day of the week is January 1, 2001?
+A: Monday | Sunday | Wednesday | Friday
+
+#5835
+; JP: 青函トンネルは何年に完成した？ | １９８８ / １９８９ / １９８７ / １９８６
+; R
+Q: In what year was the Seikan Tunnel completed?
+A: 1988 | 1989 | 1987 | 1986
+
+#5836
+; JP: 赤城山に埋蔵金を埋めたといわれる勘定奉行は？ | 小栗上野助 / 鳥居甲斐守 / 井伊直弼 / 石井坂重里
+; R
+Q: Which finance magistrate is said to have buried gold on Akagi?
+A: Oguri | Torii | Ii Naosuke | Ishiizaka
+
+#5837
+; JP: 鮮やかな黄色い花「ゴールデン　　ピラミッド」の和名は？ | ヤナギバヒマワリ / ジンナイヒマワリ / ミカミヒマワリ / カザマヒマワリ
+; R
+Q: What is the Japanese name of the "Golden Pyramid" flower?
+A: Yanagiba | Jinnai | Mikami | Kazama
+
+#5838
+; JP: 全国の郵便局に配られる部内誌の　名前は？ | ＰＯＳＴ２１ / ＰＯＳＴ２２ / ＬＥＴＴＥＲ２１ / ＬＥＴＴＥＲ２２
+; R
+Q: What is the in-house magazine of Japan's post offices?
+A: POST21 | POST22 | LETTER21 | LETTER22
+
+#5839
+; JP: 「１００万匹の雌に対して、１匹の雄しかいない」といわれるのは？ | ホタルイカ / マダコ / タラバガニ / イソギンチャク
+; K - unverified
+Q: Which creature is said to have one male per million females?
+A: Firefly squid | Octopus | King crab | Sea anemone
+
+#5840
+; JP: 俗世間を離れた別天地を表す言葉は何という？ | 桃源郷 / 梅源郷 / 蓮華郷 / 桜華郷
+; R
+Q: Which word means a paradise far from the world?
+A: Togenkyo | Baigenkyo | Rengekyo | Okakyo
+
+#5841
+; JP: 太陽面の爆発によって、短波無線　通信に障害が起こる現象を？ | デリンジャー現象 / フリードマン現象 / クローニン現象 / ウィグナー現象
+; K
+Q: What is radio blackout from solar flares called?
+A: Dellinger | Friedman | Cronin | Wigner
+
+#5842
+; JP: 大阪市営地下鉄職員が客に殴られた時に支給される「殴られ手当」は？ | １０００円 / ３００円 / ５０００円 / １００００円
+; R
+Q: What is Osaka subway staff's "being-hit allowance"?
+A: 1,000 yen | 300 yen | 5,000 yen | 10,000 yen
+
+#5843
+; JP: 大正１３年３月１日日本初のラジオ放送で最初に流れたニュースは？ | 火事 / 地震 / 大雪 / 台風
+; R - unverified
+Q: What was the first news on Japan's first radio broadcast?
+A: A fire | An earthquake | Heavy snow | A typhoon
+
+#5844
+; JP: 大西洋横断のスピード記録を、　　更新した船に与えられる賞は？ | ブルーリボン賞 / アカデミー賞 / グラミー賞 / ピューリッツァ賞
+; K
+Q: What prize goes to the fastest Atlantic crossing by ship?
+A: Blue Riband | Academy Award | Grammy | Pulitzer
+
+#5845
+; JP: 大豆が豆腐として食されるように　なったのは？ | 鎌倉時代 / 室町時代 / 江戸時代 / 平安時代
+; R
+Q: In which era did the Japanese start eating tofu?
+A: Kamakura | Muromachi | Edo | Heian
+
+#5846
+; JP: 男子の和装、紋付羽織で正式に、　認められている紋は？ | 五つ紋 / 三つ紋 / 一つ紋 / 二つ紋
+; R
+Q: How many crests does a formal man's haori have?
+A: 5 | 3 | 1 | 2
+
+#5847
+; JP: 地球上の水のうち、淡水の占める　割合は？ | 約３％ / 約９％ / 約０．９％ / 約１１．９％
+; K
+Q: What share of Earth's water is fresh water?
+A: 3% | 9% | 0.9% | 11.9%
+
+#5848
+; JP: 地中海に浮かぶ島、コルシカ島は　フランス領、ではサルジニア島は？ | イタリア領 / ギリシャ領 / イギリス領 / スペイン領
+; K
+Q: Corsica is French. Whose is Sardinia?
+A: Italy | Greece | Britain | Spain
+
+#5849
+; JP: 着物の洗濯の仕方で、丸洗いでなく着物をほどいて洗う方法は？ | 洗い張り / 解き洗い / 洗い干し / ほどき洗い
+; R
+Q: What is washing a kimono by taking it apart called?
+A: Araihari | Tokiarai | Araiboshi | Hodokiarai
+
+#5850
+; JP: 中国で、残暑を意味するのは？ | 秋老虎 / 秋光蛍 / 秋飛蚊 / 秋若鶏
+; K
+Q: What is late summer heat called in China?
+A: Autumn tiger | Autumn firefly | Autumn mosquito | Autumn chicken
+
+#5851
+; JP: 町奉行の支配地域は力の及ばない　武家・寺社地を除くと江戸の何％？ | ２０％ / ５０％ / ６０％ / １０％
+; R
+Q: Leaving out samurai and temple land, the town magistrate ruled?
+A: 20% of Edo | 50% of Edo | 60% of Edo | 10% of Edo
+
+#5852
+; JP: 長野県和田村に実在する神社は？ | ミミズ神社 / オケラ神社 / カエル神社 / ムカデ神社
+; R
+Q: Which shrine really exists in Wada, Nagano?
+A: Earthworm | Mole cricket | Frog | Centipede
+
+#5853
+; JP: 天皇誕生日と同じ１２月２３日が　完成記念日の建築物は？ | 東京タワー / 東京都新都庁ビル / 東京ドーム / 蔵前国技館
+; R
+Q: Which building was completed on Dec. 23, the Emperor's birthday?
+A: Tokyo Tower | Tokyo City Hall | Tokyo Dome | Kokugikan
+
+#5854
+; JP: 展覧会に裸婦絵画を出展し、わい　せつ物第１号の汚名を浴びたのは？ | 黒田清輝 / 横山大観 / 岡倉天心 / 荒木経維
+; R
+Q: Who was first branded obscene for showing a nude painting?
+A: Seiki Kuroda | Taikan Yokoyama | Tenshin Okakura | Nobuyoshi Araki
+
+#5855
+; JP: 伝説上「人魚の守護神」といわれるのは？ | アザラシ / イルカ / ジュゴン / サメ
+; K - unverified
+Q: Which animal is the legendary guardian of mermaids?
+A: Seal | Dolphin | Dugong | Shark
+
+#5856
+; JP: 砥部焼は、[?][?]県の磁器？ | 愛媛県 / 福岡県 / 栃木県 / 岐阜県
+; R
+Q: Tobe ware is porcelain from which prefecture?
+A: Ehime | Fukuoka | Tochigi | Gifu
+
+#5857
+; JP: １８６５年に遺伝の法則を発見したオーストリアの学者は誰？ | メンデル / パスツール / ダーウィン / ラマルク
+; K
+Q: Which Austrian found the laws of heredity in 1865?
+A: Mendel | Pasteur | Darwin | Lamarck
+
+#5858
+; JP: １８８８年に世界最初の美人コン　テストが開かれた国は？ | ベルギー / ブラジル / イタリア / ベトナム
+; K
+Q: Which country held the world's first beauty contest in 1888?
+A: Belgium | Brazil | Italy | Vietnam
+
+#5859
+; JP: １９０５年ベルギーの万国博覧会に日本が初出品したのは？ | 地震計 / 耕運機 / 顕微鏡 / コンピューター
+; K - unverified
+Q: What did Japan first show at the 1905 Belgian World's Fair?
+A: Seismograph | Tiller | Microscope | Computer
+
+#5860
+; JP: １９９２年開催された「セビリア　万博」のメインテーマは？ | 発見の時代 / 発明の時代 / 発展の時代 / 発動の時代
+; K
+Q: Expo '92 in Seville's theme was "The Age of ____".
+A: Discovery | Invention | Progress | Motion
+
+#5861
+; JP: ＭＴＲという地下鉄が走っている　都市は？ | 香港 / メキシコシティー / カイロ / ベニス
+; K
+Q: Which city's subway is called the MTR?
+A: Hong Kong | Mexico City | Cairo | Venice
+
+#5862
+; JP: ＮＴＴの「電話番号検索専用機」の名前は？ | エンジェルノート / タウンノート / システムノート / ダイヤルノート
+; R
+Q: What is NTT's phone-number lookup machine called?
+A: Angel Note | Town Note | System Note | Dial Note
+
+#5863
+; JP: ＯＬことばで、ＯＡ機器に弱い上司のことを？ | ピーチ君 / チェリー君 / マスカット君 / イチジク君
+; R - pun: "peach" sounds like "pi" for "PC"
+Q: In office slang, a boss who's bad with office machines is?
+A: Peach-kun | Cherry-kun | Muscat-kun | Fig-kun
+
+#5864
+; JP: いんげん豆の種として実際に売られているのは？ | さつきみどり / みやざきみどり / うつみみどり / えびなみどり
+; R
+Q: Which kidney bean seed is really sold?
+A: Satsuki Midori | Miyazaki Midori | Utsumi Midori | Ebina Midori
+
+#5865
+; JP: お年玉付き年賀はがきの第一回の　特等商品は？ | ミシン / 冷蔵庫 / 掃除機 / 洗濯機
+; R
+Q: What was the top prize of the first New Year's lottery card?
+A: Sewing machine | Refrigerator | Vacuum | Washer
+
+#5866
+; JP: きんぎょそうの英語名は？ | スナップドラゴン / アクアドラゴン / カープドラゴン / バスドラゴン
+; K
+Q: What is "kingyoso" called in English?
+A: Snapdragon | Aquadragon | Carpdragon | Bassdragon
+
+#5867
+; JP: きんぎょそうの花言葉は？ | でしゃばり / 私に触れないで / 臆病 / 魚好き
+; K
+Q: What does the snapdragon mean in the language of flowers?
+A: Presumption | Touch me not | Timidity | Fish lover
+
+#5868
+; JP: みかんの生産高第一位は愛媛県、　では夏みかんの生産高第一位は？ | 熊本県 / 和歌山県 / 鹿児島県 / 広島県
+; R
+Q: Ehime grows the most mandarins. Who grows the most natsumikan?
+A: Kumamoto | Wakayama | Kagoshima | Hiroshima
+
+#5869
+; JP: アインシュタインが１９２１年に　ノーベル賞を授賞時の研究対象は？ | 光電効果 / 相対性理論 / ブラウン運動 / 万有引力
+; K
+Q: What did Einstein win the 1921 Nobel Prize for?
+A: Photoelectric | Relativity | Brownian motion | Gravitation
+
+#5870
+; JP: アサガオは奈良時代に中国から薬用として伝わってきたが、何の薬？ | 下剤 / 胃薬 / 頭痛薬 / 強壮薬
+; K
+Q: Morning glory came from China in the Nara era as which medicine?
+A: Laxative | Stomach | Headache | Tonic
+
+#5871
+; JP: アップ、ダウンなど６種類あると考えられている物質、究極の粒子は？ | クォーク / レプトン / ニュートリノ / ハドロン
+; K
+Q: Which ultimate particles come in 6 kinds, like up and down?
+A: Quarks | Leptons | Neutrinos | Hadrons
+
+#5872
+; JP: アフリカ初のノーベル文学賞授賞者ショインカはどこの国の人？ | ナイジェリア / エジプト / ケニア / スーダン
+; K
+Q: Soyinka, Africa's first Literature Nobel, is from where?
+A: Nigeria | Egypt | Kenya | Sudan
+
+#5873
+; JP: アフリカ大陸のなかで、最も面積の広いのは？ | チャド / ニジェール / マリ / エチオピア
+; K - FIXED: the original asks for Africa's largest country; it means the largest of these four
+Q: Which of these African countries is the largest?
+A: Chad | Niger | Mali | Ethiopia
+
+#5874
+; JP: アボガドの和名は？ | ワニナシ / サルナシ / イヌナシ / サイナシ
+; K
+Q: What is the avocado also called?
+A: Alligator pear | Monkey pear | Dog pear | Rhino pear
+
+#5875
+; JP: アルカポネはアルカトラス島刑務所の何番独房に収容されていた？ | ８５番 / ８６番 / ８７番 / ８８番
+; K - unverified
+Q: What was Al Capone's cell number at Alcatraz?
+A: 85 | 86 | 87 | 88
+
+#5876
+; JP: イエス・キリストの十二使徒のうち第一等の地位にあった人は？ | ペテロ / ヤコブ / マタイ / アンデレ
+; K
+Q: Who was first among Jesus's twelve apostles?
+A: Peter | James | Matthew | Andrew
+
+#5877
+; JP: イギリスの警察犬に採用された、　日本の犬は？ | 秋田犬 / 土佐犬 / 柴犬 / 甲斐犬
+; K - unverified
+Q: Which Japanese dog was taken on by British police?
+A: Akita | Tosa | Shiba | Kai

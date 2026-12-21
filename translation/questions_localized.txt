@@ -17370,3 +17370,297 @@ Q: Which imaginary line divides Earth into north and south?
 A: Equator | Prime meridian | Date line | Tropic
 Src: https://en.wikipedia.org/wiki/Equator
 Status: ok
+
+#5781
+; WAS: Which smallest owl calls "buppouso"? | Scops owl
+Q: What is North America's big owl with "horns" called?
+A: Great horned | Barn | Snowy | Screech
+Src: https://en.wikipedia.org/wiki/Great_horned_owl
+Status: ok
+
+#5783
+; WAS: From what age can you get a helicopter license in Japan? | 17
+Q: At what age can you usually get a US driver's license?
+A: 16 | 18 | 14 | 21
+Src: https://en.wikipedia.org/wiki/Driver's_licenses_in_the_United_States
+Status: ok
+
+#5789
+; WAS: Okayama's flower is the peach. Whose is the bayberry? | Kochi
+Q: Which state's flower is the peach blossom?
+A: Delaware | Georgia | Ohio | Maine
+Src: https://en.wikipedia.org/wiki/Delaware
+Status: ok
+
+#5794
+; WAS: Pond smelt and shishamo are in the "____ fish" family. | Cucumber
+Q: Which pet fish is called the "Siamese fighting fish"?
+A: Betta | Guppy | Goldfish | Molly
+Src: https://en.wikipedia.org/wiki/Siamese_fighting_fish
+Status: ok
+
+#5795
+; WAS: In go, what are captured stones called? | Agehama
+Q: In checkers, what does a piece become on the far row?
+A: King | Queen | Knight | Ace
+Src: https://en.wikipedia.org/wiki/Draughts
+Status: ok
+
+#5797
+; WAS: What is the Japanese name of colchicum, the autumn crocus? | Dog saffron
+Q: Which costly spice comes from crocus flowers?
+A: Saffron | Paprika | Cumin | Nutmeg
+Src: https://en.wikipedia.org/wiki/Saffron
+Status: ok
+
+#5800
+; WAS: What is on Okinawa's 20th-year reversion stamp? | Shuri Castle
+Q: Which Pacific island has been a US territory since 1898?
+A: Guam | Okinawa | Fiji | Tahiti
+Src: https://en.wikipedia.org/wiki/Guam
+Status: ok
+
+#5801
+; WAS: Which bird is the prefectural bird of the most prefectures? | Ptarmigan
+Q: Which gull is the state bird of Utah?
+A: California | Herring | Laughing | Ring-billed
+Src: https://en.wikipedia.org/wiki/California_gull
+Status: ok
+
+#5802
+; WAS: In Chinese medicine, what is diagnosis by smell called? | Bunshin
+Q: Which kind of doctor treats children?
+A: Pediatrician | Podiatrist | Dermatologist | Orthodontist
+Src: https://en.wikipedia.org/wiki/Pediatrics
+Status: ok
+
+#5805
+; WAS: What is the design of Princess Kiko's personal emblem? | Hiogi iris
+Q: Which lily emblem stands for France's old kings?
+A: Fleur-de-lis | Tudor rose | Thistle | Shamrock
+Src: https://en.wikipedia.org/wiki/Fleur-de-lis
+Status: ok
+
+#5806
+; WAS: What is the bridge that holds up a koto's strings? | Kotoji
+Q: What holds up the strings on a violin?
+A: Bridge | Bow | Peg | Scroll
+Src: https://en.wikipedia.org/wiki/Bridge_(instrument)
+Status: ok
+
+#5807
+; WAS: Fukuoka and Kitakyushu are Kyushu's top cities. Third? | Kumamoto
+Q: What is the biggest city in Texas?
+A: Houston | Dallas | San Antonio | Austin
+Src: https://en.wikipedia.org/wiki/Houston
+Status: ok
+
+#5812
+; WAS: What animal was the wooden statue outside Edo manju shops? | Horse
+Q: Which stone animals guard the New York Public Library?
+A: Lions | Eagles | Bulls | Bears
+Src: https://en.wikipedia.org/wiki/New_York_Public_Library_Main_Branch
+Status: ok
+
+#5813
+; WAS: Which flower, brought in the Edo era, was the "Dutch pink"? | Carnation
+Q: Which red flower is worn in Britain to remember war dead?
+A: Poppy | Rose | Tulip | Carnation
+Src: https://en.wikipedia.org/wiki/Remembrance_poppy
+Status: ok
+
+#5814
+; WAS: What is the pattern on the face of an Edo koban coin called? | Gozame
+Q: What are the ridges on the edge of a US quarter called?
+A: Reeding | Knurling | Fluting | Beading
+Src: https://en.wikipedia.org/wiki/Reeding
+Status: ok
+
+#5817
+; WAS: Which of these came to Japan in the Edo era? | Sweet potato
+Q: Which fruit did Europeans once think was poisonous?
+A: Tomato | Banana | Orange | Grape
+Src: https://en.wikipedia.org/wiki/Tomato
+Status: ok
+
+#5818
+; WAS: Which of these fish really exists? | Nenbutsudai
+Q: Which fish can crawl on land using its fins?
+A: Mudskipper | Goldfish | Tuna | Trout
+Src: https://en.wikipedia.org/wiki/Mudskipper
+Status: ok
+
+#5820
+; WAS: Which four-kanji idiom for "shameless" is correct? | {jp:厚}{jp:顔}{jp:無}{jp:恥}
+Q: To be shameless is to have a lot of ____.
+A: Gall | Bile | Spleen | Liver
+Src: https://en.wiktionary.org/wiki/gall
+Status: ok
+
+#5823
+; WAS: Which prefecture has the latest age of first marriage? | Tokyo
+Q: Which month is the most popular for US weddings?
+A: June | May | October | December
+Src: https://en.wikipedia.org/wiki/Wedding
+Status: ok
+
+#5825
+; WAS: Which is a real edible chrysanthemum variety? | Motte no Hoka
+Q: Which pickled flower buds are used in chicken piccata?
+A: Capers | Olives | Cloves | Peppers
+Src: https://en.wikipedia.org/wiki/Caper
+Status: ok
+
+#5832
+; WAS: "Moribana" uses a kenzan. Which style doesn't? | Nageire
+Q: What is the Japanese art of flower arranging called?
+A: Ikebana | Bonsai | Origami | Sumi-e
+Src: https://en.wikipedia.org/wiki/Ikebana
+Status: ok
+
+#5835
+; WAS: In what year was the Seikan Tunnel completed? | 1988
+Q: In what year did the Golden Gate Bridge open?
+A: 1937 | 1927 | 1947 | 1957
+Src: https://en.wikipedia.org/wiki/Golden_Gate_Bridge
+Status: ok
+
+#5836
+; WAS: Which finance magistrate is said to have buried gold on Akagi? | Oguri
+Q: Whose treasure is said to be buried on Oak Island?
+A: Captain Kidd | Blackbeard | Jean Lafitte | Henry Morgan
+Src: https://en.wikipedia.org/wiki/Oak_Island_mystery
+Status: ok
+
+#5837
+; WAS: What is the Japanese name of the "Golden Pyramid" flower? | Yanagiba
+Q: Which flower is the state flower of Kansas?
+A: Sunflower | Rose | Tulip | Daisy
+Src: https://en.wikipedia.org/wiki/Kansas
+Status: ok
+
+#5838
+; WAS: What is the in-house magazine of Japan's post offices? | POST21
+Q: Which delivery company is known for brown trucks?
+A: UPS | FedEx | DHL | Airborne
+Src: https://en.wikipedia.org/wiki/United_Parcel_Service
+Status: ok
+
+#5840
+; WAS: Which word means a paradise far from the world? | Togenkyo
+Q: Which hidden paradise appears in "Lost Horizon"?
+A: Shangri-La | El Dorado | Atlantis | Xanadu
+Src: https://en.wikipedia.org/wiki/Shangri-La
+Status: ok
+
+#5842
+; WAS: What is Osaka subway staff's "being-hit allowance"? | 1,000 yen
+Q: What is extra pay for dangerous work called?
+A: Hazard pay | Overtime | Bonus | Tip
+Src: https://en.wikipedia.org/wiki/Hazard_pay
+Status: ok
+
+#5843
+; WAS: What was the first news on Japan's first radio broadcast? | A fire
+Q: What was the first US commercial radio station?
+A: KDKA | WGN | WABC | KFI
+Src: https://en.wikipedia.org/wiki/KDKA_(AM)
+Status: ok
+
+#5845
+; WAS: In which era did the Japanese start eating tofu? | Kamakura
+Q: In a "PB&J" sandwich, what is the "J"?
+A: Jelly | Juice | Jerky | Jell-O
+Src: https://en.wikipedia.org/wiki/Peanut_butter_and_jelly_sandwich
+Status: ok
+
+#5846
+; WAS: How many crests does a formal man's haori have? | 5
+Q: What is a man's formal evening jacket called in the US?
+A: Tuxedo | Blazer | Parka | Poncho
+Src: https://en.wikipedia.org/wiki/Tuxedo
+Status: ok
+
+#5849
+; WAS: What is washing a kimono by taking it apart called? | Araihari
+Q: Which laundry product makes collars stiff?
+A: Starch | Bleach | Softener | Soap
+Src: https://en.wikipedia.org/wiki/Laundry_starch
+Status: ok
+
+#5851
+; WAS: Leaving out samurai and temple land, the town magistrate ruled? | 20% of Edo
+Q: What was the elected lawman of an Old West county?
+A: Sheriff | Marshal | Ranger | Deputy
+Src: https://en.wikipedia.org/wiki/Sheriff
+Status: ok
+
+#5852
+; WAS: Which shrine really exists in Wada, Nagano? | Earthworm
+Q: Which California town has a famous jumping frog contest?
+A: Angels Camp | Hannibal | Tombstone | Deadwood
+Src: https://en.wikipedia.org/wiki/The_Celebrated_Jumping_Frog_of_Calaveras_County
+Status: ok
+
+#5853
+; WAS: Which building was completed on Dec. 23, the Emperor's birthday? | Tokyo Tower
+Q: Which New York tower was the world's tallest from 1931?
+A: Empire State | Chrysler | Woolworth | World Trade
+Src: https://en.wikipedia.org/wiki/Empire_State_Building
+Status: ok
+
+#5854
+; WAS: Who was first branded obscene for showing a nude painting? | Seiki Kuroda
+Q: Whose nude painting "Olympia" caused an 1865 scandal?
+A: Manet | Monet | Renoir | Degas
+Src: https://en.wikipedia.org/wiki/Olympia_(Manet)
+Status: ok
+
+#5856
+; WAS: Tobe ware is porcelain from which prefecture? | Ehime
+Q: Which English city is famous for Wedgwood pottery?
+A: Stoke-on-Trent | Bath | York | Leeds
+Src: https://en.wikipedia.org/wiki/Stoke-on-Trent
+Status: ok
+
+#5862
+; WAS: What is NTT's phone-number lookup machine called? | Angel Note
+Q: Which number do you dial for emergencies in Britain?
+A: 999 | 911 | 111 | 000
+Src: https://en.wikipedia.org/wiki/999_(emergency_telephone_number)
+Status: ok
+
+#5863
+; WAS: In office slang, a boss who's bad with office machines is? | Peach-kun
+Q: Someone who fears computers is a "techno____".
+A: phobe | phile | crat | logist
+Src: https://en.wiktionary.org/wiki/technophobe
+Status: ok
+
+#5864
+; WAS: Which kidney bean seed is really sold? | Satsuki Midori
+Q: Which bean is used most in chili con carne?
+A: Kidney | Lima | Navy | Fava
+Src: https://en.wikipedia.org/wiki/Kidney_bean
+Status: ok
+
+#5865
+; WAS: What was the top prize of the first New Year's lottery card? | Sewing machine
+Q: Which multi-state US lottery began in 1992?
+A: Powerball | Lotto Max | Megabucks | Pick 3
+Src: https://en.wikipedia.org/wiki/Powerball
+Status: ok
+
+#5866
+; WAS: What is "kingyoso" called in English? | Snapdragon
+Q: Which flower is called "baby's breath"?
+A: Gypsophila | Lupine | Phlox | Freesia
+Src: https://en.wikipedia.org/wiki/Gypsophila
+Status: ok
+
+#5868
+; WAS: Ehime grows the most mandarins. Who grows the most natsumikan? | Kumamoto
+Q: Which state is nicknamed "the Garden State"?
+A: New Jersey | Iowa | Vermont | Oregon
+Src: https://en.wikipedia.org/wiki/New_Jersey
+Status: ok
