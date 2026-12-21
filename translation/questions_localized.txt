@@ -14003,3 +14003,500 @@ Q: What is the short sales pitch on a book's cover called?
 A: Blurb | Footnote | Index | Bookmark
 Src: https://en.wikipedia.org/wiki/Blurb
 Status: ok
+
+#4730
+; WAS: Which rival of Musashi was known for the "swallow cut"? | Kojiro Sasaki
+Q: Which masked hero slashes a "Z" with his sword?
+A: Zorro | Batman | The Phantom | Lone Ranger
+Src: https://en.wikipedia.org/wiki/Zorro
+Status: ok
+
+#4731
+; WAS: Which Kagoshima cape is the southern tip of Kyushu? | Cape Sata
+Q: Which is the southernmost US state?
+A: Hawaii | Florida | Texas | Louisiana
+Src: https://en.wikipedia.org/wiki/Hawaii
+Status: ok
+
+#4732
+; WAS: Higashi, Miyama and Yae are kinds of which Japanese plant? | Cherry blossom
+Q: Acorns fall from which tree?
+A: Oak | Pine | Maple | Palm
+Src: https://en.wikipedia.org/wiki/Acorn
+Status: ok
+
+#4733
+; WAS: Which island did a 1914 eruption join to the Osumi Peninsula? | Sakurajima
+Q: Which Hawaiian volcano began a long eruption in 1983?
+A: Kilauea | Vesuvius | Krakatoa | Mt. Fuji
+Src: https://en.wikipedia.org/wiki/Kilauea
+Status: ok
+
+#4734
+; WAS: In the proverb, rising early earns you how many mon? | 3
+Q: "Early to bed, early to rise" makes you healthy, wealthy and?
+A: Wise | Sleepy | Bored | Famous
+Src: https://en.wiktionary.org/wiki/early_to_bed,_early_to_rise,_makes_a_man_healthy,_wealthy_and_wise
+Status: ok
+
+#4735
+; WAS: Futamigaura's roped "wedded rocks" are in which prefecture? | Mie
+Q: In which state is Mount Rushmore?
+A: South Dakota | Wyoming | Nebraska | Colorado
+Src: https://en.wikipedia.org/wiki/Mount_Rushmore
+Status: ok
+
+#4736
+; WAS: Which moxibustion point is just below the knee? | Sanri
+Q: Which therapy sticks thin needles into the skin?
+A: Acupuncture | Massage | Hypnosis | Yoga
+Src: https://en.wikipedia.org/wiki/Acupuncture
+Status: ok
+
+#4737
+; WAS: How many mon is the coin that Heiji Zenigata throws worth? | 4
+Q: How many cents is a US dime worth?
+A: 10 | 5 | 25 | 50
+Src: https://en.wikipedia.org/wiki/Dime_(United_States_coin)
+Status: ok
+
+#4743
+; WAS: Which of these is NOT found at Tokyo Disneyland? | Vending machine
+Q: What did Singapore ban the sale of in 1992?
+A: Chewing gum | Ice cream | Umbrellas | Skateboards
+Src: https://en.wikipedia.org/wiki/Chewing_gum_ban_in_Singapore
+Status: ok
+
+#4746
+; WAS: Which striped shrimp is named after a wheel? | Kuruma-ebi
+Q: What are scampi usually made with in the US?
+A: Shrimp | Crab | Clams | Tuna
+Src: https://en.wikipedia.org/wiki/Scampi
+Status: ok
+
+#4747
+; WAS: Kinko and Tozan are schools of which instrument? | Shakuhachi
+Q: Which long wooden horn comes from Aboriginal Australia?
+A: Didgeridoo | Bagpipes | Kazoo | Tuba
+Src: https://en.wikipedia.org/wiki/Didgeridoo
+Status: ok
+
+#4749
+; WAS: Kyoto's two imperial villas are Katsura and what? | Shugakuin
+Q: What is the British royal family's castle in Scotland?
+A: Balmoral | Windsor | Buckingham | Camelot
+Src: https://en.wikipedia.org/wiki/Balmoral_Castle
+Status: ok
+
+#4750
+; WAS: How is "sanma", the saury, written in kanji? | {jp:秋}{jp:刀}{jp:魚}
+Q: Which fish is named after its long, sharp bill?
+A: Swordfish | Catfish | Goldfish | Flounder
+Src: https://en.wikipedia.org/wiki/Swordfish
+Status: ok
+
+#4751
+; WAS: Hakone's Edo checkpoint watched for guns coming in and? | Women leaving
+Q: What do you show at the border to enter another country?
+A: Passport | Library card | Report card | Bus ticket
+Src: https://en.wikipedia.org/wiki/Passport
+Status: ok
+
+#4752
+; WAS: What is the first strong south wind of spring called? | Haru-ichiban
+Q: March comes in like a lion and goes out like a ____.
+A: Lamb | Tiger | Duck | Monkey
+Src: https://en.wiktionary.org/wiki/in_like_a_lion,_out_like_a_lamb
+Status: ok
+
+#4753
+; WAS: Early food is "hashiri". What is food at its best called? | Shun
+Q: Fruit at its best time of year is "in ____".
+A: Season | Fashion | Orbit | Trouble
+Src: https://en.wikipedia.org/wiki/Seasonal_food
+Status: ok
+
+#4754
+; WAS: A "gekkan-shi" is a monthly. What comes out every 10 days? | Junkan-shi
+Q: How often did Time magazine come out in 1995?
+A: Weekly | Daily | Monthly | Yearly
+Src: https://en.wikipedia.org/wiki/Time_(magazine)
+Status: ok
+
+#4755
+; WAS: What is a speed at which you can stop at once called? | Joko
+Q: What does a flashing yellow light tell drivers to do?
+A: Slow down | Speed up | Park | Honk
+Src: https://en.wikipedia.org/wiki/Traffic_light
+Status: ok
+
+#4756
+; WAS: Which Hokkaido city has the Yujiro Ishihara museum? | Otaru
+Q: Which candy company has its own theme park in Pennsylvania?
+A: Hershey | Mars | Nestle | Wonka
+Src: https://en.wikipedia.org/wiki/Hersheypark
+Status: ok
+
+#4758
+; WAS: "Cherry blossom porridge" has what in it? | Azuki beans
+Q: What are grits made from?
+A: Corn | Oats | Rice | Sand
+Src: https://en.wikipedia.org/wiki/Grits
+Status: ok
+
+#4759
+; WAS: "Pearls to a pig" is like giving what to a cat? | Gold coins
+Q: "When the cat's away, the ____ will play."
+A: Mice | Dogs | Kids | Birds
+Src: https://en.wiktionary.org/wiki/when_the_cat's_away_the_mice_will_play
+Status: ok
+
+#4761
+; WAS: At a sushi shop, what is "murasaki"? | Soy sauce
+Q: At a diner, what is a "short stack"?
+A: Pancakes | Coins | Onion rings | Napkins
+Src: https://en.wikipedia.org/wiki/Pancake
+Status: ok
+
+#4762
+; WAS: Kyoto folk go broke on clothes. Osaka folk go broke on what? | Eating
+Q: Which city is called "the Big Apple"?
+A: New York | Los Angeles | Atlanta | Seattle
+Src: https://en.wikipedia.org/wiki/Big_Apple
+Status: ok
+
+#4764
+; WAS: What is the cotton-like floss made from silk cocoons called? | Mawata
+Q: Which fabric is made from the flax plant?
+A: Linen | Silk | Wool | Nylon
+Src: https://en.wikipedia.org/wiki/Linen
+Status: ok
+
+#4765
+; WAS: Who is the only woman ever shown on Japanese paper money? | Empress Jingu
+Q: Which woman was on the US dollar coin of 1979?
+A: Susan B Anthony | Betsy Ross | Rosa Parks | Mae West
+Src: https://en.wikipedia.org/wiki/Susan_B._Anthony_dollar
+Status: ok
+
+#4766
+; WAS: What is on the back of the Sontoku Ninomiya statue? | Firewood
+Q: What does the Statue of Liberty hold up in her right hand?
+A: A torch | A sword | A flag | A hot dog
+Src: https://en.wikipedia.org/wiki/Statue_of_Liberty
+Status: ok
+
+#4767
+; WAS: If you break a pinky promise, what must you swallow? | 1,000 needles
+Q: "Cross my heart and hope to die, stick a ____ in my eye."
+A: Needle | Fork | Finger | Pickle
+Src: https://en.wiktionary.org/wiki/cross_my_heart_and_hope_to_die
+Status: ok
+
+#4768
+; WAS: Which is the largest of Fukui's Mikata Five Lakes? | Suigetsu
+Q: Which Great Lake lies entirely inside the US?
+A: Michigan | Superior | Huron | Ontario
+Src: https://en.wikipedia.org/wiki/Lake_Michigan
+Status: ok
+
+#4769
+; WAS: Which wood are sake barrels usually made of? | Cedar
+Q: What wood are bourbon barrels made of?
+A: Oak | Pine | Balsa | Bamboo
+Src: https://en.wikipedia.org/wiki/Bourbon_whiskey
+Status: ok
+
+#4770
+; WAS: Which Chiba temple made the first road safety charm in 1954? | Shinshoji
+Q: Which saint do travelers wear on a medal for safety?
+A: St. Christopher | St. Patrick | St. Nicholas | St. Valentine
+Src: https://en.wikipedia.org/wiki/Saint_Christopher
+Status: ok
+
+#4771
+; WAS: Which mountain got Japan's first cable car in 1918? | Mt. Ikoma
+Q: What carries skiers to the top of the slope?
+A: Chairlift | Escalator | Hovercraft | Reindeer
+Src: https://en.wikipedia.org/wiki/Chairlift
+Status: ok
+
+#4773
+; WAS: A greenhorn has a "yellow beak", or a rear of what color? | Blue
+Q: A beginner is "wet behind the ____".
+A: Ears | Knees | Wheel | Couch
+Src: https://en.wiktionary.org/wiki/wet_behind_the_ears
+Status: ok
+
+#4774
+; WAS: The Iwajuku site is in Gunma. Where is the Toro site? | Shizuoka
+Q: In which country is Stonehenge?
+A: England | France | Greece | Egypt
+Src: https://en.wikipedia.org/wiki/Stonehenge
+Status: ok
+
+#4775
+; WAS: Which area grows nearly half of Japan's tea? | Shizuoka
+Q: Which US state is called "the Peach State"?
+A: Georgia | Maine | Oregon | Utah
+Src: https://en.wikipedia.org/wiki/Georgia_(U.S._state)
+Status: ok
+
+#4778
+; WAS: In old Japan, a ship's capacity was measured in what? | Koku
+Q: Crude oil is sold by the what?
+A: Barrel | Bucket | Bathtub | Dozen
+Src: https://en.wikipedia.org/wiki/Barrel_(unit)
+Status: ok
+
+#4781
+; WAS: If you lie, what will King Enma pull out? | Your tongue
+Q: "Liar, liar, ____ on fire!"
+A: Pants | Shoes | House | Beard
+Src: https://en.wiktionary.org/wiki/liar_liar_pants_on_fire
+Status: ok
+
+#4782
+; WAS: You whisper with "ear-hitting". How do you show annoyance? | Tongue-hitting
+Q: What do you bite to stop yourself from speaking?
+A: Your tongue | Your nails | The bullet | The dust
+Src: https://en.wiktionary.org/wiki/bite_one's_tongue
+Status: ok
+
+#4783
+; WAS: What is a stay at an inn without meals called? | Sudomari
+Q: At a "B&B", you get a bed and what?
+A: Breakfast | Bath | Beer | Balcony
+Src: https://en.wikipedia.org/wiki/Bed_and_breakfast
+Status: ok
+
+#4784
+; WAS: Which Edo thief was said to be doorman Jirokichi? | Nezumi Kozo
+Q: Which outlaw robbed trains with his brother Frank?
+A: Jesse James | Billy the Kid | Butch Cassidy | Al Capone
+Src: https://en.wikipedia.org/wiki/Jesse_James
+Status: ok
+
+#4785
+; WAS: What is held when dancing Fukuoka's "Kuroda-bushi"? | A spear
+Q: What do flamenco dancers click in their hands?
+A: Castanets | Maracas | Ballpoint pens | Lighters
+Src: https://en.wikipedia.org/wiki/Castanets
+Status: ok
+
+#4786
+; WAS: A "kokakuka" is a fan of what? | Sumo
+Q: An "oenophile" is a lover of what?
+A: Wine | Cheese | Books | Owls
+Src: https://en.wikipedia.org/wiki/Oenophilia
+Status: ok
+
+#4787
+; WAS: What is the wide grassland at Mt. Aso called? | Kusasenri
+Q: What are Argentina's vast grassy plains called?
+A: Pampas | Tundra | Bayou | Outback
+Src: https://en.wikipedia.org/wiki/Pampas
+Status: ok
+
+#4788
+; WAS: You "dye your hands" to start. What do you wash to quit? | Feet
+Q: To quit something for good is to "wash your ____ of it".
+A: Hands | Feet | Car | Socks
+Src: https://en.wiktionary.org/wiki/wash_one's_hands_of
+Status: ok
+
+#4790
+; WAS: In Japanese, a back scratcher is whose hand? | A grandchild's
+Q: "You scratch my ____, I'll scratch yours."
+A: Back | Car | Dog | Lottery ticket
+Src: https://en.wiktionary.org/wiki/you_scratch_my_back_and_I'll_scratch_yours
+Status: ok
+
+#4791
+; WAS: Sanrio Puroland is in which city? | Tama
+Q: In which state is the theme park Dollywood?
+A: Tennessee | Florida | California | Ohio
+Src: https://en.wikipedia.org/wiki/Dollywood
+Status: ok
+
+#4792
+; WAS: Which holiday marks the opening of the 1964 Olympics? | Sports Day
+Q: Which US holiday is on the last Monday in May?
+A: Memorial Day | Labor Day | Columbus Day | Flag Day
+Src: https://en.wikipedia.org/wiki/Memorial_Day
+Status: ok
+
+#4794
+; WAS: Arrogance is "koman". Neglecting your duty is "____-man". | Tai
+Q: Which of the 7 deadly sins is laziness?
+A: Sloth | Envy | Greed | Pride
+Src: https://en.wikipedia.org/wiki/Seven_deadly_sins
+Status: ok
+
+#4795
+; WAS: A wide street is "hirokoji". What is a dead end? | Fukurokoji
+Q: What is a street with no way out called?
+A: Dead end | Freeway | Roundabout | Off-ramp
+Src: https://en.wikipedia.org/wiki/Dead_end_(street)
+Status: ok
+
+#4796
+; WAS: Sleeping with limbs spread wide is like which character? | {jp:大}
+Q: Someone lying with arms and legs out is "spread-____".
+A: Eagle | Turkey | Penguin | Pancake
+Src: https://en.wiktionary.org/wiki/spread-eagle
+Status: ok
+
+#4798
+; WAS: Which was the last Tokaido post town before Kyoto? | Otsu
+Q: Which mail service crossed the Old West on horseback?
+A: Pony Express | Wells Fargo | FedEx | Pigeon Post
+Src: https://en.wikipedia.org/wiki/Pony_Express
+Status: ok
+
+#4799
+; WAS: Pretending to be asleep is "____ sleep" in Japanese. | Raccoon dog
+Q: What is a short, light sleep called?
+A: Catnap | Dogtrot | Bear hug | Horseplay
+Src: https://en.wiktionary.org/wiki/catnap
+Status: ok
+
+#4801
+; WAS: A ship has a launch. What ceremony does a new dam have? | First filling
+Q: What is smashed on a new ship's bow for luck?
+A: Champagne | A pie | An egg | A guitar
+Src: https://en.wikipedia.org/wiki/Ceremonial_ship_launching
+Status: ok
+
+#4802
+; WAS: In Japanese, a round nose is a "____ nose". | Dumpling
+Q: Which reindeer has a shiny red nose?
+A: Rudolph | Blitzen | Dasher | Olive
+Src: https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer
+Status: ok
+
+#4803
+; WAS: A duke is "koshaku" in Japanese. What is a baron? | Danshaku
+Q: A man who is knighted is called what?
+A: Sir | Your Majesty | Captain | Dude
+Src: https://en.wikipedia.org/wiki/Sir
+Status: ok
+
+#4804
+; WAS: Which Okayama painter was called "Japan's Lautrec"? | Yumeji Takehisa
+Q: Which TV painter loved "happy little trees"?
+A: Bob Ross | Andy Warhol | Pablo Picasso | Norman Rockwell
+Src: https://en.wikipedia.org/wiki/Bob_Ross
+Status: ok
+
+#4805
+; WAS: Tokaido, Koshu, Oshu, Nikko: what is the 5th great road? | Nakasendo
+Q: "All roads lead to ____."
+A: Rome | Paris | London | Cleveland
+Src: https://en.wikipedia.org/wiki/All_roads_lead_to_Rome
+Status: ok
+
+#4807
+; WAS: A weak man who acts tough is a "____ tiger". | Papier-mache
+Q: "His ____ is worse than his bite."
+A: Bark | Breath | Haircut | Singing
+Src: https://en.wiktionary.org/wiki/one's_bark_is_worse_than_one's_bite
+Status: ok
+
+#4808
+; WAS: Which Wakayama cape is the southern tip of Honshu? | Shionomisaki
+Q: Which cape is near the southern tip of South America?
+A: Cape Horn | Cape Cod | Cape Fear | Cape Canaveral
+Src: https://en.wikipedia.org/wiki/Cape_Horn
+Status: ok
+
+#4809
+; WAS: The 3 Edo commissioners: temples, finance and what? | Towns
+Q: How many branches does the US government have?
+A: 3 | 2 | 5 | 50
+Src: https://en.wikipedia.org/wiki/Federal_government_of_the_United_States
+Status: ok
+
+#4811
+; WAS: Which insect is also called the "dream-seeing bird"? | Butterfly
+Q: Which spotted bug is said to bring good luck?
+A: Ladybug | Cockroach | Termite | Mosquito
+Src: https://en.wikipedia.org/wiki/Coccinellidae
+Status: ok
+
+#4812
+; WAS: What is the gate at the entrance to a Shinto shrine? | Torii
+Q: What do couples kiss under at Christmas?
+A: Mistletoe | Holly | The tree | The table
+Src: https://en.wikipedia.org/wiki/Mistletoe
+Status: ok
+
+#4813
+; WAS: Which event ends Hakata's Gion Yamakasa in July? | Oiyama
+Q: Which animals chase people through Pamplona every July?
+A: Bulls | Horses | Ostriches | Poodles
+Src: https://en.wikipedia.org/wiki/Running_of_the_bulls
+Status: ok
+
+#4814
+; WAS: Which Osaka sight is 103 m tall, and first copied Eiffel's? | Tsutenkaku
+Q: Which US city has the giant Gateway Arch?
+A: St. Louis | Seattle | Dallas | Cleveland
+Src: https://en.wikipedia.org/wiki/Gateway_Arch
+Status: ok
+
+#4815
+; WAS: Shodoshima has olive oil. Izu Oshima is known for ____ oil. | Camellia
+Q: Which pancake topping is Vermont famous for?
+A: Maple syrup | Honey | Peanut butter | Ketchup
+Src: https://en.wikipedia.org/wiki/Vermont
+Status: ok
+
+#4818
+; WAS: Who polices crime on Japan's JR railways? | Railway Police
+Q: Which police are known for red coats and horses?
+A: Mounties | Texas Rangers | FBI | CHiPs
+Src: https://en.wikipedia.org/wiki/Royal_Canadian_Mounted_Police
+Status: ok
+
+#4819
+; WAS: At which station does the Chuo Main Line start? | Tokyo
+Q: What does a train conductor shout before leaving?
+A: All aboard! | Timber! | Fore! | Bingo!
+Src: https://en.wiktionary.org/wiki/all_aboard
+Status: ok
+
+#4820
+; WAS: Nara's "Omizutori" rite is held at which temple? | Todaiji
+Q: In which cathedral did Quasimodo ring the bells?
+A: Notre Dame | St. Paul's | St. Peter's | Westminster
+Src: https://en.wikipedia.org/wiki/Quasimodo
+Status: ok
+
+#4821
+; WAS: Which JR line is the longest? | Tohoku Main
+Q: Which company has run most US passenger trains since 1971?
+A: Amtrak | Greyhound | Conrail | Lionel
+Src: https://en.wikipedia.org/wiki/Amtrak
+Status: ok
+
+#4822
+; WAS: What is the Tokaido expressway usually called? | Tomei
+Q: What do you pay to drive on a turnpike?
+A: A toll | A tip | A ransom | Rent
+Src: https://en.wikipedia.org/wiki/Toll_road
+Status: ok
+
+#4825
+; WAS: What is the bag a traveling monk hangs from his neck? | Zudabukuro
+Q: What is a hobo's bag tied to a stick called?
+A: A bindle | A briefcase | A purse | A fanny pack
+Src: https://en.wikipedia.org/wiki/Bindle
+Status: ok
+
+#4827
+; WAS: Oya, the source of Oya stone, is in which prefecture? | Tochigi
+Q: Which US state is "the Granite State"?
+A: New Hampshire | Texas | Kansas | Florida
+Src: https://en.wikipedia.org/wiki/New_Hampshire
+Status: ok

@@ -7266,6 +7266,606 @@ A: Black beans | Sweet chestnuts | Meat & potatoes | Red beans
 Q: A new book's paper ad band is nicknamed after what clothing?
 A: Waistcloth | Drawers | Sleeveless top | Bra
 
+#4730
+; JP: 燕返しという剣法を得意とした、　宮本武蔵のライバルといえば？ | 佐々木小次郎 / 橘右京 / 覇王丸 / 花形満
+; R - "swallow cut"; the others are Samurai Shodown fighters and a baseball manga rival
+Q: Which rival of Musashi was known for the "swallow cut"?
+A: Kojiro Sasaki | Ukyo Tachibana | Haohmaru | M. Hanagata
+
+#4731
+; JP: 九州の最南端は、鹿児島の　　　　何という岬？ | 佐多岬 / 石廊岬 / 宗谷岬 / 希望峰
+; R
+Q: Which Kagoshima cape is the southern tip of Kyushu?
+A: Cape Sata | Cape Iro | Cape Soya | Good Hope
+
+#4732
+; JP: ヒガシ、ミヤマ、ヤエなどの種類がある日本の代表的植物は？ | 桜 / ツクシ / 稲 / ゆり
+; R
+Q: Higashi, Miyama and Yae are kinds of which Japanese plant?
+A: Cherry blossom | Horsetail | Rice | Lily
+
+#4733
+; JP: 大正３年に大爆発した結果大隅半島と地続きになった島は？ | 桜島 / 大島 / 三宅島 / 新島
+; R
+Q: Which island did a 1914 eruption join to the Osumi Peninsula?
+A: Sakurajima | Oshima | Miyakejima | Niijima
+
+#4734
+; JP: ことわざで早起きは[?][?]文の得？ | 三 / 十六 / 六 / 百二十八
+; R
+Q: In the proverb, rising early earns you how many mon?
+A: 3 | 16 | 6 | 128
+
+#4735
+; JP: しめ縄で結ばれた大小２つの夫婦岩で有名な二見ヶ浦は何県にある？ | 三重県 / 山梨県 / 岐阜県 / 青森県
+; R
+Q: Futamigaura's roped "wedded rocks" are in which prefecture?
+A: Mie | Yamanashi | Gifu | Aomori
+
+#4736
+; JP: 体にあるお灸のツボで、膝から少し下の外側のくぼんだ所は？ | 三里 / ぼんのくぼ / つちふまず / こめかみ
+; R
+Q: Which moxibustion point is just below the knee?
+A: Sanri | Bonnokubo | Tsuchifumazu | Komekami
+
+#4737
+; JP: 銭形平次が投げる「寛永通宝」は　何文銭？ | 四 / 十六 / 十 / 一
+; R
+Q: How many mon is the coin that Heiji Zenigata throws worth?
+A: 4 | 16 | 10 | 1
+
+#4738
+; JP: 原水爆によって生じる放射能を　　もったチリを何という？ | 死の灰 / マリンスノー / 運命の雨 / 裁きの泉
+; K - literally "ashes of death"
+Q: What is radioactive dust from a nuclear blast called?
+A: Fallout | Marine snow | Rain of Fate | Judgment Spring
+
+#4739
+; JP: 三色スミレの三色は、白、黄色と　もう一色は？ | 紫色 / 緑色 / 赤色 / 青色
+; K
+Q: A tricolor pansy is white, yellow and what?
+A: Purple | Green | Red | Blue
+
+#4740
+; JP: 三大栄養素とは、タンパク質、　　炭水化物と何？ | 脂肪 / 鉄分 / カドミウム / 繊維質
+; K
+Q: The 3 main nutrients are protein, carbohydrate and?
+A: Fat | Iron | Cadmium | Fiber
+
+#4741
+; JP: 馬の年齢を調べるには、一般に馬のどこを調べる？ | 歯 / 蹄 / 耳 / 尾
+; K
+Q: Where do you look to tell a horse's age?
+A: Teeth | Hooves | Ears | Tail
+
+#4742
+; JP: ナイロンが初めて商品化された　　製品は？ | 歯ブラシ / ふんどし / タオル / 指サック
+; K
+Q: What was the first product sold that was made with nylon?
+A: Toothbrush | Loincloth | Towel | Finger cot
+
+#4743
+; JP: 東京ディズニーランドに　　　　　ないものは？ | 自動販売機 / レストラン / トイレ / おみやげ屋
+; R - as of 1995
+Q: Which of these is NOT found at Tokyo Disneyland?
+A: Vending machine | Restaurant | Restroom | Gift shop
+
+#4744
+; JP: 意志とは無関係に内臓などの働きを調節する神経を？ | 自立神経 / 神経衰弱 / 本能 / 野生の叫び
+; K
+Q: Which nerves run your organs without you thinking?
+A: Autonomic | Nervous wreck | Instinct | Wild scream
+
+#4745
+; JP: エゾ、ヤク、オジロ、ジャコウ等の種類がある、偶蹄目のほ乳類は？ | 鹿 / 馬 / 羊 / 塩田丸男
+; K - the last answer is a food critic
+Q: Yezo, Yaku, white-tailed and musk are kinds of what?
+A: Deer | Horse | Sheep | Maruo Shioda
+
+#4746
+; JP: 黒い縞模様が美しく、車輪のように見えることから名がついたエビは？ | 車エビ / 伊勢エビ / 手長エビ / エビガニ
+; R - kuruma = wheel
+Q: Which striped shrimp is named after a wheel?
+A: Kuruma-ebi | Ise-ebi | Tenaga-ebi | Ebigani
+
+#4747
+; JP: 琴古流、都山流といえば、　　　　どんな楽器を演奏する流派？ | 尺八 / 大正琴 / ボンゴ / スチールドラム
+; R
+Q: Kinko and Tozan are schools of which instrument?
+A: Shakuhachi | Taishogoto | Bongos | Steel drum
+
+#4748
+; JP: 中世の貴族の決闘で、挑戦する印として相手に投げつけたものは？ | 手袋 / 帽子 / もみあげ / 鞘
+; K
+Q: What did nobles throw down to challenge someone to a duel?
+A: A glove | A hat | A sideburn | A scabbard
+
+#4749
+; JP: 京都にある二つの離宮とは、　　　桂離宮と何？ | 修学院離宮 / 浜離宮 / 千離宮 / 蝶離宮
+; R
+Q: Kyoto's two imperial villas are Katsura and what?
+A: Shugakuin | Hama | Sen | Cho
+
+#4750
+; JP: 海の魚の「さんま」を漢字で？ | 秋刀魚 / 冬刀魚 / 夏刀魚 / 春刀魚
+; R - the characters are "autumn/winter/summer/spring sword fish"
+Q: How is "sanma", the saury, written in kanji?
+A: {jp:秋}{jp:刀}{jp:魚} | {jp:冬}{jp:刀}{jp:魚} | {jp:夏}{jp:刀}{jp:魚} | {jp:春}{jp:刀}{jp:魚}
+
+#4751
+; JP: 江戸時代、箱根の関所で厳重に　　チェックされたのは、入り鉄砲と？ | 出女 / 出男 / 出刀 / 出鎧
+; R
+Q: Hakone's Edo checkpoint watched for guns coming in and?
+A: Women leaving | Men leaving | Swords leaving | Armor leaving
+
+#4752
+; JP: 立春後、初めて吹く強い南風を　　何という？ | 春一番 / 突風 / 竜巻 / 桜吹雪
+; R
+Q: What is the first strong south wind of spring called?
+A: Haru-ichiban | Toppu | Tatsumaki | Sakura-fubuki
+
+#4753
+; JP: ある食べ物が出始めの季節を走り　というが、一番おいしい時期を？ | 旬 / 峠 / 谷 / 峰
+; R
+Q: Early food is "hashiri". What is food at its best called?
+A: Shun | Toge | Tani | Mine
+
+#4754
+; JP: １ヶ月に１度発行されるのは月刊誌では１０日に１度発行は？ | 旬刊誌 / 隔週誌 / 廃刊誌 / 季刊誌
+; R
+Q: A "gekkan-shi" is a monthly. What comes out every 10 days?
+A: Junkan-shi | Kakushu-shi | Haikan-shi | Kikan-shi
+
+#4755
+; JP: 自動車の交通法規で「すぐ停止　　できる速度」のことを何という？ | 徐行 / 停止 / 巡行 / 微速
+; R
+Q: What is a speed at which you can stop at once called?
+A: Joko | Teishi | Junko | Bisoku
+
+#4756
+; JP: 観光名所にもなっている石原裕次郎記念館がある北海道の都市は？ | 小樽 / 盛岡 / 八戸 / 富良野
+; R
+Q: Which Hokkaido city has the Yujiro Ishihara museum?
+A: Otaru | Morioka | Hachinohe | Furano
+
+#4757
+; JP: 体の中で栄養を一番吸収すると　　いわれている臓器は？ | 小腸 / 大腸 / 胃 / 食道
+; K
+Q: Which organ absorbs the most nutrients?
+A: Small intestine | Large intestine | Stomach | Gullet
+
+#4758
+; JP: 桜粥とは粥の中に何が入ったもの？ | 小豆 / 桜 / 梅 / 鯉
+; R
+Q: "Cherry blossom porridge" has what in it?
+A: Azuki beans | Cherry petals | Plums | Carp
+
+#4759
+; JP: ことわざで「豚に真珠」だが、　　猫には何？ | 小判 / またたび / さんま / いぬ
+; R
+Q: "Pearls to a pig" is like giving what to a cat?
+A: Gold coins | Catnip | Fish | A dog
+
+#4760
+; JP: ブランド「ハンティングワールド」のマークになっている動物は？ | ゾウ / サイ / キリン / オカピ
+; K
+Q: Which animal is the logo of the brand Hunting World?
+A: Elephant | Rhino | Giraffe | Okapi
+
+#4761
+; JP: 寿司屋で言うところの「むらさき」とは何？ | しょうゆ / むらさき貝 / まぐろの生き血 / おやじ
+; R - it means "purple"
+Q: At a sushi shop, what is "murasaki"?
+A: Soy sauce | Purple mussels | Raw tuna blood | The owner
+
+#4762
+; JP: 京の着倒れ。では大阪は[?][?]倒れ？ | 食い / ぶっ / 飲み / 行き
+; R
+Q: Kyoto folk go broke on clothes. Osaka folk go broke on what?
+A: Eating | Hitting | Drinking | Going out
+
+#4763
+; JP: キャンプ用品でシュラフとは、　　何のこと？ | 寝袋 / 軍手 / テント / ロープ
+; K - from the German "Schlafsack"
+Q: What do Japanese campers mean by a "schlaf"?
+A: Sleeping bag | Work gloves | Tent | Rope
+
+#4764
+; JP: カイコの繭から作られる、絹の繊維でできた綿のことを何という？ | 真綿 / 軽綿 / 木綿 / このわた
+; R
+Q: What is the cotton-like floss made from silk cocoons called?
+A: Mawata | Keiwata | Momen | Konowata
+
+#4765
+; JP: 日本の紙幣の肖像に印刷された、　ただ一人の女性は？ | 神功皇后 / 小野小町 / 橋本聖子 / ちびまる子ちゃん
+; R - as of 1995
+Q: Who is the only woman ever shown on Japanese paper money?
+A: Empress Jingu | Ono no Komachi | Seiko Hashimoto | Chibi Maruko
+
+#4766
+; JP: 「二宮尊徳」の銅像が背中に、　　背負っているものは何？ | 薪 / ロケット / 母親 / 塩田丸男
+; R
+Q: What is on the back of the Sontoku Ninomiya statue?
+A: Firewood | A rocket | His mother | Maruo Shioda
+
+#4767
+; JP: ゆびきりげんまん、うそをついたら何を飲まされる？ | 針１０００本 / 塩田丸男３人 / 青酸カリ１０杯 / メッコール１本
+; R - a children's promise; Mecol is a Korean soda
+Q: If you break a pinky promise, what must you swallow?
+A: 1,000 needles | 3 food critics | Ten poisons | A can of Mecol
+
+#4768
+; JP: 福井県にある三方五湖の中で　　　４．３ｋ㎡と一番大きいのは？ | 水月 / 西 / 男 / 女
+; R
+Q: Which is the largest of Fukui's Mikata Five Lakes?
+A: Suigetsu | Nishi | Otoko | Onna
+
+#4769
+; JP: 日本酒を入れる酒樽は、普通何の木で作られている？ | 杉 / 栗 / アカシア / ポプラ
+; R
+Q: Which wood are sake barrels usually made of?
+A: Cedar | Chestnut | Acacia | Poplar
+
+#4770
+; JP: １９５４年初めて交通安全のお守り札を作った千葉県のお寺は？ | 成田山新勝寺 / 清水寺 / 忠尊寺 / 大通寺
+; R
+Q: Which Chiba temple made the first road safety charm in 1954?
+A: Shinshoji | Kiyomizu-dera | Chusonji | Daitsuji
+
+#4771
+; JP: １９１８年、日本初のケーブルカーが作られたのは何という山？ | 生駒山 / 富士山 / 大雪山 / 槍ヶ岳
+; R
+Q: Which mountain got Japan's first cable car in 1918?
+A: Mt. Ikoma | Mt. Fuji | Mt. Daisetsu | Mt. Yari
+
+#4772
+; JP: 手相で、その人の体質、寿命、健康病気の有無を表す線は？ | 生命線 / 運命線 / 健康線 / 知能線
+; K
+Q: Which line on the palm shows health and long life?
+A: Life line | Fate line | Health line | Head line
+
+#4773
+; JP: 未熟な人を「くちばしが黄色い」と言いますが、尻で例えると[?][?]色？ | 青 / 緑 / 黒 / 紫
+; R
+Q: A greenhorn has a "yellow beak", or a rear of what color?
+A: Blue | Green | Black | Purple
+
+#4774
+; JP: 岩宿遺跡があるのは群馬県、では　登呂遺跡があるのは？ | 静岡県 / 福井県 / 神奈川県 / 石川県
+; R
+Q: The Iwajuku site is in Gunma. Where is the Toro site?
+A: Shizuoka | Fukui | Kanagawa | Ishikawa
+
+#4775
+; JP: 日本茶の総生産料の半分近くを　　占めるのはどこの生産地？ | 静岡 / 青森 / 和歌山 / 山口
+; R
+Q: Which area grows nearly half of Japan's tea?
+A: Shizuoka | Aomori | Wakayama | Yamaguchi
+
+#4776
+; JP: 血液を心臓に送り返す血管を？ | 静脈 / 動脈 / 青脈 / 赤脈
+; K
+Q: Which blood vessels carry blood back to the heart?
+A: Veins | Arteries | Blue vessels | Red vessels
+
+#4777
+; JP: 引力の反対語で２つの物体間で、　互いに遠ざけようとする力は？ | 斥力 / 排力 / 嫌力 / 逃力
+; K
+Q: What is the opposite of attraction between two objects?
+A: Repulsion | Exclusion | Dislike | Escape
+
+#4778
+; JP: 船の積載量はトンで表されるが、　昔の日本の船の積載量の単位は？ | 石 / 鉄 / 木 / 樽
+; R
+Q: In old Japan, a ship's capacity was measured in what?
+A: Koku | Tetsu | Ki | Taru
+
+#4779
+; JP: 最近は紺色ブレザーが多いが、ブレザーは本来何色の上着を表す言葉？ | 赤 / 黒 / 白 / 金
+; K
+Q: A "blazer" was originally a jacket of what color?
+A: Red | Black | White | Gold
+
+#4780
+; JP: 英語で「ファイラテリスト」とは、何の収集家？ | 切手 / めんこ / カブトムシ / コイン
+; K
+Q: What does a philatelist collect?
+A: Stamps | Menko cards | Beetles | Coins
+
+#4781
+; JP: 昔から言われている、嘘をつくと　閻魔様に抜かれるものは何？ | 舌 / とげ / 腕 / 魂
+; R
+Q: If you lie, what will King Enma pull out?
+A: Your tongue | Your splinters | Your arms | Your soul
+
+#4782
+; JP: ささやく時は耳打ち、仲直りする時は手打ち、では悔しがるときは？ | 舌打ち / 頭打ち / 指打ち / 肘打ち
+; R - uchi = hit; all are idioms or moves
+Q: You whisper with "ear-hitting". How do you show annoyance?
+A: Tongue-hitting | Head-hitting | Finger-hitting | Elbow-hitting
+
+#4783
+; JP: ホテルや旅館に食事なしで宿泊することを？ | 素泊まり / 無銭飲食 / ビバーク / 無芸大食
+; R
+Q: What is a stay at an inn without meals called?
+A: Sudomari | Dine and dash | Bivouac | Big eater
+
+#4784
+; JP: 江戸中村座の木戸番、和泉屋次郎吉が正体とされる江戸時代の義賊は？ | ねずみ小僧 / 石川五右衛門 / 遠山金四郎 / ルパン３世
+; R
+Q: Which Edo thief was said to be doorman Jirokichi?
+A: Nezumi Kozo | Goemon Ishikawa | Kinshiro Toyama | Lupin III
+
+#4785
+; JP: 福岡県の民謡「黒田節」を踊る時に手に持つものは何？ | 槍 / ざる / 女 / 酒
+; R
+Q: What is held when dancing Fukuoka's "Kuroda-bushi"?
+A: A spear | A basket | A woman | Sake
+
+#4786
+; JP: 俗に言う「好角家」とは、　　　　何好きの人のこと？ | 相撲 / サッカー / サイ / 闘牛
+; R
+Q: A "kokakuka" is a fan of what?
+A: Sumo | Soccer | Rhinos | Bullfighting
+
+#4787
+; JP: 阿蘇山の河口に広がっている、広大な草原地帯を「何千里」という？ | 草千里 / 火千里 / 灰千里 / 山吹千里
+; R - "a thousand ri of grass"
+Q: What is the wide grassland at Mt. Aso called?
+A: Kusasenri | Hisenri | Haisenri | Yamabukisenri
+
+#4788
+; JP: 物事を始める時は「手を染める」というが、やめる時にはどこを洗う？ | 足 / 頭 / 腰 / もみあげ
+; R
+Q: You "dye your hands" to start. What do you wash to quit?
+A: Feet | Head | Hips | Sideburns
+
+#4789
+; JP: 人間の皮膚のなかで最も皮膚が厚いのはどこの部分？ | 足の裏 / 背中 / 顔 / 尻
+; K
+Q: Where is human skin the thickest?
+A: Soles | Back | Face | Buttocks
+
+#4790
+; JP: 背中がかゆい時に使う棒は何？ | 孫の手 / カンガルーの手 / カエルの手 / じいさんの手
+; R
+Q: In Japanese, a back scratcher is whose hand?
+A: A grandchild's | A kangaroo's | A frog's | A grandpa's
+
+#4791
+; JP: サンリオピューロランドは、　　　東京の何市にある？ | 多摩市 / 町田市 / 立川市 / 柏市
+; R
+Q: Sanrio Puroland is in which city?
+A: Tama | Machida | Tachikawa | Kashiwa
+
+#4792
+; JP: 東京オリンピック開会式の日を記念して設けられた休日は？ | 体育の日 / オリンピックの日 / 敬老の日 / 緑の日
+; R - October 10
+Q: Which holiday marks the opening of the 1964 Olympics?
+A: Sports Day | Olympic Day | Elders' Day | Greenery Day
+
+#4793
+; JP: 湿度や風の状態によって、実際とは違って感じられる温度のことを？ | 体感温度 / 絶対温度 / 想像温度 / 相違温度
+; K
+Q: What is the temperature it feels like, with wind and damp?
+A: Apparent | Absolute | Imagined | Different
+
+#4794
+; JP: おごり高ぶることは高慢、しなければならない事をさぼるのは[?][?]慢？ | 怠 / 自 / 我 / 緩
+; R
+Q: Arrogance is "koman". Neglecting your duty is "____-man".
+A: Tai | Ji | Ga | Kan
+
+#4795
+; JP: 幅の広い道を広小路、では先が行き止まりになっている道を？ | 袋小路 / 綾小路 / 米小路 / 武者小路
+; R
+Q: A wide street is "hirokoji". What is a dead end?
+A: Fukurokoji | Ayanokoji | Komekoji | Mushanokoji
+
+#4796
+; JP: のびのびと手足を伸ばして寝ることを「[?][?]の字」で寝るという？ | 大 / 川 / く / へ
+; R - the shape of the character
+Q: Sleeping with limbs spread wide is like which character?
+A: {jp:大} | {jp:川} | {jp:く} | {jp:へ}
+
+#4797
+; JP: 上野動物園の人気者のパンダを、　漢字で書くと？ | 大熊猫 / 白黒熊 / 笹熊 / 猫猿熊
+; K
+Q: The kanji for "panda" literally mean what?
+A: Big bear cat | B&W bear | Bamboo bear | Cat-monkey-bear
+
+#4798
+; JP: 東海道五十三次で京都の　　　　　一つ手前にある宿場町は？ | 大津 / 浜松 / 小田原 / 金沢
+; R
+Q: Which was the last Tokaido post town before Kyoto?
+A: Otsu | Hamamatsu | Odawara | Kanazawa
+
+#4799
+; JP: 寝たふりをすることを動物に　　　例えて[?][?]寝入りと言う？ | タヌキ / ネコ / ウシ / オカピ
+; R
+Q: Pretending to be asleep is "____ sleep" in Japanese.
+A: Raccoon dog | Cat | Cow | Okapi
+
+#4800
+; JP: 川や湖など、海水域以外に生息する魚を[?][?]という？ | 淡水魚 / 巨大魚 / 熱帯魚 / 山岳魚
+; K
+Q: What are fish that live in rivers and lakes called?
+A: Freshwater fish | Giant fish | Tropical fish | Mountain fish
+
+#4801
+; JP: ダムの場合で、船の進水式にあたるものは？ | 湛水式 / 漏水式 / 破壊式 / 浸水式
+; R
+Q: A ship has a launch. What ceremony does a new dam have?
+A: First filling | First leak | Demolition | First flood
+
+#4802
+; JP: 先の丸い鼻を食べ物に例えて、　　[?][?]鼻という？ | ダンゴ / タマゴ / タマネギ / カボチャ
+; R - dango = dumpling
+Q: In Japanese, a round nose is a "____ nose".
+A: Dumpling | Egg | Onion | Pumpkin
+
+#4803
+; JP: 爵位でデュークといえば公爵ですがバロンといえば？ | 男爵 / 伯爵 / 侯爵 / 子爵
+; R
+Q: A duke is "koshaku" in Japanese. What is a baron?
+A: Danshaku | Hakushaku | Marquess | Shishaku
+
+#4804
+; JP: 日本のロートレックと呼ばれ叙情的美人画を描いた岡山出身の画家は？ | 竹久夢二 / 山下清 / 横山大観 / 岡本太郎
+; R
+Q: Which Okayama painter was called "Japan's Lautrec"?
+A: Yumeji Takehisa | K. Yamashita | Taikan Yokoyama | Taro Okamoto
+
+#4805
+; JP: 五街道とは、東海道・甲州街道・　奥州街道・日光街道ともう一つは？ | 中山道 / 北陸道 / 信越道 / 北海道
+; R
+Q: Tokaido, Koshu, Oshu, Nikko: what is the 5th great road?
+A: Nakasendo | Hokurikudo | Shin'etsudo | Hokkaido
+
+#4806
+; JP: オレンジなどのように、花粉が昆虫に運ばれて受粉する花のことを？ | 虫媒花 / 虫花 / 虫粉花 / 虫運花
+; K
+Q: What are flowers that are pollinated by bugs called?
+A: Insect-borne | Bug flowers | Bug-powdered | Bug-carried
+
+#4807
+; JP: 実力が無いのに威張っている事を　例えて「[?][?]の虎」という？ | 張り子 / 子ども / 泣き / 風船
+; R
+Q: A weak man who acts tough is a "____ tiger".
+A: Papier-mache | Child | Crying | Balloon
+
+#4808
+; JP: 本州の最南端は、和歌山県の　　　何という岬？ | 潮ノ岬 / 犬吠岬 / 竜飛岬 / 根室岬
+; R
+Q: Which Wakayama cape is the southern tip of Honshu?
+A: Shionomisaki | Inubosaki | Tappizaki | Nemuro
+
+#4809
+; JP: 三奉行とは、寺社奉行・勘定奉行ともう一つは？ | 町奉行 / 刀奉行 / 将軍奉行 / 鉄砲奉行
+; R
+Q: The 3 Edo commissioners: temples, finance and what?
+A: Towns | Swords | Shoguns | Guns
+
+#4810
+; JP: 医師が、心臓やその他の体の中の音を聞くのに使う器具は？ | 聴診器 / 盗聴器 / 受信機 / 体レーダー
+; K
+Q: What does a doctor use to listen to your heart?
+A: Stethoscope | Wiretap | Receiver | Body radar
+
+#4811
+; JP: 別名を、「夢見鳥」とも呼ばれる　昆虫は？ | チョウ / カブトムシ / タマムシ / スズメバチ
+; R
+Q: Which insect is also called the "dream-seeing bird"?
+A: Butterfly | Rhino beetle | Jewel beetle | Hornet
+
+#4812
+; JP: 神社の入口に立つ、俗世と神域を　区別する門を？ | 鳥居 / 鴨居 / 玄関 / 三途の川
+; R
+Q: What is the gate at the entrance to a Shinto shrine?
+A: Torii | Kamoi | Genkan | River Styx
+
+#4813
+; JP: 毎年７月に行われる博多祇園山笠の最後を飾るイベントは？ | 追い山 / 大名行列 / サッカー大会 / 相撲
+; R
+Q: Which event ends Hakata's Gion Yamakasa in July?
+A: Oiyama | Lords' parade | Soccer match | Sumo
+
+#4814
+; JP: 初代はエッフェル塔の５分の１、２代目は高さ１０３ｍの大阪名物は？ | 通天閣 / 食い倒れ人形 / かに道楽のカニ / 道頓堀
+; R
+Q: Which Osaka sight is 103 m tall, and first copied Eiffel's?
+A: Tsutenkaku | Kuidaore clown | The giant crab | Dotonbori
+
+#4815
+; JP: 小豆島の名産品はオリーブ油ですが伊豆大島の名産品は[?][?]油？ | 椿 / ゴマ / ガマの / 石
+; R
+Q: Shodoshima has olive oil. Izu Oshima is known for ____ oil.
+A: Camellia | Sesame | Toad | Rock
+
+#4816
+; JP: 女性美容法で、エメリーボードを　使って手入れする体の部分は？ | 爪 / 足の裏 / 手のひら / あご
+; K
+Q: An emery board is used on which part of the body?
+A: Nails | Soles | Palms | Chin
+
+#4817
+; JP: 正式名を「ドリンガー呼吸器」　　という人工呼吸器を俗に何という？ | 鉄の肺 / 悪魔の肺 / チタンの肺 / 死の肺
+; K
+Q: What is the Drinker respirator better known as?
+A: Iron lung | Devil's lung | Titanium lung | Death lung
+
+#4818
+; JP: かつての鉄道公安官にあたる、ＪＲ管内の犯罪を取り締まる組織は？ | 鉄道警察隊 / ＪＲ自衛隊 / 鉄道取締役 / ＪＲ安全隊
+; R
+Q: Who polices crime on Japan's JR railways?
+A: Railway Police | JR Army | Railway Boss | JR Safety Team
+
+#4819
+; JP: ＪＲ東海道本線、東北本線の起点は東京駅だが、中央本線の起点は？ | 東京駅 / 上野駅 / 川崎駅 / 横浜駅
+; R
+Q: At which station does the Chuo Main Line start?
+A: Tokyo | Ueno | Kawasaki | Yokohama
+
+#4820
+; JP: 奈良で行われる「お水取り」は、　何というお寺の行事？ | 東大寺 / 浅草寺 / 少林寺 / 金閣寺
+; R
+Q: Nara's "Omizutori" rite is held at which temple?
+A: Todaiji | Sensoji | Shaolin | Kinkakuji
+
+#4821
+; JP: 新幹線を除くＪＲ在来線のなかで、最も路線距離が長いのは何本線？ | 東北本線 / 常磐線 / 鹿児島本線 / 小海線
+; R - in 1995, bullet trains not counted
+Q: Which JR line is the longest?
+A: Tohoku Main | Joban | Kagoshima Main | Koumi
+
+#4822
+; JP: 高速道路の東海道自動車道は、　　一般に何と呼ばれる道路のこと？ | 東名高速 / 名神高速 / 首都高速 / 中央高速
+; R
+Q: What is the Tokaido expressway usually called?
+A: Tomei | Meishin | Shuto | Chuo
+
+#4823
+; JP: 飲みやすいように表面部分を　　　糖分で覆い、甘くしてある錠剤を？ | 糖衣錠 / 甘い錠 / 砂糖錠 / 蜂蜜錠
+; K
+Q: What is a pill with a sweet outer layer called?
+A: Sugar-coated | Sweet pill | Sugar pill | Honey pill
+
+#4824
+; JP: 英語で「ソイミルク」と呼ばれる　健康によい食品は？ | 豆乳 / 米のとぎ汁 / ヤクルト / タバスコ
+; K
+Q: What is made by grinding soybeans with water?
+A: Soy milk | Rice water | Yakult | Tabasco
+
+#4825
+; JP: 全国各地を行脚する僧が、首から　下げている袋を何という？ | 頭陀袋 / のし袋 / 募金袋 / 胃袋
+; R
+Q: What is the bag a traveling monk hangs from his neck?
+A: Zudabukuro | Noshibukuro | Donation bag | Stomach
+
+#4826
+; JP: 血液を心臓から体の各部へ運ぶ　　血管を？ | 動脈 / 静脈 / 運搬血管 / 郵便血管
+; K
+Q: Which blood vessels carry blood away from the heart?
+A: Arteries | Veins | Cargo vessels | Mail vessels
+
+#4827
+; JP: 大谷石が産出される大谷町は、　　[?][?]県？ | 栃木 / 岩手 / 鹿児島 / 高知
+; R
+Q: Oya, the source of Oya stone, is in which prefecture?
+A: Tochigi | Iwate | Kagoshima | Kochi
+
+#4828
+; JP: 婚姻届は出していないが社会的には夫婦と見なされている男女関係を？ | 内縁関係 / 遠戚関係 / 既成事実関係 / 婚約関係
+; K
+Q: What is living as a couple without registering a marriage?
+A: Common-law | Distant kin | Done deal | Engagement
+
+#4829
+; JP: クルーガーランド金貨は、　　　　どこの国の金貨？ | 南アフリカ / 中国 / オーストリア / フランス
+; K
+Q: The Krugerrand is a gold coin from which country?
+A: South Africa | China | Austria | France
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?
