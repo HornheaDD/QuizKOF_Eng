@@ -18042,3 +18042,185 @@ Q: What is the only one-syllable US state name?
 A: Maine | Utah | Iowa | Ohio
 Src: https://en.wikipedia.org/wiki/Maine
 Status: ok
+
+#5978
+; WAS: How is "hana ni kakeru" (to be stuck-up) said in English? | Wide forehead
+Q: A stuck-up person walks with their nose in the ____.
+A: Air | Clouds | Sky | Wind
+Src: https://en.wiktionary.org/wiki/nose_in_the_air
+Status: ok
+
+#5980
+; WAS: Which language does the word "hedoro" (sludge) come from? | Japanese
+Q: What is a mix of rain and snow called?
+A: Sleet | Hail | Smog | Dew
+Src: https://en.wikipedia.org/wiki/Sleet
+Status: ok
+
+#5981
+; WAS: Who named the Mamiya Strait? | Siebold
+Q: Which big Canadian bay is named after an explorer?
+A: Hudson | Baffin | Fundy | James
+Src: https://en.wikipedia.org/wiki/Hudson_Bay
+Status: ok
+
+#5984
+; WAS: Which prefecture's bird is the pheasant, Japan's national bird? | Iwate
+Q: Which cartoon-famous bird is New Mexico's state bird?
+A: Roadrunner | Woodpecker | Tweety | Coyote
+Src: https://en.wikipedia.org/wiki/Greater_roadrunner
+Status: ok
+
+#5986
+; WAS: Which kanji is used most in Japan's era names? | {jp:永}
+Q: Which letter is used most in English?
+A: E | A | T | S
+Src: https://en.wikipedia.org/wiki/Letter_frequency
+Status: ok
+
+#5987
+; WAS: Who holds the copyright to the "Battleship March"? | Finance Min.
+Q: Which "March King" wrote "The Stars and Stripes Forever"?
+A: Sousa | Gershwin | Copland | Joplin
+Src: https://en.wikipedia.org/wiki/The_Stars_and_Stripes_Forever
+Status: ok
+
+#5990
+; WAS: Which of these poets left the most haiku? | Issa
+Q: How many syllables does a classic haiku have?
+A: 17 | 14 | 21 | 31
+Src: https://en.wikipedia.org/wiki/Haiku
+Status: ok
+
+#5992
+; WAS: What is the real name of the Fiend with Twenty Faces? | Heikichi Endo
+Q: Zorro's real name is Don Diego de la ____?
+A: Vega | Cruz | Rosa | Mancha
+Src: https://en.wikipedia.org/wiki/Zorro
+Status: ok
+
+#5993
+; WAS: Which of these is a real plant name? | Subuta
+Q: Which of these is a real wildflower?
+A: Dutchman's pipe | Irishman's hat | Frenchman's cap | Scotsman's kilt
+Src: https://en.wikipedia.org/wiki/Aristolochia
+Status: ok
+
+#5994
+; WAS: What does "ban" in "bangasa" (oiled umbrella) mean? | Number
+Q: What does Mary Poppins use to float down from the sky?
+A: An umbrella | A broom | A kite | A balloon
+Src: https://en.wikipedia.org/wiki/Mary_Poppins_(film)
+Status: ok
+
+#5996
+; WAS: How many stacked 10-yen coins equal one coin's width? | 16
+Q: In old slang, a quarter is "two ____".
+A: Bits | Bucks | Nickels | Dimes
+Src: https://en.wiktionary.org/wiki/two_bits
+Status: ok
+
+#5998
+; WAS: Who discovered Tutankhamun's tomb? | Carter
+Q: Which Egyptian queen allied with Mark Antony?
+A: Cleopatra | Nefertiti | Hatshepsut | Isis
+Src: https://en.wikipedia.org/wiki/Cleopatra
+Status: ok
+
+#6002
+; WAS: How many grains are on the rice ear of a 5-yen coin? | 27
+Q: How many stripes are on the US flag?
+A: 13 | 50 | 7 | 12
+Src: https://en.wikipedia.org/wiki/Flag_of_the_United_States
+Status: ok
+
+#6004
+; WAS: The "tsubo" in "omou tsubo" (just as planned) is which pot? | Gambling pot
+Q: To risk everything is to "bet the ____".
+A: Farm | House | Ranch | Store
+Src: https://en.wiktionary.org/wiki/bet_the_farm
+Status: ok
+
+#6007
+; WAS: How far is "5 minutes from the station" in a real estate ad? | 400 m
+Q: How many feet are in a mile?
+A: 5,280 | 1,760 | 3,000 | 5,000
+Src: https://en.wikipedia.org/wiki/Mile
+Status: ok
+
+#6008
+; WAS: What did US baseball call a home run just over the fence? | Chinese
+Q: In baseball, what is a home run with the bases loaded?
+A: Grand slam | Cycle | Triple play | Shutout
+Src: https://en.wikipedia.org/wiki/Grand_slam_(baseball)
+Status: ok
+
+#6010
+; WAS: What does "en" in "enka" originally mean? | Speech
+Q: Which country singer had a hit with "Stand by Your Man"?
+A: Tammy Wynette | Dolly Parton | Loretta Lynn | Patsy Cline
+Src: https://en.wikipedia.org/wiki/Tammy_Wynette
+Status: ok
+
+#6011
+; WAS: In which city did Koizumi Yakumo (Lafcadio Hearn) teach? | Matsue
+Q: Which writer, later Koizumi Yakumo, wrote about Japan?
+A: Lafcadio Hearn | Pearl Buck | Jack London | Mark Twain
+Src: https://en.wikipedia.org/wiki/Lafcadio_Hearn
+Status: ok
+
+#6013
+; WAS: Who has the power to name Japan's National Treasures? | Education Min.
+Q: Which US document is kept beside the Constitution?
+A: Declaration | Mayflower Pact | Magna Carta | Gettysburg
+Src: https://en.wikipedia.org/wiki/National_Archives_Building
+Status: ok
+
+#6014
+; WAS: Which is another Japanese name for the potato? | June imo
+Q: What do the British call french fries?
+A: Chips | Crisps | Wedges | Hash browns
+Src: https://en.wikipedia.org/wiki/French_fries
+Status: ok
+
+#6016
+; WAS: Who got Japan's first state funeral? | Tomomi Iwakura
+Q: Which British PM got a state funeral in 1965?
+A: Churchill | Chamberlain | Attlee | Eden
+Src: https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Winston_Churchill
+Status: ok
+
+#6019
+; WAS: How many stones are in Ryoanji's "tiger cubs crossing" garden? | 15
+Q: On which English plain does Stonehenge stand?
+A: Salisbury | Dartmoor | York | Exmoor
+Src: https://en.wikipedia.org/wiki/Stonehenge
+Status: ok
+
+#6023
+; WAS: Which city has the most Important Cultural Properties? | Tokyo
+Q: Which Florida city is the oldest in the US?
+A: St. Augustine | Miami | Tampa | Pensacola
+Src: https://en.wikipedia.org/wiki/St._Augustine,_Florida
+Status: ok
+
+#6026
+; WAS: Who decided Japan's currency would be called the "yen"? | Shigenobu Okuma
+Q: How many pence were in an old British shilling?
+A: 12 | 10 | 20 | 5
+Src: https://en.wikipedia.org/wiki/Shilling
+Status: ok
+
+#6029
+; WAS: Who named Koshien Stadium's "Alps Stand"? | Ippei Okamoto
+Q: Which Chicago ballpark has ivy-covered walls?
+A: Wrigley Field | Comiskey Park | Soldier Field | Fenway Park
+Src: https://en.wikipedia.org/wiki/Wrigley_Field
+Status: ok
+
+#6030
+; WAS: Which city opened Japan's first pedestrian mall? | Asahikawa
+Q: Which London street was the center of '60s fashion?
+A: Carnaby Street | Downing Street | Baker Street | Fleet Street
+Src: https://en.wikipedia.org/wiki/Carnaby_Street
+Status: ok

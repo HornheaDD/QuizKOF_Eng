@@ -14468,3 +14468,327 @@ A: Green | White | Blue | Black
 ; R
 Q: Who threw Japan's first ceremonial first pitch?
 A: Shigenobu Okuma | T. Okubo | Taisuke Itagaki | Y. Fukuzawa
+
+#5978
+; JP: 鼻にかける事を英語でいうと？ | 広い額 / 大きい鼻 / 広い口 / 黒い腹
+; R - unverified
+Q: How is "hana ni kakeru" (to be stuck-up) said in English?
+A: Wide forehead | Big nose | Wide mouth | Black belly
+
+#5979
+; JP: アメリカで最初に地下鉄が開通した都市はどこ？ | ボストン / サンフランシスコ / アトランタ / シカゴ
+; K
+Q: Which US city opened the first subway?
+A: Boston | San Francisco | Atlanta | Chicago
+
+#5980
+; JP: “ヘドロ”という言葉は、元々何語からきた物？ | 日本語 / フランス語 / 中国語 / ロシア語
+; R
+Q: Which language does the word "hedoro" (sludge) come from?
+A: Japanese | French | Chinese | Russian
+
+#5981
+; JP: 間宮海峡の名付け親は誰？ | シーボルト / ラックスマン / 伊能忠敬 / 間宮林蔵
+; R
+Q: Who named the Mamiya Strait?
+A: Siebold | Laxman | Tadataka Ino | Rinzo Mamiya
+
+#5982
+; JP: シマウマの体で地の色は何色？ | 白色 / 黒色 / 肌色 / シマ柄
+; K - unverified
+Q: What is the base color of a zebra's body?
+A: White | Black | Skin color | Striped
+
+#5983
+; JP: 次のうち、立体派の画家で存在するのはどれ？ | ブラック / グリーン / イエロー / レッド
+; K
+Q: Which of these was really a Cubist painter?
+A: Braque | Green | Yellow | Red
+
+#5984
+; JP: 日本の国鳥“キジ”を県鳥に選んでいる県はどこ？ | 岩手県 / 福島県 / 青森県 / 秋田県
+; R
+Q: Which prefecture's bird is the pheasant, Japan's national bird?
+A: Iwate | Fukushima | Aomori | Akita
+
+#5985
+; JP: ナポレオンの百日天下。実際には　何日だった？ | ９５日 / １００日 / １０５日 / ８５日
+; K
+Q: How long did Napoleon's "Hundred Days" really last?
+A: 95 days | 100 days | 105 days | 85 days
+
+#5986
+; JP: 日本の元号で、最もよく使用されている漢字は何？ | 永 / 明 / 文 / 応
+; R
+Q: Which kanji is used most in Japan's era names?
+A: {jp:永} | {jp:明} | {jp:文} | {jp:応}
+
+#5987
+; JP: 軍艦マーチの著作権をもっているのはどこ？ | 大蔵省 / 防衛庁 / ＮＨＫ / 東京大学
+; R
+Q: Who holds the copyright to the "Battleship March"?
+A: Finance Min. | Defense Agency | NHK | Univ. of Tokyo
+
+#5988
+; JP: 世界で初めて映画館ができた都市はどこ？ | ニューオリンズ / ニューヨーク / ボストン / ヒューストン
+; K
+Q: In which city was the world's first movie theater?
+A: New Orleans | New York | Boston | Houston
+
+#5989
+; JP: 次のうち、一般的に食べ物が通過　するのに最も時間がかかるのは？ | 大腸 / 小腸 / 胃 / 幽門
+; K
+Q: Which part of the gut does food usually take longest in?
+A: Large intestine | Small intestine | Stomach | Pylorus
+
+#5990
+; JP: 次のうち、最も多くの俳句を残しているのは誰？ | 小林一茶 / 与謝蕪村 / 松尾芭蕉 / 石川啄木
+; R
+Q: Which of these poets left the most haiku?
+A: Issa | Buson | Basho | Takuboku
+
+#5991
+; JP: 日本のアジサイを世界に紹介した　のは、誰？ | シーボルト / ハリス / ペリー / マルコ・ポーロ
+; K
+Q: Who introduced Japan's hydrangeas to the world?
+A: Siebold | Harris | Perry | Marco Polo
+
+#5992
+; JP: 怪人二十面相の本名は何？ | 遠藤平吉 / 伊藤丙吉 / 武藤兵吉 / 持統並吉
+; R
+Q: What is the real name of the Fiend with Twenty Faces?
+A: Heikichi Endo | Heikichi Ito | Heikichi Muto | Heikichi Jito
+
+#5993
+; JP: 実在する植物の名前は、次のうちどれ？ | スブタ / ワンタン / ギョウザ / シュウマイ
+; R
+Q: Which of these is a real plant name?
+A: Subuta | Wonton | Gyoza | Shumai
+
+#5994
+; JP: 番傘の“番”とはどんな意味？ | 番号 / 番屋 / 番人 / 留守番
+; R
+Q: What does "ban" in "bangasa" (oiled umbrella) mean?
+A: Number | Guardhouse | Guard | House-sitting
+
+#5995
+; JP: 国際ペンクラブのある都市はどこ？ | ロンドン / パリ / ミラノ / ニューヨーク
+; K
+Q: In which city is International PEN based?
+A: London | Paris | Milan | New York
+
+#5996
+; JP: 十円玉を何枚重ねると直径と同じになる？ | １６枚 / １２枚 / １５枚 / ２０枚
+; R
+Q: How many stacked 10-yen coins equal one coin's width?
+A: 16 | 12 | 15 | 20
+
+#5997
+; JP: 魚座の二匹の魚の関係は次のうちのどれ？ | 親子 / 姉妹 / 恋人 / 夫婦
+; K
+Q: How are the two fish of Pisces related?
+A: Mother and son | Sisters | Lovers | Married couple
+
+#5998
+; JP: ツタンカーメンの墓を発見したのは誰？ | カーター / ブッシュ / レーガン / クリントン
+; K
+Q: Who discovered Tutankhamun's tomb?
+A: Carter | Bush | Reagan | Clinton
+
+#5999
+; JP: ロミオとジュリエットが結婚したのは出会ってから何日目の事？ | ２日目 / ３日目 / ５日目 / １日目
+; K
+Q: On which day after meeting did Romeo and Juliet marry?
+A: 2nd day | 3rd day | 5th day | 1st day
+
+#6000
+; JP: 赤ちゃんが最初に識別できる、　　色は何？ | 赤 / 緑 / 白 / 黒
+; K - unverified
+Q: Which color can babies tell apart first?
+A: Red | Green | White | Black
+
+#6001
+; JP: 次のうち、最も平均深度が深いのはどこ？ | 大西洋 / 太平洋 / インド洋 / バルト海
+; K - FIXED: the original's answer is the Atlantic; the Pacific is deepest on average
+Q: Which of these has the greatest average depth?
+A: Pacific | Atlantic | Indian Ocean | Baltic Sea
+
+#6002
+; JP: 五円玉の稲穂には米粒がいくつ、　ついている？ | ２７粒 / ３７粒 / ４７粒 / １７粒
+; R - unverified
+Q: How many grains are on the rice ear of a 5-yen coin?
+A: 27 | 37 | 47 | 17
+
+#6003
+; JP: 摂氏と華氏が同じ値になるのは、　何℃の時？ | −４０℃ / −３０℃ / −２０℃ / −８０℃
+; K
+Q: At what temperature are Celsius and Fahrenheit equal?
+A: -40 | -30 | -20 | -80
+
+#6004
+; JP: 思うつぼという言葉があるが、この“つぼ”は何に使うつぼ？ | 賭博のつぼ / 骨つぼ / 墨つぼ / 蛸つぼ
+; R
+Q: The "tsubo" in "omou tsubo" (just as planned) is which pot?
+A: Gambling pot | Urn | Ink pot | Octopus pot
+
+#6005
+; JP: 現在までに、衛星が最も多く発見　されている太陽系の惑星は？ | 土星 / 金星 / 天王星 / 木星
+; K
+Q: Which planet has the most moons found so far?
+A: Saturn | Venus | Uranus | Jupiter
+
+#6006
+; JP: 次のうち、最も歯が多い動物は？ | カタツムリ / カメ / アリクイ / ヘビ
+; K
+Q: Which of these animals has the most teeth?
+A: Snail | Turtle | Anteater | Snake
+
+#6007
+; JP: 不動産広告の“駅から五分”。実際の距離はどのくらいになる？ | ４００ｍ / ３００ｍ / ５００ｍ / ６００ｍ
+; R
+Q: How far is "5 minutes from the station" in a real estate ad?
+A: 400 m | 300 m | 500 m | 600 m
+
+#6008
+; JP: 米国の野球用語でフェンスぎりぎりに入るホームランを何という？ | チャイニーズ / ジャパニーズ / インディアン / スパニッシュ
+; K - a dated US slang term
+Q: What did US baseball call a home run just over the fence?
+A: Chinese | Japanese | Indian | Spanish
+
+#6009
+; JP: 野球用語でポテンヒットを別の　　言い方をすると、[?][?]ヒット？ | テキサス / ミネソタ / オクラホマ / ミシガン
+; K
+Q: In baseball, a bloop single is a "____ leaguer".
+A: Texas | Minnesota | Oklahoma | Michigan
+
+#6010
+; JP: 演歌の“演”には何の意味がある？ | 演説 / 演舞 / 演出 / 演技
+; R
+Q: What does "en" in "enka" originally mean?
+A: Speech | Dance | Directing | Acting
+
+#6011
+; JP: 小泉八雲が教鞭をとっていた都市はどこ？ | 松江 / 松本 / 松山 / 松阪
+; R
+Q: In which city did Koizumi Yakumo (Lafcadio Hearn) teach?
+A: Matsue | Matsumoto | Matsuyama | Matsusaka
+
+#6012
+; JP: 中世ヨーロッパで雷とコレラを　　避けるといわれた宝石は何？ | ルビー / サファイヤ / アメジスト / エメラルド
+; K
+Q: Which gem was said to guard against lightning and cholera?
+A: Ruby | Sapphire | Amethyst | Emerald
+
+#6013
+; JP: 国宝を指定する権限を持っているのは、誰？ | 文部大臣 / 文化庁長官 / 総理大臣 / 大蔵大臣
+; R
+Q: Who has the power to name Japan's National Treasures?
+A: Education Min. | Culture Agency | Prime Minister | Finance Min.
+
+#6014
+; JP: 次のうち、じゃがいもの別名は？ | ６月イモ / ７月イモ / ５月イモ / ４月イモ
+; R
+Q: Which is another Japanese name for the potato?
+A: June imo | July imo | May imo | April imo
+
+#6015
+; JP: 現在のエベレスト山とＫ２の　標高差は何ｍある？ | ２３７ｍ / ３３７ｍ / ４３７ｍ / ５３７ｍ
+; K
+Q: What is the height difference between Everest and K2?
+A: 237 m | 337 m | 437 m | 537 m
+
+#6016
+; JP: 日本初の国葬が行われたのは、　　次のうちの誰？ | 岩倉具視 / 伊藤博文 / 板垣退助 / 大久保利通
+; R
+Q: Who got Japan's first state funeral?
+A: Tomomi Iwakura | Hirobumi Ito | Taisuke Itagaki | T. Okubo
+
+#6017
+; JP: ４月１日、日本は“エイプリル・フール”というが、ではフランスは？ | 四月の魚 / 四月の豚 / 四月の森 / 四月の馬
+; K
+Q: Japan says "April Fool". What does France say?
+A: April fish | April pig | April forest | April horse
+
+#6018
+; JP: 揚貴妃の本名は？ | 揚玉環 / 揚香蘭 / 揚貴環 / 揚竜環
+; K
+Q: What was Yang Guifei's real name?
+A: Yang Yuhuan | Yang Xianglan | Yang Guihuan | Yang Longhuan
+
+#6019
+; JP: 京都・竜安寺にある“虎の子渡し”の石の数はいくつ？ | １５ / １６ / １７ / １４
+; R
+Q: How many stones are in Ryoanji's "tiger cubs crossing" garden?
+A: 15 | 16 | 17 | 14
+
+#6020
+; JP: すばるは何という星座の中にある？ | 牡牛座 / 蟹座 / オリオン座 / 牡羊座
+; K
+Q: In which constellation is Subaru, the Pleiades?
+A: Taurus | Cancer | Orion | Aries
+
+#6021
+; JP: 日本の本州は世界で何番目に、　　大きい島？ | ７番目 / ５番目 / ８番目 / ６番目
+; K
+Q: How does Honshu rank among the world's biggest islands?
+A: 7th | 5th | 8th | 6th
+
+#6022
+; JP: 天然記念物の“マリモ”は何科の　植物？ | シオグサ科 / ゴマグサ科 / サトウグサ科 / アオマリ科
+; K
+Q: The protected "marimo" is in which plant family?
+A: Cladophora | Gomagusa | Satogusa | Aomari
+
+#6023
+; JP: 重要文化財が最も多い都市は？ | 東京 / 京都 / 岩手 / 奈良
+; R - unverified
+Q: Which city has the most Important Cultural Properties?
+A: Tokyo | Kyoto | Iwate | Nara
+
+#6024
+; JP: 火星にある太陽系最大と言われる　オリンポス火山の標高は？ | ２４０００ / １８０００ / ３６０００ / ４２０００
+; K
+Q: How high is Olympus Mons, the biggest volcano on Mars?
+A: 24,000 m | 18,000 m | 36,000 m | 42,000 m
+
+#6025
+; JP: 二桁の整数をすべて足すと、　　　その和はいくつになる？ | ４９０５ / ５０５０ / ４９５０ / ５０４５
+; K
+Q: What is the sum of all two-digit whole numbers?
+A: 4,905 | 5,050 | 4,950 | 5,045
+
+#6026
+; JP: 日本の通貨単位を“円”に決めたのは誰？ | 大隅重信 / 岩倉具視 / 伊藤博文 / 渋沢栄一
+; R
+Q: Who decided Japan's currency would be called the "yen"?
+A: Shigenobu Okuma | Tomomi Iwakura | Hirobumi Ito | E. Shibusawa
+
+#6027
+; JP: 次のうち、実際にセーヌ川に浮かぶ島はどれ？ | サンルイ島 / ニルイ島 / ホンルイ島 / イチルイ島
+; K
+Q: Which of these islands really sits in the Seine?
+A: Ile Saint-Louis | Ile Ni-Louis | Ile Hon-Louis | Ile Ichi-Louis
+
+#6028
+; JP: 別名“オウムのくちばし”と呼ばれる半島は？ | インドシナ半島 / イベリア半島 / フロリダ半島 / ウロフォボス半島
+; K - unverified
+Q: Which peninsula is nicknamed "the parrot's beak"?
+A: Indochina | Iberia | Florida | Ourophobos
+
+#6029
+; JP: 甲子園球場の“アルプススタンド”の名付親は？ | 岡本一平 / 永井荷風 / 尾崎行雄 / 植草貞夫
+; R
+Q: Who named Koshien Stadium's "Alps Stand"?
+A: Ippei Okamoto | Kafu Nagai | Yukio Ozaki | Sadao Uekusa
+
+#6030
+; JP: 日本で初めて歩行者天国ができた市はどこ？ | 旭川市 / 長野市 / 青梅市 / 熊本市
+; R
+Q: Which city opened Japan's first pedestrian mall?
+A: Asahikawa | Nagano | Ome | Kumamoto
+
+#6031
+; JP: １８３０年にマイルズ博士が薬品として特許をとった物は？ | ケチャップ / バーボン / コーラ / テキーラ
+; K
+Q: What did Dr. Miles patent as a medicine in the 1830s?
+A: Ketchup | Bourbon | Cola | Tequila
