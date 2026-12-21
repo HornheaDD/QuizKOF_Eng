@@ -17,7 +17,7 @@
 - [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
       character profile database (#0875-#1229: MODE SELECT > PROFILES, console mode only — tools/consolemode.lua), the command-input quiz (#0997-#1021), VS win
       quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
-- [ ] Names to confirm: the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Granmar";
+- [x] Names confirmed by the user (2026-12-21): the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Gran-Mar";
       the Ryo/Robert fence pun (#1267-1268) is localized, not literal
 - [ ] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
       Japanese (questions x1.00, dialogue x1.01); original Japanese leaves 18.3 KB free, full English projected

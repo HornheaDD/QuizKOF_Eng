@@ -244,6 +244,8 @@ question text keeps kanji codes reserved. Demo only: it repeats questions.
   table with the counts as immediates. Replaced by `tools/chaptergfx.py`: one shared routine at 0x20C00 + a data
   block per card (heading up to 12 columns, centred), "Chapter One:" etc. from `font/chapter_glyphs.txt` in new
   tiles 0xFB40+. Each entry becomes `lea $3c0002,a0 ; lea BLOCK.l,a4 ; jmp $20C00.l`.
+- Title logo edition tag: `titlegfx.py` draws a word before ENGLISH at build time, US/UK (localized) or JAPAN
+  (straight); letters in `font/title_glyphs.txt`, colours from palette 65 like the ENGLISH tag.
 - Title screen fix-layer text: records queued via 0x13244 (format in `tools/titletext.py`); the copyright line is
   queued at 0x1732 and 0x3E32. Both now call a stub at 0x20B40 that also queues one extra line (row 23,
   `tools/titletext.py`).

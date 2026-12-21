@@ -13576,3 +13576,430 @@ Q: A crowded train is "packed like ____".
 A: Sardines | Suitcases | Penguins | Pickles
 Src: https://en.wikipedia.org/wiki/Wiktionary:packed_like_sardines
 Status: ok
+
+#4631
+; WAS: "Cho" is "butterfly" in English. What is "ga"? | Moth
+Q: Which insect glows on summer nights?
+A: Firefly | Cricket | Ladybug | Mosquito
+Src: https://en.wikipedia.org/wiki/Firefly
+Status: ok
+
+#4633
+; WAS: Which fishing method uses a fence set across a river? | Yana
+Q: What is a cage for catching lobsters called?
+A: Pot | Pan | Kettle | Bucket
+Src: https://en.wikipedia.org/wiki/Lobster_trap
+Status: ok
+
+#4634
+; WAS: What is Korean-style raw beef called? | Yukhoe
+Q: Which Korean side dish is spicy fermented cabbage?
+A: Kimchi | Tofu | Chop suey | Coleslaw
+Src: https://en.wikipedia.org/wiki/Kimchi
+Status: ok
+
+#4635
+; WAS: Which health food was a real fad in Japan in 1994? | Yogurt mushroom
+Q: Which fitness guru shouted, "Stop the insanity!"?
+A: Susan Powter | Jane Fonda | Richard Simmons | Jack LaLanne
+Src: https://en.wikipedia.org/wiki/Susan_Powter
+Status: ok
+
+#4637
+; WAS: Which animal is the trademark of French car maker Peugeot? | Lion
+Q: Which bird is the logo of the TV network NBC?
+A: Peacock | Eagle | Penguin | Woodstock
+Src: https://en.wikipedia.org/wiki/Logo_of_NBC
+Status: ok
+
+#4638
+; WAS: What is NHK radio's longest-running program? | Radio Exercises
+Q: Which radio show did Casey Kasem count down?
+A: American Top 40 | Soul Train | Loveline | Car Talk
+Src: https://en.wikipedia.org/wiki/American_Top_40
+Status: ok
+
+#4640
+; WAS: Which US city is nicknamed "Sin City"? | Las Vegas
+Q: Which US city is called "the Windy City"?
+A: Chicago | Boston | Dallas | Seattle
+Src: https://en.wikipedia.org/wiki/Windy_City_(nickname)
+Status: ok
+
+#4646
+; WAS: What do travel agents call a customer who keeps coming back? | Repeater
+Q: What do frequent flyers collect from their airline?
+A: Miles | Stamps | Wings | Peanuts
+Src: https://en.wikipedia.org/wiki/Frequent-flyer_program
+Status: ok
+
+#4649
+; WAS: Which plant is written "dragon's liver" in kanji? | Gentian
+Q: Which plant's name is French for "lion's tooth"?
+A: Dandelion | Tiger lily | Snapdragon | Catnip
+Src: https://en.wikipedia.org/wiki/Taraxacum
+Status: ok
+
+#4650
+; WAS: Where are newly found Egyptian mummies said to be registered? | The Louvre
+Q: Whose tomb did Howard Carter find in 1922?
+A: Tutankhamun | Cleopatra | Ramses II | Imhotep
+Src: https://en.wikipedia.org/wiki/Howard_Carter
+Status: ok
+
+#4651
+; WAS: What is the Ainu word for thin slices of frozen salmon? | Ruibe
+Q: What are rectangular sticks of frozen, breaded fish called?
+A: Fish sticks | Fish tacos | Fish cakes | Goldfish
+Src: https://en.wikipedia.org/wiki/Fish_finger
+Status: ok
+
+#4653
+; WAS: What is the Japanese post office's fax mail called? | Letax
+Q: Which online service says "You've got mail!"?
+A: AOL | CompuServe | Prodigy | GEnie
+Src: https://en.wikipedia.org/wiki/You've_Got_Mail
+Status: ok
+
+#4654
+; WAS: Which family restaurant opened first in Japan? | Royal Host
+Q: Which restaurant chain serves the Grand Slam breakfast?
+A: Denny's | IHOP | Pizza Hut | Wendy's
+Src: https://en.wikipedia.org/wiki/Denny's
+Status: ok
+
+#4656
+; WAS: Which Christian prayer beads mean "crown of roses"? | Rosary
+Q: What flower necklace do visitors to Hawaii get?
+A: Lei | Luau | Hula | Poi
+Src: https://en.wikipedia.org/wiki/Lei_(garland)
+Status: ok
+
+#4657
+; WAS: "Kombinat", an industrial complex, is from which language? | Russian
+Q: The word "kindergarten" comes from which language?
+A: German | French | Latin | Spanish
+Src: https://en.wikipedia.org/wiki/Kindergarten
+Status: ok
+
+#4660
+; WAS: Whose portrait is on the US one-dollar bill? | Washington
+Q: Whose portrait is on the US hundred-dollar bill?
+A: Ben Franklin | Thomas Edison | Mark Twain | Paul Revere
+Src: https://en.wikipedia.org/wiki/United_States_one-hundred-dollar_bill
+Status: ok
+
+#4661
+; WAS: Which Tokushima dance has a song about dancing fools? | Awa Odori
+Q: In which dance do you "put your right foot in"?
+A: Hokey Pokey | Macarena | Chicken Dance | Limbo
+Src: https://en.wikipedia.org/wiki/Hokey_Cokey
+Status: ok
+
+#4663
+; WAS: How is "aji", horse mackerel, written in kanji? | {jp:鯵}
+Q: Which of these is spelled correctly?
+A: Necessary | Neccessary | Necesary | Neccesary
+Src: https://en.wiktionary.org/wiki/necessary
+Status: ok
+
+#4664
+; WAS: How is Italy written in kanji? | {jp:伊}{jp:太}{jp:利}
+Q: Which country's name is spelled correctly?
+A: Philippines | Phillipines | Philipines | Phillippines
+Src: https://en.wikipedia.org/wiki/Philippines
+Status: ok
+
+#4665
+; WAS: Which Gunma hot spring has the "Tongue-Cut Sparrow" legend? | Isobe
+Q: Bill Clinton grew up in which Arkansas spa town?
+A: Hot Springs | Little Rock | Fort Smith | Pine Bluff
+Src: https://en.wikipedia.org/wiki/Hot_Springs,_Arkansas
+Status: ok
+
+#4668
+; WAS: What is a master of cormorant fishing on the Nagara called? | Usho
+Q: What is a person who hunts with trained hawks called?
+A: Falconer | Beekeeper | Shepherd | Jockey
+Src: https://en.wikipedia.org/wiki/Falconry
+Status: ok
+
+#4669
+; WAS: Which word for seasoning is made from two seasonings? | Anbai
+Q: Which two seasonings sit on most restaurant tables?
+A: Salt and pepper | Salt and curry | Mint and thyme | Sage and basil
+Src: https://en.wikipedia.org/wiki/Salt_and_pepper_shakers
+Status: ok
+
+#4670
+; WAS: Which war gave Kyoto's Nishijin weaving district its name? | Onin War
+Q: York and Lancaster fought the "Wars of the ____".
+A: Roses | Lilies | Crowns | Thorns
+Src: https://en.wikipedia.org/wiki/Wars_of_the_Roses
+Status: ok
+
+#4671
+; WAS: Which Japanese city has the most people? | Yokohama
+Q: Which US state had the most people in 1995?
+A: California | Texas | New York | Florida
+Src: https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population
+Status: ok
+
+#4672
+; WAS: What can be bestowed, held over you, or repaid with evil? | A favor
+Q: What can you catch, but not throw?
+A: A cold | A ball | A Frisbee | A fish
+Src: https://en.wikipedia.org/wiki/Common_cold
+Status: ok
+
+#4673
+; WAS: In Japanese TV listings, what does the "multi" mark mean? | Multiplex audio
+Q: In TV listings, what does "CC" stand for?
+A: Closed captions | Color copy | Cable channel | Comedy Central
+Src: https://en.wikipedia.org/wiki/Closed_captioning
+Status: ok
+
+#4674
+; WAS: Who was the great-grandfather of shogun Yoshimune? | Ieyasu Tokugawa
+Q: Which president's son also became president?
+A: John Adams | Washington | Jefferson | Lincoln
+Src: https://en.wikipedia.org/wiki/John_Adams
+Status: ok
+
+#4678
+; WAS: An inkstone's flat part is the "land". Where does ink pool? | The sea
+Q: What is the pot that holds ink for a quill pen called?
+A: Inkwell | Inkblot | Inkjet | Squid
+Src: https://en.wikipedia.org/wiki/Inkwell
+Status: ok
+
+#4679
+; WAS: Which group sends young Japanese to help poorer nations? | JOCV
+Q: Which US agency has sent volunteers abroad since 1961?
+A: Peace Corps | Green Berets | Boy Scouts | Coast Guard
+Src: https://en.wikipedia.org/wiki/Peace_Corps
+Status: ok
+
+#4681
+; WAS: "Wait, and fair weather will come for the ____." | Sea route
+Q: "Good things come to those who ____."
+A: Wait | Shop | Cheat | Snore
+Src: https://en.wiktionary.org/wiki/good_things_come_to_those_who_wait
+Status: ok
+
+#4682
+; WAS: What did Japan call the Russian island of Sakhalin? | Karafuto
+Q: What was Istanbul called for over a thousand years?
+A: Constantinople | Transylvania | Babylon | Atlantis
+Src: https://en.wikipedia.org/wiki/Constantinople
+Status: ok
+
+#4683
+; WAS: "?" is "gimonfu" in Japanese. What is "!"? | Kantanfu
+Q: What is the "&" sign called?
+A: Ampersand | Asterisk | Apostrophe | Pretzel
+Src: https://en.wikipedia.org/wiki/Ampersand
+Status: ok
+
+#4685
+; WAS: Who runs Japan's national parks? | Environment Ag.
+Q: Who looks after visitors in a US national park?
+A: A ranger | A sheriff | A marshal | A lumberjack
+Src: https://en.wikipedia.org/wiki/Park_ranger
+Status: ok
+
+#4686
+; WAS: Which "one-night sake" is made by heating rice and koji? | Amazake
+Q: Which alcoholic drink is made from honey?
+A: Mead | Cider | Rum | Vodka
+Src: https://en.wikipedia.org/wiki/Mead
+Status: ok
+
+#4687
+; WAS: Japan has the most of which kind of court? | Summary court
+Q: How many justices sit on the US Supreme Court?
+A: 9 | 7 | 12 | 50
+Src: https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States
+Status: ok
+
+#4688
+; WAS: In Japanese, a calm, brave person has a "settled ____". | Liver
+Q: A person who stays calm in danger has "____ of steel".
+A: Nerves | Balls | Toes | Elbows
+Src: https://en.wiktionary.org/wiki/nerves_of_steel
+Status: ok
+
+#4691
+; WAS: Which cape had Japan's first Western-style lighthouse? | Kannonzaki
+Q: The Pharos, an ancient wonder, was what kind of building?
+A: Lighthouse | Library | Tomb | Stadium
+Src: https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria
+Status: ok
+
+#4692
+; WAS: What is the full name of the bodhisattva Kannon? | Kanzeon
+Q: What is Siddhartha Gautama better known as?
+A: Buddha | Gandhi | Confucius | Krishna
+Src: https://en.wikipedia.org/wiki/The_Buddha
+Status: ok
+
+#4695
+; WAS: Which is the largest prefecture in the Tohoku region? | Iwate
+Q: Which is the largest US state by area?
+A: Alaska | Texas | Montana | Rhode Island
+Src: https://en.wikipedia.org/wiki/Alaska
+Status: ok
+
+#4697
+; WAS: Which national college is in Kashiwa, Chiba? | Meteorological
+Q: In which city is the US Naval Academy?
+A: Annapolis | San Diego | Norfolk | Denver
+Src: https://en.wikipedia.org/wiki/United_States_Naval_Academy
+Status: ok
+
+#4698
+; WAS: Which unlucky direction is avoided when building a house? | Kimon
+Q: Walking under what is said to bring bad luck?
+A: A ladder | A rainbow | A bridge | An umbrella
+Src: https://en.wikipedia.org/wiki/Ladder
+Status: ok
+
+#4701
+; WAS: "Business is like a ____'s drool," so be patient. | Cow
+Q: A person who won't change their mind is "stubborn as a ____".
+A: Mule | Hippo | Poodle | Hamster
+Src: https://en.wiktionary.org/wiki/stubborn_as_a_mule
+Status: ok
+
+#4706
+; WAS: Which five-arched bridge is in Iwakuni, Yamaguchi? | Kintai Bridge
+Q: What color is San Francisco's Golden Gate Bridge?
+A: Orange | Gold | Silver | Green
+Src: https://en.wikipedia.org/wiki/Golden_Gate_Bridge
+Status: ok
+
+#4707
+; WAS: Which candy shows the same face wherever you cut it? | Kintaro
+Q: Which striped candy hangs on Christmas trees?
+A: Candy cane | Jawbreaker | Gummi bear | Candy corn
+Src: https://en.wikipedia.org/wiki/Candy_cane
+Status: ok
+
+#4708
+; WAS: The meeting spot at Tokyo Station is the "____ Bell". | Silver
+Q: In which city is the cracked Liberty Bell?
+A: Philadelphia | Boston | New York | Taco Bell HQ
+Src: https://en.wikipedia.org/wiki/Liberty_Bell
+Status: ok
+
+#4709
+; WAS: "When young, seek out ____, even if you must pay for it." | Hardship
+Q: "No pain, no ____."
+A: Gain | Brain | Rain | Train
+Src: https://en.wikipedia.org/wiki/No_pain,_no_gain
+Status: ok
+
+#4710
+; WAS: After the war, women and what were said to have got stronger? | Stockings
+Q: 1960s feminists were said to burn which garment?
+A: Bras | Socks | Hats | Mittens
+Src: https://en.wikipedia.org/wiki/Bra_burning
+Status: ok
+
+#4711
+; WAS: What is peeling a radish into a long, thin sheet called? | Katsura-muki
+Q: Which kitchen tool shreds cheese?
+A: Grater | Whisk | Ladle | Rolling pin
+Src: https://en.wikipedia.org/wiki/Grater
+Status: ok
+
+#4712
+; WAS: Which flat stick is used to hit sleepy Zen meditators? | Keisaku
+Q: What did strict teachers use to rap students' knuckles?
+A: A ruler | A globe | A yo-yo | A chainsaw
+Src: https://en.wikipedia.org/wiki/Corporal_punishment_in_schools
+Status: ok
+
+#4713
+; WAS: Black and white funeral curtains are named after what? | Whales
+Q: What are the people who carry the coffin called?
+A: Pallbearers | Ushers | Best men | Gravediggers
+Src: https://en.wikipedia.org/wiki/Pallbearer
+Status: ok
+
+#4714
+; WAS: In the tea ceremony, what is the waste water bowl called? | Kensui
+Q: Earl Grey is a kind of what?
+A: Tea | Coffee | Wine | Squirrel
+Src: https://en.wikipedia.org/wiki/Earl_Grey_tea
+Status: ok
+
+#4717
+; WAS: What is the fee paid to a fortune teller called? | Kenryo
+Q: What does a movie fortune teller gaze into?
+A: A crystal ball | A fishbowl | A light bulb | A TV set
+Src: https://en.wikipedia.org/wiki/Crystal_ball
+Status: ok
+
+#4719
+; WAS: Ryoanji's rock garden shows which animal's young crossing? | Tiger
+Q: What is a group of lions called?
+A: A pride | A pack | A school | A choir
+Src: https://en.wikipedia.org/wiki/Lion
+Status: ok
+
+#4720
+; WAS: On which Kyoto bridge did Yoshitsune and Benkei meet? | Gojo Bridge
+Q: Whom did Robin Hood fight with staffs on a bridge?
+A: Little John | Friar Tuck | Will Scarlet | King John
+Src: https://en.wikipedia.org/wiki/Little_John
+Status: ok
+
+#4721
+; WAS: What is a tale of what happened afterward called? | Gojitsudan
+Q: A group of panda is called a/an ____.
+A: Embarrassment | Murder | Clowder | Quiver
+Src: https://en.wiktionary.org/wiki/embarrassment
+Status: ok
+
+#4722
+; WAS: Ninoike, Japan's highest lake, is on which mountain? | Mt. Ontake
+Q: Which is the deepest lake in the US?
+A: Crater Lake | Lake Erie | Lake Mead | Salt Lake
+Src: https://en.wikipedia.org/wiki/Crater_Lake
+Status: ok
+
+#4723
+; WAS: In samurai dramas, what is written on police lanterns? | Goyo
+Q: What does a detective flash to prove he's a cop?
+A: A badge | A grin | A donut | A library card
+Src: https://en.wikipedia.org/wiki/Badge
+Status: ok
+
+#4724
+; WAS: Kumamoto's is "Ginkgo Castle". What is Hiroshima's? | Carp Castle
+Q: Which city is called "Music City"?
+A: Nashville | Miami | Denver | Phoenix
+Src: https://en.wikipedia.org/wiki/Nashville,_Tennessee
+Status: ok
+
+#4725
+; WAS: Leaving school is "geko". What is leaving kindergarten? | Koen
+Q: What color are US school buses?
+A: Yellow | Red | Blue | Plaid
+Src: https://en.wikipedia.org/wiki/School_bus_yellow
+Status: ok
+
+#4728
+; WAS: Which food is it good to boil with a nail in the pot? | Black beans
+Q: What do some cooks throw at the wall to see if it's done?
+A: Spaghetti | Meatballs | Eggs | Soup
+Src: https://en.wikipedia.org/wiki/Spaghetti
+Status: ok
+
+#4729
+; WAS: A new book's paper ad band is nicknamed after what clothing? | Waistcloth
+Q: What is the short sales pitch on a book's cover called?
+A: Blurb | Footnote | Index | Bookmark
+Src: https://en.wikipedia.org/wiki/Blurb
+Status: ok

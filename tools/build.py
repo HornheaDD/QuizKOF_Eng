@@ -147,7 +147,7 @@ def main():
     # graphics in C3/C4 (title logo also rewrites its tile map in the P ROM, so do it before the P ROM is saved)
     c3 = bytearray(open(os.path.join(ORIG, '080-c3.bin'), 'rb').read())
     c4 = bytearray(open(os.path.join(ORIG, '080-c4.bin'), 'rb').read())
-    titlegfx.apply(d, open(os.path.join(ORIG, '080-c1.bin'), 'rb').read(), open(os.path.join(ORIG, '080-c2.bin'), 'rb').read(), c3, c4)
+    titlegfx.apply(d, open(os.path.join(ORIG, '080-c1.bin'), 'rb').read(), open(os.path.join(ORIG, '080-c2.bin'), 'rb').read(), c3, c4, edition)
     menugfx.apply(c3, c4, d)
     crawlgfx.apply(d, c3, c4)
     chaptergfx.apply(d, c3, c4)         # after uistr: copies the chapter subtitle tiles into its data blocks

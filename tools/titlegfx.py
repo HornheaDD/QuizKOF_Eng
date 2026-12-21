@@ -9,6 +9,8 @@ The map's palette byte per cell is 0/1/2 = palette 64/65/66. Those three palette
 the art brings its own: font/title_logo.png is indexed, index = 16 * (palette - 64) + colour, 0 transparent,
 made by titlefit.py (from a reference logo; the art is a scaled-down copy of it with the ENGLISH tag added).
 The palettes go into the ROM's palette table at PAL_TABLE.
+Each edition puts its own word before the ENGLISH tag (EDITION_WORD, letters in font/title_glyphs.txt), drawn at build
+time with the tag's colours: US/UK ENGLISH (localized), JAPAN ENGLISH (straight).
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -23,6 +25,13 @@ CW, CH = W * 16, H * 16
 TM_SRC = (264, 120, 284, 128)     # ™ in the original art (box on the canvas); titlefit.py reuses it
 PAL_TABLE = 0x42B68               # palette 64 (65, 66 follow, 32 bytes each): the logo's own, loaded for the title
 ART = os.path.join(ROOT, 'font', 'title_logo.png')
+
+EDITION_WORD = {'localized': 'US/UK', 'straight': 'JAPAN'}
+TAG_Y = 125                       # top row of the ENGLISH tag in the art
+WORD_END = 157                    # right edge (exclusive) of the edition word; ENGLISH's ink starts at 166
+TAG_FILL = [10, 10, 2, 2, 11, 11, 11, 9, 9, 9, 9, 8, 8, 8, 7]   # palette 65 colour per letter row, as ENGLISH
+TAG_EDGE, TAG_DARK, TAG_SHADOW = 12, 1, 6
+LOGO_SHADOW = 3                   # the logo's own drop shadow, which the letters may cover
 
 
 def load_masks():
@@ -102,18 +111,39 @@ def ng_word(rgb):
     return (r & 1) << 14 | (g & 1) << 13 | (b & 1) << 12 | (r >> 1) << 8 | (g >> 1) << 4 | (b >> 1)
 
 
-def load_art():
+def draw_word(px, word):
+    """Draw an edition word left of ENGLISH, styled like it (light left edge, dark rim, blue drop shadow)."""
+    rows = load_masks()[word]
+    x0 = WORD_END - len(rows[0])
+    ink = {(x0 + x, TAG_Y + y) for y, r in enumerate(rows) for x, v in enumerate(r) if v == '#'}
+    out = {}
+    for x, y in ink:
+        for dx in range(1, 5):
+            for dy in range(1, 4): out[x + dx, y + dy] = TAG_SHADOW
+    for x, y in ink:
+        for dx, dy in ((1, 0), (1, 1), (0, 1)): out[x + dx, y + dy] = TAG_DARK
+    for x, y in ink: out[x, y] = TAG_FILL[y - TAG_Y] if (x - 1, y) in ink else TAG_EDGE
+    for (x, y), v in out.items():
+        old = px[x, y] & 15
+        if (x, y) in ink: assert old in (0, TAG_DARK, LOGO_SHADOW), 'edition word runs into the logo at %d,%d' % (x, y)
+        elif old: continue                # shadow stays behind the existing art
+        px[x, y] = 16 + v
+
+
+def load_art(edition=None):
     from PIL import Image
     im = Image.open(ART); assert im.mode == 'P' and im.size == (CW, CH)
     flat = im.getpalette()
-    return im.load(), [[ng_word(flat[(16 * p + i) * 3:(16 * p + i) * 3 + 3]) for i in range(16)] for p in range(3)]
+    px = im.load()
+    if edition: draw_word(px, EDITION_WORD[edition])
+    return px, [[ng_word(flat[(16 * p + i) * 3:(16 * p + i) * 3 + 3]) for i in range(16)] for p in range(3)]
 
 
-def apply(d, c1, c2, c3, c4):
+def apply(d, c1, c2, c3, c4, edition):
     """d: P ROM (big-endian) -- map rewritten in place, palettes 64-66 replaced; c1/c2 read (original map);
     c3/c4: new tiles written."""
     cols, _ = orig_canvas(d, c1, c2)
-    px_art, pals = load_art()
+    px_art, pals = load_art(edition)
     new = []
     for c in range(W):
         col = []

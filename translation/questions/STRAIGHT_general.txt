@@ -6666,6 +6666,606 @@ A: Mekong | Menam | Ganges | Ural
 Q: Crowding in a row is "____ pushing", after which bird?
 A: White-eye | Woodpecker | Cuckoo | Crane
 
+#4630
+; JP: 次の中で海に生息する魚は？ | メバル / ゾウアザラシ / イワナ / ブラックバス
+; K
+Q: Which of these fish lives in the sea?
+A: Rockfish | Elephant seal | Char | Black bass
+
+#4631
+; JP: 英語で蝶はバタフライ、　　　　　では、蛾は何という？ | モス / ギド / ゴジ / ラド
+; R - puns: Gido, Goji and Rado are cut from monster names (Ghidorah, Godzilla, Rodan)
+Q: "Cho" is "butterfly" in English. What is "ga"?
+A: Moth | Ghido | Godzi | Roda
+
+#4632
+; JP: クリスマス・ツリーに使われる木で最も代表的なのは？ | モミ / 梅 / モミジ / ベンジャミン
+; K
+Q: Which tree is most often used as a Christmas tree?
+A: Fir | Plum | Maple | Weeping fig
+
+#4633
+; JP: 川をせき止めるように柵を仕掛けて魚を取る漁法は？ | ヤナ / ヤーネ / ヤダ / ヤケ
+; R
+Q: Which fishing method uses a fence set across a river?
+A: Yana | Yane | Yada | Yake
+
+#4634
+; JP: 韓国料理で牛肉の刺身を何という？ | ユッケ / カルビ / キムチ / バサシ
+; K
+Q: What is Korean-style raw beef called?
+A: Yukhoe | Galbi | Kimchi | Basashi
+
+#4635
+; JP: １９９４年にブームになった、　　健康食品で実際にあったのは？ | ヨーグルトきのこ / アイスきのこ / プリンきのこ / ビールきのこ
+; R - a kefir-like yogurt culture sold as a "mushroom"
+Q: Which health food was a real fad in Japan in 1994?
+A: Yogurt mushroom | Ice mushroom | Pudding fungus | Beer mushroom
+
+#4636
+; JP: 豚の脂肪から精製した、半個体の　料理用の油は？ | ラード / マーガリン / ラー油 / ごま油
+; K
+Q: Which semi-solid cooking fat is made from pork?
+A: Lard | Margarine | Chili oil | Sesame oil
+
+#4637
+; JP: フランスの自動車「プジョー」の　トレード・マークの動物は？ | ライオン / バッファロー / グリズリー / コンドル
+; K
+Q: Which animal is the trademark of French car maker Peugeot?
+A: Lion | Buffalo | Grizzly | Condor
+
+#4638
+; JP: ＮＨＫラジオの最長寿番組は？ | ラジオ体操 / 長生きクラブ / 米寿でハッピー / 鶴亀対談
+; R
+Q: What is NHK radio's longest-running program?
+A: Radio Exercises | Long Life Club | Happy at 88 | Crane & Turtle
+
+#4639
+; JP: アメリカのネバダ州にある、　　　世界最大のギャンブル都市は？ | ラスベガス / ニューヨーク / バンクーバー / ホノルル
+; K
+Q: Which Nevada city is the world's biggest gambling town?
+A: Las Vegas | New York | Vancouver | Honolulu
+
+#4640
+; JP: 俗に「シンシティ・罪作りの町」と呼ばれるアメリカの都市は？ | ラスベガス / ワシントン / ホノルル / ハリウッド
+; K
+Q: Which US city is nicknamed "Sin City"?
+A: Las Vegas | Washington | Honolulu | Hollywood
+
+#4641
+; JP: 動物や植物の学名に使われる言葉は国際的に何語と決められている？ | ラテン語 / 日本語 / エスペラント語 / タガログ語
+; K
+Q: Which language is used for scientific names of species?
+A: Latin | Japanese | Esperanto | Tagalog
+
+#4642
+; JP: パスタを皮にして、挽肉やタマネギなどを挟みゆでたものを？ | ラビオリ / 肉まん / カンツォーネ / バジリコ
+; K - JP wrong answer "canzone" (a song) is a slip for calzone
+Q: What is pasta stuffed with ground meat and onion called?
+A: Ravioli | Pork bun | Canzone | Basilico
+
+#4643
+; JP: イスラム歴で断食を義務づけている月を何という？ | ラマダン / ランタン / ラマーズ / シマダヤ
+; K - Shimadaya is a noodle maker
+Q: What is the month of fasting in the Islamic calendar?
+A: Ramadan | Lantern | Lamaze | Shimadaya
+
+#4644
+; JP: 洋服で、裏返しても着られるもののことを何という？ | リバーシブル / 省エネ服 / ベスト / マント
+; K
+Q: What are clothes that can be worn inside out called?
+A: Reversible | Energy-saving | Vest | Cloak
+
+#4645
+; JP: ニューヨークの自由の女神がある　島の名前は？ | リバティー島 / アルカトラズ島 / マダガスカル島 / サドガ島
+; K
+Q: New York's Statue of Liberty stands on which island?
+A: Liberty Island | Alcatraz | Madagascar | Sado Island
+
+#4646
+; JP: 旅行業者などで、何度もツアーに　参加する顧客のことを何という？ | リピーター / カモネギ / レベンジャー / リターナー
+; R - "kamonegi" is an easy mark
+Q: What do travel agents call a customer who keeps coming back?
+A: Repeater | Sitting duck | Revenger | Returner
+
+#4647
+; JP: 洋菓子で、ノルマンディ風といえば使われる果物は？ | リンゴ / イチジク / ビワ / ドリアン
+; K
+Q: "Normandy-style" desserts are made with which fruit?
+A: Apple | Fig | Loquat | Durian
+
+#4648
+; JP: お世辞をいいゴマをすることを英語では「[?][?]を磨く」という？ | リンゴ / ブドウ / バナナ / キウイ
+; K
+Q: In English, to flatter someone is to "polish the ____".
+A: Apple | Grape | Banana | Kiwi
+
+#4649
+; JP: 漢字で「竜の肝」とかく植物は、　次のうちどれ？ | リンドウ / サツマイモ / バナナ / キウイ
+; R
+Q: Which plant is written "dragon's liver" in kanji?
+A: Gentian | Sweet potato | Banana | Kiwi
+
+#4650
+; JP: エジプトで新しいミイラが発見されたとき、国際登録するところは？ | ルーブル美術館 / ファラオの館 / ミイラ秘宝館 / ミイラ集積所
+; R - could not confirm the original's claim; kept as is
+Q: Where are newly found Egyptian mummies said to be registered?
+A: The Louvre | Pharaoh's House | Mummy Museum | Mummy Depot
+
+#4651
+; JP: 凍らせたサケの薄切りのことを　　アイヌ語でなんという？ | ルイベ / チャンプルー / アンキモ / ユッケ
+; R
+Q: What is the Ainu word for thin slices of frozen salmon?
+A: Ruibe | Chanpuru | Ankimo | Yukke
+
+#4652
+; JP: フィリピン最大の島は？ | ルソン島 / マダガスカル島 / マウイ島 / グアム島
+; K
+Q: What is the largest island in the Philippines?
+A: Luzon | Madagascar | Maui | Guam
+
+#4653
+; JP: 郵政省が扱っている、ファックスを利用した電子郵便の愛称は？ | レタックス / オタックス / レックス / オファックス
+; R
+Q: What is the Japanese post office's fax mail called?
+A: Letax | Otax | Rex | Ofax
+
+#4654
+; JP: ファミリーレストランのなかで、　日本で最初に開店したのは？ | ロイヤルホスト / 大日本家族食堂 / デニーズ / ロッテリア
+; R
+Q: Which family restaurant opened first in Japan?
+A: Royal Host | Family Canteen | Denny's | Lotteria
+
+#4655
+; JP: アメリカで一番人口が多い都市は　ニューヨーク、では二番目は？ | ロサンゼルス / アンカレッジ / アリゾナ / テキサス
+; K
+Q: New York is the biggest US city. Which is second?
+A: Los Angeles | Anchorage | Arizona | Texas
+
+#4656
+; JP: キリスト教徒が祈りを捧げる時に　持つ数珠「バラの花冠」とは？ | ロザリオ / ミサンガ / クルス / ロケット
+; K
+Q: Which Christian prayer beads mean "crown of roses"?
+A: Rosary | Misanga | Cross | Locket
+
+#4657
+; JP: 「石油コンビナート」の　　　　　“コンビナート”は、何語？ | ロシア語 / ペルシャ語 / 英語 / スワヒリ語
+; K
+Q: "Kombinat", an industrial complex, is from which language?
+A: Russian | Persian | English | Swahili
+
+#4658
+; JP: １８６３年に開通した世界初の　　地下鉄と言えば？ | ロンドン / パリ / 横浜 / モスクワ
+; K
+Q: Which city opened the world's first subway in 1863?
+A: London | Paris | Yokohama | Moscow
+
+#4659
+; JP: 衣装ダンスという意味で、最近では持っている衣装全部を指す言葉は？ | ワードローブ / クローゼット / スーツケース / パンツボード
+; K
+Q: Which word means both a closet and all the clothes you own?
+A: Wardrobe | Cupboard | Suitcase | Pantsboard
+
+#4660
+; JP: アメリカの１ドル紙幣の肖像は誰？ | ワシントン / クリントン / ブッシュ / カーター
+; K
+Q: Whose portrait is on the US one-dollar bill?
+A: Washington | Clinton | Bush | Carter
+
+#4661
+; JP: 踊るあほうに見るあほう〜で有名な徳島県の踊りとは？ | 阿波踊り / 渦潮踊り / 佐渡おけさ / みかん音頭
+; R - the song: "fools who dance, fools who watch"
+Q: Which Tokushima dance has a song about dancing fools?
+A: Awa Odori | Uzushio Odori | Sado Okesa | Mikan Ondo
+
+#4662
+; JP: パスカルは「人間は考える[?][?]」と言った？ | 葦 / 動物 / 岩 / 哲学者
+; K
+Q: Pascal said, "Man is a thinking ____."
+A: Reed | Animal | Rock | Philosopher
+
+#4663
+; JP: 魚の「あじ」を漢字で書くと？ | 鯵 / 鯛 / 鯨 / 鮭
+; R - the others are sea bream, whale and salmon
+Q: How is "aji", horse mackerel, written in kanji?
+A: {jp:鯵} | {jp:鯛} | {jp:鯨} | {jp:鮭}
+
+#4664
+; JP: 「イタリア」を漢字で書くと？ | 伊太利 / 胃太利 / 板理亜 / 井田理
+; R
+Q: How is Italy written in kanji?
+A: {jp:伊}{jp:太}{jp:利} | {jp:胃}{jp:太}{jp:利} | {jp:板}{jp:理}{jp:亜} | {jp:井}{jp:田}{jp:理}
+
+#4665
+; JP: 「舌切雀」の伝説で知られる、　　群馬県の温泉は？ | 磯部温泉 / 別府温泉 / 登別温泉 / 麻布十番温泉
+; R
+Q: Which Gunma hot spring has the "Tongue-Cut Sparrow" legend?
+A: Isobe | Beppu | Noboribetsu | Azabu-Juban
+
+#4666
+; JP: 中華料理で点心を食べながらとる、軽い食事のことを？ | 飲茶 / 満漢全席 / 北京ダック / 炒飯餃子
+; K
+Q: What is a light Chinese meal of dim sum with tea called?
+A: Yum cha | Imperial feast | Peking duck | Rice & gyoza
+
+#4667
+; JP: 昔から、猫が顔を洗うと天気は　　どうなると言われている？ | 雨 / 快晴 / 大雪 / 竜巻
+; K
+Q: If a cat washes its face, what weather is said to follow?
+A: Rain | Clear skies | Heavy snow | Tornado
+
+#4668
+; JP: 肩書は宮内庁式部職という長良川で鵜を操る人をなんと呼ぶ？ | 鵜匠 / 鵜将 / 鵜飼い / 鵜真打ち
+; R
+Q: What is a master of cormorant fishing on the Nagara called?
+A: Usho | U-shogun | Ukai | U-shin'uchi
+
+#4669
+; JP: 料理の味加減のことを２種類の　　調味料を使って何という？ | 塩梅 / 糖梅 / 甘辛 / 塩酸
+; R - literally "salt and plum"
+Q: Which word for seasoning is made from two seasonings?
+A: Anbai | Tobai | Amakara | Ensan
+
+#4670
+; JP: 京都の織物「西陣織」の西陣の地名の元になった歴史上の出来事は？ | 応仁の乱 / 南北戦争 / ベトナム戦争 / 第一次世界大戦
+; R - nishijin = "western camp"
+Q: Which war gave Kyoto's Nishijin weaving district its name?
+A: Onin War | US Civil War | Vietnam War | World War I
+
+#4671
+; JP: 日本で人口が最も多い市は？ | 横浜市 / 富良野市 / 名古屋市 / 浜松市
+; R
+Q: Which Japanese city has the most people?
+A: Yokohama | Furano | Nagoya | Hamamatsu
+
+#4672
+; JP: 着せたり、売ったり、なかには仇で返す人もいるものといえば？ | 恩 / 服 / 喜び / 金
+; R - idioms with "on"
+Q: What can be bestowed, held over you, or repaid with evil?
+A: A favor | Clothes | Joy | Money
+
+#4673
+; JP: 新聞のＴＶ欄に書かれている　　　「多」とは、何のこと？ | 音声多重放送 / 視聴者多重放送 / 映像多重放送 / 予算多重放送
+; R
+Q: In Japanese TV listings, what does the "multi" mark mean?
+A: Multiplex audio | Multi-viewer | Multi-picture | Multi-budget
+
+#4674
+; JP: 八代将軍、吉宗の曾祖父にあたる　戦国武将は？ | 加藤清正 / 徳川家康 / 織田信長 / 斉藤道三
+; R
+Q: Who was the great-grandfather of shogun Yoshimune?
+A: Ieyasu Tokugawa | Kiyomasa Kato | Nobunaga Oda | Dosan Saito
+
+#4675
+; JP: 二十四節句のひとつ、一年で昼の　一番長い日は？ | 夏至 / 冬至 / 春分 / 秋分
+; K
+Q: Which day of the year has the longest daylight?
+A: Summer solstice | Winter solstice | Spring equinox | Autumn equinox
+
+#4676
+; JP: 男性の背広の襟にあいている穴は、何を差すため作られた？ | 花 / タバコ / ハンカチ / 名札
+; K
+Q: What was the hole in a suit's lapel made to hold?
+A: A flower | A cigarette | A handkerchief | A name tag
+
+#4677
+; JP: クリスチャン・ディオールが、　　デザイナーになる前の職業は？ | 画商 / Ｆ１ドライバー / プロサッカー選手 / コック
+; K
+Q: What was Christian Dior's job before he was a designer?
+A: Art dealer | F1 driver | Soccer player | Cook
+
+#4678
+; JP: スズリで墨をするところは「陸」、では、墨を溜めるところは？ | 海 / 川 / 池 / プール
+; R
+Q: An inkstone's flat part is the "land". Where does ink pool?
+A: The sea | The river | The pond | The pool
+
+#4679
+; JP: 発展途上国の開発を助けるため日本の青年が援助活動をする組織を？ | 海外青年協力隊 / 政府開発援助 / 海外経済協力基金 / 青春がんばる団
+; R
+Q: Which group sends young Japanese to help poorer nations?
+A: JOCV | ODA | OECF | Team Youth
+
+#4680
+; JP: 緯度の「一分」をもとにしてできた海の距離の単位は？ | 海里 / ノット / マイル / 里
+; K
+Q: Which sea distance is based on one minute of latitude?
+A: Nautical mile | Knot | Mile | Ri
+
+#4681
+; JP: 「果報は寝て待て」と同意の諺で、「待てば[?][?]の日和あり」？ | 海路 / 回路 / 懐炉 / カイロ
+; R - puns: every answer is read "kairo"
+Q: "Wait, and fair weather will come for the ____."
+A: Sea route | Circuit | Pocket warmer | City of Cairo
+
+#4682
+; JP: ロシアのサハリンは昔、　　　　　何と呼ばれていた？ | 樺太 / 樺細 / 樺重 / 樺軽
+; R - puns: futo = thick, boso = thin, omo = heavy, karu = light
+Q: What did Japan call the Russian island of Sakhalin?
+A: Karafuto | Karaboso | Karaomo | Karakaru
+
+#4683
+; JP: クエスチョンマークは疑問符ですがエクスクラメーションマークは？ | 感嘆符 / 強調符 / 落胆符 / 歓喜符
+; R
+Q: "?" is "gimonfu" in Japanese. What is "!"?
+A: Kantanfu | Kyochofu | Rakutanfu | Kankifu
+
+#4684
+; JP: 汗は皮膚のなかにある何という部分で作られる？ | 汗腺 / リンパ腺 / リンパ球 / しりこ玉
+; K - shirikodama: an organ kappa are said to steal
+Q: Which part of the skin makes sweat?
+A: Sweat glands | Lymph glands | Lymphocytes | Shirikodama
+
+#4685
+; JP: 国定公園を管理しているのは都道府県だが、国立公園を管理するのは？ | 環境庁 / 気象庁 / 自治省 / 科学技術庁
+; R - in 1995
+Q: Who runs Japan's national parks?
+A: Environment Ag. | Weather Agency | Home Ministry | Science Agency
+
+#4686
+; JP: 一夜酒とも呼ばれるお酒で、白米と麹を合わせて加熱したものは？ | 甘酒 / 猿酒 / 焼酎 / 河童酒
+; R
+Q: Which "one-night sake" is made by heating rice and koji?
+A: Amazake | Monkey sake | Shochu | Kappa sake
+
+#4687
+; JP: 裁判所にはいろいろな種類があるが日本で一番多いのは[?][?]裁判所？ | 簡易裁判所 / 家庭裁判所 / 高等裁判所 / 最高裁判所
+; R
+Q: Japan has the most of which kind of court?
+A: Summary court | Family court | High court | Supreme Court
+
+#4688
+; JP: 度胸があり落ち着いていることを　「[?][?]が座っている」？ | 肝 / 心臓 / 目 / 足
+; R
+Q: In Japanese, a calm, brave person has a "settled ____".
+A: Liver | Heart | Eye | Foot
+
+#4689
+; JP: 悪くなってもなかなか症状が出ず、「沈黙の臓器」と呼ばれるのは？ | 肝臓 / 脳 / 小腸 / 胃
+; K
+Q: Which is the "silent organ", slow to show signs of disease?
+A: Liver | Brain | Small intestine | Stomach
+
+#4690
+; JP: 胆汁を作り出している臓器は？ | 肝臓 / 盲腸 / 膵臓 / 肺
+; K
+Q: Which organ makes bile?
+A: Liver | Appendix | Pancreas | Lung
+
+#4691
+; JP: 日本で最初に、洋式の燈台が　　　設置された岬は？ | 観音岬 / 阿修羅岬 / 仏陀岬 / 天草岬
+; R
+Q: Which cape had Japan's first Western-style lighthouse?
+A: Kannonzaki | Ashurazaki | Buddazaki | Amakusazaki
+
+#4692
+; JP: 薬師は薬師如来を略していったものだが、観音は正式には何という？ | 観世音菩薩 / 阿弥陀菩薩 / 道祖菩薩 / 八幡大菩薩
+; R
+Q: What is the full name of the bodhisattva Kannon?
+A: Kanzeon | Amida | Doso | Hachiman
+
+#4693
+; JP: 一定時間をおいて、岩の間からお湯などが吹き上がる自然界の現象を？ | 間欠泉 / 噴射温泉 / 定期熱湯 / 鉄砲水
+; K
+Q: What is a spring that shoots hot water at intervals called?
+A: Geyser | Jet spa | Timed hot water | Flash flood
+
+#4694
+; JP: 発達した台風の中心に生じる静穏な区域を、台風の何という？ | 目 / へそ / 軸 / 頭
+; K
+Q: What is the calm center of a typhoon called?
+A: Eye | Navel | Axis | Head
+
+#4695
+; JP: 東北の６つの県のうち、最も面積が広いのは[?][?]県？ | 岩手 / 群馬 / 新潟 / 富山
+; R - the others are not even in Tohoku
+Q: Which is the largest prefecture in the Tohoku region?
+A: Iwate | Gunma | Niigata | Toyama
+
+#4696
+; JP: 「健康のバロメーター」などと言うバロメーターとは何を計る器械？ | 気圧 / 指圧 / 気分 / 塩分
+; K
+Q: What does a barometer measure?
+A: Air pressure | Finger pressure | Mood | Saltiness
+
+#4697
+; JP: 横須賀市にあるのは防衛大学、では千葉県柏市にあるのは？ | 気象大学 / レイソル大学 / 天文大学 / 宇宙大学
+; R - Kashiwa's soccer team is the Reysol
+Q: Which national college is in Kashiwa, Chiba?
+A: Meteorological | Reysol | Astronomical | Space
+
+#4698
+; JP: 家を新築する際などに縁起が悪いとされる方向を？ | 鬼門 / 封門 / 邪門 / 怨門
+; R
+Q: Which unlucky direction is avoided when building a house?
+A: Kimon | Fumon | Jamon | Onmon
+
+#4699
+; JP: ルアーフィッシングで、エサとして使用するのは次のどれ？ | 疑似餌 / ミミズ / フグ / 女
+; K
+Q: Which of these is used as bait in lure fishing?
+A: Fake bait | Earthworms | Blowfish | Women
+
+#4700
+; JP: 舞台前方から照らす照明のことで、注目されるとき「浴びる」ものは？ | 脚光 / フラッシュ / 蛍光灯 / ムギ球
+; K
+Q: Someone who gets attention is "in the ____".
+A: Limelight | Flash | Strip light | Bulb
+
+#4701
+; JP: 辛抱強い商売をするという言葉で、「商いは[?][?]のよだれ」？ | 牛 / カバ / 赤子 / 狂人
+; R - long, thin and unbroken
+Q: "Business is like a ____'s drool," so be patient.
+A: Cow | Hippo | Baby | Madman
+
+#4702
+; JP: カメラのレンズの種類で１８０度以上の角度を写せるものを？ | 魚眼レンズ / 接写レンズ / 望遠レンズ / 凸レンズ
+; K
+Q: Which camera lens can take in 180 degrees or more?
+A: Fisheye | Macro | Telephoto | Convex
+
+#4703
+; JP: 本人は手を下さずに他人をそそのかして犯罪を犯させた犯人のことを？ | 教唆犯 / 指導犯 / ヤラセ犯 / 教育犯
+; K
+Q: Who gets another person to commit a crime?
+A: Instigator | Coach | Stage manager | Educator
+
+#4704
+; JP: イースター島の「モアイ」はどんな石で作られている？ | 凝灰岩 / 岩塩 / コンクリート / ゲンブ岩
+; K
+Q: What are the Moai of Easter Island carved from?
+A: Tuff | Rock salt | Concrete | Basalt
+
+#4705
+; JP: 南太平洋にある国、パプアニューギニアの国旗に描かれている鳥は？ | 極楽鳥 / 雷鳥 / 鶴 / ペリカン
+; K
+Q: Which bird is on the flag of Papua New Guinea?
+A: Paradise bird | Ptarmigan | Crane | Pelican
+
+#4706
+; JP: 山口県岩国市を流れる錦川にかかる五連のアーチ型の橋は？ | 錦帯橋 / めがね橋 / 関門橋 / 金門橋
+; R
+Q: Which five-arched bridge is in Iwakuni, Yamaguchi?
+A: Kintai Bridge | Megane Bridge | Kanmon Bridge | Golden Gate
+
+#4707
+; JP: どこを切ってもその切口が同じ様に見える飴を[?][?]飴という？ | 金太郎 / 桃太郎 / 浦島太郎 / 花太郎
+; R
+Q: Which candy shows the same face wherever you cut it?
+A: Kintaro | Momotaro | Urashima Taro | Hanataro
+
+#4708
+; JP: 東京駅、八重洲口の待ち合わせの　シンボルは「[?][?]の鈴」？ | 銀 / ウラン / ニッケル / 亜鉛
+; R
+Q: The meeting spot at Tokyo Station is the "____ Bell".
+A: Silver | Uranium | Nickel | Zinc
+
+#4709
+; JP: 昔からの言葉で、「若いうちの[?][?]は買ってでもしろ」？ | 苦労 / 約束 / 安息 / 我慢
+; R
+Q: "When young, seek out ____, even if you must pay for it."
+A: Hardship | Promises | Rest | Patience
+
+#4710
+; JP: かつて、戦後強くなったものとして話題になったのは、女性と何？ | 靴下 / パンツ / ジャイアンツ / ブラジャー
+; R
+Q: After the war, women and what were said to have got stronger?
+A: Stockings | Underpants | The Giants | Bras
+
+#4711
+; JP: 大根や人参等を長く薄く紙のようにむくことを[?][?]剥きという？ | 桂 / 紙 / 皮 / 南
+; R
+Q: What is peeling a radish into a long, thin sheet called?
+A: Katsura-muki | Kami-muki | Kawa-muki | Minami-muki
+
+#4712
+; JP: 座禅中、居眠りしたりしたときに　肩を叩いて戒める平らな棒を？ | 警策 / 釘打ちバット / 如意棒 / チェーンソー
+; R
+Q: Which flat stick is used to hit sleepy Zen meditators?
+A: Keisaku | Spiked bat | Nyoi-bo | Chainsaw
+
+#4713
+; JP: 葬式のときに使われる、黒と白の幕を何という？ | 鯨幕 / しまうま幕 / パンダ幕 / 碁石幕
+; R
+Q: Black and white funeral curtains are named after what?
+A: Whales | Zebras | Pandas | Go stones
+
+#4714
+; JP: 茶道で茶碗をすすいだ水を捨てる　ために置かれている道具は？ | 建水 / どびん / 茶せん / 割れ鍋
+; R
+Q: In the tea ceremony, what is the waste water bowl called?
+A: Kensui | Dobin | Chasen | Cracked pot
+
+#4715
+; JP: アーチストといえば芸術家ですが、アーキテクトという職業は？ | 建築家 / 音楽家 / 弁護士 / 力士
+; K
+Q: An artist makes art. What is an architect?
+A: Building design | Musician | Lawyer | Sumo wrestler
+
+#4716
+; JP: 司法試験に合格しなければ就けない職業は弁護士、裁判官と何？ | 検察官 / 検視官 / 警察官 / 消防官
+; K
+Q: Japan's bar exam is for lawyers, judges and who?
+A: Prosecutors | Coroners | Police | Firefighters
+
+#4717
+; JP: 易者に運勢を占ってもらい、支払う料金のことを何という？ | 見料 / 運命料 / 予想料 / 八卦料
+; R
+Q: What is the fee paid to a fortune teller called?
+A: Kenryo | Unmeiryo | Yosoryo | Hakkeryo
+
+#4718
+; JP: もみがらだけを除いた、　　　　　精製していない米を？ | 玄米 / もち米 / インディカ米 / タイ米
+; K
+Q: What is rice with only the husk removed called?
+A: Brown rice | Sticky rice | Indica rice | Thai rice
+
+#4719
+; JP: 京都の竜安寺の石庭に置かれている１５個の石を「何渡し」という？ | 虎の子 / 熊の子 / 馬の子 / 数の子
+; R - a tiger carrying her cubs across a river
+Q: Ryoanji's rock garden shows which animal's young crossing?
+A: Tiger | Bear | Horse | Herring
+
+#4720
+; JP: 義経と弁慶が出会った、京都・鴨川にかかる橋の名は？ | 五条大橋 / レインボー橋 / 三条橋 / 太鼓橋
+; R
+Q: On which Kyoto bridge did Yoshitsune and Benkei meet?
+A: Gojo Bridge | Rainbow Bridge | Sanjo Bridge | Taiko Bridge
+
+#4721
+; JP: それからどうなったかという話を　「何談」という？ | 後日談 / 大団円談 / ワイ談 / 慢談
+; R
+Q: What is a tale of what happened afterward called?
+A: Gojitsudan | Daidandan | Waidan | Mandan
+
+#4722
+; JP: 日本最高地の湖「二ノ池」は、　　何という山にある？ | 御岳 / 阿蘇山 / 磐梯山 / 富士山
+; R
+Q: Ninoike, Japan's highest lake, is on which mountain?
+A: Mt. Ontake | Mt. Aso | Mt. Bandai | Mt. Fuji
+
+#4723
+; JP: 時代劇の捕物役人が持つ提灯に　　書かれている定番の文字は？ | 御用 / コラッ / 侍魂 / 待ってヨ
+; R
+Q: In samurai dramas, what is written on police lanterns?
+A: Goyo | Hey! | Samurai Spirit | Wait up!
+
+#4724
+; JP: 熊本城の別名を「銀杏城」、　　　では、広島城の別名は？ | 鯉城 / 蛸城 / 紅葉城 / お好み焼き城
+; R
+Q: Kumamoto's is "Ginkgo Castle". What is Hiroshima's?
+A: Carp Castle | Octopus Castle | Maple Castle | Okonomi Castle
+
+#4725
+; JP: 学校から帰途につくのは下校と　　いうが、幼稚園の場合は？ | 降園 / 卒園 / 下園 / 放園
+; R
+Q: Leaving school is "geko". What is leaving kindergarten?
+A: Koen | Sotsuen | Geen | Hoen
+
+#4726
+; JP: 海外資本と国際資本の共同出資で　設立された会社を総称して？ | 合併会社 / 合資会社 / 有限会社 / 折半会社
+; K - FIXED: the original wrote "merger" for the near-identical word "joint venture"
+Q: What is a firm funded by both local and foreign capital?
+A: Joint venture | Limited partner | Limited company | Fifty-fifty Co.
+
+#4727
+; JP: モンシロチョウの紋は[?][?]色？ | 黒 / 白 / 黄 / 金
+; K
+Q: What color are the spots on a cabbage white butterfly?
+A: Black | White | Yellow | Gold
+
+#4728
+; JP: 釘を一緒に入れて煮るとよいのは、次のうちどれ？ | 黒豆 / 栗キントン / 肉ジャガ / 小豆
+; R - the iron keeps the beans dark
+Q: Which food is it good to boil with a nail in the pot?
+A: Black beans | Sweet chestnuts | Meat & potatoes | Red beans
+
+#4729
+; JP: 新刊本に巻く宣伝が書かれた紙を、業界では女性の下着に例えて？ | 腰巻き / ズロース / ノースリーブ / ブラジャー
+; R
+Q: A new book's paper ad band is nicknamed after what clothing?
+A: Waistcloth | Drawers | Sleeveless top | Bra
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?

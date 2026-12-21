@@ -3730,7 +3730,7 @@ Everyone will come for you after this!{page}Hahaha... Gather, heroes! And bow do
 Well? What are you waiting for? Sweep away this pesky trash!
 
 #1242
-Behold, Yuri. The source of my power: the Granmar!{page}With this, I can brainwash every person in the world!
+Behold, Yuri. The source of my power: the Gran-Mar!{page}With this, I can brainwash every person in the world!
 
 #1243
 What are you dawdling for? Geese!
@@ -3754,7 +3754,7 @@ What a pleasant dream you showed me!{page}Though for a servant of my dark god, i
 Before you stands the doddering scientist who fled the lab...{page}Kyurich!
 
 #1250
-Wahahaha! My ambition to rule the world has no end!{page}Granmar! Grant me power! Wrap the world in terror!
+Wahahaha! My ambition to rule the world has no end!{page}Gran-Mar! Grant me power! Wrap the world in terror!
 
 #1251
 The Emperor transforms before your eyes!{page}Life {num}{num}{num}. Fight quiz, go!
