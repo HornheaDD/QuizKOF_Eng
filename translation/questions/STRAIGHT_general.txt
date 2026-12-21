@@ -8467,6 +8467,606 @@ A: Italian | French | Spanish | Dutch
 Q: On which spring holiday is Ueno Zoo free?
 A: Greenery Day | Constitution | Children's Day | May 4
 
+#4946
+; JP: ササニシキの後継ぎとして注目される米「東北１４３号」とは？ | ひとめぼれ / あきたこまち / はえぬき / ゆきんこ
+; R
+Q: "Tohoku No. 143", heir to Sasanishiki rice, is now called?
+A: Hitomebore | Akitakomachi | Haenuki | Yukinko
+
+#4947
+; JP: シェアの９０％を占めているトマトの品種は？ | 桃太郎 / 金太郎 / 一太郎 / トマ太郎
+; R
+Q: Which tomato variety holds 90% of Japan's market?
+A: Momotaro | Kintaro | Ichitaro | Tomataro
+
+#4948
+; JP: ショートケーキの「ショート」の　意味は？ | 壊れやすい / 買いやすい / 短い / おいしい
+; K
+Q: What does "short" mean in "shortcake"?
+A: Crumbly | Cheap | Small | Tasty
+
+#4949
+; JP: ジョイナー、タイソンなどの品種があるアカザ科の野菜は？ | ホウレンソウ / コマツナ / カブ / ダイコン
+; K
+Q: Joiner and Tyson are varieties of which vegetable?
+A: Spinach | Komatsuna | Turnip | Daikon
+
+#4950
+; JP: Ｊ・Ｆ・ケネディの肖像が描かれている、アメリカのコインは？ | ５０セント / １０セント / １ドル / ５ドル
+; K
+Q: Which US coin shows John F. Kennedy?
+A: 50 cents | 10 cents | 1 dollar | 5 dollars
+
+#4951
+; JP: スイスのジュネーブのシンボルと　なっている動物は？ | 熊 / 犬 / リス / パンダ
+; K - FIXED: the bear is the symbol of Bern; Geneva's is an eagle and a key
+Q: Which animal is the symbol of Bern, Switzerland?
+A: Bear | Dog | Squirrel | Panda
+
+#4952
+; JP: スペインという国名は、どんな動物が多くいたことからついたか？ | ウサギ / カラス / ウマ / ウシ
+; K
+Q: Spain's name is said to come from a land full of what?
+A: Rabbits | Crows | Horses | Cows
+
+#4953
+; JP: スペイン語でドミンゴといえば？ | 日曜日 / 土曜日 / 金曜日 / 月曜日
+; K
+Q: What is "domingo" in Spanish?
+A: Sunday | Saturday | Friday | Monday
+
+#4954
+; JP: スペイン語の数の数え方で、１は　「ウノ」、では２は？ | ドス / ドゥ / セコ / ニャー
+; K
+Q: In Spanish, one is "uno". What is two?
+A: Dos | Deux | Seco | Nyah
+
+#4955
+; JP: スポーツ選手として初めて、　　　「ａｎａｎ」の表紙を飾ったのは？ | 貴乃花 / 鈴木亜久里 / カズ / セナ
+; R
+Q: Which athlete was the first on the cover of "an an"?
+A: Takanohana | Aguri Suzuki | Kazu | Senna
+
+#4956
+; JP: スマトラ島やジャワ島に生える、　世界一大きな花を咲かせる植物は？ | ラフレシア / レフレシア / アフレシア / リフレシア
+; K
+Q: Which plant of Sumatra and Java has the world's biggest flower?
+A: Rafflesia | Refflesia | Afflesia | Rifflesia
+
+#4957
+; JP: タツノオトシゴは[?][?]科の魚？ | ヨウジウオ / ロケットウオ / ボウウオ / シナイウオ
+; K
+Q: The seahorse belongs to which fish family?
+A: Pipefish | Rocketfish | Stickfish | Bendfish
+
+#4958
+; JP: ダーウィンの一族が経営する有名な陶磁器メーカーは？ | ウェッジ・ウッド / ミントン / マイセン / ノリタケ
+; K
+Q: Which famous pottery maker was run by Darwin's family?
+A: Wedgwood | Minton | Meissen | Noritake
+
+#4959
+; JP: ダイヤモンドは、日本語で何と　　呼ばれる？ | 金剛石 / 御影石 / 殺生石 / 岩石
+; R
+Q: What is a diamond called in Japanese?
+A: Kongoseki | Mikageishi | Sesshoseki | Ganseki
+
+#4960
+; JP: ダヴィデ像が最初に置かれた　　　場所は？ | ローマ市庁 / システィナ礼拝堂 / カラカラ浴場 / コロッセオ
+; K - FIXED: the original said Rome's city hall; it stood at the Palazzo Vecchio, Florence's town hall
+Q: Where was Michelangelo's "David" first placed?
+A: Palazzo Vecchio | Sistine Chapel | Caracalla baths | Colosseum
+
+#4961
+; JP: チェロの弦は４本ですが、　　　　マンドリンの弦は何本？ | ８本 / ７本 / ６本 / ９本
+; K
+Q: A cello has 4 strings. How many does a mandolin have?
+A: 8 | 7 | 6 | 9
+
+#4962
+; JP: テレビの放送局を新しく開設する時に認可を下す役所は？ | 郵政省 / 建設省 / 通産省 / 農林水産省
+; R
+Q: Which ministry licenses new TV stations in Japan?
+A: Posts | Construction | MITI | Agriculture
+
+#4963
+; JP: デカと言えば「１０」、ではヘクサはいくつを表す？ | ６ / ４ / ８ / ２
+; K
+Q: "Deca" means 10. What does "hexa" mean?
+A: 6 | 4 | 8 | 2
+
+#4964
+; JP: トゲ抜き地蔵があり、お年寄りの　原宿と呼ばれる東京の町は？ | 巣鴨 / 浅草 / 湯島 / 本郷
+; R
+Q: Which Tokyo area, with Togenuki Jizo, is "granny Harajuku"?
+A: Sugamo | Asakusa | Yushima | Hongo
+
+#4965
+; JP: トップ、サイド、バックの髪を頭の上でまとめたヘアスタイルとは？ | ポンパドール / カトリーヌ / アントワネット / テツコ
+; K
+Q: Which hairdo sweeps the top, sides and back up high?
+A: Pompadour | Catherine | Antoinette | Tetsuko
+
+#4966
+; JP: トマトの加工品の中で、ビタミンＣが最も多く含まれているのは？ | ペースト / ジュース / ケチャップ / ジャム
+; K
+Q: Which tomato product has the most vitamin C?
+A: Paste | Juice | Ketchup | Jam
+
+#4967
+; JP: トランプのカードの「Ｊ（ジャック）」の意味は？ | 兵士 / 皇太子 / 医者 / 騎士
+; K
+Q: What does the Jack in a deck of cards stand for?
+A: A soldier | A prince | A doctor | A knight
+
+#4968
+; JP: ドイツに実在する街道の名前は？ | ロマンチック街道 / ジェラシー街道 / ドリーム街道 / ファンタジー街道
+; K
+Q: Which of these is a real road in Germany?
+A: Romantic Road | Jealousy Road | Dream Road | Fantasy Road
+
+#4969
+; JP: ドイツのリリエンタールによって　実用化の研究がされた滑空機は？ | グライダー / 凧 / パラシュート / ハングライダー
+; K
+Q: Which flying machine did Germany's Lilienthal develop?
+A: Glider | Kite | Parachute | Hang glider
+
+#4970
+; JP: ドイツ語で、「乾杯」という意味の名前を持つＦ−１ドライバーは？ | Ａ・プロスト / 片山右京 / Ａ・セナ / Ｊ・アレジ
+; K
+Q: Which F1 driver's name means "cheers!" in German?
+A: Alain Prost | Ukyo Katayama | Ayrton Senna | Jean Alesi
+
+#4971
+; JP: ドミニカ共和国で最も人気があり、６つのプロチームがあるのは？ | 野球 / サッカー / バスケット / バレーボール
+; K
+Q: Which sport is the Dominican Republic's favorite?
+A: Baseball | Soccer | Basketball | Volleyball
+
+#4972
+; JP: ドリンク剤などにも使用される生薬「ゴオウ」は、どんな動物の内臓？ | 牛 / 熊 / 鹿 / 豚
+; K - a gallstone
+Q: "Goo", a crude drug in tonic drinks, comes from which animal?
+A: Cow | Bear | Deer | Pig
+
+#4973
+; JP: ナマコの腸に塩をふって、１週間程置いた酒のさかなは？ | このわた / はらわた / まわた / さるまた
+; R
+Q: What snack is sea cucumber guts salted for a week?
+A: Konowata | Harawata | Mawata | Sarumata
+
+#4974
+; JP: ノルウェーのオスロで授賞式が、　行われるのはノーベル[?][?]賞？ | 平和 / 文学 / 経済学 / 医学・生理学
+; K
+Q: Which Nobel Prize is presented in Oslo?
+A: Peace | Literature | Economics | Medicine
+
+#4975
+; JP: ハイビジョンテレビの画面の　　　縦横比率は？ | ９対１６ / ４対７ / ３対４ / ２対３
+; K
+Q: What is the shape of a Hi-Vision TV screen?
+A: 9 by 16 | 4 by 7 | 3 by 4 | 2 by 3
+
+#4976
+; JP: ハコネ、トウキョウ、カスミなどの種類のある両性類は？ | サンショウウオ / ヤモリ / イモリ / カエル
+; R
+Q: Hakone, Tokyo and Kasumi are kinds of which amphibian?
+A: Salamander | Gecko | Newt | Frog
+
+#4977
+; JP: ハワイの名物カメハメハ大王の像が左手に持っているのは？ | 槍 / 剣 / 楯 / 亀
+; K
+Q: What does King Kamehameha's statue hold in its left hand?
+A: A spear | A sword | A shield | A turtle
+
+#4978
+; JP: バチカンにある、サン・ピエトロ　大聖堂の設計に携わったのは？ | ミケランジェロ / ダ・ヴィンチ / ラファエロ / ピカソ
+; K
+Q: Who worked on the design of St. Peter's Basilica?
+A: Michelangelo | Da Vinci | Raphael | Picasso
+
+#4979
+; JP: パソコン通信をするときに使われるニックネームのことを？ | ハンドルネーム / アクセルネーム / ブレーキネーム / ギアネーム
+; K - the others are car parts
+Q: What is the nickname you use online called?
+A: Handle | Accelerator | Brake | Gear
+
+#4980
+; JP: パチスロの絵柄や数字が揃う確率を決めている機関は？ | 国家公安委員会 / 警視庁 / 日本銀行 / パチスロ委員会
+; R
+Q: Who sets the odds on pachislot machines?
+A: Public Safety | Tokyo Police | Bank of Japan | Pachislot Board
+
+#4981
+; JP: パッションフルーツは何科の果物？ | トケイソウ科 / フトモモ科 / マツ科 / スギ科
+; K
+Q: Passion fruit belongs to which plant family?
+A: Passionflower | Myrtle | Pine | Cedar
+
+#4982
+; JP: ヒドラ、サンゴ、イソギンチャクといえば、[?][?]動物の仲間？ | 腔腸 / 刺皮 / 環形 / 節足
+; K
+Q: Hydras, corals and sea anemones are what kind of animals?
+A: Coelenterates | Echinoderms | Annelids | Arthropods
+
+#4983
+; JP: ヒマラヤン、ポーリッシュ、　　　レッキス等の種類のある動物は？ | ウサギ / ネコ / ヤギ / モグラ
+; K
+Q: Himalayan, Polish and Rex are breeds of what?
+A: Rabbit | Cat | Goat | Mole
+
+#4984
+; JP: ビフィズス菌はフランスの何という研究所で発見された？ | パスツール / ヤクルト / ミルミル / ソルボンヌ
+; K
+Q: At which French institute were bifidobacteria found?
+A: Pasteur | Yakult | Mil-Mil | Sorbonne
+
+#4985
+; JP: ピュリッツァーと販売競走を演じた「アメリカの新聞王」は？ | ハースト / グラミー / ヘミングウェイ / トランプ
+; K
+Q: Which US press baron fought Pulitzer for readers?
+A: Hearst | Grammy | Hemingway | Trump
+
+#4986
+; JP: フェノロサと日本美術の復興に尽くした明治時代の美術界の指導者は？ | 岡倉天心 / ミケランジェロ / 葛飾北斎 / ピカソ
+; R
+Q: Who revived Japanese art with Fenollosa in the Meiji era?
+A: Okakura Tenshin | Michelangelo | Hokusai | Picasso
+
+#4987
+; JP: フランスの港町から名前が付いた、ジーンズに使われる丈夫な布地を？ | デニム地 / シーツ地 / カーテン地 / キャンバス地
+; K
+Q: Which tough jeans fabric is named after a French town?
+A: Denim | Sheeting | Curtain | Canvas
+
+#4988
+; JP: フランス語で「三日月」という意味を持つパンといえば？ | クロワッサン / ロールパン / デニッシュ / フランスパン
+; K
+Q: Which bread's name is French for "crescent"?
+A: Croissant | Bread roll | Danish | Baguette
+
+#4989
+; JP: ペンシルバニア大学が発表した、　暮しやすい国Ｎｏ１はどこ？ | デンマーク / ドイツ / フランス / 日本
+; K
+Q: A Penn study named which country the best to live in?
+A: Denmark | Germany | France | Japan
+
+#4990
+; JP: ボーイスカウトの野営大会・ジャンボリーは[?][?]年に一回開かれる？ | ４ / ６ / １０ / ２
+; K
+Q: The Boy Scout World Jamboree is held every how many years?
+A: 4 | 6 | 10 | 2
+
+#4991
+; JP: ロシア語ではスパシーバ、ポルトガル語でオブリガード、この意味は？ | ありがとう / さようなら / こんにちわ / ばか
+; K
+Q: What do "spasibo" and "obrigado" mean?
+A: Thank you | Goodbye | Hello | Stupid
+
+#4992
+; JP: マダラ、ブタバナ、セジロ等の種類がある、イタチ科の動物は？ | スカンク / ペンギン / リス / タヌキ
+; K
+Q: Spotted, hog-nosed and hooded are kinds of what?
+A: Skunk | Penguin | Squirrel | Raccoon dog
+
+#4993
+; JP: マニキュアの仕上げに塗る液の　　通称は？ | トップコート / カバーコート / ネイルコート / レインコート
+; K
+Q: What is the clear coat put on over nail polish?
+A: Top coat | Cover coat | Nail coat | Raincoat
+
+#4994
+; JP: マレー語で「森の人」という　　　意味の動物は？ | オランウータン / トラ / チンパンジー / ゾウ
+; K
+Q: Which animal's Malay name means "person of the forest"?
+A: Orangutan | Tiger | Chimpanzee | Elephant
+
+#4995
+; JP: エジプトといえばミイラですが。　さて、「ミイラ」は何語？ | ポルトガル語 / ゴダイゴ / ロシア語 / 中国語
+; R - the others: Godiego is a Japanese band
+Q: "Miira", Japanese for mummy, comes from which language?
+A: Portuguese | Godiego | Russian | Chinese
+
+#4996
+; JP: 蜜蜂の巣の中で、女王蜂の育つ　　部屋を何という？ | 王台 / 特別蜂室 / 女王部屋 / ロイヤルゼリー台
+; K
+Q: What is the cell where a queen bee grows called?
+A: Queen cell | Special cell | Queen's room | Royal jelly box
+
+#4997
+; JP: ミネラルウォーター類を、日本へ　最も多く輸出している国は？ | フランス / トルコ / アメリカ / スイス
+; K
+Q: Which country sends the most mineral water to Japan?
+A: France | Turkey | USA | Switzerland
+
+#4998
+; JP: メージャー英首相の両親の職業は？ | サーカスの芸人 / 政治家 / 医者 / 作家
+; K
+Q: What job did UK prime minister John Major's parents have?
+A: Circus acts | Politicians | Doctors | Writers
+
+#4999
+; JP: メキシコの国民的酒である　　　　「テキーラ」の原料になるのは？ | 竜舌蘭 / 麦 / サトウキビ / サツマイモ
+; K
+Q: What is tequila, Mexico's national drink, made from?
+A: Agave | Wheat | Sugar cane | Sweet potato
+
+#5000
+; JP: モーパッサンが目の機能を調節するためにやったことは？ | 射撃 / アーチェリー / 釣り / ゴルフ
+; K - unverified
+Q: What did Maupassant do to keep his eyes working well?
+A: Shooting | Archery | Fishing | Golf
+
+#5001
+; JP: モナコの国旗を１８０度回転させると、どこの国旗？ | ポーランド / アフガニスタン / 西ドイツ / フランス
+; K
+Q: Turn Monaco's flag upside down. Whose flag is it?
+A: Poland | Afghanistan | West Germany | France
+
+#5002
+; JP: モンゴル帝国の創設者チンギスハンの幼名は？ | テムジン / タムジン / チムジン / ツムジン
+; K
+Q: What was Genghis Khan's childhood name?
+A: Temujin | Tamujin | Timujin | Tsumujin
+
+#5003
+; JP: ユカタ、アズキ、バラ、ホウキ等の種類がある魚は？ | ハタ / マンタ / ドジョウ / コイ
+; R
+Q: Yukata, azuki, bara and hoki are kinds of which fish?
+A: Grouper | Manta | Loach | Carp
+
+#5004
+; JP: ヨークシャー、バークシャー、ハンプシャーなどの種類のある動物は？ | ブタ / イヌ / ゾウ / キリン
+; K
+Q: Yorkshire, Berkshire and Hampshire are breeds of what?
+A: Pig | Dog | Elephant | Giraffe
+
+#5005
+; JP: リンカーンの演説で有名なゲティスバーグはアメリカ[?][?]州の都市？ | ペンシルバニア / ケベック / バージニア / ニューヨーク
+; K
+Q: Gettysburg, of Lincoln's speech, is in which US state?
+A: Pennsylvania | Quebec | Virginia | New York
+
+#5006
+; JP: レモンやみかんのすっぱさのもとになっている酸は？ | クエン酸 / アミノ酸 / グルタミン酸 / 酢酸
+; K
+Q: Which acid makes lemons and mandarins sour?
+A: Citric | Amino | Glutamic | Acetic
+
+#5007
+; JP: ロシアの大河、ボルガ川が流れ込んでいるのは？ | カスピ海 / 黒海 / バルト海 / 地中海
+; K
+Q: Into which sea does Russia's Volga River flow?
+A: Caspian | Black | Baltic | Mediterranean
+
+#5008
+; JP: ロシア屈指の水力発電所がある　　所は？ | ブラーツク湖 / コサック湖 / ロプノール湖 / アスワン湖
+; K
+Q: Where is one of Russia's biggest hydro power plants?
+A: Bratsk | Cossack | Lop Nur | Aswan
+
+#5009
+; JP: 愛媛県にある山で、標高１９８２Ｍの四国で一番高い山は？ | 石槌山 / 富士山 / 大雪山 / マッターホルン
+; R
+Q: Which Ehime peak, 1,982 m, is Shikoku's highest?
+A: Mt. Ishizuchi | Mt. Fuji | Mt. Daisetsu | Matterhorn
+
+#5010
+; JP: 囲碁に使われる碁石で、黒い碁石はいくつある？ | １８１個 / ８１個 / １０８個 / ６１個
+; K
+Q: How many black stones are in a set for Go?
+A: 181 | 81 | 108 | 61
+
+#5011
+; JP: 意外なところで仕返しをする例えで江戸の敵をどこで討つ？ | 長崎 / 札幌 / 山 / 海
+; R - an unexpected revenge
+Q: "Avenge Edo in ____" means getting even somewhere odd.
+A: Nagasaki | Sapporo | The mountains | The sea
+
+#5012
+; JP: 一芸一能入試の亜細亜大学が、９３年度から実施した新しい入試とは？ | 縁故入試 / 匿名入試 / クイズ入試 / 抽選入試
+; R
+Q: Asia University's new 1993 entrance exam was what?
+A: Connections | Anonymous | Quiz | Lottery
+
+#5013
+; JP: 一般に食べられているイチゴの種類は何？ | オランダイチゴ / メキシコイチゴ / 中国イチゴ / 赤イチゴ
+; R
+Q: Which kind of strawberry do most people eat?
+A: Dutch | Mexican | Chinese | Red
+
+#5014
+; JP: 宇宙飛行士・毛利衛の「スペース　シャトル搭乗実験計画」の愛称は？ | ふわっと’９２ / くるっと’９２ / そっと’９２ / がつんと’９２
+; R
+Q: What was Mamoru Mohri's 1992 shuttle mission nicknamed?
+A: Fuwatto '92 | Kurutto '92 | Sotto '92 | Gatsunto '92
+
+#5015
+; JP: 浦島太郎が玉手箱を開けて、おじいさんになった後に変身した鳥は？ | ツル / アヒル / スズメ / ペリカン
+; R
+Q: Urashima Taro turned old. Then which bird did he become?
+A: Crane | Duck | Sparrow | Pelican
+
+#5016
+; JP: 英語で夏の「土用」を意味するのは？ | ドッグデイ / キャットデイ / カウデイ / サタデイ
+; K
+Q: What is the hottest part of summer called in English?
+A: Dog days | Cat days | Cow days | Saturday
+
+#5017
+; JP: 英語で「神話学」を意味するのは？ | ミソロジー / シオロジー / テクノロジー / アンソロジー
+; K
+Q: Which English word means the study of myths?
+A: Mythology | Theology | Technology | Anthology
+
+#5018
+; JP: 英語で「シーダー」といえば杉の木のことですが、では「パイン」は？ | 松 / いちょう / うるし / ユーカリ
+; R
+Q: "Cedar" is sugi in English. What is "pine"?
+A: Matsu | Icho | Urushi | Eucalyptus
+
+#5019
+; JP: 衛星放送受信にも用いられるパラ　ボラアンテナのパラボラとは？ | 放物線 / 楕円 / 皿 / 凹面構造
+; K
+Q: What is a "parabola", as in a satellite dish?
+A: A curve | An oval | A plate | A hollow
+
+#5020
+; JP: 横山大観の描法で知られる、日本画で輪郭をぼかす技法を？ | もうろう体 / 楷書体 / 行書体 / 草書体
+; R
+Q: Which Nihonga style, used by Taikan, blurs outlines?
+A: Moro-tai | Kaisho-tai | Gyosho-tai | Sosho-tai
+
+#5021
+; JP: 温室効果を引き起こすガスの　　　排出量が、世界最多の国は？ | アメリカ / 中国 / 日本 / ロシア
+; K
+Q: Which country gives off the most greenhouse gases?
+A: USA | China | Japan | Russia
+
+#5022
+; JP: 何層にも重なり「千枚の葉」という意味があるフランスのお菓子は？ | ミルフィーユ / モンブラン / チーズケーキ / タルト
+; K
+Q: Which layered French pastry means "a thousand leaves"?
+A: Mille-feuille | Mont Blanc | Cheesecake | Tart
+
+#5023
+; JP: 夏目漱石が手紙に使った筆名は？ | 平凹凸 / 平坂道 / 平真平 / 平平平
+; R - "hei-otsu-totsu", "flat-hollow-bump"
+Q: Which pen name did Soseki Natsume use in letters?
+A: {jp:平}{jp:凹}{jp:凸} | {jp:平}{jp:坂}{jp:道} | {jp:平}{jp:真}{jp:平} | {jp:平}{jp:平}{jp:平}
+
+#5024
+; JP: 夏目漱石の小説「こころ」を、　　連載していた新聞は？ | 朝日新聞 / 読売新聞 / 毎日新聞 / 東京新聞
+; R
+Q: Which newspaper serialized Soseki's novel "Kokoro"?
+A: Asahi | Yomiuri | Mainichi | Tokyo
+
+#5025
+; JP: 果物のアボガドは別名「森の何」と呼ばれている？ | バター / マーガリン / クレヨン / ソース
+; K
+Q: The avocado is called "the ____ of the forest".
+A: Butter | Margarine | Crayon | Sauce
+
+#5026
+; JP: 花札の絵柄で七月は荻にイノシシ。では、十月は紅葉に何？ | シカ / カエル / 蝶 / 雁
+; R
+Q: Hanafuda: July has a boar. What is on October's maples?
+A: Deer | Frog | Butterfly | Geese
+
+#5027
+; JP: 絵画で未完成だといわれている作品は、次のどれ？ | モナリザ / ひまわり / 落穂拾い / ゲルニカ
+; K
+Q: Which of these paintings is said to be unfinished?
+A: Mona Lisa | Sunflowers | The Gleaners | Guernica
+
+#5028
+; JP: 柿はどこに置いておくと甘くなるといわれている？ | 米びつ / 冷蔵庫 / げた箱 / 軒下
+; R
+Q: Where should you keep persimmons to make them sweet?
+A: Rice bin | Fridge | Shoe box | Under the eaves
+
+#5029
+; JP: 一般に、怠けるという意味のある　「サボタージュ」の語源は？ | 木靴 / 麦わら帽子 / 皮手袋 / スープ
+; K
+Q: What is the word "sabotage" said to come from?
+A: Wooden shoes | Straw hats | Leather gloves | Soup
+
+#5030
+; JP: 学生代議士として政界デビューしたのは？ | 小沢一郎 / 海部俊樹 / 浜田幸一 / 田中角栄
+; R - unverified
+Q: Who entered politics as a "student lawmaker"?
+A: Ichiro Ozawa | Toshiki Kaifu | Koichi Hamada | Kakuei Tanaka
+
+#5031
+; JP: 楽器の「ピアノ」の正式な名称は？ | ピアノ・フォルテ / ピアニシモ / メゾン・ピアノ / ピアニカ
+; K
+Q: What is the piano's full name?
+A: Pianoforte | Pianissimo | Maison piano | Pianica
+
+#5032
+; JP: 漢字で雲の雀と書けばひばりですが山の雀と書いて何と読む？ | ヤマガラ / スズメ / カラス / キツツキ
+; R
+Q: "Cloud sparrow" is the lark. How is "mountain sparrow" read?
+A: Yamagara | Suzume | Karasu | Kitsutsuki
+
+#5033
+; JP: 漢字で「聖市」と書かれる都市は？ | サンパウロ / ロスアンゼルス / バンコク / ニューヨーク
+; R
+Q: Which city is written "holy city" in kanji?
+A: Sao Paulo | Los Angeles | Bangkok | New York
+
+#5034
+; JP: 環境問題で使われる「エコロジー」の意味は？ | 生態学 / 緑の保護 / 地球に優しく / 食物連鎖
+; K
+Q: What does "ecology" mean?
+A: Study of nature | Saving green | Earth-friendly | Food chain
+
+#5035
+; JP: 看護婦の不足を補うため作られた　ロボットの名前は？ | サッチャン / ナースさん / かんごちゃん / てあてさん
+; R
+Q: What was the robot made to help short-staffed nurses called?
+A: Sacchan | Nurse-san | Kango-chan | Teate-san
+
+#5036
+; JP: 岩手県・盛岡の初夏を彩る伝統行事は何？ | チャグチャグ馬子 / 鬼剣舞 / 虎舞 / 町対抗相撲
+; R
+Q: Which early-summer festival is held in Morioka, Iwate?
+A: Chagu Chagu | Oni Kenbai | Tora Mai | Town sumo
+
+#5037
+; JP: 紀子様が出産された時、実母から贈られた育児書は「何を発見せよ」？ | おさなご / きびなご / ウォーリー / スポック
+; R - in 1991
+Q: Princess Kiko's mother gave her a book: "Discover the ____".
+A: Little one | Kibinago | Wally | Spock
+
+#5038
+; JP: 偽りの涙のことを[?][?]の涙という？ | ワニ / クワガタ / ミミズ / スズメ
+; K
+Q: False tears are "____ tears".
+A: Crocodile | Stag beetle | Earthworm | Sparrow
+
+#5039
+; JP: 弓の名手ロビンフッドが隠れ住んだ森の名は？ | シャーウッド / イーストウッド / ウェストウッド / ウッドストック
+; K
+Q: In which forest did Robin Hood hide?
+A: Sherwood | Eastwood | Westwood | Woodstock
+
+#5040
+; JP: 牛乳が母乳より勝っている成分は？ | カルシウム / ビタミンＡ / 糖質 / かんすい
+; K
+Q: What does cow's milk have more of than mother's milk?
+A: Calcium | Vitamin A | Sugar | Kansui
+
+#5041
+; JP: 魚へんに包むと書き、片思いの例えに用いられる貝は？ | あわび / さざえ / ほたて / ほや
+; R
+Q: Which shellfish, "fish+wrap" in kanji, means one-sided love?
+A: Abalone | Turban shell | Scallop | Sea squirt
+
+#5042
+; JP: 小麦粉のうち、色が濃く、粘りが　強いのは？ | 四番粉 / 三番粉 / 二番粉 / 更級粉
+; R
+Q: Which wheat flour is the darkest and stickiest?
+A: 4th grade | 3rd grade | 2nd grade | Sarashina
+
+#5043
+; JP: 禁煙運動が高まるアメリカで発売　されたタバコのブランド名は？ | デス / ヘル / バッド / エンジェル
+; K - 1991
+Q: Which cigarette brand came out in anti-smoking 1990s US?
+A: Death | Hell | Bad | Angel
+
+#5044
+; JP: 金山寺味噌はどこの名物？ | 和歌山県 / 北海道 / 長崎県 / 沖縄県
+; R
+Q: Kinzanji miso is a specialty of where?
+A: Wakayama | Hokkaido | Nagasaki | Okinawa
+
+#5045
+; JP: 郡山市があるのは福島県ですが、　では、大和郡山市があるのは？ | 奈良県 / 東京都 / 京都府 / 北海道
+; R
+Q: Koriyama is in Fukushima. Where is Yamato-Koriyama?
+A: Nara | Tokyo | Kyoto | Hokkaido
+
 ; ---- General knowledge, tier 3 ----
 #5442
 Q: What is Saigon, in former South Vietnam, called now?

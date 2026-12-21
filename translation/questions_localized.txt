@@ -14836,3 +14836,262 @@ Q: Which Washington, D.C. museums have free entry?
 A: Smithsonian | Guggenheim | Louvre | Getty
 Src: https://en.wikipedia.org/wiki/Smithsonian_Institution
 Status: ok
+
+#4946
+; WAS: "Tohoku No. 143", heir to Sasanishiki rice, is now called? | Hitomebore
+Q: Snap, Crackle and Pop are the mascots of which cereal?
+A: Rice Krispies | Corn Flakes | Cheerios | Froot Loops
+Src: https://en.wikipedia.org/wiki/Rice_Krispies
+Status: ok
+
+#4947
+; WAS: Which tomato variety holds 90% of Japan's market? | Momotaro
+Q: Which small, round tomatoes are named after a fruit?
+A: Cherry | Grape | Plum | Banana
+Src: https://en.wikipedia.org/wiki/Cherry_tomato
+Status: ok
+
+#4955
+; WAS: Which athlete was the first on the cover of "an an"? | Takanohana
+Q: Who was the first athlete on a box of Wheaties, in 1934?
+A: Lou Gehrig | Babe Ruth | Jim Thorpe | Joe Louis
+Src: https://en.wikipedia.org/wiki/Wheaties
+Status: ok
+
+#4959
+; WAS: What is a diamond called in Japanese? | Kongoseki
+Q: Which famous blue diamond is in the Smithsonian?
+A: Hope Diamond | Koh-i-Noor | Star of India | Cullinan
+Src: https://en.wikipedia.org/wiki/Hope_Diamond
+Status: ok
+
+#4962
+; WAS: Which ministry licenses new TV stations in Japan? | Posts
+Q: Which US agency licenses TV and radio stations?
+A: FCC | FBI | FDA | NASA
+Src: https://en.wikipedia.org/wiki/Federal_Communications_Commission
+Status: ok
+
+#4964
+; WAS: Which Tokyo area, with Togenuki Jizo, is "granny Harajuku"? | Sugamo
+Q: Which Arizona town was built in 1960 for retirees?
+A: Sun City | Tombstone | Flagstaff | Yuma
+Src: https://en.wikipedia.org/wiki/Sun_City,_Arizona
+Status: ok
+
+#4973
+; WAS: What snack is sea cucumber guts salted for a week? | Konowata
+Q: Which salty brown spread do many Britons put on toast?
+A: Marmite | Nutella | Peanut butter | Ketchup
+Src: https://en.wikipedia.org/wiki/Marmite
+Status: ok
+
+#4976
+; WAS: Hakone, Tokyo and Kasumi are kinds of which amphibian? | Salamander
+Q: Hellbenders and mudpuppies are kinds of which animal?
+A: Salamander | Turtle | Snake | Toad
+Src: https://en.wikipedia.org/wiki/Hellbender
+Status: ok
+
+#4980
+; WAS: Who sets the odds on pachislot machines? | Public Safety
+Q: How many reels does a classic slot machine have?
+A: 3 | 5 | 7 | 10
+Src: https://en.wikipedia.org/wiki/Slot_machine
+Status: ok
+
+#4986
+; WAS: Who revived Japanese art with Fenollosa in the Meiji era? | Okakura Tenshin
+Q: Which New York art museum is built in a spiral?
+A: Guggenheim | The Met | MoMA | Whitney
+Src: https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum
+Status: ok
+
+#4995
+; WAS: "Miira", Japanese for mummy, comes from which language? | Portuguese
+Q: Which jackal-headed Egyptian god watched over mummies?
+A: Anubis | Ra | Osiris | Horus
+Src: https://en.wikipedia.org/wiki/Anubis
+Status: ok
+
+#5003
+; WAS: Yukata, azuki, bara and hoki are kinds of which fish? | Grouper
+Q: Which is the biggest flatfish, often caught in Alaska?
+A: Halibut | Flounder | Sole | Turbot
+Src: https://en.wikipedia.org/wiki/Halibut
+Status: ok
+
+#5005
+; WAS: Gettysburg, of Lincoln's speech, is in which US state? | Pennsylvania
+Q: How many years is "four score and seven"?
+A: 87 | 47 | 74 | 107
+Src: https://en.wikipedia.org/wiki/Gettysburg_Address
+Status: ok
+
+#5009
+; WAS: Which Ehime peak, 1,982 m, is Shikoku's highest? | Mt. Ishizuchi
+Q: What was North America's highest peak called in 1995?
+A: Mt. McKinley | Mt. Whitney | Mt. Rainier | Pikes Peak
+Src: https://en.wikipedia.org/wiki/Denali
+Status: ok
+
+#5011
+; WAS: "Avenge Edo in ____" means getting even somewhere odd. | Nagasaki
+Q: "Revenge is a dish best served ____."
+A: Cold | Hot | Spicy | Twice
+Src: https://en.wiktionary.org/wiki/revenge_is_a_dish_best_served_cold
+Status: ok
+
+#5012
+; WAS: Asia University's new 1993 entrance exam was what? | Connections
+Q: Which college entrance test is the main rival of the SAT?
+A: ACT | GRE | IQ | GED
+Src: https://en.wikipedia.org/wiki/ACT_(test)
+Status: ok
+
+#5013
+; WAS: Which kind of strawberry do most people eat? | Dutch
+Q: Which strawberry dessert has cream on a biscuit or sponge?
+A: Shortcake | Pie | Sundae | Smoothie
+Src: https://en.wikipedia.org/wiki/Strawberry_shortcake
+Status: ok
+
+#5014
+; WAS: What was Mamoru Mohri's 1992 shuttle mission nicknamed? | Fuwatto '92
+Q: Which space shuttle made the first flight, in 1981?
+A: Columbia | Challenger | Discovery | Enterprise
+Src: https://en.wikipedia.org/wiki/Space_Shuttle_Columbia
+Status: ok
+
+#5015
+; WAS: Urashima Taro turned old. Then which bird did he become? | Crane
+Q: In the fairy tale, what does the ugly duckling grow into?
+A: A swan | A goose | A crow | A peacock
+Src: https://en.wikipedia.org/wiki/The_Ugly_Duckling
+Status: ok
+
+#5018
+; WAS: "Cedar" is sugi in English. What is "pine"? | Matsu
+Q: Which tree's bark gives us cork?
+A: Cork oak | Pine | Birch | Palm
+Src: https://en.wikipedia.org/wiki/Quercus_suber
+Status: ok
+
+#5020
+; WAS: Which Nihonga style, used by Taikan, blurs outlines? | Moro-tai
+Q: Which painting style, used by Seurat, uses tiny dots?
+A: Pointillism | Cubism | Fresco | Graffiti
+Src: https://en.wikipedia.org/wiki/Pointillism
+Status: ok
+
+#5023
+; WAS: Which pen name did Soseki Natsume use in letters? | {jp:平}{jp:凹}{jp:凸}
+Q: What was the real name of Dr. Seuss?
+A: Theodor Geisel | Ted Turner | Walt Kelly | Jim Henson
+Src: https://en.wikipedia.org/wiki/Dr._Seuss
+Status: ok
+
+#5024
+; WAS: Which newspaper serialized Soseki's novel "Kokoro"? | Asahi
+Q: Which newspaper broke the Watergate story?
+A: Washington Post | New York Times | USA Today | Chicago Tribune
+Src: https://en.wikipedia.org/wiki/Watergate_scandal
+Status: ok
+
+#5026
+; WAS: Hanafuda: July has a boar. What is on October's maples? | Deer
+Q: In poker, three of a kind plus a pair is called what?
+A: Full house | Straight | Flush | Royal flush
+Src: https://en.wikipedia.org/wiki/List_of_poker_hands
+Status: ok
+
+#5028
+; WAS: Where should you keep persimmons to make them sweet? | Rice bin
+Q: To ripen an avocado fast, put it in a paper bag with what?
+A: A banana | An onion | A potato | Ice
+Src: https://en.wikipedia.org/wiki/Avocado
+Status: ok
+
+#5029
+; WAS: What is the word "sabotage" said to come from? | Wooden shoes
+Q: What do you call a worker who crosses a picket line?
+A: A scab | A scout | A sub | A shark
+Src: https://en.wikipedia.org/wiki/Strikebreaker
+Status: ok
+
+#5030
+; WAS: Who entered politics as a "student lawmaker"? | Ichiro Ozawa
+Q: Who was the youngest US president ever elected?
+A: Kennedy | Clinton | Lincoln | Nixon
+Src: https://en.wikipedia.org/wiki/John_F._Kennedy
+Status: ok
+
+#5032
+; WAS: "Cloud sparrow" is the lark. How is "mountain sparrow" read? | Yamagara
+Q: Which bird is on Canada's dollar coin?
+A: Loon | Eagle | Goose | Robin
+Src: https://en.wikipedia.org/wiki/Loonie
+Status: ok
+
+#5033
+; WAS: Which city is written "holy city" in kanji? | Sao Paulo
+Q: Which US city's name is Spanish for "the angels"?
+A: Los Angeles | San Diego | Sacramento | Las Vegas
+Src: https://en.wikipedia.org/wiki/Los_Angeles
+Status: ok
+
+#5035
+; WAS: What was the robot made to help short-staffed nurses called? | Sacchan
+Q: In which TV show does a robot shout "Danger, Will Robinson!"?
+A: Lost in Space | Star Trek | The Jetsons | Knight Rider
+Src: https://en.wikipedia.org/wiki/Lost_in_Space
+Status: ok
+
+#5036
+; WAS: Which early-summer festival is held in Morioka, Iwate? | Chagu Chagu
+Q: Which Philadelphia New Year's parade has string bands?
+A: Mummers Parade | Rose Parade | Macy's Parade | Mardi Gras
+Src: https://en.wikipedia.org/wiki/Mummers_Parade
+Status: ok
+
+#5037
+; WAS: Princess Kiko's mother gave her a book: "Discover the ____". | Little one
+Q: Which baby doctor wrote a best-selling child care book?
+A: Dr. Spock | Dr. Seuss | Dr. Ruth | Dr. Kildare
+Src: https://en.wikipedia.org/wiki/Benjamin_Spock
+Status: ok
+
+#5039
+; WAS: In which forest did Robin Hood hide? | Sherwood
+Q: Which archer shot an apple off his son's head?
+A: William Tell | Robin Hood | Cupid | Hawkeye
+Src: https://en.wikipedia.org/wiki/William_Tell
+Status: ok
+
+#5041
+; WAS: Which shellfish, "fish+wrap" in kanji, means one-sided love? | Abalone
+Q: Which seafood is Maryland's Chesapeake Bay famous for?
+A: Blue crabs | Lobsters | Oysters | Shrimp
+Src: https://en.wikipedia.org/wiki/Callinectes_sapidus
+Status: ok
+
+#5042
+; WAS: Which wheat flour is the darkest and stickiest? | 4th grade
+Q: What is flour that already has baking powder in it?
+A: Self-rising | Bread flour | Cake mix | Cornmeal
+Src: https://en.wikipedia.org/wiki/Self-raising_flour
+Status: ok
+
+#5044
+; WAS: Kinzanji miso is a specialty of where? | Wakayama
+Q: Which US city is nicknamed "Beantown"?
+A: Boston | Denver | Austin | Phoenix
+Src: https://en.wikipedia.org/wiki/Boston
+Status: ok
+
+#5045
+; WAS: Koriyama is in Fukushima. Where is Yamato-Koriyama? | Nara
+Q: Kansas City is mostly in which state?
+A: Missouri | Kansas | Iowa | Nebraska
+Src: https://en.wikipedia.org/wiki/Kansas_City,_Missouri
+Status: ok
