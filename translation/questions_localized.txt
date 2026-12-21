@@ -15564,3 +15564,409 @@ Q: "Be careful what you ____ for."
 A: Wish | Ask | Look | Pay
 Src: https://en.wiktionary.org/wiki/be_careful_what_you_wish_for
 Status: ok
+
+#5148
+; WAS: What is a carpenter's short nap on the job called? | Sanjaku-ne
+Q: What is a short afternoon nap called in Spain?
+A: Siesta | Fiesta | Paella | Tapas
+Src: https://en.wikipedia.org/wiki/Siesta
+Status: ok
+
+#5149
+; WAS: What is daikon steamed or boiled, then dried, called? | Mushiboshi
+Q: What is a dried grape called?
+A: Raisin | Prune | Date | Fig
+Src: https://en.wikipedia.org/wiki/Raisin
+Status: ok
+
+#5150
+; WAS: Osaka's first national weekly was "Shukan ____". | Nichi Nichi
+Q: Which magazine listed the week's TV shows in most US homes?
+A: TV Guide | Life | Look | Mad
+Src: https://en.wikipedia.org/wiki/TV_Guide
+Status: ok
+
+#5151
+; WAS: Housewives in which prefecture sparked the 1918 rice riots? | Toyama
+Q: In 1773, colonists dumped which drink into Boston Harbor?
+A: Tea | Coffee | Beer | Rum
+Src: https://en.wikipedia.org/wiki/Boston_Tea_Party
+Status: ok
+
+#5152
+; WAS: What deposit must you pay to run for Tokyo governor? | 2 million yen
+Q: How many electoral votes does it take to win the presidency?
+A: 270 | 538 | 100 | 51
+Src: https://en.wikipedia.org/wiki/United_States_Electoral_College
+Status: ok
+
+#5153
+; WAS: What is the simple way of folding a kimono called? | Sode-datami
+Q: What shape is the US flag folded into for a ceremony?
+A: Triangle | Square | Star | Circle
+Src: https://en.wikipedia.org/wiki/Flag_of_the_United_States
+Status: ok
+
+#5155
+; WAS: In Chinese, "beautiful country" is the USA. "Law country"? | France
+Q: What do the French call Germany?
+A: Allemagne | Deutschland | Germania | Prussia
+Src: https://en.wiktionary.org/wiki/Allemagne
+Status: ok
+
+#5159
+; WAS: Anglers say fishing "begins with funa and ends with ____". | Funa
+Q: Which fish do US anglers most love to catch?
+A: Bass | Catfish | Tuna | Guppy
+Src: https://en.wikipedia.org/wiki/Largemouth_bass
+Status: ok
+
+#5160
+; WAS: Sekigahara, site of the decisive battle, is in which prefecture? | Gifu
+Q: Near which Belgian town was Napoleon finally beaten in 1815?
+A: Waterloo | Brussels | Austerlitz | Ghent
+Src: https://en.wikipedia.org/wiki/Battle_of_Waterloo
+Status: ok
+
+#5161
+; WAS: Which member of the imperial family has no driver's license? | Crown Prince
+Q: Which British queen had the longest reign, as of 1995?
+A: Victoria | Elizabeth I | Mary I | Anne
+Src: https://en.wikipedia.org/wiki/Queen_Victoria
+Status: ok
+
+#5162
+; WAS: Which lake is the source of the Tenryu River? | Suwa
+Q: Which river carved the Grand Canyon?
+A: Colorado | Mississippi | Rio Grande | Hudson
+Src: https://en.wikipedia.org/wiki/Colorado_River
+Status: ok
+
+#5165
+; WAS: Which prefecture has the swan, a winter visitor, as its bird? | Aomori
+Q: Which red bird is the state bird of seven US states?
+A: Cardinal | Robin | Blue jay | Flamingo
+Src: https://en.wikipedia.org/wiki/Northern_cardinal
+Status: ok
+
+#5168
+; WAS: Which of these streets really exists in Setagaya, Tokyo? | Sazae-san St.
+Q: Which Hollywood sidewalk is lined with stars' names?
+A: Walk of Fame | Sunset Strip | Rodeo Drive | Wall Street
+Src: https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame
+Status: ok
+
+#5169
+; WAS: Tokyo's Yaesu is named after Jan Joosten. Where was he from? | Netherlands
+Q: Which country gave the Statue of Liberty to the US?
+A: France | Britain | Spain | Italy
+Src: https://en.wikipedia.org/wiki/Statue_of_Liberty
+Status: ok
+
+#5170
+; WAS: What does it cost per hour to light up Tokyo Tower? | 5,000 yen
+Q: Which color lights the Empire State on St. Patrick's Day?
+A: Green | Red | Blue | Gold
+Src: https://en.wikipedia.org/wiki/Empire_State_Building
+Status: ok
+
+#5172
+; WAS: The seabed near Syowa Station is rich in which seafood? | Sea urchins
+Q: Which is the largest kind of penguin?
+A: Emperor | King | Rockhopper | Magellanic
+Src: https://en.wikipedia.org/wiki/Emperor_penguin
+Status: ok
+
+#5173
+; WAS: What is the cape at the southern tip of Chile? | Cape Horn
+Q: Which sea passage lies south of Cape Horn?
+A: Drake Passage | Bering Strait | Panama Canal | Suez Canal
+Src: https://en.wikipedia.org/wiki/Drake_Passage
+Status: ok
+
+#5174
+; WAS: In which era did Japan's police first use dogs? | Taisho
+Q: Which dog breed is famous for tracking by scent?
+A: Bloodhound | Poodle | Chihuahua | Dachshund
+Src: https://en.wikipedia.org/wiki/Bloodhound
+Status: ok
+
+#5175
+; WAS: Japan's national bird is the pheasant. America's? | Bald eagle
+Q: What is the national bird of Australia, unofficially?
+A: Emu | Kiwi | Ostrich | Penguin
+Src: https://en.wikipedia.org/wiki/Emu
+Status: ok
+
+#5177
+; WAS: Which faculty is the most common at Japanese universities? | Literature
+Q: What degree do most US college students earn in 4 years?
+A: Bachelor's | Master's | Doctorate | Associate's
+Src: https://en.wikipedia.org/wiki/Bachelor's_degree
+Status: ok
+
+#5178
+; WAS: Which pistol did Japan's policewomen start to carry? | Browning
+Q: Which rifle was called "the gun that won the West"?
+A: Winchester | Colt | Remington | Uzi
+Src: https://en.wikipedia.org/wiki/Winchester_rifle
+Status: ok
+
+#5179
+; WAS: What was NTV founder Matsutaro Shoriki's old job? | Police officer
+Q: What was Ronald Reagan's job before he was an actor?
+A: SprtsAnnouncer | Police officer | Banker | Wrestler
+Src: https://en.wikipedia.org/wiki/Ronald_Reagan
+Status: ok
+
+#5180
+; WAS: What is the longest river in Japan? | Shinano
+Q: Which is the longest river in the US?
+A: Missouri | Mississippi | Colorado | Hudson
+Src: https://en.wikipedia.org/wiki/Missouri_River
+Status: ok
+
+#5183
+; WAS: Korakuen, one of Japan's 3 great gardens, is in which prefecture? | Okayama
+Q: Which royal botanic gardens are in London?
+A: Kew | Versailles | Busch | Central Park
+Src: https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew
+Status: ok
+
+#5184
+; WAS: Which country drives on the left, like Japan? | Britain
+Q: Which of these countries drives on the left?
+A: Australia | Canada | Germany | Mexico
+Src: https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+Status: ok
+
+#5187
+; WAS: Which of these is a season word in haiku? | Yuki-onna
+Q: Which funny 5-line poem often starts "There once was a man"?
+A: Limerick | Haiku | Sonnet | Ode
+Src: https://en.wikipedia.org/wiki/Limerick_(poetry)
+Status: ok
+
+#5193
+; WAS: Sour bravado is "a condemned man's ____". | Ditty
+Q: Saying you never wanted what you can't have is "sour ____".
+A: Grapes | Milk | Cream | Apples
+Src: https://en.wiktionary.org/wiki/sour_grapes
+Status: ok
+
+#5194
+; WAS: In Fukui, male snow crabs are Echizen crabs. Females? | Seiko-gani
+Q: Which crab has one claw much bigger than the other?
+A: Fiddler crab | King crab | Hermit crab | Snow crab
+Src: https://en.wikipedia.org/wiki/Fiddler_crab
+Status: ok
+
+#5195
+; WAS: Which demon do the Four Heavenly Kings stand on? | Amanojaku
+Q: What are the scary stone creatures on old churches?
+A: Gargoyles | Goblins | Griffins | Golems
+Src: https://en.wikipedia.org/wiki/Gargoyle
+Status: ok
+
+#5200
+; WAS: Up to which degree are blood relatives legally kin? | 6th
+Q: What is your aunt's child to you?
+A: Cousin | Nephew | Niece | Uncle
+Src: https://en.wikipedia.org/wiki/Cousin
+Status: ok
+
+#5201
+; WAS: Which section did Tokyo police add with the new gang law? | Anti-Gang Div.
+Q: Which agent led "The Untouchables" against Al Capone?
+A: Eliot Ness | J. Edgar Hoover | Dick Tracy | Elliot Gould
+Src: https://en.wikipedia.org/wiki/Eliot_Ness
+Status: ok
+
+#5202
+; WAS: What shape is Japan's oldest concrete pole, in Hokkaido? | Pyramid
+Q: What are the carved poles of the Pacific Northwest called?
+A: Totem poles | Maypoles | Flagpoles | Barber poles
+Src: https://en.wikipedia.org/wiki/Totem_pole
+Status: ok
+
+#5205
+; WAS: Which of the Northern Territories is the largest? | Etorofu
+Q: Which is the largest Hawaiian island?
+A: Hawaii | Oahu | Maui | Kauai
+Src: https://en.wikipedia.org/wiki/Hawaii_(island)
+Status: ok
+
+#5206
+; WAS: Which of the four Northern Territories is farthest north? | Etorofu
+Q: What is the capital of Alaska?
+A: Juneau | Anchorage | Fairbanks | Nome
+Src: https://en.wikipedia.org/wiki/Juneau,_Alaska
+Status: ok
+
+#5207
+; WAS: Which of these is a real tree name? | Eye-drop tree
+Q: Which tree's bark gave us the first aspirin?
+A: Willow | Oak | Pine | Maple
+Src: https://en.wikipedia.org/wiki/Aspirin
+Status: ok
+
+#5208
+; WAS: Which of these is a real name, not a pen name? | Kenji Miyazawa
+Q: Which author's real name was Mary Ann Evans?
+A: George Eliot | Jane Austen | Agatha Christie | Mary Shelley
+Src: https://en.wikipedia.org/wiki/George_Eliot
+Status: ok
+
+#5209
+; WAS: Which was a real cigarette brand in the Meiji era? | Ohayo
+Q: Which cigarette brand's mascot was a cartoon camel?
+A: Camel | Kool | Winston | Lucky Strike
+Src: https://en.wikipedia.org/wiki/Joe_Camel
+Status: ok
+
+#5210
+; WAS: Eye Care, Fishing, Canned Food and Tuna Day are on which day? | October 10
+Q: On which date is Halloween?
+A: October 31 | November 1 | October 13 | September 30
+Src: https://en.wikipedia.org/wiki/Halloween
+Status: ok
+
+#5212
+; WAS: What was the beef tariff in the first year of free imports? | 70%
+Q: What did Prohibition ban in the US from 1920 to 1933?
+A: Alcohol | Gambling | Tobacco | Jazz
+Src: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+Status: ok
+
+#5213
+; WAS: In the true story "Fight of the Me Company", who were the foes? | Sumo wrestlers
+Q: The Hatfields famously feuded with which family?
+A: McCoys | Waltons | Smiths | Joneses
+Src: https://en.wikipedia.org/wiki/Hatfield–McCoy_feud
+Status: ok
+
+#5219
+; WAS: In "the gomame grinds its teeth", what is gomame? | Dried anchovy
+Q: An unimportant person is "small ____".
+A: Fry | Potatoes | Beans | Change
+Src: https://en.wiktionary.org/wiki/small_fry
+Status: ok
+
+#5220
+; WAS: What is the stitched slit at each side of a hakama? | Momodachi
+Q: What metal pieces strengthen the pockets of jeans?
+A: Rivets | Buttons | Staples | Nails
+Src: https://en.wikipedia.org/wiki/Rivet
+Status: ok
+
+#5223
+; WAS: "Ochoko", a sake cup, is written as which animal's mouth? | Boar
+Q: Which animal builds dams across streams?
+A: Beaver | Otter | Muskrat | Raccoon
+Src: https://en.wikipedia.org/wiki/Beaver
+Status: ok
+
+#5224
+; WAS: "Ken mo horoho", a curt refusal, is which bird's call? | Pheasant
+Q: Which bird gave its name to a clock that pops out?
+A: Cuckoo | Owl | Robin | Rooster
+Src: https://en.wikipedia.org/wiki/Cuckoo_clock
+Status: ok
+
+#5225
+; WAS: What does "neboke" mean as a Buddhist word? | Happiness
+Q: Which word means a Buddhist's perfect state of peace?
+A: Nirvana | Karma | Mantra | Zen
+Src: https://en.wikipedia.org/wiki/Nirvana
+Status: ok
+
+#5226
+; WAS: "Haenuki" and "Domannaka" are rice from which prefecture? | Yamagata
+Q: Which US state grows the most oranges?
+A: Florida | Alaska | Maine | Montana
+Src: https://en.wikipedia.org/wiki/Orange_(fruit)
+Status: ok
+
+#5227
+; WAS: Which insect is also called "michi-shirube", the guide? | Tiger beetle
+Q: Which insect is called "the devil's darning needle"?
+A: Dragonfly | Ladybug | Cricket | Moth
+Src: https://en.wikipedia.org/wiki/Dragonfly
+Status: ok
+
+#5228
+; WAS: What were JR's women staff on the "Yamabiko" called? | Soignee
+Q: What were flight attendants usually called in the 1960s?
+A: Stewardesses | Pilots | Bellhops | Pursers
+Src: https://en.wikipedia.org/wiki/Flight_attendant
+Status: ok
+
+#5231
+; WAS: What is "Celebes" a variety of? | Taro
+Q: Which brown potato is Idaho's most famous?
+A: Russet | Yukon Gold | Red Bliss | Sweet potato
+Src: https://en.wikipedia.org/wiki/Russet_Burbank
+Status: ok
+
+#5232
+; WAS: What was advertised as "fly in a tight skirt and high heels"? | Cessna
+Q: Which airline invited you to "fly the friendly skies"?
+A: United | Pan Am | Delta | TWA
+Src: https://en.wikipedia.org/wiki/United_Airlines
+Status: ok
+
+#5234
+; WAS: How is "prism" written in kanji? | {jp:三}{jp:稜}{jp:鏡}
+Q: What splits white light into a rainbow?
+A: A prism | A mirror | A lens | A bulb
+Src: https://en.wikipedia.org/wiki/Prism_(optics)
+Status: ok
+
+#5237
+; WAS: At which temple did Ikkyu become head priest? | Daitokuji
+Q: Which friar was a member of Robin Hood's band?
+A: Friar Tuck | Friar Jack | Friar Tom | Friar Pete
+Src: https://en.wikipedia.org/wiki/Friar_Tuck
+Status: ok
+
+#5239
+; WAS: "The 8 rules of the character ei" is basic practice in what? | Calligraphy
+Q: What is the art of beautiful handwriting called?
+A: Calligraphy | Typography | Graffiti | Origami
+Src: https://en.wikipedia.org/wiki/Calligraphy
+Status: ok
+
+#5240
+; WAS: What is the opposite of "en" (circle)? | Ho (square)
+Q: Which shape has no corners at all?
+A: Circle | Square | Triangle | Pentagon
+Src: https://en.wikipedia.org/wiki/Circle
+Status: ok
+
+#5241
+; WAS: Which prefecture makes the most kanten agar? | Nagano
+Q: Which cheese is famous for its holes?
+A: Swiss | Cheddar | Brie | Feta
+Src: https://en.wikipedia.org/wiki/Swiss_cheese_(North_America)
+Status: ok
+
+#5242
+; WAS: Which climbing word means "a crack in the rock"? | Risu
+Q: What is a deep crack in a glacier called?
+A: Crevasse | Canyon | Gully | Fjord
+Src: https://en.wikipedia.org/wiki/Crevasse
+Status: ok
+
+#5243
+; WAS: Who was education minister when the common entrance exam began? | Toshiki Kaifu
+Q: Which group writes and runs the SAT?
+A: College Board | NCAA | PTA | NASA
+Src: https://en.wikipedia.org/wiki/College_Board
+Status: ok
+
+#5245
+; WAS: Which summer Kansai fish is prepared by "bone cutting"? | Hamo
+Q: Which fish is served fried with hush puppies in the South?
+A: Catfish | Tuna | Salmon | Cod
+Src: https://en.wikipedia.org/wiki/Channel_catfish
+Status: ok

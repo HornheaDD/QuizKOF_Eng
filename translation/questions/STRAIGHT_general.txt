@@ -9667,6 +9667,606 @@ A: Tiger | Bear | Gorilla | Turtle
 Q: "Many dreams often come to ____."
 A: Nothing | Happiness | Money | Fruit
 
+#5146
+; JP: 太陽系の９つの惑星のうち、衛星を持っていないのは金星となに？ | 水星 / 木星 / 土星 / 火星
+; K
+Q: Of the 9 planets, Venus and which other have no moons?
+A: Mercury | Jupiter | Saturn | Mars
+
+#5147
+; JP: 代表作「叫び」で知られる、画家　ムンクは、どこの国の出身？ | ノルウェー / フィンランド / スウェーデン / スイス
+; K
+Q: Which country was Munch, painter of "The Scream", from?
+A: Norway | Finland | Sweden | Switzerland
+
+#5148
+; JP: 大工職人が仕事場で短時間寝る事を何という？ | 三尺寝 / 昼寝 / 一寸寝 / うたた寝
+; R
+Q: What is a carpenter's short nap on the job called?
+A: Sanjaku-ne | Hirune | Issun-ne | Utatane
+
+#5149
+; JP: 大根を蒸したりゆでたりしてから　乾燥させた物は？ | 蒸し干し大根 / 切り干し大根 / 割り干し大根 / 煮干大根
+; R
+Q: What is daikon steamed or boiled, then dried, called?
+A: Mushiboshi | Kiriboshi | Wariboshi | Niboshi
+
+#5150
+; JP: 大阪初の全国版総合週刊誌は？ | 週刊ニチニチ / 週刊オチオチ / 週刊ネチネチ / 週刊カチカチ
+; R
+Q: Osaka's first national weekly was "Shukan ____".
+A: Nichi Nichi | Ochi Ochi | Nechi Nechi | Kachi Kachi
+
+#5151
+; JP: 大正７年に起きた米騒動で、火付け役となったのは[?][?]県の主婦達？ | 富山 / 鳥取 / 神奈川 / 宮城
+; R
+Q: Housewives in which prefecture sparked the 1918 rice riots?
+A: Toyama | Tottori | Kanagawa | Miyagi
+
+#5152
+; JP: 都知事選に立候補する際に、事前に支払う供託金の金額は？ | ２００万円 / ５０万円 / ５００万円 / １千万円
+; R
+Q: What deposit must you pay to run for Tokyo governor?
+A: 2 million yen | 500,000 yen | 5 million yen | 10 million yen
+
+#5153
+; JP: 着物のたたみ方で本だたみに対して略式のたたみかたを何という？ | そでだたみ / おりたたみ / しわだたみ / 柔道着だたみ
+; R
+Q: What is the simple way of folding a kimono called?
+A: Sode-datami | Ori-datami | Shiwa-datami | Judogi-datami
+
+#5154
+; JP: 中国で、大人料金と子供料金の区別の基準は？ | 身長差 / 体重差 / 見た目で判断 / 年齢
+; K
+Q: In China, what decides who pays the child's fare?
+A: Height | Weight | Looks | Age
+
+#5155
+; JP: 中国語で「美国」はアメリカ、では「法国」とは？ | フランス / バチカン / イギリス / スイス
+; R
+Q: In Chinese, "beautiful country" is the USA. "Law country"?
+A: France | Vatican | Britain | Switzerland
+
+#5156
+; JP: 中世欧州で、宝石のルビーが退けてくれると信じられていたのは？ | 雷 / 地震 / 親父 / 火事
+; K - medieval belief
+Q: In medieval Europe, rubies were said to keep away what?
+A: Lightning | Earthquakes | Fathers | Fire
+
+#5157
+; JP: 長続きしないこと、実現不可能な事を例えて「砂上の[?][?]」という？ | 楼閣 / 器 / トンネル / 山
+; K
+Q: Something sure to collapse is a "____ on sand".
+A: Castle | Bowl | Tunnel | Mountain
+
+#5158
+; JP: 通称はＵＳＴＲ。アメリカの貿易　担当機関といえば？ | 通商代表部 / 商務省 / 貿易管理局 / 貿易センター
+; K
+Q: What is the USTR, the US trade agency?
+A: Trade Rep. | Commerce Dept. | Trade Bureau | Trade Center
+
+#5159
+; JP: 釣りの世界では、「フナに始まり、[?][?]に終わる」という？ | フナ / ナマズ / 金魚 / コイ
+; R
+Q: Anglers say fishing "begins with funa and ends with ____".
+A: Funa | Catfish | Goldfish | Carp
+
+#5160
+; JP: 天下分け目の戦いとして有名な　　関ヶ原はどこにある？ | 岐阜県 / 大阪府 / 静岡県 / 高知県
+; R
+Q: Sekigahara, site of the decisive battle, is in which prefecture?
+A: Gifu | Osaka | Shizuoka | Kochi
+
+#5161
+; JP: 天皇御一家で運転免許を持って　　いらっしゃらないのは？ | 皇太子殿下 / 天皇陛下 / 秋篠宮殿下 / 雅子妃殿下
+; R
+Q: Which member of the imperial family has no driver's license?
+A: Crown Prince | The Emperor | Prince Akishino | Princess Masako
+
+#5162
+; JP: 天竜川の源は何という湖？ | 諏訪湖 / 琵琶湖 / 十和田湖 / 中禅寺湖
+; R
+Q: Which lake is the source of the Tenryu River?
+A: Suwa | Biwa | Towada | Chuzenji
+
+#5163
+; JP: 渡り鳥のように、外国から海を　　渡ってくる種もある昆虫は？ | トンボ / チョウ / セミ / オケラ
+; K
+Q: Which insect, like migrating birds, may fly across the sea?
+A: Dragonfly | Butterfly | Cicada | Mole cricket
+
+#5164
+; JP: 土に植えたり水を与える必要のない「エアープランツ」は何科の植物？ | パイナップル / ユリ / サボテン / サトイモ
+; K
+Q: "Air plants", which need no soil or water, are in which family?
+A: Pineapple | Lily | Cactus | Taro
+
+#5165
+; JP: 冬の渡り鳥、白鳥を県の鳥に定めている都道府県は？ | 青森県 / 北海道 / 宮城県 / 島根県
+; R
+Q: Which prefecture has the swan, a winter visitor, as its bird?
+A: Aomori | Hokkaido | Miyagi | Shimane
+
+#5166
+; JP: 冬場に人気があるシクラメンは、　別名「[?][?]のまんじゅう」という？ | 豚 / 猿 / 猪 / 牛
+; K - in English, "sowbread"
+Q: The cyclamen is also called "____ bun".
+A: Pig's | Monkey's | Boar's | Cow's
+
+#5167
+; JP: 唐の時代の中国の墓から、完全な形で出土されたのは？ | 餃子 / ペキンダック / ピータン / ラーメン
+; K
+Q: What was found intact in a Tang-era tomb in China?
+A: Dumplings | Peking duck | Century eggs | Ramen
+
+#5168
+; JP: 東京・世田谷に実際にあるのは？ | サザエさん通り / ドラえもん通り / しんちゃん通り / おそ松くん通り
+; R
+Q: Which of these streets really exists in Setagaya, Tokyo?
+A: Sazae-san St. | Doraemon St. | Shin-chan St. | Osomatsu St.
+
+#5169
+; JP: 東京の地名「八重洲」の由来貿易商ヤン・ヨーステンの出身国は？ | オランダ / ポルトガル / スペイン / デンマーク
+; R
+Q: Tokyo's Yaesu is named after Jan Joosten. Where was he from?
+A: Netherlands | Portugal | Spain | Denmark
+
+#5170
+; JP: 東京タワーのライトアップ。電気代は一時間いくら？ | 約５千円 / 約５百円 / 約５０万円 / 約５万円
+; R
+Q: What does it cost per hour to light up Tokyo Tower?
+A: 5,000 yen | 500 yen | 500,000 yen | 50,000 yen
+
+#5171
+; JP: 独自の自然観察により著書「蜜蜂の生活」「蟻の生活」を残したのは？ | ファーブル / メーテルリンク / ロマン・ロラン / 南方熊楠
+; K
+Q: Who wrote "The Life of the Bee" and "The Life of the Ant"?
+A: Maeterlinck | Fabre | Romain Rolland | K. Minakata
+
+#5172
+; JP: 南極の昭和基地周辺の海底はある　海の幸の宝庫ですが、それは？ | ウニ / タコ / クジラ / エビ
+; R
+Q: The seabed near Syowa Station is rich in which seafood?
+A: Sea urchins | Octopus | Whales | Shrimp
+
+#5173
+; JP: 南米チリの、最南端の岬の名は？ | ホーン岬 / 足摺岬 / 思い出岬 / 希望岬
+; K
+Q: What is the cape at the southern tip of Chile?
+A: Cape Horn | Cape Ashizuri | Memory Cape | Cape of Hope
+
+#5174
+; JP: 日本で警察犬を導入したのは、　　いつの時代？ | 大正 / 昭和 / 明治 / 平成
+; R
+Q: In which era did Japan's police first use dogs?
+A: Taisho | Showa | Meiji | Heisei
+
+#5175
+; JP: 日本の国鳥はキジ、ではアメリカの国鳥は？ | ハクトウワシ / キウイ / カワウ / ハクチョウ
+; K
+Q: Japan's national bird is the pheasant. America's?
+A: Bald eagle | Kiwi | Cormorant | Swan
+
+#5176
+; JP: 日本の国立天文台が、ハワイに建設した世界最大の望遠鏡の愛称は？ | すばる / ジャンボ / ウルトラマン / にんじゃ
+; K
+Q: Japan's giant telescope in Hawaii is nicknamed what?
+A: Subaru | Jumbo | Ultraman | Ninja
+
+#5177
+; JP: 日本の大学で現在最も多い学部は？ | 文学部 / 体育部 / 美術学部 / 理工学部
+; R
+Q: Which faculty is the most common at Japanese universities?
+A: Literature | Phys. Ed. | Fine Arts | Engineering
+
+#5178
+; JP: 日本の婦人警察が、携帯することになった拳銃の種類は？ | ブローニング / トカレフ / コルト / ニューナンブ
+; R
+Q: Which pistol did Japan's policewomen start to carry?
+A: Browning | Tokarev | Colt | New Nambu
+
+#5179
+; JP: 日本テレビの創立者・正力松太郎のかつての職業は？ | 警察官 / 外交官 / 銀行員 / プロレスラー
+; R
+Q: What was NTV founder Matsutaro Shoriki's old job?
+A: Police officer | Diplomat | Banker | Pro wrestler
+
+#5180
+; JP: 日本一長い川は？ | 信濃川 / ナイル川 / 淀川 / 木曽川
+; R
+Q: What is the longest river in Japan?
+A: Shinano | Nile | Yodo | Kiso
+
+#5181
+; JP: 日本近海にいるカニで、世界最大といわれるのは？ | タカアシガニ / タラバガニ / エチゼンガニ / ヘイケガニ
+; K
+Q: Which crab off Japan is the world's largest?
+A: Spider crab | King crab | Echizen crab | Heike crab
+
+#5182
+; JP: 日本最初の電卓。発売当時の値段はおいくら？ | ２６万円 / ２万６千円 / ２６０万円 / ２６００万円
+; R - unverified; Sharp's 1964 CS-10A cost 535,000 yen
+Q: What did Japan's first electronic calculator cost?
+A: 260,000 yen | 26,000 yen | 2.6 million yen | 26 million yen
+
+#5183
+; JP: 日本三大庭園の一つに数えられる　後楽園がある都道府県は？ | 岡山県 / 千葉県 / 大阪府 / 岩手県
+; R
+Q: Korakuen, one of Japan's 3 great gardens, is in which prefecture?
+A: Okayama | Chiba | Osaka | Iwate
+
+#5184
+; JP: 日本同様、車が左側通行の国は？ | イギリス / フランス / スイス / アメリカ
+; K
+Q: Which country drives on the left, like Japan?
+A: Britain | France | Switzerland | USA
+
+#5185
+; JP: 妊娠期間が最も長い動物は、　　　次の内どれ？ | ゾウ / コアラ / ナマケモノ / イヌ
+; K
+Q: Which of these animals has the longest pregnancy?
+A: Elephant | Koala | Sloth | Dog
+
+#5186
+; JP: 馬の蹄。一ヶ月に伸びるのは、　　どれくらい？ | 約１０ミリ / 約５０ミリ / 約３０ミリ / 約７０ミリ
+; K
+Q: About how much does a horse's hoof grow in a month?
+A: 10 mm | 50 mm | 30 mm | 70 mm
+
+#5187
+; JP: 俳句の季語にあるのは？ | 雪女 / 一反もめん / から笠 / こなきじじい
+; R
+Q: Which of these is a season word in haiku?
+A: Yuki-onna | Ittan-momen | Karakasa | Konaki-jiji
+
+#5188
+; JP: 発電魚の仲間で、最も高い電圧を　発生する魚は？ | 電気ウナギ / 電気ナマズ / シビレエイ / 電気クラゲ
+; K
+Q: Which electric fish makes the highest voltage?
+A: Electric eel | Elec. catfish | Torpedo ray | Electric jelly
+
+#5189
+; JP: 発明者の名前から、その名が付いた楽器は？ | サックス / フルート / ハーモニカ / ピアノ
+; K
+Q: Which instrument is named after its inventor?
+A: Saxophone | Flute | Harmonica | Piano
+
+#5190
+; JP: 飛行機で、二人が前後に並ぶ形式を何という？ | タンデム式 / カップル式 / ペア式 / ダブルス式
+; K
+Q: What is a plane with two seats one behind the other?
+A: Tandem | Couple | Pair | Doubles
+
+#5191
+; JP: 氷山の海上に出ている部分は全体の約何分の１？ | ７分の１ / ３分の１ / ５分の１ / ９分の１
+; K
+Q: About how much of an iceberg shows above the water?
+A: 1/7 | 1/3 | 1/5 | 1/9
+
+#5192
+; JP: 富士山頂上の酸素の量は、平地の　何分の１？ | ３分の１ / ２分の１ / ４分の１ / ５分の１
+; K - FIXED: the original said a third as much; the summit has about a third less
+Q: How much less oxygen is there at the top of Mt. Fuji?
+A: About 1/3 less | About 1/2 less | About 1/4 less | About 1/5 less
+
+#5193
+; JP: 負け惜しみで強がる様子をさして、「引かれ者の[?][?]」という？ | 小唄 / 口笛 / カラオケ / ファミコン
+; R - a convict's brave song on the way to execution
+Q: Sour bravado is "a condemned man's ____".
+A: Ditty | Whistle | Karaoke | Famicom
+
+#5194
+; JP: 福井県ではズワイガニのオスを越前ガニと呼びますが、ではメスは？ | セイコガニ / ミホガニ / シズカガニ / リエガニ
+; R
+Q: In Fukui, male snow crabs are Echizen crabs. Females?
+A: Seiko-gani | Miho-gani | Shizuka-gani | Rie-gani
+
+#5195
+; JP: 仏教を守護する神である四天王に　踏みつけられている鬼は？ | あまのじゃく / 餓鬼 / おにばば / 鬼瓦権造
+; R
+Q: Which demon do the Four Heavenly Kings stand on?
+A: Amanojaku | Gaki | Onibaba | Gonzo Onigawara
+
+#5196
+; JP: 物体を変形させて研究する、幾何学のジャンルの一つは？ | トポロジー / エコロジー / ココロジー / トリロジー
+; K
+Q: Which branch of geometry studies shapes as they bend?
+A: Topology | Ecology | Kokology | Trilogy
+
+#5197
+; JP: 米合衆国の州をアルファベット順に並べたとき、最初にくるのは？ | アラバマ州 / アラスカ州 / アーカンソー州 / アリゾナ州
+; K
+Q: Which US state comes first in alphabetical order?
+A: Alabama | Alaska | Arkansas | Arizona
+
+#5198
+; JP: 編物で、あみ地の一定の寸法の面積内にある段数と目数の割合を？ | ゲージ / トーフ / ゲーシャ / 段目
+; K
+Q: In knitting, what is the number of rows and stitches per area?
+A: Gauge | Tofu | Geisha | Danme
+
+#5199
+; JP: 宝石の「ルビー」と鉱物学的に同じ石なのは？ | サファイヤ / ダイヤモンド / トルコ石 / 石炭
+; K
+Q: Which gem is the same mineral as ruby?
+A: Sapphire | Diamond | Turquoise | Coal
+
+#5200
+; JP: 法律上親族とされる血縁関係は　　何親等？ | ６親等 / ２親等 / ４親等 / １２親等
+; R
+Q: Up to which degree are blood relatives legally kin?
+A: 6th | 2nd | 4th | 12th
+
+#5201
+; JP: 暴力団新法の施行と同時に警視庁に新設された部署は？ | 暴力団対策課 / 暴力団追放課 / 暴力団反対課 / 暴力課
+; R
+Q: Which section did Tokyo police add with the new gang law?
+A: Anti-Gang Div. | Gang Expulsion | Anti-Gang Dept. | Violence Div.
+
+#5202
+; JP: 北海道にある、日本最古といわれるコンクリート製電柱の形は？ | 四角錘 / 熊形 / 円柱 / こけし形
+; R
+Q: What shape is Japan's oldest concrete pole, in Hokkaido?
+A: Pyramid | Bear | Cylinder | Kokeshi doll
+
+#5203
+; JP: 北斗七星が属しているのは大熊座、では南斗六星が属しているのは？ | いて座 / さそり座 / へびつかい座 / さる座
+; K
+Q: The Big Dipper is in Ursa Major. The Southern Dipper is in?
+A: Sagittarius | Scorpius | Ophiuchus | Monkey
+
+#5204
+; JP: 北米大陸最高峰のマッキンリー山があるのは、アメリカ最北の何州？ | アラスカ州 / カリフォルニア州 / フロリダ州 / ミネソタ州
+; K
+Q: Mt. McKinley, North America's highest, is in which state?
+A: Alaska | California | Florida | Minnesota
+
+#5205
+; JP: 北方領土で最も面積が広いのは？ | 択捉島 / 国後島 / 歯舞諸島 / 色丹島
+; R
+Q: Which of the Northern Territories is the largest?
+A: Etorofu | Kunashiri | Habomai | Shikotan
+
+#5206
+; JP: 北方領土四島で最も北にあるのは？ | 択捉島 / 国後島 / 歯舞諸島 / 色丹島
+; R
+Q: Which of the four Northern Territories is farthest north?
+A: Etorofu | Kunashiri | Habomai | Shikotan
+
+#5207
+; JP: 本当にある木の名前はどれ？ | 眼薬の木 / 胃薬の木 / 鼻薬の木 / 痔薬の木
+; R - the megusuri-no-ki maple
+Q: Which of these is a real tree name?
+A: Eye-drop tree | Stomach tree | Nose tree | Hemorrhoid tree
+
+#5208
+; JP: 本名なのは？ | 宮沢賢治 / 夏目漱石 / 石川啄木 / 森鴎外
+; R
+Q: Which of these is a real name, not a pen name?
+A: Kenji Miyazawa | Soseki Natsume | Takuboku | Ogai Mori
+
+#5209
+; JP: 明治時代、タバコの銘柄で本当に　あったのは？ | おはよう / ハロー / おばんです / まいど
+; R
+Q: Which was a real cigarette brand in the Meiji era?
+A: Ohayo | Hello | Obandesu | Maido
+
+#5210
+; JP: 目の愛護デー、釣りの日、缶詰の日まぐろの日、といえば何月何日？ | １０月１０日 / ９月９日 / ２月２日 / ６月６日
+; R
+Q: Eye Care, Fishing, Canned Food and Tuna Day are on which day?
+A: October 10 | September 9 | February 2 | June 6
+
+#5211
+; JP: 野球でスコアといえば得点表、ではオーケストラでスコアとは？ | 総譜 / 進行表 / 指揮者 / バンドマスター
+; K
+Q: In baseball, a score is the points. In an orchestra?
+A: Full music | Program | Conductor | Band leader
+
+#5212
+; JP: 輸入自由化された牛肉の初年度の　関税率は？ | ７０％ / ５０％ / ３０％ / ６０％
+; R
+Q: What was the beef tariff in the first year of free imports?
+A: 70% | 50% | 30% | 60%
+
+#5213
+; JP: 有名な実話「め組の喧嘩」の　　　相手といえば？ | 力士 / 与力 / 旗本 / 殿様
+; R
+Q: In the true story "Fight of the Me Company", who were the foes?
+A: Sumo wrestlers | Yoriki | Hatamoto | Lords
+
+#5214
+; JP: 郵便番号を世界で初めて採用した国はどこ？ | ドイツ / イギリス / アメリカ / 日本
+; K
+Q: Which country was the first to use postal codes?
+A: Germany | Britain | USA | Japan
+
+#5215
+; JP: 楊貴妃が好んだことで有名な中国のムクロジ科の果物は？ | ライチ / ドリアン / パパイア / マンゴ
+; K
+Q: Which Chinese fruit was loved by Yang Guifei?
+A: Lychee | Durian | Papaya | Mango
+
+#5216
+; JP: 洋室の壁に作りつけた装飾的な暖炉を何という？ | マントルピース / ペチカ / かまど / オンドル
+; K
+Q: What is the decorative fireplace frame in a Western room?
+A: Mantelpiece | Pechka | Kamado | Ondol
+
+#5217
+; JP: 羊の肉を使ったジンギスカン鍋は、どこの国の英雄の名前？ | モンゴル / ミャンマー / トルコ / ネパール
+; K
+Q: The dish "Genghis Khan" is named after which country's hero?
+A: Mongolia | Myanmar | Turkey | Nepal
+
+#5218
+; JP: 旅行会社がアイデアを競うパック旅行の元祖といえば、イギリスの誰？ | トーマス・マック / Ｔ・エジソン / トーマス・マン / Ｂ・Ｊ・トーマス
+; K - FIXED: the original's answer reads "Thomas Mac"
+Q: Which Briton invented the package tour?
+A: Thomas Cook | T. Edison | Thomas Mann | B. J. Thomas
+
+#5219
+; JP: 力ない者がいきり立つことの「ごまめの歯ぎしり」のごまめとは何？ | カタクチイワシ / クモの子 / ゴマ / メダカ
+; R
+Q: In "the gomame grinds its teeth", what is gomame?
+A: Dried anchovy | Baby spider | Sesame | Killifish
+
+#5220
+; JP: 和服の袴にある左右の腰の両側のあきを縫い止めたところを何という？ | 股立 / 股ちら / ポケット / 股見え
+; R
+Q: What is the stitched slit at each side of a hakama?
+A: Momodachi | Momochira | Pocket | Momomie
+
+#5221
+; JP: 「うどんこ病」「かっぱん病」と　いえば何の病気？ | 植物 / 昆虫 / 魚 / ウシ
+; K
+Q: What get "powdery mildew" and "anthracnose"?
+A: Plants | Insects | Fish | Cows
+
+#5222
+; JP: 「おしゃべり」という花ことばを　持つ花は？ | アマリリス / ブーゲンビリア / 夜桜 / ひまわり
+; K - unverified
+Q: Which flower means "chatter" in the language of flowers?
+A: Amaryllis | Bougainvillea | Night cherry | Sunflower
+
+#5223
+; JP: 「おちょこ」を漢字で書くとどんな動物の口と書く？ | 猪口 / 豚口 / 鹿口 / 竜口
+; R
+Q: "Ochoko", a sake cup, is written as which animal's mouth?
+A: Boar | Pig | Deer | Dragon
+
+#5224
+; JP: 「けんもほろろ」とは、どんな鳥の鳴き声を例えた言葉？ | キジ / カッコウ / フクロウ / ホロホロ鳥
+; R
+Q: "Ken mo horoho", a curt refusal, is which bird's call?
+A: Pheasant | Cuckoo | Owl | Guinea fowl
+
+#5225
+; JP: 「ねぼけ」とは、仏教用語で、　　どんな意味？ | 幸せ / 眠い / 浄仏 / 無心
+; R
+Q: What does "neboke" mean as a Buddhist word?
+A: Happiness | Sleepy | Pure Buddha | Mindless
+
+#5226
+; JP: 「はえぬき」「どまんなか」は、　何県のお米？ | 山形県 / 千葉県 / 山梨県 / 岩手県
+; R
+Q: "Haenuki" and "Domannaka" are rice from which prefecture?
+A: Yamagata | Chiba | Yamanashi | Iwate
+
+#5227
+; JP: 「みちしるべ」「みちおしえ」等の別名がある昆虫は？ | ハンミョウ / フンコロガシ / ゾウムシ / ミノムシ
+; R
+Q: Which insect is also called "michi-shirube", the guide?
+A: Tiger beetle | Dung beetle | Weevil | Bagworm
+
+#5228
+; JP: 「やまびこ」に乗務する、ＪＲ女性職員の愛称は？ | ソワニエ / ソムリエ / ゴヨウキキ / ヤマンバ
+; R
+Q: What were JR's women staff on the "Yamabiko" called?
+A: Soignee | Sommelier | Goyokiki | Yamanba
+
+#5229
+; JP: 「アンネの日記」で有名なアンネ　フランクの隠れ家があった都市は？ | アムステルダム / ウィーン / ブダペスト / ベルリン
+; K
+Q: In which city was Anne Frank's hiding place?
+A: Amsterdam | Vienna | Budapest | Berlin
+
+#5230
+; JP: 「キャビア」はチョウザメの卵、では、「からすみ」は？ | ボラの卵 / フナの卵 / マンタの卵 / クジラの卵
+; K
+Q: Caviar is sturgeon roe. What is karasumi?
+A: Mullet roe | Carp roe | Manta roe | Whale roe
+
+#5231
+; JP: 「セレベス」とは何の種類？ | 里芋 / ニワトリ / 海老 / ブタ
+; R
+Q: What is "Celebes" a variety of?
+A: Taro | Chicken | Shrimp | Pig
+
+#5232
+; JP: 「タイトスカートでハイヒールのまま飛びましょう」と広告したのは？ | セスナ機 / パラグライダー / ヘリコプター / タケコプター
+; R
+Q: What was advertised as "fly in a tight skirt and high heels"?
+A: Cessna | Paraglider | Helicopter | Take-copter
+
+#5233
+; JP: 「バイエルンの青い翼」の異名を持つ車は？ | ＢＭＷ / ベンツ / アウディ / オペル
+; K
+Q: Which car is called "the blue wings of Bavaria"?
+A: BMW | Mercedes | Audi | Opel
+
+#5234
+; JP: 「プリズム」を漢字で表すと？ | 三稜鏡 / 三面鏡 / 三虹鏡 / 三角鏡
+; R
+Q: How is "prism" written in kanji?
+A: {jp:三}{jp:稜}{jp:鏡} | {jp:三}{jp:面}{jp:鏡} | {jp:三}{jp:虹}{jp:鏡} | {jp:三}{jp:角}{jp:鏡}
+
+#5235
+; JP: 「ムスリム」と呼ばれるのは、　　どんな宗教の信者のこと？ | イスラム教 / ラマ教 / キリスト教 / 仏教
+; K
+Q: Muslims follow which religion?
+A: Islam | Lamaism | Christianity | Buddhism
+
+#5236
+; JP: 「ユースホステル」は１９０９年にどこの国で始まった？ | ドイツ / カナダ / メキシコ / バチカン
+; K
+Q: In which country did youth hostels begin, in 1909?
+A: Germany | Canada | Mexico | Vatican
+
+#5237
+; JP: 「一休さん」が住職になったのは何寺？ | 大徳寺 / 本願寺 / 清水寺 / 浅草寺
+; R
+Q: At which temple did Ikkyu become head priest?
+A: Daitokuji | Honganji | Kiyomizu | Sensoji
+
+#5238
+; JP: 「飲み頃の適温」が、次のうち最も低いのは？ | コーラ / ビール / ワイン / 日本酒
+; K
+Q: Which of these is best served the coldest?
+A: Cola | Beer | Wine | Sake
+
+#5239
+; JP: 「永字八法」といえば、何の基礎　練習を表す言葉？ | 書道 / 水泳 / 絵画 / 剣道
+; R
+Q: "The 8 rules of the character ei" is basic practice in what?
+A: Calligraphy | Swimming | Painting | Kendo
+
+#5240
+; JP: 円の反対語は？ | 方 / 球 / 角 / 柱
+; R
+Q: What is the opposite of "en" (circle)?
+A: Ho (square) | Kyu (sphere) | Kaku (angle) | Chu (pillar)
+
+#5241
+; JP: 「寒天」の生産が最も多い都道府県はどこ？ | 長野県 / 東京都 / 大阪府 / 京都府
+; R
+Q: Which prefecture makes the most kanten agar?
+A: Nagano | Tokyo | Osaka | Kyoto
+
+#5242
+; JP: 「岩の割れ目」を意味する登山用語はどこ？ | リス / クマ / サル / ネコ
+; R
+Q: Which climbing word means "a crack in the rock"?
+A: Risu | Kuma | Saru | Neko
+
+#5243
+; JP: 「共通一次試験」を導入した当時の文部大臣は？ | 海部俊樹 / 小沢一郎 / 竹下登 / 宮沢喜一
+; R
+Q: Who was education minister when the common entrance exam began?
+A: Toshiki Kaifu | Ichiro Ozawa | N. Takeshita | K. Miyazawa
+
+#5244
+; JP: 「午前」「午後」を意味するＡＭ・ＰＭの“Ｍ”の意味は？ | 子午線 / 日付変更線 / グリニッジ天文台 / 月の運行
+; K
+Q: What does the "M" in AM and PM stand for?
+A: Meridian | Date line | Greenwich | Moon
+
+#5245
+; JP: 「骨切り」という調理法をされる、夏の関西地方には欠かせない魚は？ | ハモ / ウナギ / アンコウ / ニシン
+; R
+Q: Which summer Kansai fish is prepared by "bone cutting"?
+A: Hamo | Eel | Monkfish | Herring
+
 ; ---- General knowledge, tier 3 ----
 #5442
 Q: What is Saigon, in former South Vietnam, called now?
