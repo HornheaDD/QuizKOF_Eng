@@ -13868,3 +13868,603 @@ A: Peter | James | Matthew | Andrew
 ; K - unverified
 Q: Which Japanese dog was taken on by British police?
 A: Akita | Tosa | Shiba | Kai
+
+#5878
+; JP: イスラム文化の代表建築「赤い王宮」と呼ばれるスペインの宮殿は？ | アルハンブラ宮殿 / カテドラル宮殿 / モンジェイク宮殿 / バルセロナ宮殿
+; K
+Q: Which Spanish palace of Islamic art is called "the red castle"?
+A: Alhambra | Cathedral | Montjuic | Barcelona
+
+#5879
+; JP: エジプトの伝説で不死鳥は、何年に一度生まれ変わる？ | ５００年 / ５０年 / ５０００年 / １０万年
+; K
+Q: In Egyptian legend, how often is the phoenix reborn?
+A: 500 years | 50 years | 5,000 years | 100,000 years
+
+#5880
+; JP: エベレストに一日に登頂した、　　最高記録は何人？ | ３０人 / ２７人 / ２８人 / ２９人
+; K - unverified
+Q: What is the record for climbers topping Everest in one day?
+A: 30 | 27 | 28 | 29
+
+#5881
+; JP: オフィスで働く女性を表す言葉　　「ＯＬ」を公募で選んだ雑誌は？ | 女性自身 / 週刊女性 / 女性セブン / 働く女性
+; R
+Q: Which magazine picked the word "OL" by contest?
+A: Josei Jishin | Shukan Josei | Josei Seven | Hataraku Josei
+
+#5882
+; JP: オランダ語が語源の言葉は？ | おてんば / おきゃん / はねっかえり / おませ
+; R
+Q: Which of these words comes from Dutch?
+A: Otenba | Okyan | Hanekkaeri | Omase
+
+#5883
+; JP: カリブ海の島国・ドミニカ国の国旗の中央に描かれている鳥は？ | オウム / アホウドリ / ハチドリ / ワシ
+; K
+Q: Which bird is in the center of Dominica's flag?
+A: Parrot | Albatross | Hummingbird | Eagle
+
+#5884
+; JP: ゴボウは[?][?]科の野菜？ | キク / ナス / ウリ / ヤマイモ
+; K
+Q: Burdock is a vegetable of the ____ family.
+A: Daisy | Nightshade | Gourd | Yam
+
+#5885
+; JP: 郵便番号「４００」の都市はどこ？ | 甲府市 / 都留市 / 山梨市 / 大月市
+; R
+Q: Which city has the postal code "400"?
+A: Kofu | Tsuru | Yamanashi | Otsuki
+
+#5886
+; JP: 落語「まんじゅうこわい」で、男が最後に恐がるものは？ | お茶 / まんじゅう / 女房 / 毒
+; R
+Q: In "Manju Kowai", what does the man fear at the end?
+A: Tea | Manju | His wife | Poison
+
+#5887
+; JP: 流域面積が世界第一位の川と言えばアマゾン川、では世界第二位は？ | ザイール川 / ラプラタ川 / 利根川 / ナイル川
+; K
+Q: The Amazon has the largest river basin. Which is second?
+A: Zaire | Rio de la Plata | Tone | Nile
+
+#5888
+; JP: 和服の身頃の脇明け、袖付けの下の部分を何という？ | 身八つ口 / 身十口 / 身六つ口 / 身四つ口
+; R
+Q: What is the open part under a kimono's sleeve called?
+A: Miyatsukuchi | Mitoguchi | Mimutsuguchi | Miyotsuguchi
+
+#5889
+; JP: 惑星の軌道が楕円であることを発見した１７世紀ドイツの天文学者は？ | ケプラー / グレゴリオ / マグデブルク / ゲリーゲ
+; K
+Q: Which 17th-century German found that orbits are ellipses?
+A: Kepler | Gregorio | Magdeburg | Guericke
+
+#5890
+; JP: 「いかだかずら」という和名を持つ花は？ | ブーゲンビリア / フリージア / カーネーション / 藤
+; R
+Q: Which flower's Japanese name is "ikadakazura"?
+A: Bougainvillea | Freesia | Carnation | Wisteria
+
+#5891
+; JP: 「これでおしまい」と言って、世を去った幕末期に活躍した政治家は？ | 勝海舟 / 西郷隆盛 / 坂本竜馬 / 伊藤博文
+; R
+Q: Which late-Edo statesman died saying "That's the end of it"?
+A: Kaishu Katsu | T. Saigo | Ryoma Sakamoto | Hirobumi Ito
+
+#5892
+; JP: 「するめ」を「あたりめ」というのは、どんな業界の影響？ | 歌舞伎界 / 相撲界 / 落語界 / 文学界
+; R
+Q: Calling dried squid "atarime" comes from which world?
+A: Kabuki | Sumo | Rakugo | Literature
+
+#5893
+; JP: 「オリザニン」を抽出し、ビタミン学説の基礎を築いた化学者は？ | 鈴木梅太郎 / 鈴木松太郎 / 鈴木柳太郎 / 鈴木竹太郎
+; R
+Q: Which Suzuki first extracted "oryzanin"?
+A: Umetaro | Matsutaro | Ryutaro | Taketaro
+
+#5894
+; JP: 「ブリタニカ百科辞典」を編集している大学は？ | シカゴ大学 / ソルボンヌ大学 / 筑波大学 / ケンブリッジ大学
+; K
+Q: Which university edits the Encyclopaedia Britannica?
+A: Chicago | Sorbonne | Tsukuba | Cambridge
+
+#5895
+; JP: 「海老で鯛を釣る」はドイツでは、「ソーセージを投げて何を取る」？ | ベーコン / ハム / サラミ / ステーキ
+; K
+Q: In German, you throw a sausage to get a what?
+A: Ham | Bacon | Salami | Steak
+
+#5896
+; JP: 「思わせぶり」という花言葉を持つ花は、次のうちどれ？ | たんぽぽ / れんげ / すずらん / どくだみ
+; K - unverified
+Q: Which flower means "coquetry" in the language of flowers?
+A: Dandelion | Renge | Lily of valley | Dokudami
+
+#5897
+; JP: 「磁器」は江戸時代初期に焼き始められたが、歴史が一番古いのは？ | 有田焼 / 清水焼 / 益子焼 / 瀬戸焼
+; R
+Q: Which Japanese porcelain has the oldest history?
+A: Arita | Kiyomizu | Mashiko | Seto
+
+#5898
+; JP: 「賞味期間」を日本で初めて表示　した食品は？ | 即席めん / ソーセージ / チーズ / パン
+; R
+Q: Which food first showed a "best before" date in Japan?
+A: Instant noodles | Sausage | Cheese | Bread
+
+#5899
+; JP: 「城が島の雨」の歌詞に出てくる　利休ねずみは何色を含んだ灰色？ | 緑色 / 茶色 / 黄色 / 金色
+; R
+Q: Which color tints the "Rikyu gray" in "Rain on Jogashima"?
+A: Green | Brown | Yellow | Gold
+
+#5900
+; JP: 「人は人に対してオオカミである」と言った１７世紀の哲学者は？ | ホッブス / ロック / ベーコン / ベンサム
+; K
+Q: Which 17th-century thinker said "Man is a wolf to man"?
+A: Hobbes | Locke | Bacon | Bentham
+
+#5901
+; JP: 「正覚坊」という異名を持つ生き物は何？ | アオウミガメ / マンボウ / マントヒヒ / キリン
+; R
+Q: Which creature is also called "Shogakubo"?
+A: Green turtle | Sunfish | Baboon | Giraffe
+
+#5902
+; JP: 「本みりん」とは、アルコール分を約[?][?]％含むものをいう？ | １４ / １５ / １３ / １６
+; R
+Q: "Hon-mirin" has an alcohol content of about what?
+A: 14% | 15% | 13% | 16%
+
+#5903
+; JP: 「木枯し」とは、秋から冬にかけて吹く[?][?]風？ | 北西 / 北東 / 南東 / 南西
+; R
+Q: From which direction does the "kogarashi" wind blow?
+A: Northwest | Northeast | Southeast | Southwest
+
+#5904
+; JP: ザルツブルグの「ブルグ」は城。　では、ザルツは何の意味？ | 塩 / 泉 / 光 / 森
+; K
+Q: "Burg" in Salzburg means castle. What does "Salz" mean?
+A: Salt | Spring | Light | Forest
+
+#5905
+; JP: １９９２年、３５９年ぶりにヨハネ・パウロから破門を解かれたのは？ | ガリレオ / パスツール / ジェンナー / マルコ・ポーロ
+; K
+Q: In 1992, John Paul II lifted the church's 359-year ban on whom?
+A: Galileo | Pasteur | Jenner | Marco Polo
+
+#5906
+; JP: キウイの原産地はどこ？ | 中国 / ニュージーランド / ブラジル / インド
+; K
+Q: Where does the kiwifruit originally come from?
+A: China | New Zealand | Brazil | India
+
+#5907
+; JP: 歌舞伎「仮名手本忠臣蔵」の主人公の名前は？ | 大星由良之介 / 大石内蔵之介 / 大内由良之介 / 大石蔵之介
+; R
+Q: The hero of the kabuki "Chushingura" is Oboshi ____.
+A: Yuranosuke | Kuranosuke | Yuranojo | Kuranojo
+
+#5908
+; JP: 日本が国連に加盟したのは世界で　何番目？ | ８０ / ７０ / ６０ / ３０
+; K
+Q: Japan was which number member to join the UN?
+A: 80th | 70th | 60th | 30th
+
+#5909
+; JP: アメリカを悩ます二つの赤字は　　貿易収支と何？ | 連邦財政収支 / 連邦消費 / 海外資産流出 / 企業利益無還元
+; K
+Q: America's twin deficits are trade and what?
+A: Federal budget | Federal outlays | Asset outflow | Kept profits
+
+#5910
+; JP: 西郷隆盛の腹心で“人斬り半次郎”の異名を持つのは、後の誰？ | 桐野利秋 / 大久保利通 / 陸奥陽之助 / 岡田以蔵
+; R
+Q: Saigo's aide "Hanjiro the Killer" was later known as?
+A: Toshiaki Kirino | T. Okubo | Yonosuke Mutsu | Izo Okada
+
+#5911
+; JP: ガラパゴス諸島はどこの国の領土？ | エクアドル / ボリビア / チリ / ペルー
+; K
+Q: Which country owns the Galapagos Islands?
+A: Ecuador | Bolivia | Chile | Peru
+
+#5912
+; JP: 大和三山の中で最も高い山はどれ？ | 畝傍山 / 天香具山 / 耳成山 / 生駒山
+; R
+Q: Which is the highest of the three Yamato mountains?
+A: Unebi | Amanokagu | Miminashi | Ikoma
+
+#5913
+; JP: 次のうち一番若くして死んだのは？ | 芥川龍之介 / 太宰治 / 三島由起夫 / 夏目漱石
+; R
+Q: Which of these writers died the youngest?
+A: R. Akutagawa | Osamu Dazai | Yukio Mishima | Soseki Natsume
+
+#5914
+; JP: 世界で最も収穫量の多い果実は？ | ブドウ / リンゴ / バナナ / メロン
+; K - unverified
+Q: Which fruit has the biggest harvest in the world?
+A: Grapes | Apples | Bananas | Melons
+
+#5915
+; JP: 日本国憲法は第何章まである？ | １１章 / １２章 / １０章 / ９章
+; R
+Q: How many chapters does Japan's Constitution have?
+A: 11 | 12 | 10 | 9
+
+#5916
+; JP: 近代五種競技で、フェンシングは、どの種目が行われる？ | エペ / フルーレ / サーブル / ボーグル
+; K
+Q: Which sword is used for fencing in the modern pentathlon?
+A: Epee | Foil | Sabre | Bogle
+
+#5917
+; JP: 日本国憲法公布時の内閣総理大臣は誰？ | 吉田茂 / 石橋湛山 / 岸信介 / 佐藤栄作
+; R
+Q: Who was prime minister when Japan's Constitution came out?
+A: Shigeru Yoshida | T. Ishibashi | Nobusuke Kishi | Eisaku Sato
+
+#5918
+; JP: スペイン語でウナギの事を？ | アンギラス / バイラス / モスラ / ギャオス
+; K
+Q: What is an eel called in Spanish?
+A: Anguila | Viras | Mothra | Gyaos
+
+#5919
+; JP: 明治時代に、コレラに効くといわれていた飲物はどれ？ | ラムネ / ワイン / ビール / コーヒー
+; R
+Q: Which drink was said to cure cholera in the Meiji era?
+A: Ramune | Wine | Beer | Coffee
+
+#5920
+; JP: 氷頭といえば、どんな魚の骨？ | サケ / アユ / タイ / フグ
+; R
+Q: "Hizu" is the head cartilage of which fish?
+A: Salmon | Sweetfish | Sea bream | Fugu
+
+#5921
+; JP: 人間の涙は何性？ | アルカリ性 / 酸性 / 中性 / 人によって違う
+; K
+Q: What are human tears, chemically?
+A: Alkaline | Acidic | Neutral | Depends
+
+#5922
+; JP: 科学技術庁はどこの外局？ | 総理府 / 経済企画庁 / 通産省 / 文部省
+; R
+Q: The Science and Technology Agency is under which body?
+A: PM's Office | Econ. Planning | MITI | Education
+
+#5923
+; JP: テレホンカードとオレンジカード。面積はどちらが広い？ | オレンジカード / テレホンカード / 同じ / 時期によって違う
+; R
+Q: Which is bigger, a phone card or an Orange Card?
+A: Orange Card | Phone card | Same | It varies
+
+#5924
+; JP: アドリア海に吹く地方風は何と呼ばれる？ | ボラ / フグ / ブリ / サバ
+; K
+Q: What is the local wind of the Adriatic Sea called?
+A: Bora | Fugu | Buri | Saba
+
+#5925
+; JP: 日本に最も多い博士号は何？ | 医学博士 / 工学博士 / 理学博士 / 農学博士
+; R
+Q: Which doctorate is the most common in Japan?
+A: Medicine | Engineering | Science | Agriculture
+
+#5926
+; JP: ルーレットの原形を発案したのは？ | パスカル / ガロア / ライプニッツ / プラトン
+; K
+Q: Who came up with the first form of roulette?
+A: Pascal | Galois | Leibniz | Plato
+
+#5927
+; JP: 百年戦争は実際には何年間続いた？ | １１６年 / ９６年 / １００年 / １０１年
+; K
+Q: How long did the Hundred Years' War actually last?
+A: 116 years | 96 years | 100 years | 101 years
+
+#5928
+; JP: かたくり粉は、かたくりのどの部分から作られる？ | 茎 / 葉 / 花 / 根
+; R
+Q: Which part of the katakuri lily is katakuri starch made from?
+A: Root | Leaf | Flower | Stem
+
+#5929
+; JP: 「リカちゃん人形」のリカちゃんの本名は何？ | 香山リカ / 佐倉リカ / 緑川リカ / 花山リカ
+; R
+Q: What is Licca-chan the doll's full name?
+A: Rika Kayama | Rika Sakura | Rika Midorikawa | Rika Hanayama
+
+#5930
+; JP: 「くいだおれ」といえば大阪。では「系図倒れ」といえばどこ？ | 美濃 / 三河 / 尾張 / 越前
+; R
+Q: Osaka ruins itself eating. Where is ruined by family trees?
+A: Mino | Mikawa | Owari | Echizen
+
+#5931
+; JP: レタスは何科の植物？ | キク科 / アブラナ科 / ユリ科 / レタス科
+; K
+Q: Lettuce is in which plant family?
+A: Daisy | Mustard | Lily | Lettuce
+
+#5932
+; JP: 植物細胞にあって、動物細胞にないものは？ | 細胞壁 / 細胞核 / 細胞膜 / 細胞液
+; K
+Q: What do plant cells have that animal cells don't?
+A: Cell wall | Nucleus | Membrane | Cell sap
+
+#5933
+; JP: 第一回吉川英治文学賞を受賞した　作家は？ | 松本清張 / 横溝正史 / 森村誠一 / 山岡荘八
+; R
+Q: Who won the first Eiji Yoshikawa Literary Prize?
+A: S. Matsumoto | S. Yokomizo | S. Morimura | S. Yamaoka
+
+#5934
+; JP: 次のうち、実際に東海道五十三次の宿場にあったのはどれ？ | 原 / 掛布 / 長嶋 / 落合
+; R
+Q: Which was really a post town on the Tokaido's 53 stations?
+A: Hara | Kakefu | Nagashima | Ochiai
+
+#5935
+; JP: バレエ発祥の地はどこ？ | フィレンツェ / ミラノ / ボローニャ / ベネチア
+; K
+Q: Where was ballet born?
+A: Florence | Milan | Bologna | Venice
+
+#5936
+; JP: ホットラインをクレムリンと初めて結んだアメリカの大統領は誰？ | ケネディ / ニクソン / ジョンソン / ルーズベルト
+; K
+Q: Which US president first set up the hotline to the Kremlin?
+A: Kennedy | Nixon | Johnson | Roosevelt
+
+#5937
+; JP: 日本初の公衆便所はどこにできた？ | 横浜 / 神戸 / 長崎 / 新橋
+; R
+Q: Where was Japan's first public toilet?
+A: Yokohama | Kobe | Nagasaki | Shinbashi
+
+#5938
+; JP: キリとモヤの境界は視界何ｋｍ？ | １ / １０ / ５ / ３
+; K
+Q: At what visibility is the line between fog and mist?
+A: 1 km | 10 km | 5 km | 3 km
+
+#5939
+; JP: “サファリ”とはスワヒリ語で何を意味する？ | 旅 / 平原 / 動物 / 車
+; K
+Q: What does "safari" mean in Swahili?
+A: Journey | Plain | Animal | Car
+
+#5940
+; JP: 易者が使うゼイチクの本数は何本？ | ５０本 / ８８本 / １０８本 / ６４本
+; R
+Q: How many divining sticks does a fortune-teller use?
+A: 50 | 88 | 108 | 64
+
+#5941
+; JP: ラジオ体操の正式名称は何？ | 国民保健体操 / 国民健康体操 / 国民保険体操 / 国民健全体操
+; R
+Q: Radio exercise is officially "National ____ Exercises".
+A: Health | Fitness | Insurance | Soundness
+
+#5942
+; JP: 日本神話で最初に作られた島はどこと言われる？ | 淡路島 / 佐渡ヶ島 / 隠岐の島 / 神津島
+; R
+Q: In Japanese myth, which island was made first?
+A: Awaji | Sado | Oki | Kozu
+
+#5943
+; JP: “風の又三郎”の本名は何？ | 高田三郎 / 安田三郎 / 吉田三郎 / 中岡三郎
+; R
+Q: What is the real name of "Matasaburo of the Wind"?
+A: Saburo Takada | Saburo Yasuda | Saburo Yoshida | Saburo Nakaoka
+
+#5944
+; JP: 次のうち、実在する植物の名前は？ | ムラサキシキブ / セイショウナゴン / オノノコマチ / カスガノツボネ
+; R
+Q: Which of these is a real plant name?
+A: Murasakishikibu | Seishonagon | Onono Komachi | Kasuganotsubone
+
+#5945
+; JP: ネクタイの結び目にできるクボミを何という？ | エクボ / アバタ / コブ / ホリ
+; K
+Q: What is the little dent below a necktie's knot called?
+A: Dimple | Pockmark | Bump | Groove
+
+#5946
+; JP: 次のうち、年平均降水量が最も多い都市はどこ？ | 金沢 / 津 / 新潟 / 新宮
+; R
+Q: Which of these cities has the most rain per year?
+A: Shingu | Kanazawa | Tsu | Niigata
+
+#5947
+; JP: ハワイが属しているのはどれ？ | ポリネシア / ミクロネシア / メラネシア / メラニシア
+; K
+Q: Which region does Hawaii belong to?
+A: Polynesia | Micronesia | Melanesia | Melanisia
+
+#5948
+; JP: 英文タイプライターで、左上に位置するのは、どのキー？ | Ｑ / Ｗ / ＳＴＯＰ / Ｐ
+; K
+Q: Which key is at the top left of an English typewriter?
+A: Q | W | STOP | P
+
+#5949
+; JP: 次のうち、日本にランドセルを持ち込んだのは誰？ | 伊藤博文 / 福沢諭吉 / 岩倉具視 / 板垣退助
+; R
+Q: Who brought the randoseru school bag to Japan?
+A: Hirobumi Ito | Y. Fukuzawa | Tomomi Iwakura | Taisuke Itagaki
+
+#5950
+; JP: １日は何秒？ | ８６４００秒 / ６４８００秒 / ７１８００秒 / ４８６００秒
+; K
+Q: How many seconds are in a day?
+A: 86,400 | 64,800 | 71,800 | 48,600
+
+#5951
+; JP: 太平洋に面しているアメリカの州はいくつある？ | ５つ / ３つ / ４つ / ６つ
+; K
+Q: How many US states face the Pacific Ocean?
+A: 5 | 3 | 4 | 6
+
+#5952
+; JP: カーネギーホールの落成式に招かれたのは、次のうち誰？ | チャイコフスキー / ブラームス / リゲッティ / ラベル
+; K
+Q: Who was invited to open Carnegie Hall?
+A: Tchaikovsky | Brahms | Ligeti | Ravel
+
+#5953
+; JP: 太陽系で最も小さい惑星は？ | 冥王星 / 天王星 / 海王星 / 火星
+; K
+Q: Which is the smallest planet in the solar system?
+A: Pluto | Uranus | Neptune | Mars
+
+#5954
+; JP: 大日本帝国憲法は全部で何ヶ条からなっていた？ | ７６条 / ８８条 / ９４条 / １７条
+; R
+Q: How many articles did the Meiji Constitution have?
+A: 76 | 88 | 94 | 17
+
+#5955
+; JP: オナガ鳥の事をイギリスでは何と呼ばれている？ | ヨコハマ / コウベ / ナガサキ / ヒラド
+; K
+Q: What is the Onagadori chicken called in Britain?
+A: Yokohama | Kobe | Nagasaki | Hirado
+
+#5956
+; JP: ローマ字の表記に名を残す、ヘボンが創立した大学は、次のどれ？ | 明治学院大学 / 上智大学 / 関東学院大学 / 青山学院大学
+; R
+Q: Which university did Hepburn, of Hepburn romaji, found?
+A: Meiji Gakuin | Sophia | Kanto Gakuin | Aoyama Gakuin
+
+#5957
+; JP: 江戸時代は何年続いた？ | ２６７年 / ２６５年 / ２４５年 / ２８５年
+; K - FIXED: the original says 267; 1603-1868 is 265 years
+Q: How many years did the Edo era last?
+A: 265 | 267 | 245 | 285
+
+#5958
+; JP: 郵便番号９９９はどこの県にある？ | 山形県 / 沖縄県 / 和歌山県 / 青森県
+; R
+Q: Which prefecture has the postal code "999"?
+A: Yamagata | Okinawa | Wakayama | Aomori
+
+#5959
+; JP: 次のうち、漢字でアルミニウムと　書いた物はどれ？ | 軽銀 / 柔銀 / 白銀 / 棒銀
+; R
+Q: Which kanji word was used for aluminum?
+A: Light silver | Soft silver | White silver | Bar silver
+
+#5960
+; JP: 日本の国会議事堂は何階建て？ | ９階 / １０階 / ７階 / ５階
+; R
+Q: How many floors does Japan's Diet Building have?
+A: 9 | 10 | 7 | 5
+
+#5961
+; JP: チューリップの原産地はどこ？ | トルコ / ギリシャ / オランダ / インド
+; K
+Q: Where does the tulip originally come from?
+A: Turkey | Greece | Netherlands | India
+
+#5962
+; JP: ほたて貝の別名は？ | 秋田貝 / 岩手貝 / 青森貝 / 新潟貝
+; R
+Q: What is another name for the scallop?
+A: Akita-gai | Iwate-gai | Aomori-gai | Niigata-gai
+
+#5963
+; JP: イスラム教徒は一日に何回お祈りをする？ | ５回 / ４回 / ６回 / ３回
+; K
+Q: How many times a day do Muslims pray?
+A: 5 | 4 | 6 | 3
+
+#5964
+; JP: 昔から「百貫デブ」という言葉が　あるが、実際の百貫って何キロ位？ | ３７５キロ / ２７５キロ / ４７５キロ / １７５キロ
+; R
+Q: About how many kilograms is 100 "kan"?
+A: 375 kg | 275 kg | 475 kg | 175 kg
+
+#5965
+; JP: 自転車の車輪の軸受けを何と呼ぶ？ | ハブ / デフ / ホイル / ＬＳＤ
+; K
+Q: What is the bearing at the center of a bicycle wheel?
+A: Hub | Diff | Wheel | LSD
+
+#5966
+; JP: 六法のうち最も条文が少ないのは？ | 憲法 / 商法 / 刑法 / 刑事訴訟法
+; R
+Q: Which of the Six Codes has the fewest articles?
+A: Constitution | Commercial Code | Penal Code | Crim. Procedure
+
+#5967
+; JP: オホーツク海の“オホーツク”の　意味は？ | 大きい / 白い / 寒い / 凍った
+; K - unverified
+Q: What does "Okhotsk" in the Sea of Okhotsk mean?
+A: Big | White | Cold | Frozen
+
+#5968
+; JP: ドナウ川が注ぐのは、次のうちの　どれ？ | 黒海 / 紅海 / 地中海 / カスピ海
+; K
+Q: Where does the Danube River flow out?
+A: Black Sea | Red Sea | Mediterranean | Caspian Sea
+
+#5969
+; JP: 十二支の干支の中でほ乳類の数は？ | ９ / １０ / ８ / ６
+; K - FIXED: the original says 9; all but the dragon and rooster are mammals
+Q: How many of the 12 zodiac animals are mammals?
+A: 10 | 9 | 8 | 6
+
+#5970
+; JP: 次のうち、碁石の数の決まり事で　正しいのはどれ？ | 黒が多い / 白が多い / 同じ / 年齢で数が変わる
+; K
+Q: Which rule about go stones is correct?
+A: More black | More white | Equal | Varies by age
+
+#5971
+; JP: 南極にある島の名前で実際にあるのはどれ？ | <d6c><d6d>島 / 紅茶島 / 烏龍島 / 茶付島
+; R - glyphs unresolved; "?cha Island", read here as matcha
+Q: Which of these islands really exists in Antarctica?
+A: Matcha Island | Kocha Island | Oolong Island | Chazuke Island
+
+#5972
+; JP: イルカのおでこにある超音波を出す器官を何という？ | メロン / レモン / キウィ / オレンジ
+; K
+Q: What is the sound organ on a dolphin's forehead called?
+A: Melon | Lemon | Kiwi | Orange
+
+#5973
+; JP: 日本初の女性大臣の名前は？ | 中山フサ / 大江町子 / 早稲田マキ / 榎本フサ
+; R - FIXED: the original's answer reads "Fusa"; she was Masa Nakayama
+Q: Who was Japan's first woman cabinet minister?
+A: Masa Nakayama | Machiko Oe | Maki Waseda | Fusa Enomoto
+
+#5974
+; JP: 稚内とサハリンの間の時差は何時間ある？ | ２時間 / なし / １時間 / ３０分
+; R
+Q: What is the time difference between Wakkanai and Sakhalin?
+A: 2 hours | None | 1 hour | 30 minutes
+
+#5975
+; JP: 浅野内匠頭に切腹を命じた、徳川　５代将軍はといえば？ | 綱吉 / 吉宗 / 家綱 / 家光
+; R
+Q: Which 5th Tokugawa shogun ordered Asano's seppuku?
+A: Tsunayoshi | Yoshimune | Ietsuna | Iemitsu
+
+#5976
+; JP: 紅一点とは何色の中の紅の事を指していう？ | 緑 / 白 / 青 / 黒
+; K
+Q: "One red point" means red among what color?
+A: Green | White | Blue | Black
+
+#5977
+; JP: 日本で初めて始球式をやったのは？ | 大隅重信 / 大久保利通 / 板垣退助 / 福沢諭吉
+; R
+Q: Who threw Japan's first ceremonial first pitch?
+A: Shigenobu Okuma | T. Okubo | Taisuke Itagaki | Y. Fukuzawa

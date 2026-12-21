@@ -17664,3 +17664,381 @@ Q: Which state is nicknamed "the Garden State"?
 A: New Jersey | Iowa | Vermont | Oregon
 Src: https://en.wikipedia.org/wiki/New_Jersey
 Status: ok
+
+#5881
+; WAS: Which magazine picked the word "OL" by contest? | Josei Jishin
+Q: Which pocket-size monthly magazine began in 1922?
+A: Reader's Digest | TV Guide | Time | Life
+Src: https://en.wikipedia.org/wiki/Reader's_Digest
+Status: ok
+
+#5882
+; WAS: Which of these words comes from Dutch? | Otenba
+Q: Which dessert is typically eaten with milk?
+A: Cookie | Pizza | Taco | Sushi
+Src: https://en.wikipedia.org/wiki/Cookie
+Status: ok
+
+#5885
+; WAS: Which city has the postal code "400"? | Kofu
+Q: Which ZIP code named a hit 1990s TV drama?
+A: 90210 | 10001 | 60606 | 33139
+Src: https://en.wikipedia.org/wiki/Beverly_Hills,_90210
+Status: ok
+
+#5886
+; WAS: In "Manju Kowai", what does the man fear at the end? | Tea
+Q: What frightened Little Miss Muffet away?
+A: A spider | A mouse | A snake | A frog
+Src: https://en.wikipedia.org/wiki/Little_Miss_Muffet
+Status: ok
+
+#5888
+; WAS: What is the open part under a kimono's sleeve called? | Miyatsukuchi
+Q: The tiny pocket on jeans was first made for what?
+A: A watch | Coins | Keys | Matches
+Src: https://en.wikipedia.org/wiki/Jeans
+Status: ok
+
+#5889
+; WAS: Which 17th-century German found that orbits are ellipses? | Kepler
+Q: Who discovered the planet Uranus in 1781?
+A: Herschel | Galileo | Kepler | Halley
+Src: https://en.wikipedia.org/wiki/William_Herschel
+Status: ok
+
+#5890
+; WAS: Which flower's Japanese name is "ikadakazura"? | Bougainvillea
+Q: Which climbing plant gave the "Ivy League" its name?
+A: Ivy | Wisteria | Grapevine | Kudzu
+Src: https://en.wikipedia.org/wiki/Hedera
+Status: ok
+
+#5891
+; WAS: Which late-Edo statesman died saying "That's the end of it"? | Kaishu Katsu
+Q: Which president kept a sign saying "The buck stops here"?
+A: Truman | Eisenhower | Kennedy | Nixon
+Src: https://en.wikipedia.org/wiki/Harry_S._Truman
+Status: ok
+
+#5892
+; WAS: Calling dried squid "atarime" comes from which world? | Kabuki
+Q: What do actors say to wish each other good luck?
+A: Break a leg | Knock 'em dead | Hit the deck | Fingers crossed
+Src: https://en.wikipedia.org/wiki/Break_a_leg
+Status: ok
+
+#5893
+; WAS: Which Suzuki first extracted "oryzanin"? | Umetaro
+Q: Who developed the first polio vaccine?
+A: Jonas Salk | Louis Pasteur | A. Fleming | Edward Jenner
+Src: https://en.wikipedia.org/wiki/Jonas_Salk
+Status: ok
+
+#5897
+; WAS: Which Japanese porcelain has the oldest history? | Arita
+Q: Which Dutch city is famous for blue-and-white pottery?
+A: Delft | Utrecht | Haarlem | Leiden
+Src: https://en.wikipedia.org/wiki/Delftware
+Status: ok
+
+#5898
+; WAS: Which food first showed a "best before" date in Japan? | Instant noodles
+Q: Which toaster pastry came out in 1964?
+A: Pop-Tarts | Twinkies | Ding Dongs | Ho Hos
+Src: https://en.wikipedia.org/wiki/Pop-Tarts
+Status: ok
+
+#5899
+; WAS: Which color tints the "Rikyu gray" in "Rain on Jogashima"? | Green
+Q: Which shade of gray is named after a warship?
+A: Battleship | Destroyer | Cruiser | Submarine
+Src: https://en.wikipedia.org/wiki/Battleship_gray
+Status: ok
+
+#5901
+; WAS: Which creature is also called "Shogakubo"? | Green turtle
+Q: Which is the largest sea turtle?
+A: Leatherback | Loggerhead | Green | Hawksbill
+Src: https://en.wikipedia.org/wiki/Leatherback_sea_turtle
+Status: ok
+
+#5902
+; WAS: "Hon-mirin" has an alcohol content of about what? | 14%
+Q: In the US, 50% alcohol is how many "proof"?
+A: 100 | 50 | 25 | 200
+Src: https://en.wikipedia.org/wiki/Alcohol_proof
+Status: ok
+
+#5903
+; WAS: From which direction does the "kogarashi" wind blow? | Northwest
+Q: Which warm wind blows down the Rockies in winter?
+A: Chinook | Santa Ana | Mistral | Sirocco
+Src: https://en.wikipedia.org/wiki/Chinook_wind
+Status: ok
+
+#5906
+; WAS: Where does the kiwifruit originally come from? | China
+Q: Where did the potato originally come from?
+A: South America | Ireland | Russia | Idaho
+Src: https://en.wikipedia.org/wiki/Potato
+Status: ok
+
+#5907
+; WAS: The hero of the kabuki "Chushingura" is Oboshi ____. | Yuranosuke
+Q: In "Romeo and Juliet", what is Juliet's family name?
+A: Capulet | Montague | Verona | Mercutio
+Src: https://en.wikipedia.org/wiki/Romeo_and_Juliet
+Status: ok
+
+#5910
+; WAS: Saigo's aide "Hanjiro the Killer" was later known as? | Toshiaki Kirino
+Q: Which Wild West lawman was known as "Wild Bill"?
+A: Hickok | Cody | Earp | Masterson
+Src: https://en.wikipedia.org/wiki/Wild_Bill_Hickok
+Status: ok
+
+#5912
+; WAS: Which is the highest of the three Yamato mountains? | Unebi
+Q: What is the highest peak in the lower 48 US states?
+A: Mt. Whitney | Mt. Rainier | Pikes Peak | Mt. Hood
+Src: https://en.wikipedia.org/wiki/Mount_Whitney
+Status: ok
+
+#5913
+; WAS: Which of these writers died the youngest? | R. Akutagawa
+Q: Which writer died in Baltimore in 1849, aged 40?
+A: Edgar Allan Poe | Mark Twain | Walt Whitman | H. Melville
+Src: https://en.wikipedia.org/wiki/Edgar_Allan_Poe
+Status: ok
+
+#5915
+; WAS: How many chapters does Japan's Constitution have? | 11
+Q: How many amendments make up the Bill of Rights?
+A: 10 | 12 | 7 | 27
+Src: https://en.wikipedia.org/wiki/United_States_Bill_of_Rights
+Status: ok
+
+#5917
+; WAS: Who was prime minister when Japan's Constitution came out? | Shigeru Yoshida
+Q: In which city was the US Constitution signed?
+A: Philadelphia | Boston | New York | Washington
+Src: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+Status: ok
+
+#5919
+; WAS: Which drink was said to cure cholera in the Meiji era? | Ramune
+Q: Which soda was invented in Waco, Texas?
+A: Dr Pepper | Coca-Cola | Pepsi | 7 Up
+Src: https://en.wikipedia.org/wiki/Dr_Pepper
+Status: ok
+
+#5920
+; WAS: "Hizu" is the head cartilage of which fish? | Salmon
+Q: What is the soft tissue inside bones called?
+A: Marrow | Cartilage | Gristle | Plasma
+Src: https://en.wikipedia.org/wiki/Bone_marrow
+Status: ok
+
+#5922
+; WAS: The Science and Technology Agency is under which body? | PM's Office
+Q: Which agency issues US weather forecasts?
+A: Weather Service | Coast Guard | Park Service | NASA
+Src: https://en.wikipedia.org/wiki/National_Weather_Service
+Status: ok
+
+#5923
+; WAS: Which is bigger, a phone card or an Orange Card? | Orange Card
+Q: Which company sold the first home video game console?
+A: Magnavox | Atari | Nintendo | Sega
+Src: https://en.wikipedia.org/wiki/Magnavox_Odyssey
+Status: ok
+
+#5925
+; WAS: Which doctorate is the most common in Japan? | Medicine
+Q: In "Ph.D.", what does "Ph" stand for?
+A: Philosophy | Pharmacy | Physics | Physiology
+Src: https://en.wikipedia.org/wiki/Doctor_of_Philosophy
+Status: ok
+
+#5928
+; WAS: Which part of the katakuri lily is katakuri starch made from? | Root
+Q: What is tapioca made from?
+A: Cassava | Corn | Rice | Wheat
+Src: https://en.wikipedia.org/wiki/Tapioca
+Status: ok
+
+#5929
+; WAS: What is Licca-chan the doll's full name? | Rika Kayama
+Q: What is Barbie's real name?
+A: Barbara Roberts | Barbara Smith | Barbara Jones | Barbara Brown
+Src: https://en.wikipedia.org/wiki/Barbie
+Status: ok
+
+#5930
+; WAS: Osaka ruins itself eating. Where is ruined by family trees? | Mino
+Q: Which US city is called "the Mile High City"?
+A: Denver | Salt Lake City | Albuquerque | Cheyenne
+Src: https://en.wikipedia.org/wiki/Denver
+Status: ok
+
+#5933
+; WAS: Who won the first Eiji Yoshikawa Literary Prize? | S. Matsumoto
+Q: Which mystery writers' award is named after Poe?
+A: Edgar | Allan | Raven | Usher
+Src: https://en.wikipedia.org/wiki/Edgar_Award
+Status: ok
+
+#5934
+; WAS: Which was really a post town on the Tokaido's 53 stations? | Hara
+Q: Which highway was called "the Mother Road"?
+A: Route 66 | Route 1 | I-95 | Lincoln Hwy
+Src: https://en.wikipedia.org/wiki/U.S._Route_66
+Status: ok
+
+#5937
+; WAS: Where was Japan's first public toilet? | Yokohama
+Q: What is a toilet informally called in Britain?
+A: Loo | Can | Head | John
+Src: https://en.wiktionary.org/wiki/loo
+Status: ok
+
+#5940
+; WAS: How many divining sticks does a fortune-teller use? | 50
+Q: How many cards are in a tarot deck?
+A: 78 | 52 | 54 | 72
+Src: https://en.wikipedia.org/wiki/Tarot
+Status: ok
+
+#5941
+; WAS: Radio exercise is officially "National ____ Exercises". | Health
+Q: Which TV fitness guru led "Sweatin' to the Oldies"?
+A: Richard Simmons | Jane Fonda | Jack LaLanne | Denise Austin
+Src: https://en.wikipedia.org/wiki/Richard_Simmons
+Status: ok
+
+#5942
+; WAS: In Japanese myth, which island was made first? | Awaji
+Q: In Greek myth, who opened a box of the world's evils?
+A: Pandora | Psyche | Helen | Medusa
+Src: https://en.wikipedia.org/wiki/Pandora
+Status: ok
+
+#5943
+; WAS: What is the real name of "Matasaburo of the Wind"? | Saburo Takada
+Q: What was Roy Rogers' horse called?
+A: Trigger | Silver | Scout | Champion
+Src: https://en.wikipedia.org/wiki/Trigger_(horse)
+Status: ok
+
+#5944
+; WAS: Which of these is a real plant name? | Murasakishikibu
+Q: Which of these is a real plant?
+A: Venus flytrap | Mars flytrap | Saturn flytrap | Pluto flytrap
+Src: https://en.wikipedia.org/wiki/Venus_flytrap
+Status: ok
+
+#5946
+; WAS: Which of these cities has the most rain per year? | Shingu
+Q: Which big US city is famous for its rainy weather?
+A: Seattle | Phoenix | Las Vegas | Denver
+Src: https://en.wikipedia.org/wiki/Seattle
+Status: ok
+
+#5949
+; WAS: Who brought the randoseru school bag to Japan? | Hirobumi Ito
+Q: What is a first-year US high school student called?
+A: Freshman | Sophomore | Junior | Senior
+Src: https://en.wikipedia.org/wiki/Freshman
+Status: ok
+
+#5954
+; WAS: How many articles did the Meiji Constitution have? | 76
+Q: How many articles does the US Constitution have?
+A: 7 | 10 | 12 | 27
+Src: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+Status: ok
+
+#5956
+; WAS: Which university did Hepburn, of Hepburn romaji, found? | Meiji Gakuin
+Q: Which university did Thomas Jefferson found?
+A: Virginia | Harvard | Yale | Princeton
+Src: https://en.wikipedia.org/wiki/University_of_Virginia
+Status: ok
+
+#5958
+; WAS: Which prefecture has the postal code "999"? | Yamagata
+Q: Which state is "the Show-Me State"?
+A: Missouri | Montana | Michigan | Maryland
+Src: https://en.wikipedia.org/wiki/Missouri
+Status: ok
+
+#5959
+; WAS: Which kanji word was used for aluminum? | Light silver
+Q: Which metal is today's "tin foil" really made of?
+A: Aluminum | Tin | Lead | Zinc
+Src: https://en.wikipedia.org/wiki/Aluminium_foil
+Status: ok
+
+#5960
+; WAS: How many floors does Japan's Diet Building have? | 9
+Q: What stands on top of the US Capitol dome?
+A: A statue | A flag | An eagle | A clock
+Src: https://en.wikipedia.org/wiki/Statue_of_Freedom
+Status: ok
+
+#5962
+; WAS: What is another name for the scallop? | Akita-gai
+Q: Which shellfish is a New England "quahog"?
+A: Clam | Oyster | Mussel | Scallop
+Src: https://en.wikipedia.org/wiki/Quahog
+Status: ok
+
+#5964
+; WAS: About how many kilograms is 100 "kan"? | 375 kg
+Q: How many pounds are in a British "stone"?
+A: 14 | 10 | 12 | 16
+Src: https://en.wikipedia.org/wiki/Stone_(unit)
+Status: ok
+
+#5966
+; WAS: Which of the Six Codes has the fewest articles? | Constitution
+Q: Which president was a Georgia peanut farmer?
+A: Jimmy Carter | Gerald Ford | Ronald Reagan | L. B. Johnson
+Src: https://en.wikipedia.org/wiki/Jimmy_Carter
+Status: ok
+
+#5971
+; WAS: Which of these islands really exists in Antarctica? | Matcha Island
+Q: What is the main US base in Antarctica?
+A: McMurdo | Amundsen | Byrd | Palmer
+Src: https://en.wikipedia.org/wiki/McMurdo_Station
+Status: ok
+
+#5973
+; WAS: Who was Japan's first woman cabinet minister? | Masa Nakayama
+Q: Who was the first woman in a US cabinet?
+A: Frances Perkins | E. Roosevelt | Golda Meir | Clare Luce
+Src: https://en.wikipedia.org/wiki/Frances_Perkins
+Status: ok
+
+#5974
+; WAS: What is the time difference between Wakkanai and Sakhalin? | 2 hours
+Q: How many time zones does the mainland US have?
+A: 4 | 3 | 5 | 6
+Src: https://en.wikipedia.org/wiki/Time_in_the_United_States
+Status: ok
+
+#5975
+; WAS: Which 5th Tokugawa shogun ordered Asano's seppuku? | Tsunayoshi
+Q: Which English king broke with the Church of Rome?
+A: Henry VIII | Richard III | Edward VI | James I
+Src: https://en.wikipedia.org/wiki/Henry_VIII
+Status: ok
+
+#5977
+; WAS: Who threw Japan's first ceremonial first pitch? | Shigenobu Okuma
+Q: What is the only one-syllable US state name?
+A: Maine | Utah | Iowa | Ohio
+Src: https://en.wikipedia.org/wiki/Maine
+Status: ok
