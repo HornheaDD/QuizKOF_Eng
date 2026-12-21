@@ -7866,30 +7866,606 @@ A: Common-law | Distant kin | Done deal | Engagement
 Q: The Krugerrand is a gold coin from which country?
 A: South Africa | China | Austria | France
 
+#4830
+; JP: 前の人と同じ失敗を繰り返すことを「[?][?]舞」という？ | 二の / てんてこ / 扇の / 死の
+; R - "ni no mai", the second dance
+Q: Repeating someone's mistake is doing "the ____ dance".
+A: Second | Frantic | Fan | Death
+
+#4831
+; JP: 初めて画面の隅に時刻を表示した　テレビ局は？ | 日本テレビ / ＷＯＷＯＷ / 時計台放送局 / テレビ東京
+; R
+Q: Which TV station first showed the time in a screen corner?
+A: Nippon TV | WOWOW | Clock Tower TV | TV Tokyo
+
+#4832
+; JP: 日本最大の自然保護団体は？ | 日本野鳥の会 / 日本船舶振興会 / 日本放送協会 / 狩猟普及協会
+; R
+Q: What is Japan's largest nature conservation group?
+A: Wild Bird Soc. | Ship Foundation | NHK | Hunting Club
+
+#4833
+; JP: 日本で２月２２日はその鳴き声からどんな動物の日になっている？ | ネコ / セミ / オカピ / ウマ
+; R - "nyan nyan nyan" (2-2-2)
+Q: In Japan, February 22 is the day of which animal?
+A: Cat | Cicada | Okapi | Horse
+
+#4834
+; JP: 世界の気候を５つに分けると乾燥帯温帯、寒帯、亜寒帯と何？ | 熱帯 / 灼熱帯 / 湿地帯 / 密林帯
+; K
+Q: Climates: dry, temperate, polar, subarctic and what?
+A: Tropical | Scorching | Wetland | Jungle
+
+#4835
+; JP: 脳の中で血管がつまったり破裂しての出血が原因で起こる病は？ | 脳卒中 / 脳づまり / 脳幻影 / 脳破裂
+; K
+Q: What is a blocked or burst blood vessel in the brain?
+A: Stroke | Brain clog | Brain phantom | Brain burst
+
+#4836
+; JP: 農作業が忙しい時期を「農繁期」と呼ぶが、暇な時期は？ | 農閑期 / 農眠期 / 農楽期 / 農遊期
+; R
+Q: A farm's busy season is "nohanki". Its slack season?
+A: Nokanki | Nominki | Nogakuki | Noyuki
+
+#4837
+; JP: フランスの「パリ」を、　　　　　漢字で書くと？ | 巴里 / 針 / 覇利 / 羽璃
+; R
+Q: How is Paris written in kanji?
+A: {jp:巴}{jp:里} | {jp:針} | {jp:覇}{jp:利} | {jp:羽}{jp:璃}
+
+#4838
+; JP: どこの誰だかわからない人物を指す言葉は「[?][?]の骨」？ | 馬 / 豚 / 熊 / 魚
+; R
+Q: A nobody from nowhere is "the bone of a ____".
+A: Horse | Pig | Bear | Fish
+
+#4839
+; JP: チェスの駒でルークは城の形、ではナイトは何をかたどっている？ | 馬の首 / 十字架 / 冠 / 兜
+; K
+Q: In chess, the rook is a castle. What is the knight?
+A: Horse's head | Cross | Crown | Helmet
+
+#4840
+; JP: 山鉾巡航で有名な京都の祇園祭は、何という神社のお祭り？ | 八坂神社 / 湯島天神 / 鶴ヶ丘八幡宮 / 出雲大社
+; R
+Q: Kyoto's Gion Festival belongs to which shrine?
+A: Yasaka | Yushima | Tsurugaoka | Izumo
+
+#4841
+; JP: もとは「骨髄」に対する言葉で、遠回しに言う意地の悪い非難の事を？ | 皮肉 / 噂 / 陰口 / 肋骨
+; R - hiniku, "skin and flesh", once the opposite of "marrow"
+Q: What is a nasty, roundabout dig at someone called?
+A: Sarcasm | Rumor | Backbiting | Ribs
+
+#4842
+; JP: 鯛などの魚の丸焼きを「[?][?]付き」という？ | 尾頭 / ヘッド / 体 / 四肢
+; R
+Q: A whole grilled sea bream is served "____-tsuki".
+A: Okashira | Head | Body | Limbs
+
+#4843
+; JP: ４つの辺の長さが等しい四角形、　正方形とあと一つは？ | ひし形 / 台形 / 平行四辺形 / 長方形
+; K
+Q: A square has four equal sides. Which other shape does?
+A: Rhombus | Trapezoid | Parallelogram | Rectangle
+
+#4844
+; JP: 江戸時代にあった宝くじは、　　　何と呼ばれていた？ | 富くじ / おみくじ / 占いくじ / 易くじ
+; R
+Q: What were lotteries called in the Edo period?
+A: Tomikuji | Omikuji | Fortune lots | Divining lots
+
+#4845
+; JP: 大勢の初詣客が訪れる、全国の稲荷神社の総本山である京都の神社は？ | 伏見稲荷大社 / 太宰府天満宮 / 明治神宮 / 住吉大社
+; R
+Q: Which Kyoto shrine heads all of Japan's Inari shrines?
+A: Fushimi Inari | Dazaifu | Meiji Jingu | Sumiyoshi
+
+#4846
+; JP: 日本初のハイジャックに巻き込まれた「よど号」の亡命先は？ | 北朝鮮 / 韓国 / ソ連 / キューバ
+; R
+Q: Where did hijackers fly the JAL jet "Yodo" in 1970?
+A: North Korea | South Korea | USSR | Cuba
+
+#4847
+; JP: 中国で良質のウーロン茶の茶葉が　採れることで有名な省は？ | 福建省 / 通産省 / 山東省 / 自治省
+; K - the joke answers are Japanese ministries, also "-sho"
+Q: Which Chinese province is famous for oolong tea?
+A: Fujian | MITI | Shandong | Home Ministry
+
+#4848
+; JP: 全国生産の７５％を越す琴の　　　生産日本一の中国地方の町は？ | 福山 / 博多 / 岩国 / 高松
+; R
+Q: Which Chugoku town makes over 75% of Japan's kotos?
+A: Fukuyama | Hakata | Iwakuni | Takamatsu
+
+#4849
+; JP: トンボやセミの眼のように、小さな眼がたくさん集まっている眼を？ | 複眼 / 集合眼 / 眼ばっかり / 裸眼
+; K
+Q: What are eyes made of many small eyes, like a fly's?
+A: Compound eyes | Group eyes | All eyes | Naked eyes
+
+#4850
+; JP: 英語でペーパーウェイトといったらどんな文房具のこと？ | 文鎮 / 消しゴム / 鉛筆 / ものさし
+; K
+Q: What does a paperweight do on a desk?
+A: Hold paper down | Erase | Write | Measure
+
+#4851
+; JP: もともとはインドの神様で七福神のなかで唯一手に楽器を持つのは？ | 弁天 / 阿修羅 / 布袋 / シヴァ
+; R
+Q: Which of the Seven Lucky Gods, once Indian, holds a lute?
+A: Benten | Ashura | Hotei | Shiva
+
+#4852
+; JP: 日本刀の先端部は切っ先、では槍の先端部を何という？ | 穂先 / 針先 / 棒先 / 突先
+; R
+Q: A sword's tip is "kissaki". What is a spear's tip?
+A: Hosaki | Harisaki | Bosaki | Tossaki
+
+#4853
+; JP: 台所用品で、蛸引き、柳刃、出刃、菜切りなどの種類がある道具は？ | 包丁 / まな板 / なべ / 栓抜き
+; K
+Q: Takohiki, yanagiba, deba and nakiri are types of what?
+A: Kitchen knife | Cutting board | Pot | Bottle opener
+
+#4854
+; JP: 熱の伝わり方には３種類ありますが媒体を必要としないものを？ | 放射 / 発射 / 噴射 / 爆射
+; K
+Q: Which kind of heat transfer needs no medium?
+A: Radiation | Firing | Jetting | Blasting
+
+#4855
+; JP: 真空中に投げ上げた物体が上昇して落下する過程で描くカーブを？ | 放物線 / サイン波形 / 重力線 / 双曲線
+; K
+Q: What curve does a thrown object trace in a vacuum?
+A: Parabola | Sine wave | Gravity line | Hyperbola
+
+#4856
+; JP: 愛と美の女神ヴィーナスは、　　　何から生まれた？ | 泡 / 竹 / 桃 / 涙
+; K
+Q: Venus, goddess of love and beauty, was born from what?
+A: Foam | Bamboo | A peach | Tears
+
+#4857
+; JP: 物事に失敗した時に「[?][?]が付く」と現される調味量は？ | 味噌 / 醤油 / 味の素 / わさび
+; R - "miso ga tsuku", miso gets on it
+Q: In Japanese, a flop "gets which seasoning on it"?
+A: Miso | Soy sauce | Aji-no-moto | Wasabi
+
+#4858
+; JP: フランスのユーロディズニーランドのお城は、何の物語のお城？ | 眠れる森の美女 / 美女と野獣 / ピーターパン / 白雪姫
+; K
+Q: Euro Disneyland's castle is from which story?
+A: Sleeping Beauty | Beauty & Beast | Peter Pan | Snow White
+
+#4859
+; JP: 若者をさして言われる三無主義とは無気力・無関心ともう一つは？ | 無感動 / 無銭 / 無趣味 / 無職
+; R - 1970s label for young people
+Q: The "three no's" of youth: no energy, no interest and?
+A: No emotion | No money | No hobbies | No job
+
+#4860
+; JP: 一度かかった病気に対して、抵抗力をもつようになることを？ | 免疫 / 成長 / 学習 / 硬化
+; K
+Q: What is resistance to a disease you have had called?
+A: Immunity | Growth | Learning | Hardening
+
+#4861
+; JP: 体の血管のうちで網の目のように　細いものを何という？ | 毛細血管 / 網血管 / 蜘蛛の巣血管 / 錦糸血管
+; K
+Q: What are the tiny, net-like blood vessels called?
+A: Capillaries | Net vessels | Web vessels | Brocade vessels
+
+#4862
+; JP: あんパンを最初に作ったのは木村屋では、クリームパンを作ったのは？ | 中村屋 / ナビスコ / カルビー / 森永
+; R
+Q: Kimuraya made the first anpan. Who made the first cream bun?
+A: Nakamuraya | Nabisco | Calbee | Morinaga
+
+#4863
+; JP: ことわざで壁に耳あり、　　　　　障子に[?][?]あり？ | 目 / 尻 / もみあげ / 拳
+; R
+Q: "The wall has ears, the paper screen has ____."
+A: Eyes | A butt | Sideburns | Fists
+
 ; ---- General knowledge, tier 2 ----
+#4880
+; JP: 「１１７」の時報の声を担当している女性は？ | 中村啓子 / 雨宮塔子 / 小宮悦子 / 桜井よしこ
+; R
+Q: Whose voice gives the time on Japan's 117 phone line?
+A: Keiko Nakamura | Toko Amemiya | Etsuko Komiya | Y. Sakurai
+
 #4881
-Q: Which antibiotic did Fleming report in 1929?
+; JP: １９２９年に化膿菌の特効薬としてフレミングが発見したのは？ | ペニシリン / ペクチン / 種痘 / キャベジン
+; K
+Q: What did Fleming report in 1929 as a cure for infections?
 A: Penicillin | Pectin | Smallpox shot | Cabbagin
 
+#4882
+; JP: １９５３年に登場した美人測定器は誰のシルエットを基準にした？ | 伊藤絹子 / 田中絹代 / 吉永小百合 / 宮沢りえ
+; R
+Q: 1953's "beauty meter" was based on whose figure?
+A: Kinuko Ito | Kinuyo Tanaka | S. Yoshinaga | Rie Miyazawa
+
+#4883
+; JP: １９５８年日本で初めて発売された「即席ラーメン」の値段は？ | ３５円 / １５円 / ５５円 / ５円
+; R
+Q: What did Japan's first instant ramen cost in 1958?
+A: 35 yen | 15 yen | 55 yen | 5 yen
+
+#4884
+; JP: １９９１年の「人口動態統計」では日本では約何秒に一人死亡する？ | ４０秒 / １５秒 / ８０秒 / １２０秒
+; R
+Q: In 1991, someone in Japan died about every how many seconds?
+A: 40 | 15 | 80 | 120
+
 #4885
-Q: In 1992, which nation marked 20 years of ties with Japan?
-A: China | America | Taiwan | Germany
+; JP: １９９２年、日本と国交正常化　　２０周年を迎えた国は？ | 中国 / アメリカ / 台湾 / ドイツ
+; R
+Q: Which country marked 20 years of ties with Japan in 1992?
+A: China | USA | Taiwan | Germany
 
 #4886
-Q: Which Nobel physicist became Tsukuba Univ. president in 1992?
+; JP: １９９２年に筑波大学学長に就任　したノーベル物理学賞、授賞者は？ | 江崎玲於奈 / 野口英世 / 湯川秀樹 / 川端康成
+; R
+Q: Which Nobel physicist became Tsukuba's president in 1992?
 A: Leo Esaki | Hideyo Noguchi | Hideki Yukawa | Y. Kawabata
 
+#4887
+; JP: １９９２年に日本で実施された　　新しい検定試験は？ | 数学検定 / サッカー検定 / 政治家検定 / ワープロ検定
+; R
+Q: Which new skills test began in Japan in 1992?
+A: Math test | Soccer test | Politician test | Typing test
+
+#4888
+; JP: １９９３年のアメリカの貿易収支　赤字。１位は対日本、では２位は？ | 台湾 / 韓国 / 中国 / ロシア
+; K - FIXED: the original said Taiwan; China was second in 1993 ($22.8 billion)
+Q: The US's biggest 1993 trade deficit was with Japan. Second?
+A: China | South Korea | Taiwan | Russia
+
 #4889
-Q: Which composer changed homes 79 times in his life?
+; JP: ７９回の引越しをして、引越し魔と呼ばれていた作曲家は？ | ベートーベン / ブラームス / バッハ / モーツァルト
+; K
+Q: Which composer moved house 79 times?
 A: Beethoven | Brahms | Bach | Mozart
 
+#4890
+; JP: １９９４年に発表された日本の湖と沼の自然の岸辺の割合は？ | ５７％ / ６６％ / ４１％ / ３２％
+; R
+Q: In 1994, what share of Japan's lakeshores was still natural?
+A: 57% | 66% | 41% | 32%
+
 #4891
+; JP: １月の誕生石は？ | ガーネット / アメジスト / サファイア / エメラルド
+; K
 Q: What is the birthstone for January?
 A: Garnet | Amethyst | Sapphire | Emerald
 
+#4892
+; JP: ＪＲの品川駅があるのは、　　　　東京の何区？ | 港 / 品川 / 大田 / 千代田
+; R
+Q: Which Tokyo ward is JR Shinagawa Station in?
+A: Minato | Shinagawa | Ota | Chiyoda
+
+#4893
+; JP: ＪＲ北海道５周年記念全国バスツアー、３０泊３１日の回った先は？ | 温泉 / 神社 / 城下町 / ラーメン屋
+; R
+Q: JR Hokkaido's 31-day bus tour visited what?
+A: Hot springs | Shrines | Castle towns | Ramen shops
+
 #4894
-Q: What are UN peacekeeping troops commonly called?
-A: Blue Helmets | Blue Neckties | Blue SWAT | Blue Angels
+; JP: ＰＫＯに派遣される部隊の通称は？ | ブルーヘルメット / ブルーネクタイ / ブルースワット / ブルーエンジェル
+; K
+Q: What are troops sent on UN peacekeeping called?
+A: Blue Helmets | Blue Ties | Blue SWAT | Blue Angels
+
+#4895
+; JP: Ｖサインは中国では、どんな　　　動物を示す？ | ウサギ / カメ / コウモリ / ゴジラ
+; R - unverified
+Q: In China, which animal does the V sign stand for?
+A: Rabbit | Turtle | Bat | Godzilla
+
+#4896
+; JP: ある種の物質の電気抵抗が、極めて低い温度でゼロになる現象を？ | 超伝導 / 常温核融合 / 低温伝導 / ゼロ抵抗温度
+; K
+Q: Losing all electrical resistance when very cold is?
+A: Superconduction | Cold fusion | Cold conduction | Zero-ohm temp
+
+#4897
+; JP: いろりの上にあって鍋を「掛ける」カギは？ | 自在カギ / 自由カギ / 貫抜きカギ / 空来カギ
+; R
+Q: What is the hearth hook that holds a pot over the fire?
+A: Jizai-kagi | Jiyu-kagi | Kannuki-kagi | Kurai-kagi
+
+#4898
+; JP: お酒の「ウォッカ」。その由来は、ロシア語でどんな意味？ | 水 / ひも / びん / 火
+; K
+Q: What does "vodka" mean in Russian?
+A: Water | String | Bottle | Fire
+
+#4899
+; JP: ことわざで「子を持って知る」と　いわれるのは何の恩？ | 親 / 兄弟 / 母 / 父
+; R
+Q: "You learn what you owe your ____ when you have kids."
+A: Parents | Siblings | Mother | Father
+
+#4900
+; JP: 次のうち、すみれの花言葉は？ | ひかえめ / 快活 / もの想い / 不死身
+; K
+Q: In the language of flowers, what does a violet mean?
+A: Modesty | Cheer | Pensiveness | Immortality
+
+#4901
+; JP: ところてんは何から作られる？ | てんぐさ / つゆくさ / もぐさ / ところてんいも
+; R
+Q: Tokoroten jelly is made from what?
+A: Tengusa | Tsuyukusa | Mogusa | Tokoroten yam
+
+#4902
+; JP: もっと料理を学びたいという男性　だけの料理グループは[?][?]会？ | ダンチュウ / ダンダイ / ダンショウ / ダンダン
+; R - "danchu", inside the kitchen, for men
+Q: What is the men-only "we want to cook" club called?
+A: Danchu-kai | Dandai-kai | Dansho-kai | Dandan-kai
+
+#4903
+; JP: 料理の材料や作り方を書いたものを何という？ | レシピ / カルテ / スコア / レコード
+; K
+Q: What is the list of ingredients and steps for a dish?
+A: Recipe | Chart | Score | Record
+
+#4904
+; JP: よど号ハイジャック事件での犯人の言葉「我々は[?][?]である」？ | あしたのジョー / マグマ大使 / 星飛雄馬 / ウルトラマン
+; R - a boxing manga
+Q: The Yodo hijackers said, "We are ____."
+A: Ashita no Joe | Magma Taishi | Hyuma Hoshi | Ultraman
+
+#4905
+; JP: アイヌ民族にとって摩周湖はどんな意味をもつ？ | 神の湖 / 霧の湖 / 透明な湖 / 竜の住む湖
+; R
+Q: What does Lake Mashu mean to the Ainu?
+A: Lake of gods | Lake of fog | Clear lake | Dragon's lake
+
+#4906
+; JP: アジアに広く分布するキウイ・　　フルーツの原産地は？ | 中国 / イギリス / カナダ / オーストラリア
+; K
+Q: Where did the kiwifruit originally come from?
+A: China | Britain | Canada | Australia
+
+#4907
+; JP: 太陽コロナから放出される超音速のプラズマの流れを何という？ | 太陽風 / 太陽線 / 太陽流 / 太陽嵐
+; K
+Q: What is the supersonic plasma flowing from the corona?
+A: Solar wind | Solar ray | Solar stream | Solar storm
+
+#4908
+; JP: アマチュアは「ふじ」、放送は「ゆり」、海洋観測は「もも」とは何？ | 人工衛星 / 電波塔 / 免許証のマーク / 中継基地
+; R
+Q: Japan's "Fuji", "Yuri" and "Momo" were what?
+A: Satellites | Radio towers | License marks | Relay stations
+
+#4909
+; JP: アメリカで「ニッケル」といえば、[?][?]セント？ | ５ / １０ / ２５ / ５０
+; K
+Q: In the US, how many cents is a "nickel"?
+A: 5 | 10 | 25 | 50
+
+#4910
+; JP: アメリカとロシアの最も接近している地点を区切っている海峡は？ | ベーリング海峡 / ドーバー海峡 / モザンビーク海峡 / 対馬海峡
+; K
+Q: Which strait lies where the US and Russia are closest?
+A: Bering | Dover | Mozambique | Tsushima
+
+#4911
+; JP: アメリカにある５大湖の１つで、　淡水湖としては世界最大のものは？ | スペリオル湖 / ミシガン湖 / ヒューロン湖 / オンタリオ湖
+; K
+Q: Which Great Lake is the largest freshwater lake on Earth?
+A: Superior | Michigan | Huron | Ontario
+
+#4912
+; JP: アメリカの実験用テレビで最初に　映し出された漫画のキャラは？ | フィリックス / ベティー / ミッキーマウス / ケロヨン
+; K
+Q: Which cartoon star was first shown on US test TV?
+A: Felix the Cat | Betty Boop | Mickey Mouse | Keroyon
+
+#4913
+; JP: アメリカ合衆国の大統領選挙は　　何曜日に行われる？ | 火曜日 / 日曜日 / 金曜日 / 土曜日
+; K
+Q: On which day of the week are US presidential elections?
+A: Tuesday | Sunday | Friday | Saturday
+
+#4914
+; JP: アメリカ国旗の星の色は白、　　　ではイラク国旗の星の色は？ | 緑 / 白 / 赤 / 青
+; K
+Q: The US flag's stars are white. What color are Iraq's?
+A: Green | White | Red | Blue
+
+#4915
+; JP: アメリカ最大の視聴率調査会社は？ | ニールセン / ビデオリサーチ / ＣＮＮ / リクルート
+; K
+Q: What is the biggest TV ratings company in the US?
+A: Nielsen | Video Research | CNN | Recruit
+
+#4916
+; JP: アメリカ大統領の任期は４年、ではフランス大統領の任期は[?][?]年？ | ７ / ３ / １ / １３
+; K - until 2000
+Q: A US president serves 4 years. France's served how many?
+A: 7 | 3 | 1 | 13
+
+#4917
+; JP: アラビア風を意味し、イスラムの　建築、美術等に顕著な装飾文様を？ | アラベスク / アブダカダブラ / バロック / アール・デコ
+; K
+Q: What is the flowing "Arab-style" pattern in Islamic art?
+A: Arabesque | Abracadabra | Baroque | Art deco
+
+#4918
+; JP: アルゼンチンの語源となっている　金属は？ | 銀 / 金 / 銅 / アルミニウム
+; K
+Q: Argentina's name comes from which metal?
+A: Silver | Gold | Copper | Aluminum
+
+#4919
+; JP: イギリスで、クリスマスの贈り物をする日とは？ | ボクシング・デー / レスリング・デー / サッカー・デー / スモウ・デー
+; K
+Q: On which day were Christmas gifts given out in Britain?
+A: Boxing Day | Wrestling Day | Soccer Day | Sumo Day
+
+#4920
+; JP: イタリア語で「小さなガチョウ」という意味を持つ笛は？ | オカリナ / ピッコロ / フルート / リコーダー
+; K
+Q: Which wind instrument's name is Italian for "little goose"?
+A: Ocarina | Piccolo | Flute | Recorder
+
+#4921
+; JP: イネ、トカゲ、ワニ、ミナミワニ等の種類のある魚は？ | コチ / フナ / コイ / ドジョウ
+; R
+Q: Ine, tokage and wani are kinds of which fish?
+A: Flathead | Crucian carp | Carp | Loach
+
+#4922
+; JP: イラク・クウェート国境にある　　「ＤＭＺ」とは何のこと？ | 非武装地帯 / 国連監視団 / 難民キャンプ / 地雷地帯
+; K
+Q: What is the "DMZ" on the Iraq-Kuwait border?
+A: Demilitarized | UN monitors | Refugee camps | Minefield
+
+#4923
+; JP: インディカ米と日本米を交配して　作られた品種は？ | サリー / アッコ / メグ / カブ
+; R
+Q: Which rice variety crossed indica and Japanese rice?
+A: Sari | Akko | Meg | Kabu
+
+#4924
+; JP: インド共和国の国の花になっているのは何？ | ハス / 綿 / 菩提樹 / シャクヤク
+; K
+Q: What is India's national flower?
+A: Lotus | Cotton | Bodhi tree | Peony
+
+#4925
+; JP: インド北西部が発祥の地といわれ、独特の生活をする流浪の民族を？ | ジプシー / ボエーム / チゴイネル / ホームレス
+; K
+Q: Which wandering people are said to come from NW India?
+A: Gypsies | Bohemians | Zigeuner | Homeless
+
+#4926
+; JP: オーストラリア産の、蚊の大嫌いな香りを発する植物は？ | 蚊連草 / ウツボカズラ / 蚊殺草 / ベープ草
+; R
+Q: Which Australian plant's scent mosquitoes hate?
+A: Karenso | Pitcher plant | Mosquito-killer | Vape plant
+
+#4927
+; JP: カーニバルで有名な「１月の川」という意味を持つブラジルの都市は？ | リオデジャネイロ / サンパウロ / ブラジリア / リオグランデ
+; K
+Q: Which Brazilian carnival city means "River of January"?
+A: Rio de Janeiro | Sao Paulo | Brasilia | Rio Grande
+
+#4928
+; JP: カーバイドに水を加えると発生する無色の気体は？ | アセチレン / メタン / プロパン / オゾン
+; K
+Q: Which gas is made by adding water to carbide?
+A: Acetylene | Methane | Propane | Ozone
+
+#4929
+; JP: レッドスパニッシュ、カイエン、　クィーン等の種類のある果物は？ | パイナップル / イチゴ / ミカン / リンゴ
+; K
+Q: Red Spanish, cayenne and queen are kinds of which fruit?
+A: Pineapple | Strawberry | Mandarin | Apple
+
+#4930
+; JP: カスミソウを品種改良した八重咲きでピンク色の花の名前は？ | モモコ / モモヒキ / モモタロウ / モモカン
+; R
+Q: What is the pink, double baby's breath called?
+A: Momoko | Momohiki | Momotaro | Momokan
+
+#4931
+; JP: カズノコといえば何の卵？ | ニシン / タラ / シシャモ / タイ
+; K
+Q: Kazunoko is the roe of which fish?
+A: Herring | Cod | Smelt | Sea bream
+
+#4932
+; JP: カリフォルニア東部の砂漠地帯で　過酷な暑さゆえに名が付いた所は？ | デスバレー / ホットサンド / ファイヤーヘル / サンハイツ
+; K
+Q: Which eastern California desert is named for its heat?
+A: Death Valley | Hot Sand | Fire Hell | Sun Heights
+
+#4933
+; JP: ガラパゴス諸島のガラパゴスとは、スペイン語で何という意味？ | カメ / トカゲ / ペンギン / カモメ
+; K
+Q: What does "Galapagos" mean in Spanish?
+A: Tortoises | Lizards | Penguins | Seagulls
+
+#4934
+; JP: ガリレオが大騒動を巻き起こした　問題の論文のタイトルは？ | 天文対話 / それでも地動論 / 地球問診 / ガリレオ情話
+; K
+Q: Which of Galileo's books caused an uproar?
+A: Dialogue | Still It Moves | Earth Checkup | Galileo's Love
+
+#4935
+; JP: キノコの種類で本当にあるのは？ | ホウキタケ科 / チリトリタケ科 / バケツタケ科 / ゾウキンタケ科
+; R - houki = broom; the rest are dustpan, bucket and rag
+Q: Which of these is a real family of mushrooms?
+A: Broom fungi | Dustpan fungi | Bucket fungi | Rag fungi
+
+#4936
+; JP: ギリシャ神話でポセイドンと呼ばれる海神は、ローマ神話では何？ | ネプチューン / バッカス / ロプロス / ゼウス
+; K
+Q: What is the Greek sea god Poseidon called by the Romans?
+A: Neptune | Bacchus | Ropross | Zeus
+
+#4937
+; JP: ギリシャ神話に登場する神々の飲物から名前が付けられたものは？ | ネクター / ジュース / シャンパン / スープ
+; K
+Q: Which word comes from the drink of the Greek gods?
+A: Nectar | Juice | Champagne | Soup
+
+#4938
+; JP: ギリシャ神話の逸話から、繁栄の中の危険を「ダモクレスの[?][?]」？ | 剣 / 砂 / 玉 / 兜
+; K
+Q: Danger amid good fortune is "the ____ of Damocles".
+A: Sword | Sand | Jewel | Helmet
+
+#4939
+; JP: ギリシャ彫刻史は、普通３期に　　分けられるが第一期は？ | アルカイック期 / ネオ・ジオ期 / ジャポニズム期 / アールヌーボー期
+; K
+Q: What is the first of the 3 periods of Greek sculpture?
+A: Archaic | Neo-Geo | Japonisme | Art Nouveau
+
+#4940
+; JP: クリスマスツリーにモミの木を使う習慣が生まれた国は？ | ドイツ / デンマーク / インド / 日本
+; K
+Q: Where did the custom of fir Christmas trees begin?
+A: Germany | Denmark | India | Japan
+
+#4941
+; JP: クレジットカードの利用率が、　　最も高い世代は？ | ３０代 / ２０代 / ４０代 / １０代
+; R
+Q: Which age group uses credit cards the most?
+A: 30s | 20s | 40s | Teens
+
+#4942
+; JP: コーンフレークやオートミール等、加工された穀物を[?][?]食品という？ | シリアル / レトルト / 乾物 / チルド
+; K
+Q: Corn flakes and oatmeal are processed grains, called?
+A: Cereal | Retort | Dried goods | Chilled
+
+#4943
+; JP: コニャックの等級の「ナポレオン」の由来は、誰の誕生に関係する？ | ナポレオン２世 / ナポレオン３世 / ナポレオン / ナポレオンの母
+; K - 1811, the year of Napoleon II's birth
+Q: Cognac's "Napoleon" grade is linked to whose birth?
+A: Napoleon II | Napoleon III | Napoleon | Napoleon's mom
+
+#4944
+; JP: コロンブスは、どこの国の人？ | イタリア / フランス / スペイン / オランダ
+; K
+Q: What nationality was Christopher Columbus?
+A: Italian | French | Spanish | Dutch
+
+#4945
+; JP: Ｇ・Ｗの祝日で、上野動物園の入場が無料になるのは？ | みどりの日 / 憲法記念日 / 子供の日 / ５月４日
+; R
+Q: On which spring holiday is Ueno Zoo free?
+A: Greenery Day | Constitution | Children's Day | May 4
 
 ; ---- General knowledge, tier 3 ----
 #5442

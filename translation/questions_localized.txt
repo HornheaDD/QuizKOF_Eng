@@ -14500,3 +14500,339 @@ Q: Which US state is "the Granite State"?
 A: New Hampshire | Texas | Kansas | Florida
 Src: https://en.wikipedia.org/wiki/New_Hampshire
 Status: ok
+
+#4830
+; WAS: Repeating someone's mistake is doing "the ____ dance". | Second
+Q: "Fool me once, shame on you. Fool me ____, shame on me."
+A: Twice | Again | Never | Tomorrow
+Src: https://en.wiktionary.org/wiki/fool_me_once,_shame_on_you;_fool_me_twice,_shame_on_me
+Status: ok
+
+#4831
+; WAS: Which TV station first showed the time in a screen corner? | Nippon TV
+Q: Which 1980 network was the first 24-hour news channel?
+A: CNN | MTV | ESPN | HBO
+Src: https://en.wikipedia.org/wiki/CNN
+Status: ok
+
+#4832
+; WAS: What is Japan's largest nature conservation group? | Wild Bird Soc.
+Q: Which conservation group has a giant panda logo?
+A: WWF | Greenpeace | Sierra Club | Red Cross
+Src: https://en.wikipedia.org/wiki/World_Wide_Fund_for_Nature
+Status: ok
+
+#4833
+; WAS: In Japan, February 22 is the day of which animal? | Cat
+Q: Which comic strip cat loves lasagna and hates Mondays?
+A: Garfield | Heathcliff | Felix | Bill the Cat
+Src: https://en.wikipedia.org/wiki/Garfield
+Status: ok
+
+#4836
+; WAS: A farm's busy season is "nohanki". Its slack season? | Nokanki
+Q: "Make hay while the ____ shines."
+A: Sun | Moon | Barn | Floor
+Src: https://en.wiktionary.org/wiki/make_hay_while_the_sun_shines
+Status: ok
+
+#4837
+; WAS: How is Paris written in kanji? | {jp:巴}{jp:里}
+Q: What is London called in French?
+A: Londres | Londra | Londinium | Lunden
+Src: https://en.wiktionary.org/wiki/Londres
+Status: ok
+
+#4838
+; WAS: A nobody from nowhere is "the bone of a ____". | Horse
+Q: An unknown man in a US court case is called "John ____".
+A: Doe | Smith | Roe | Q. Public
+Src: https://en.wikipedia.org/wiki/John_Doe
+Status: ok
+
+#4840
+; WAS: Kyoto's Gion Festival belongs to which shrine? | Yasaka
+Q: In which Texas city is the Alamo?
+A: San Antonio | Houston | Dallas | El Paso
+Src: https://en.wikipedia.org/wiki/Alamo_Mission_in_San_Antonio
+Status: ok
+
+#4841
+; WAS: What is a nasty, roundabout dig at someone called? | Sarcasm
+Q: What is saying the opposite of what you mean, to mock?
+A: Sarcasm | Flattery | Gossip | Small talk
+Src: https://en.wikipedia.org/wiki/Sarcasm
+Status: ok
+
+#4842
+; WAS: A whole grilled sea bream is served "____-tsuki". | Okashira
+Q: What is roasted whole in the ground at a Hawaiian luau?
+A: A pig | A turkey | A goat | A tuna
+Src: https://en.wikipedia.org/wiki/Kalua
+Status: ok
+
+#4844
+; WAS: What were lotteries called in the Edo period? | Tomikuji
+Q: What kind of lottery ticket do you rub with a coin?
+A: Scratch-off | Pull-tab | Raffle | Bingo card
+Src: https://en.wikipedia.org/wiki/Scratchcard
+Status: ok
+
+#4845
+; WAS: Which Kyoto shrine heads all of Japan's Inari shrines? | Fushimi Inari
+Q: In which London church are British kings crowned?
+A: Westminster | St. Paul's | Canterbury | Notre Dame
+Src: https://en.wikipedia.org/wiki/Westminster_Abbey
+Status: ok
+
+#4846
+; WAS: Where did hijackers fly the JAL jet "Yodo" in 1970? | North Korea
+Q: Where did most US hijackers of the late 1960s want to go?
+A: Cuba | Mexico | Canada | Hawaii
+Src: https://en.wikipedia.org/wiki/List_of_Cuba–United_States_aircraft_hijackings
+Status: ok
+
+#4848
+; WAS: Which Chugoku town makes over 75% of Japan's kotos? | Fukuyama
+Q: In which Italian town did Stradivari make his violins?
+A: Cremona | Venice | Milan | Naples
+Src: https://en.wikipedia.org/wiki/Antonio_Stradivari
+Status: ok
+
+#4851
+; WAS: Which of the Seven Lucky Gods, once Indian, holds a lute? | Benten
+Q: Which Greek god played the panpipes?
+A: Pan | Zeus | Ares | Hermes
+Src: https://en.wikipedia.org/wiki/Pan_(god)
+Status: ok
+
+#4852
+; WAS: A sword's tip is "kissaki". What is a spear's tip? | Hosaki
+Q: What is the sharp tip of an arrow called?
+A: Arrowhead | Fletching | Quiver | Nock
+Src: https://en.wikipedia.org/wiki/Arrowhead
+Status: ok
+
+#4857
+; WAS: In Japanese, a flop "gets which seasoning on it"? | Miso
+Q: "A bird in the hand is worth two in the ____."
+A: Bush | Nest | Sky | Pie
+Src: https://en.wiktionary.org/wiki/a_bird_in_the_hand_is_worth_two_in_the_bush
+Status: ok
+
+#4859
+; WAS: The "three no's" of youth: no energy, no interest and? | No emotion
+Q: Which word means not caring about anything at all?
+A: Apathetic | Empathetic | Sympathetic | Telepathic
+Src: https://en.wikipedia.org/wiki/Apathy
+Status: ok
+
+#4862
+; WAS: Kimuraya made the first anpan. Who made the first cream bun? | Nakamuraya
+Q: Which company has made Twinkies since 1930?
+A: Hostess | Keebler | Nabisco | Kellogg's
+Src: https://en.wikipedia.org/wiki/Twinkie
+Status: ok
+
+#4863
+; WAS: "The wall has ears, the paper screen has ____." | Eyes
+Q: "The walls have ____."
+A: Ears | Eyes | Doors | Termites
+Src: https://en.wiktionary.org/wiki/the_walls_have_ears
+Status: ok
+
+#4880
+; WAS: Whose voice gives the time on Japan's 117 phone line? | Keiko Nakamura
+Q: What is the phone service that tells you the time called?
+A: Speaking clock | Time lady | Wake-up call | Big Ben line
+Src: https://en.wikipedia.org/wiki/Speaking_clock
+Status: ok
+
+#4882
+; WAS: 1953's "beauty meter" was based on whose figure? | Kinuko Ito
+Q: Where was the Miss America pageant held in 1995?
+A: Atlantic City | Las Vegas | Miami | Hollywood
+Src: https://en.wikipedia.org/wiki/Miss_America
+Status: ok
+
+#4883
+; WAS: What did Japan's first instant ramen cost in 1958? | 35 yen
+Q: In which year did the US Postal Service start ZIP codes?
+A: 1963 | 1923 | 1945 | 1981
+Src: https://en.wikipedia.org/wiki/ZIP_Code
+Status: ok
+
+#4884
+; WAS: In 1991, someone in Japan died about every how many seconds? | 40
+Q: About how many people lived in the US in 1990?
+A: 250 million | 80 million | 500 million | 1 billion
+Src: https://en.wikipedia.org/wiki/1990_United_States_census
+Status: ok
+
+#4885
+; WAS: Which country marked 20 years of ties with Japan in 1992? | China
+Q: Which US president made a famous visit to China in 1972?
+A: Nixon | Kennedy | Carter | Reagan
+Src: https://en.wikipedia.org/wiki/1972_visit_by_Richard_Nixon_to_China
+Status: ok
+
+#4886
+; WAS: Which Nobel physicist became Tsukuba's president in 1992? | Leo Esaki
+Q: Which Nobel physicist wrote "Surely You're Joking"?
+A: Feynman | Einstein | Bohr | Hawking
+Src: https://en.wikipedia.org/wiki/Surely_You're_Joking,_Mr._Feynman!
+Status: ok
+
+#4887
+; WAS: Which new skills test began in Japan in 1992? | Math test
+Q: Which subject is half of the SAT, with verbal?
+A: Math | History | Spelling | Music
+Src: https://en.wikipedia.org/wiki/SAT
+Status: ok
+
+#4890
+; WAS: In 1994, what share of Japan's lakeshores was still natural? | 57%
+Q: About what share of Earth's surface is water?
+A: 71% | 50% | 90% | 33%
+Src: https://en.wikipedia.org/wiki/Ocean
+Status: ok
+
+#4892
+; WAS: Which Tokyo ward is JR Shinagawa Station in? | Minato
+Q: Which New York borough is Wall Street in?
+A: Manhattan | Brooklyn | The Bronx | Queens
+Src: https://en.wikipedia.org/wiki/Wall_Street
+Status: ok
+
+#4893
+; WAS: JR Hokkaido's 31-day bus tour visited what? | Hot springs
+Q: Which US bus line has a running dog as its logo?
+A: Greyhound | Trailways | Amtrak | Yellow Cab
+Src: https://en.wikipedia.org/wiki/Greyhound_Lines
+Status: ok
+
+#4895
+; WAS: In China, which animal does the V sign stand for? | Rabbit
+Q: What did Churchill's V sign stand for?
+A: Victory | Vengeance | Valor | Vote
+Src: https://en.wikipedia.org/wiki/V_sign
+Status: ok
+
+#4897
+; WAS: What is the hearth hook that holds a pot over the fire? | Jizai-kagi
+Q: Which heavy, lidded pot is used on campfire coals?
+A: Dutch oven | Wok | Crock-Pot | Fondue pot
+Src: https://en.wikipedia.org/wiki/Dutch_oven
+Status: ok
+
+#4899
+; WAS: "You learn what you owe your ____ when you have kids." | Parents
+Q: "Like father, like ____."
+A: Son | Mother | Uncle | Dog
+Src: https://en.wiktionary.org/wiki/like_father,_like_son
+Status: ok
+
+#4901
+; WAS: Tokoroten jelly is made from what? | Tengusa
+Q: What is Jell-O made from?
+A: Gelatin | Rice | Cornstarch | Egg whites
+Src: https://en.wikipedia.org/wiki/Jell-O
+Status: ok
+
+#4902
+; WAS: What is the men-only "we want to cook" club called? | Danchu-kai
+Q: Which TV cook was known as "The Frugal Gourmet"?
+A: Jeff Smith | Julia Child | Graham Kerr | Justin Wilson
+Src: https://en.wikipedia.org/wiki/Jeff_Smith_(chef)
+Status: ok
+
+#4904
+; WAS: The Yodo hijackers said, "We are ____." | Ashita no Joe
+Q: Which hijacker parachuted from a jet with $200,000 in 1971?
+A: D. B. Cooper | Jesse James | John Dillinger | Bonnie Parker
+Src: https://en.wikipedia.org/wiki/D._B._Cooper
+Status: ok
+
+#4905
+; WAS: What does Lake Mashu mean to the Ainu? | Lake of gods
+Q: What does the Ojibwe name "Mississippi" mean?
+A: Great river | Muddy water | Long snake | Lazy river
+Src: https://en.wikipedia.org/wiki/Mississippi_River
+Status: ok
+
+#4908
+; WAS: Japan's "Fuji", "Yuri" and "Momo" were what? | Satellites
+Q: What was the world's first artificial satellite?
+A: Sputnik | Explorer 1 | Telstar | Skylab
+Src: https://en.wikipedia.org/wiki/Sputnik_1
+Status: ok
+
+#4911
+; WAS: Which Great Lake is the largest freshwater lake on Earth? | Superior
+Q: Which of the Great Lakes is the smallest?
+A: Ontario | Superior | Michigan | Huron
+Src: https://en.wikipedia.org/wiki/Lake_Ontario
+Status: ok
+
+#4915
+; WAS: What is the biggest TV ratings company in the US? | Nielsen
+Q: Which network aired "Seinfeld" and "ER" in 1995?
+A: NBC | CBS | ABC | Fox
+Src: https://en.wikipedia.org/wiki/Seinfeld
+Status: ok
+
+#4921
+; WAS: Ine, tokage and wani are kinds of which fish? | Flathead
+Q: Which flat fish has both eyes on one side of its head?
+A: Flounder | Catfish | Trout | Pike
+Src: https://en.wikipedia.org/wiki/Flatfish
+Status: ok
+
+#4923
+; WAS: Which rice variety crossed indica and Japanese rice? | Sari
+Q: Which fragrant long-grain rice comes from India?
+A: Basmati | Arborio | Wild rice | Minute Rice
+Src: https://en.wikipedia.org/wiki/Basmati
+Status: ok
+
+#4926
+; WAS: Which Australian plant's scent mosquitoes hate? | Karenso
+Q: Which lemony oil is burned in candles to keep mosquitoes away?
+A: Citronella | Olive | Peanut | Motor
+Src: https://en.wikipedia.org/wiki/Citronella_oil
+Status: ok
+
+#4930
+; WAS: What is the pink, double baby's breath called? | Momoko
+Q: Which flower is the symbol of the Netherlands?
+A: Tulip | Rose | Daisy | Orchid
+Src: https://en.wikipedia.org/wiki/Tulip
+Status: ok
+
+#4934
+; WAS: Which of Galileo's books caused an uproar? | Dialogue
+Q: Which astronomer said the Earth goes around the Sun, in 1543?
+A: Copernicus | Ptolemy | Kepler | Newton
+Src: https://en.wikipedia.org/wiki/Nicolaus_Copernicus
+Status: ok
+
+#4935
+; WAS: Which of these is a real family of mushrooms? | Broom fungi
+Q: Which of these is a real kind of mushroom?
+A: Portobello | Mozzarello | Spaghettello | Pepperonello
+Src: https://en.wikipedia.org/wiki/Agaricus_bisporus
+Status: ok
+
+#4941
+; WAS: Which age group uses credit cards the most? | 30s
+Q: Which card said, "Don't leave home without it"?
+A: American Exp | Visa | MasterCard | Discover
+Src: https://en.wikipedia.org/wiki/American_Express
+Status: ok
+
+#4945
+; WAS: On which spring holiday is Ueno Zoo free? | Greenery Day
+Q: Which Washington, D.C. museums have free entry?
+A: Smithsonian | Guggenheim | Louvre | Getty
+Src: https://en.wikipedia.org/wiki/Smithsonian_Institution
+Status: ok
