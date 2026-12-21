@@ -5,8 +5,10 @@ Fan translation of Quiz King of Fighters (Saurus/SNK, 1995, Neo-Geo). HornheaDD,
 ## Status: playable demo slice
 
 - All dialogue: story through the ending, help texts, shop and item messages, character profiles
-- All 5,408 questions the game can ask, in all ten genres. The other 661 of the 6,069 entries in the ROM are
-  never picked by the game, so they stay untranslated
+- 5,408 of the 6,048 questions the game can ask translated, about 89%. Left: one extra 16-question block
+  per genre and difficulty level (640 questions). The demo build repeats translated questions to fill them,
+  so you'll see repeats. The last 21 entries in the ROM are never asked
+- Still Japanese: those 640 questions
 - Chapter titles, attract-mode story crawl, How to Play screen, continue screen
 - Pre-drawn graphics: title logo, mode select, quiz screen labels (CORRECT, ROUND N, CONTINUE?), brush-lettered
   fight banners (QUOTA CLEAR!, YOU WIN!, BOUT 1 / FINAL BOUT, READY... GO!), VS screen names, fight move cards

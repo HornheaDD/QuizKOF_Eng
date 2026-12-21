@@ -192,6 +192,8 @@ pointer - this pointer); the pointer tables can live anywhere below 0x100000. Un
 
 ## Question picking: genres and tiers (read from code, 2026-12-05)
 - Picker table 0x14334: 10 genres x 16 bytes = 4 tier block counts (x16 questions) + 4 tier start indices
+  (each tier really has count+1 blocks: the picker's block counter runs from the count down to 0, so the
+  16-question block after each listed range is asked too; seen in play, e.g. #1586)
   (`build.genre_tiers`). Init at 0x14270 gives each genre/tier a random start block; picker at 0x142AC takes
   genre from a per-round table (0x144D4, indexed by $bc7e) and tier from $bc2e.
 - Tiers are adaptive difficulty levels 0-3 (our "tier 1-4"), not stages: $bc2e is copied from a per-mode level
@@ -207,8 +209,7 @@ pointer - this pointer); the pointer tables can live anywhere below 0x100000. Un
 same genre+tier (else same genre, else any), so the game shows only English questions and no Japanese
 question text keeps kanji codes reserved. Demo only: it repeats questions.
 
-Every build (demo or not) fills the 661 slots the picker never reaches (gaps between tier blocks and
-#6032-6068) with a copy of the smallest translated question, so their Japanese reserves no font codes.
+Every build (demo or not) fills the 21 slots the picker never reaches (#6048-6068) with a copy of the smallest translated question, so their Japanese reserves no font codes.
 Without this the full build runs out of pair tiles.
 
 ## Graphic text (not in the text banks)

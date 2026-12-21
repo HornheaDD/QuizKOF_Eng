@@ -50,12 +50,13 @@ def wrap_pages(text, max_lines=None):
 
 
 def genre_tiers(d):
-    """(genre, tier) -> list of question indices, from the picker table at 0x14334."""
+    """(genre, tier) -> list of question indices, from the picker table at 0x14334.
+    The picker's block counter runs from the table count down to 0, so each tier has count+1 blocks of 16."""
     out = {}
     for g in range(10):
         o = 0x14334 + g * 16
         for t in range(4):
-            n = int.from_bytes(d[o + t*2:o + t*2 + 2], 'big') * 16
+            n = (int.from_bytes(d[o + t*2:o + t*2 + 2], 'big') + 1) * 16
             b = int.from_bytes(d[o + 8 + t*2:o + 10 + t*2], 'big')
             out[(g, t)] = list(range(b, b + n))
     return out
@@ -180,7 +181,7 @@ def main():
     if errors:
         print('\n'.join(errors)); sys.exit(1)
 
-    # slots the picker never reaches (gaps between tier blocks, the tail of the bank) are never asked:
+    # slots the picker never reaches (#6048-6068, the tail of the bank) are never asked:
     # fill them with the smallest translated question so their Japanese needs no font codes
     size = lambda q: len(q[0]) + sum(len(a) for a in q[1])
     smallest = qs[min(tq, key=lambda j: size(qs[j]))]
