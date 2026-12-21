@@ -16936,3 +16936,269 @@ Q: What did Noah Webster famously publish in 1828?
 A: A dictionary | A Bible | An almanac | An atlas
 Src: https://en.wikipedia.org/wiki/Noah_Webster
 Status: ok
+
+#5564
+; WAS: How is "kasa" in "kasa ni kakaru" written in kanji? | {jp:嵩}
+Q: What does "RSVP" on an invitation ask you to do?
+A: Reply | Arrive early | Dress up | Bring gifts
+Src: https://en.wikipedia.org/wiki/RSVP
+Status: ok
+
+#5565
+; WAS: Which sight is officially "Rengeoin Hondo"? | Sanjusangendo
+Q: Which London church is famous for its Whispering Gallery?
+A: St. Paul's | Westminster | Southwark | Canterbury
+Src: https://en.wikipedia.org/wiki/St_Paul's_Cathedral
+Status: ok
+
+#5567
+; WAS: How many kinds of Japanese bills have shown Prince Shotoku? | 5
+Q: Whose face is on the US nickel?
+A: Jefferson | Lincoln | Roosevelt | Washington
+Src: https://en.wikipedia.org/wiki/Jefferson_nickel
+Status: ok
+
+#5569
+; WAS: Which Seikan undersea station is on the Aomori side? | Tappi
+Q: Which tunnel under the Hudson River opened first, in 1927?
+A: Holland | Lincoln | Midtown | Brooklyn
+Src: https://en.wikipedia.org/wiki/Holland_Tunnel
+Status: ok
+
+#5570
+; WAS: Which insect appears in the tale "The Crab and the Monkey"? | Bee
+Q: In the fable, who stores food while the grasshopper plays?
+A: The ant | The bee | The beetle | The fly
+Src: https://en.wikipedia.org/wiki/The_Ant_and_the_Grasshopper
+Status: ok
+
+#5572
+; WAS: Which food is called "kirazu", since it needs no cutting? | Okara
+Q: Which hot breakfast cereal is "Cream of ____"?
+A: Wheat | Rice | Oats | Corn
+Src: https://en.wikipedia.org/wiki/Cream_of_Wheat
+Status: ok
+
+#5575
+; WAS: How many helpers are needed for a proxy vote in Japan? | 2
+Q: What is the voting age in the US?
+A: 18 | 21 | 16 | 20
+Src: https://en.wikipedia.org/wiki/Twenty-sixth_Amendment_to_the_United_States_Constitution
+Status: ok
+
+#5576
+; WAS: Which is the head shrine of all Hachiman shrines? | Usa
+Q: Which cathedral is the mother church of the Anglicans?
+A: Canterbury | Westminster | York | St. Paul's
+Src: https://en.wikipedia.org/wiki/Canterbury_Cathedral
+Status: ok
+
+#5577
+; WAS: Which temple did Takauji build to pray for Go-Daigo? | Tenryuji
+Q: Which French king built the Hall of Mirrors at Versailles?
+A: Louis XIV | Louis XVI | Napoleon | Charlemagne
+Src: https://en.wikipedia.org/wiki/Hall_of_Mirrors
+Status: ok
+
+#5581
+; WAS: Which company famously never asks applicants' universities? | Sony
+Q: Which store chain did Sam Walton start in Arkansas?
+A: Wal-Mart | Kmart | Sears | Target
+Src: https://en.wikipedia.org/wiki/Walmart
+Status: ok
+
+#5583
+; WAS: What is the boundary of warm and cold currents called? | Shiome
+Q: What is a giant whirlpool off Norway called?
+A: Maelstrom | Tsunami | Riptide | Undertow
+Src: https://en.wikipedia.org/wiki/Moskstraumen
+Status: ok
+
+#5587
+; WAS: In tea ceremony, a boiling kettle's sound is called? | Pine wind
+Q: Which baked treat is served with clotted cream at teatime?
+A: Scones | Muffins | Bagels | Donuts
+Src: https://en.wikipedia.org/wiki/Scone
+Status: ok
+
+#5589
+; WAS: What is the flood of Chinese farmers into big cities called? | Mangliu
+Q: What were Dust Bowl migrants to California called?
+A: Okies | Yankees | Hoosiers | Sooners
+Src: https://en.wikipedia.org/wiki/Okie
+Status: ok
+
+#5593
+; WAS: In a Japanese phone book, which entries come first? | Alphabet
+Q: What are a phone book's business pages called?
+A: Yellow Pages | White Pages | Blue Pages | Green Pages
+Src: https://en.wikipedia.org/wiki/Yellow_pages
+Status: ok
+
+#5595
+; WAS: In Tokyo slang, Juku is Shinjuku. What is "Enko"? | Asakusa
+Q: Which part of Manhattan is called "the Village"?
+A: Greenwich | SoHo | Harlem | Tribeca
+Src: https://en.wikipedia.org/wiki/Greenwich_Village
+Status: ok
+
+#5596
+; WAS: What is the Tokyo Environment Bureau's mascot called? | Ecotsumuri
+Q: Which owl told kids "Give a hoot, don't pollute"?
+A: Woodsy | Hooty | Owlbert | Wise Guy
+Src: https://en.wikipedia.org/wiki/Woodsy_Owl
+Status: ok
+
+#5602
+; WAS: The sea between South America and Antarctica is named for? | Drake
+Q: Which cape at Africa's tip did Dias round in 1488?
+A: Good Hope | Horn | Cod | Verde
+Src: https://en.wikipedia.org/wiki/Cape_of_Good_Hope
+Status: ok
+
+#5603
+; WAS: Which is Japan's northernmost airport? | Rebun
+Q: What was America's northernmost town, in Alaska, in 1995?
+A: Barrow | Nome | Juneau | Fairbanks
+Src: https://en.wikipedia.org/wiki/Utqiagvik,_Alaska
+Status: ok
+
+#5604
+; WAS: Which small bird lives only in Japan? | Akahige
+Q: Which giant flightless bird lived in New Zealand?
+A: Moa | Dodo | Emu | Ostrich
+Src: https://en.wikipedia.org/wiki/Moa
+Status: ok
+
+#5605
+; WAS: What is the smallest hawk in Japan? | Tsumi
+Q: Which is the world's smallest bird?
+A: Hummingbird | Wren | Sparrow | Finch
+Src: https://en.wikipedia.org/wiki/Bee_hummingbird
+Status: ok
+
+#5607
+; WAS: Japan's passport cover changed from red to what color? | Navy
+Q: What color was a British passport cover in 1995?
+A: Burgundy | Navy | Black | Green
+Src: https://en.wikipedia.org/wiki/British_passport
+Status: ok
+
+#5608
+; WAS: Which was the first expressway completed in Japan? | Meishin
+Q: What was the first coast-to-coast US road, in 1913?
+A: Lincoln Highway | Route 66 | Interstate 80 | Alaska Highway
+Src: https://en.wikipedia.org/wiki/Lincoln_Highway
+Status: ok
+
+#5612
+; WAS: What is the Nikkei newspaper's column called? | Shunju
+Q: Which paper's motto is "All the News That's Fit to Print"?
+A: NY Times | Wash. Post | USA Today | WSJ
+Src: https://en.wikipedia.org/wiki/The_New_York_Times
+Status: ok
+
+#5613
+; WAS: Japan's first foreign town councilor, in Yugawara, is from? | Sweden
+Q: In "The Sound of Music", the von Trapps flee which country?
+A: Austria | Germany | Switzerland | Italy
+Src: https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)
+Status: ok
+
+#5619
+; WAS: In Japanese knitting charts, what does "V" mean? | Slip stitch
+Q: What is a cabled knit sweater from Ireland called?
+A: Aran | Fair Isle | Argyle | Shetland
+Src: https://en.wikipedia.org/wiki/Aran_jumper
+Status: ok
+
+#5621
+; WAS: Which Buddhist sect was Honnoji temple? | Hokke
+Q: Which religious group is called "the Society of Friends"?
+A: Quakers | Shakers | Amish | Mormons
+Src: https://en.wikipedia.org/wiki/Quakers
+Status: ok
+
+#5622
+; WAS: In mahjong, what is a dealer's winning starting hand called? | Tenho
+Q: In poker, what is the best possible hand?
+A: Royal flush | Full house | Four aces | Straight
+Src: https://en.wikipedia.org/wiki/List_of_poker_hands
+Status: ok
+
+#5624
+; WAS: Which oil was in Japan's first canned sardines, in 1871? | Camellia
+Q: Which fish is canned as "sardines" in Maine?
+A: Herring | Tuna | Anchovy | Mackerel
+Src: https://en.wikipedia.org/wiki/Sardine
+Status: ok
+
+#5626
+; WAS: A minister with title but no power is a "____ daijin". | Banshoku
+Q: A leader with little time or power left is a "lame ____".
+A: Duck | Horse | Dog | Goose
+Src: https://en.wikipedia.org/wiki/Lame_duck_(politics)
+Status: ok
+
+#5634
+; WAS: Which bean is also called "azemame"? | Edamame
+Q: Which beans are used in Boston baked beans?
+A: Navy beans | Lima beans | Kidney beans | Pinto beans
+Src: https://en.wikipedia.org/wiki/Boston_baked_beans
+Status: ok
+
+#5636
+; WAS: In "iwazumogana", what does "mogana" express? | Wish
+Q: What does "et cetera" mean?
+A: And so on | And also | For sure | In short
+Src: https://en.wikipedia.org/wiki/Et_cetera
+Status: ok
+
+#5637
+; WAS: Which fish is also called "shibi"? | Bluefin tuna
+Q: Which is the biggest kind of tuna?
+A: Bluefin | Albacore | Yellowfin | Skipjack
+Src: https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna
+Status: ok
+
+#5646
+; WAS: What was beriberi called in the old days? | Edo illness
+Q: Which disease was once called "consumption"?
+A: Tuberculosis | Cholera | Polio | Measles
+Src: https://en.wikipedia.org/wiki/Tuberculosis
+Status: ok
+
+#5648
+; WAS: Takamatsunomiya and Oka prizes are races of what? | Pigeons
+Q: Which sailing trophy did the US first lose in 1983?
+A: America's Cup | Davis Cup | Stanley Cup | Ryder Cup
+Src: https://en.wikipedia.org/wiki/America's_Cup
+Status: ok
+
+#5649
+; WAS: "Shiwasuda" is written "Dec. 1". How is "Hozumi" written? | Aug. 1
+Q: In a leap year, how many days does February have?
+A: 29 | 28 | 30 | 31
+Src: https://en.wikipedia.org/wiki/February_29
+Status: ok
+
+#5650
+; WAS: What was the first title of "The Tongue-Cut Sparrow"? | Koshiore
+Q: Which "Peanuts" kid always carries a security blanket?
+A: Linus | Charlie Brown | Schroeder | Pig-Pen
+Src: https://en.wikipedia.org/wiki/Linus_van_Pelt
+Status: ok
+
+#5658
+; WAS: What is burdock rolled in eel or conger and grilled? | Yawata-maki
+Q: What is a hot dog dipped in cornmeal and fried?
+A: Corn dog | Chili dog | Pig roll | Frank roll
+Src: https://en.wikipedia.org/wiki/Corn_dog
+Status: ok
+
+#5660
+; WAS: What is salted sea cucumber gut called? | Konowata
+Q: Which Scottish dish is cooked in a sheep's stomach?
+A: Haggis | Black pudding | Scotch egg | Shepherd's pie
+Src: https://en.wikipedia.org/wiki/Haggis
+Status: ok
