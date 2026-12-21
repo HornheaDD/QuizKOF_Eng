@@ -15970,3 +15970,318 @@ Q: Which fish is served fried with hush puppies in the South?
 A: Catfish | Tuna | Salmon | Cod
 Src: https://en.wikipedia.org/wiki/Channel_catfish
 Status: ok
+
+#5248
+; WAS: Who created the "Showa frivolous style" of writing? | Makoto Shiina
+Q: Which writer's style was called "gonzo journalism"?
+A: Hunter Thompson | Tom Wolfe | Truman Capote | Norman Mailer
+Src: https://en.wikipedia.org/wiki/Gonzo_journalism
+Status: ok
+
+#5249
+; WAS: Who won the Fields Medal, "the Nobel of math"? | Shigefumi Mori
+Q: Who proved Fermat's Last Theorem in 1994?
+A: Andrew Wiles | John Nash | Paul Erdos | Carl Sagan
+Src: https://en.wikipedia.org/wiki/Wiles's_proof_of_Fermat's_Last_Theorem
+Status: ok
+
+#5253
+; WAS: What is an expert who advises guests on sake and food called? | Sakasho
+Q: What is the head waiter of a fancy restaurant called?
+A: Maitre d' | Sommelier | Busboy | Barista
+Src: https://en.wikipedia.org/wiki/Maître_d'hôtel
+Status: ok
+
+#5255
+; WAS: "When the wind blows, coopers profit." What multiplies first? | Rats
+Q: "For want of a ____, the shoe was lost."
+A: Nail | Horse | Rider | Smith
+Src: https://en.wikipedia.org/wiki/For_Want_of_a_Nail
+Status: ok
+
+#5256
+; WAS: Which agency publishes Japan's white paper on disasters? | Land Agency
+Q: Which US agency handles disaster relief?
+A: FEMA | FBI | NASA | EPA
+Src: https://en.wikipedia.org/wiki/Federal_Emergency_Management_Agency
+Status: ok
+
+#5257
+; WAS: Which Tokugawa shogun fathered 55 children? | Ienari
+Q: Which US president had 15 children, the most of any?
+A: John Tyler | A. Lincoln | G. Washington | Bill Clinton
+Src: https://en.wikipedia.org/wiki/John_Tyler
+Status: ok
+
+#5260
+; WAS: Which Nagasaki church, built in 1864, is Japan's oldest? | Oura
+Q: Which Paris church sits on the hill of Montmartre?
+A: Sacre-Coeur | Notre-Dame | St. Peter's | Westminster
+Src: https://en.wikipedia.org/wiki/Sacré-Cœur,_Paris
+Status: ok
+
+#5262
+; WAS: Bunraku's birthplace got a national theater in 1984. Where? | Osaka
+Q: Which London theater was Shakespeare's home stage?
+A: The Globe | The Palladium | The Old Vic | Covent Garden
+Src: https://en.wikipedia.org/wiki/Globe_Theatre
+Status: ok
+
+#5264
+; WAS: What was the women's police motorcycle team of 1991 called? | Queen Stars
+Q: Which 1970s show starred Angie Dickinson as a cop?
+A: Police Woman | Charlie's Ang. | Cagney & Lacey | Hill Str Blues
+Src: https://en.wikipedia.org/wiki/Police_Woman_(TV_series)
+Status: ok
+
+#5268
+; WAS: In 1992, what did Toyohiro Akiyama cross the Bering Sea in? | Hot-air balloon
+Q: In 1978, Double Eagle II made the first balloon crossing of?
+A: The Atlantic | The Pacific | The Arctic | The Sahara
+Src: https://en.wikipedia.org/wiki/Double_Eagle_II
+Status: ok
+
+#5269
+; WAS: Which "village" opened in Shima, Mie, in 1994? | Spain Village
+Q: Which theme park opened near Paris in 1992?
+A: Euro Disney | Parc Asterix | Six Flags | Legoland
+Src: https://en.wikipedia.org/wiki/Disneyland_Paris
+Status: ok
+
+#5271
+; WAS: Where are the Saitobaru burial mounds, over 300 of them? | Miyazaki
+Q: What are the giant stone heads of Easter Island called?
+A: Moai | Totems | Sphinxes | Kachinas
+Src: https://en.wikipedia.org/wiki/Moai
+Status: ok
+
+#5272
+; WAS: What is the kimono size for children aged 3 to 10 called? | Yotsumi
+Q: Which brand is famous for kids' overalls?
+A: OshKosh B'gosh | Levi's | Wrangler | Gap
+Src: https://en.wikipedia.org/wiki/OshKosh_B'gosh
+Status: ok
+
+#5275
+; WAS: In Japanese, Jupiter is the "____ star". | Wood
+Q: Which planet has the Great Red Spot?
+A: Jupiter | Mars | Saturn | Venus
+Src: https://en.wikipedia.org/wiki/Great_Red_Spot
+Status: ok
+
+#5276
+; WAS: What is an official written notice of appointment called? | Jirei
+Q: What is a formal letter quitting your job called?
+A: Resignation | Pink slip | Memo | Resume
+Src: https://en.wikipedia.org/wiki/Resignation
+Status: ok
+
+#5280
+; WAS: Which washi paper is mainly used for calligraphy? | Hanshi
+Q: Which crayon brand once came in a box of 64 with a sharpener?
+A: Crayola | Rose Art | Prang | Bic
+Src: https://en.wikipedia.org/wiki/Crayola
+Status: ok
+
+#5281
+; WAS: What is a group of desert traders called? | Caravan
+Q: What is a single-humped camel called?
+A: Dromedary | Bactrian | Llama | Alpaca
+Src: https://en.wikipedia.org/wiki/Dromedary
+Status: ok
+
+#5282
+; WAS: What is the last meeting of the year called? | Nokai
+Q: What do Scots call New Year's Eve?
+A: Hogmanay | Burns Night | Ceilidh | Boxing Day
+Src: https://en.wikipedia.org/wiki/Hogmanay
+Status: ok
+
+#5283
+; WAS: "Standing, a peony." What is she when sitting? | Botan
+Q: Someone very pretty is "pretty as a ____".
+A: Picture | Postcard | Painting | Peach
+Src: https://en.wiktionary.org/wiki/pretty_as_a_picture
+Status: ok
+
+#5284
+; WAS: "Standing, a peony." What is she when walking? | A lily
+Q: To spoil something by overdoing it is to "gild the ____".
+A: Lily | Rose | Daisy | Tulip
+Src: https://en.wiktionary.org/wiki/gild_the_lily
+Status: ok
+
+#5285
+; WAS: How is "kabocha" (pumpkin) written in kanji? | {jp:南}{jp:瓜}
+Q: What is a pumpkin carved for Halloween called?
+A: Jack-o'-lantern | Will-o'-wisp | Pumpkinhead | Scarecrow
+Src: https://en.wikipedia.org/wiki/Jack-o'-lantern
+Status: ok
+
+#5287
+; WAS: Which product may no longer be called "strong" in Japan? | Medicine
+Q: Which panel became required on US food packages in 1994?
+A: Nutrition Facts | Bar code | Price tag | Recipe
+Src: https://en.wikipedia.org/wiki/Nutrition_facts_label
+Status: ok
+
+#5288
+; WAS: What usually follows the ground-purifying ceremony? | Ridgepole
+Q: What is the ceremony for a building's highest beam?
+A: Topping out | Ribbon cutting | Groundbreaking | Housewarming
+Src: https://en.wikipedia.org/wiki/Topping_out
+Status: ok
+
+#5289
+; WAS: What was the tray used at formal meals called? | Hako-zen
+Q: Which piece of silverware goes to the left of the plate?
+A: Fork | Knife | Spoon | Ladle
+Src: https://en.wikipedia.org/wiki/Table_setting
+Status: ok
+
+#5290
+; WAS: Which month is "godless" since the gods go to Izumo? | October
+Q: Which month is named after the Roman god of doors?
+A: January | March | June | August
+Src: https://en.wikipedia.org/wiki/January
+Status: ok
+
+#5291
+; WAS: Which condolence envelope wording suits every religion? | Goreizen
+Q: What is the Irish gathering with the body before a funeral?
+A: Wake | Shiva | Vigil | Feast
+Src: https://en.wikipedia.org/wiki/Wake_(ceremony)
+Status: ok
+
+#5292
+; WAS: Where is George Tokoro's "Daytona Park"? | Machida
+Q: Which actor-racer sold his own salad dressing?
+A: Paul Newman | Steve McQueen | James Dean | Robert Redford
+Src: https://en.wikipedia.org/wiki/Newman's_Own
+Status: ok
+
+#5293
+; WAS: What was the everyday job of Edo's town firemen? | Steeplejack
+Q: What do firefighters slide down to reach their trucks?
+A: A pole | A rope | A ladder | A chute
+Src: https://en.wikipedia.org/wiki/Fireman's_pole
+Status: ok
+
+#5295
+; WAS: Which wood was used for Horyuji, over 1,000 years old? | Hinoki
+Q: Which wood are most major league baseball bats made of?
+A: Ash | Pine | Oak | Bamboo
+Src: https://en.wikipedia.org/wiki/Baseball_bat
+Status: ok
+
+#5297
+; WAS: Which word means "playing house" in Gifu? | Kubarigoto
+Q: Which kids' game has one player who is "It"?
+A: Tag | Hopscotch | Jacks | Marbles
+Src: https://en.wikipedia.org/wiki/Tag_(game)
+Status: ok
+
+#5298
+; WAS: What is getting a name from one's dance master called? | Natori
+Q: Which dancer was born Frederick Austerlitz?
+A: Fred Astaire | Gene Kelly | Bob Fosse | Sammy Davis Jr.
+Src: https://en.wikipedia.org/wiki/Fred_Astaire
+Status: ok
+
+#5301
+; WAS: Which honorific for the emperor means a god in human form? | Akitsukami
+Q: Which Egyptian king was worshiped as a living god?
+A: Pharaoh | Sultan | Shah | Tsar
+Src: https://en.wikipedia.org/wiki/Pharaoh
+Status: ok
+
+#5308
+; WAS: What is a heel as thin as a needle called in Japan? | Pin heel
+Q: What is a woman's very thin, high heel called?
+A: Stiletto | Wedge | Platform | Clog
+Src: https://en.wikipedia.org/wiki/Stiletto_heel
+Status: ok
+
+#5310
+; WAS: What are dried persimmons from Koshu called? | Korogaki
+Q: Which fruit fills a Fig Newton?
+A: Fig | Date | Prune | Apple
+Src: https://en.wikipedia.org/wiki/Fig_Newton
+Status: ok
+
+#5311
+; WAS: What rings at the Utsukushigahara Open-Air Museum? | Bell of Amore
+Q: Which famous bell in Philadelphia is cracked?
+A: Liberty Bell | Big Ben | Freedom Bell | Old Tom
+Src: https://en.wikipedia.org/wiki/Liberty_Bell
+Status: ok
+
+#5313
+; WAS: What is the lake monster sighted in Lake Ikeda called? | Issie
+Q: Which monster is said to live in Lake Champlain?
+A: Champ | Nessie | Ogopogo | Bessie
+Src: https://en.wikipedia.org/wiki/Champ_(folklore)
+Status: ok
+
+#5314
+; WAS: What is the wild man said to live in Hiroshima's hills? | Hibagon
+Q: Which ape-man is said to roam the Pacific Northwest?
+A: Bigfoot | Yeti | Chupacabra | Mothman
+Src: https://en.wikipedia.org/wiki/Bigfoot
+Status: ok
+
+#5316
+; WAS: Who is Japan's best-known UFO researcher? | Junichi Yaoi
+Q: Who hosted TV's "Unsolved Mysteries"?
+A: Robert Stack | Leonard Nimoy | Rod Serling | Jack Webb
+Src: https://en.wikipedia.org/wiki/Unsolved_Mysteries
+Status: ok
+
+#5318
+; WAS: What is used to clean train stations? | Sawdust
+Q: What does the red on a barber's pole stand for?
+A: Blood | Fire | Love | Wine
+Src: https://en.wikipedia.org/wiki/Barber's_pole
+Status: ok
+
+#5321
+; WAS: In old folk cures, how were swollen hemorrhoids treated? | With leeches
+Q: Which creatures did old doctors use to draw blood?
+A: Leeches | Ticks | Bats | Mosquitoes
+Src: https://en.wikipedia.org/wiki/Hirudotherapy
+Status: ok
+
+#5325
+; WAS: "Green leaves, a mountain cuckoo, and ____" for Edoites? | First bonito
+Q: Which bird lays the largest eggs?
+A: Ostrich | Emu | Eagle | Swan
+Src: https://en.wikipedia.org/wiki/Common_ostrich
+Status: ok
+
+#5327
+; WAS: What are double doors that meet in the middle called? | Kannon-biraki
+Q: What are glass doors that open in the middle called?
+A: French doors | Dutch doors | Swing doors | Barn doors
+Src: https://en.wikipedia.org/wiki/French_door
+Status: ok
+
+#5332
+; WAS: Which "Express" said "Don't leave home without it"? | American
+Q: Which card's logo is two overlapping circles?
+A: MasterCard | Visa | Discover | Diners Club
+Src: https://en.wikipedia.org/wiki/Mastercard
+Status: ok
+
+#5339
+; WAS: A Japanese "gasoline stand" is a "gas ____" in the US. | Station
+Q: What do the British call gasoline?
+A: Petrol | Diesel | Benzine | Paraffin
+Src: https://en.wikipedia.org/wiki/Gasoline
+Status: ok
+
+#5344
+; WAS: What is another name for corn flakes? | Cereal
+Q: Which oat cereal is shaped like little O's?
+A: Cheerios | Froot Loops | Wheaties | Rice Krispies
+Src: https://en.wikipedia.org/wiki/Cheerios
+Status: ok

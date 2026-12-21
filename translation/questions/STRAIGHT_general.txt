@@ -10267,6 +10267,606 @@ A: Meridian | Date line | Greenwich | Moon
 Q: Which summer Kansai fish is prepared by "bone cutting"?
 A: Hamo | Eel | Monkfish | Herring
 
+#5246
+; JP: 「山がそこにあるから」という名言を残したマロニーはどこの国の人？ | イギリス / スイス / ブラジル / 韓国
+; K
+Q: Which country was Mallory, who said "Because it's there", from?
+A: Britain | Switzerland | Brazil | Korea
+
+#5247
+; JP: 「春眠暁を覚えず」と詠った、　　唐の詩人は？ | 孟浩然 / 李白 / 杜甫 / 魯迅
+; K
+Q: Which Tang poet wrote "In spring sleep, I miss the dawn"?
+A: Meng Haoran | Li Bai | Du Fu | Lu Xun
+
+#5248
+; JP: 「昭和軽薄体」という文体を、　　生み出した人は？ | 椎名誠 / 橋本治 / 高橋源一郎 / 筒井康隆
+; R
+Q: Who created the "Showa frivolous style" of writing?
+A: Makoto Shiina | Osamu Hashimoto | G. Takahashi | Y. Tsutsui
+
+#5249
+; JP: 「数学のノーベル賞」と呼ばれる　「フィールズ賞」を授賞したのは？ | 森重文 / 中松義郎 / 野口英世 / 江崎玲於奈
+; R
+Q: Who won the Fields Medal, "the Nobel of math"?
+A: Shigefumi Mori | Y. Nakamatsu | Hideyo Noguchi | Leo Esaki
+
+#5250
+; JP: 「星の王子様」の作者、サン・　　テグジュペリのもう一つの職業は？ | 飛行士 / 大統領 / 野球選手 / 銀行員
+; K
+Q: What was Saint-Exupery's other job, besides writing?
+A: Pilot | President | Baseball player | Banker
+
+#5251
+; JP: 「青二才」。アメリカでは、　　　「[?][?]色の角」？ | 緑 / 赤 / 黄 / 白
+; K
+Q: In English, a callow youth is a "____horn".
+A: Green | Red | Yellow | White
+
+#5252
+; JP: 「地球は巨大な一つの磁石である」と述べたイギリスの物理学者は？ | ギルバート / ウィルソン / デリカット / サンコン
+; K
+Q: Which English physicist said "the Earth is a giant magnet"?
+A: Gilbert | Wilson | Delicatte | Sankon
+
+#5253
+; JP: 日本酒についての専門知識をもち料理との相性等を客に助言する人を？ | 酒匠 / 酒家 / 酒将 / 酒亭
+; R
+Q: What is an expert who advises guests on sake and food called?
+A: Sakasho | Sakaya | Sakasho-gun | Sakatei
+
+#5254
+; JP: 働け、もっと働け、あくまで働け！と言った、ドイツの政治家は？ | ビスマルク / ヒトラー / ルーデンドルフ / ベンツ
+; K
+Q: Who said "Work, work more, keep on working!"?
+A: Bismarck | Hitler | Ludendorff | Benz
+
+#5255
+; JP: 「風が吹けば桶屋が儲かる」。桶屋が儲かる前に増える動物は？ | ネズミ / カラス / ネコ / イノシシ
+; R
+Q: "When the wind blows, coopers profit." What multiplies first?
+A: Rats | Crows | Cats | Boars
+
+#5256
+; JP: 「防災白書」を発行する官庁は？ | 国土庁 / 消防庁 / 環境庁 / 総務庁
+; R
+Q: Which agency publishes Japan's white paper on disasters?
+A: Land Agency | Fire Agency | Env. Agency | Mgmt. Agency
+
+#5257
+; JP: 歴代の徳川将軍の内、５５人もの　子供をもうけたのは？ | 家斉 / 家綱 / 家光 / 家康
+; R
+Q: Which Tokugawa shogun fathered 55 children?
+A: Ienari | Ietsuna | Iemitsu | Ieyasu
+
+#5258
+; JP: １５歳の誕生日に眠りに落ち１００年後に王子のキスで目覚める姫は？ | いばら姫 / ねむり姫 / 白雪姫 / ばあや姫
+; K
+Q: Which princess sleeps at 15 and wakes 100 years later?
+A: Briar Rose | Sleeping Girl | Snow White | Nanny Princess
+
+#5259
+; JP: １７７８年に開場した、イタリアのミラノにある有名なオペラ劇場は？ | スカラ座 / オペラ座 / ミラノ座 / ナポリ座
+; K
+Q: Which famous Milan opera house opened in 1778?
+A: La Scala | Opera Garnier | Milan Hall | Naples Hall
+
+#5260
+; JP: １８６４年に建設され長崎県に現存する日本最古のカトリック教会は？ | 大浦天主堂 / 浦上天主堂 / ニコライ堂 / グラヴァー天主堂
+; R
+Q: Which Nagasaki church, built in 1864, is Japan's oldest?
+A: Oura | Urakami | Nikolai-do | Glover
+
+#5261
+; JP: １９４０年代後半、ビッグバンに　よる宇宙起源説を提唱した学者は？ | ガモフ / ホーキング / マックスウェル / アインシュタイン
+; K
+Q: Who proposed the Big Bang origin of the universe in the 1940s?
+A: Gamow | Hawking | Maxwell | Einstein
+
+#5262
+; JP: １９８４年に国立文楽劇場が作られた文楽発祥の地は？ | 大阪 / 名古屋 / 東京 / 金沢
+; R
+Q: Bunraku's birthplace got a national theater in 1984. Where?
+A: Osaka | Nagoya | Tokyo | Kanazawa
+
+#5263
+; JP: １９９１年１２月８日ソ連の消滅に関して行った宣言は？ | ブレスト宣言 / スラブ宣言 / アルアマタ宣言 / モスクワ宣言
+; K - usually called the Belovezha Accords, signed near Brest
+Q: What was the Dec. 8, 1991 declaration ending the USSR?
+A: Brest | Slavic | Alma-Ata | Moscow
+
+#5264
+; JP: １９９１年に発足した「婦人警察官白バイ小隊」の通称は？ | クィーンスターズ / サンエンジェルス / ピンクレディース / プリティピンクス
+; R
+Q: What was the women's police motorcycle team of 1991 called?
+A: Queen Stars | Sun Angels | Pink Ladies | Pretty Pinks
+
+#5265
+; JP: １９９２年に廃刊となった、１５１年の歴史を持つイギリスの雑誌は？ | パンチ / キック / チョップ / ヘッドバット
+; K
+Q: Which 151-year-old British magazine closed in 1992?
+A: Punch | Kick | Chop | Headbutt
+
+#5266
+; JP: １９９２年に「国際数学オリンピック」が開催された都市は？ | モスクワ / ソウル / バルセロナ / 東京
+; K
+Q: Which city hosted the 1992 Math Olympiad?
+A: Moscow | Seoul | Barcelona | Tokyo
+
+#5267
+; JP: １９９２年のデータで、世界で最も出生率の低い国は？ | イタリア / 日本 / フランス / インド
+; K
+Q: In 1992 data, which country had the lowest birth rate?
+A: Italy | Japan | France | India
+
+#5268
+; JP: １９９２年に秋山豊寛さんが、ベーリング海横断に成功した乗り物は？ | 熱気球 / 飛行船 / ハンググライダー / 風船
+; R - unverified
+Q: In 1992, what did Toyohiro Akiyama cross the Bering Sea in?
+A: Hot-air balloon | Airship | Hang glider | Balloon
+
+#5269
+; JP: １９９４年三重県・志摩にオープンした村は？ | スペイン村 / 忍者村 / ブラジル村 / 韓国村
+; R
+Q: Which "village" opened in Shima, Mie, in 1994?
+A: Spain Village | Ninja Village | Brazil Village | Korea Village
+
+#5270
+; JP: １９世紀後半、ポスターを芸術に迄向上した南仏貴族出身の画家は？ | ロートレック / ミュシャ / ゴーギャン / マネ
+; K
+Q: Which noble-born painter made posters into art in the 1890s?
+A: Lautrec | Mucha | Gauguin | Manet
+
+#5271
+; JP: ３００余りの古墳がある、西都原　古墳郡はどこにある？ | 宮崎県 / 佐賀県 / 京都府 / 奈良県
+; R
+Q: Where are the Saitobaru burial mounds, over 300 of them?
+A: Miyazaki | Saga | Kyoto | Nara
+
+#5272
+; JP: ３歳から１０歳までの子供が着る　和服の大きさを何という？ | 四つ身 / 三つ身 / 五つ身 / 六つ身
+; R
+Q: What is the kimono size for children aged 3 to 10 called?
+A: Yotsumi | Mitsumi | Itsutsumi | Mutsumi
+
+#5273
+; JP: ３枚以上つながった切手の俗称は？ | ストリップ / ピンク / ソープ / アダルト
+; K
+Q: What are 3 or more joined stamps commonly called?
+A: Strip | Pink | Soap | Adult
+
+#5274
+; JP: ９９番目の元素名の基となった、　天才科学者は？ | アインシュタイン / ホーキング / ニュートン / キュリー
+; K
+Q: Which genius scientist names element 99?
+A: Einstein | Hawking | Newton | Curie
+
+#5275
+; JP: “ジュピター”とは何星の事？ | 木星 / 金星 / 火星 / 水星
+; R
+Q: In Japanese, Jupiter is the "____ star".
+A: Wood | Gold | Fire | Water
+
+#5276
+; JP: 組織の中での正式交付の事を、　　何という？ | 辞令 / 開示 / 訓戒 / 辞表
+; R
+Q: What is an official written notice of appointment called?
+A: Jirei | Kaiji | Kunkai | Jihyo
+
+#5277
+; JP: 一般的に実りの季節といえば、　　次のどれに該当する？ | 秋 / 冬 / 晩夏 / 早春
+; K
+Q: Which season is usually called the season of harvest?
+A: Autumn | Winter | Late summer | Early spring
+
+#5278
+; JP: ミロのビーナスが発見されたのは？ | ミロス島 / クレタ島 / ミロク島 / クレマ島
+; K
+Q: Where was the Venus de Milo found?
+A: Milos | Crete | Miroku | Crema
+
+#5279
+; JP: 山頂等から見た、眼下に広がる、　雲の層を何という？ | 雲海 / 空海 / 雲波 / 雲龍
+; K
+Q: What is a layer of clouds seen below from a peak called?
+A: Sea of clouds | Kukai | Cloud waves | Cloud dragon
+
+#5280
+; JP: 習字の時に主に用いられる和紙の事を何という？ | 半紙 / 習紙 / 墨紙 / 和三盆
+; R
+Q: Which washi paper is mainly used for calligraphy?
+A: Hanshi | Shushi | Bokushi | Wasanbon
+
+#5281
+; JP: 砂漠の行商隊の事を何という？ | キャラバン / キャメロン / キャラメル / スカウト
+; K
+Q: What is a group of desert traders called?
+A: Caravan | Cameron | Caramel | Scout
+
+#5282
+; JP: 一年の納めの会を何という？ | 納会 / 宴会 / 総会 / 年会
+; R
+Q: What is the last meeting of the year called?
+A: Nokai | Enkai | Sokai | Nenkai
+
+#5283
+; JP: 物の例えで“立てばシャクヤク”　といえば、座れば何という？ | ボタン / タドン / ズサン / ヒガン
+; R
+Q: "Standing, a peony." What is she when sitting?
+A: Botan | Tadon | Zusan | Higan
+
+#5284
+; JP: 物の例えで“立てばシャクヤク”　といえば、歩く姿は何という？ | ユリの花 / バラの花 / 雪女 / 鬼ババア
+; R
+Q: "Standing, a peony." What is she when walking?
+A: A lily | A rose | Yuki-onna | Onibaba
+
+#5285
+; JP: “カボチャ”を漢字で書いた物は　どれ？ | 南瓜 / 西瓜 / 北瓜 / 南流石
+; R
+Q: How is "kabocha" (pumpkin) written in kanji?
+A: {jp:南}{jp:瓜} | {jp:西}{jp:瓜} | {jp:北}{jp:瓜} | {jp:南}{jp:流}{jp:石}
+
+#5286
+; JP: ラグビーボールは最初何で作った物だった？ | 豚の膀胱 / 犬の脳 / 牛の胃袋 / 人間の腸
+; K
+Q: What were rugby balls first made of?
+A: Pig's bladder | Dog's brain | Cow's stomach | Human gut
+
+#5287
+; JP: 現在、商品名に強力と付けられない商品は次のうちのどれ？ | 薬 / 菓子 / 殺虫剤 / 洗剤
+; R - unverified
+Q: Which product may no longer be called "strong" in Japan?
+A: Medicine | Sweets | Bug spray | Detergent
+
+#5288
+; JP: 通常地鎮祭の後に行われるのは何？ | 上棟式 / 竣工式 / 落成式 / 披露宴
+; R
+Q: What usually follows the ground-purifying ceremony?
+A: Ridgepole | Completion | Opening | Reception
+
+#5289
+; JP: 昔、正式な席で使ったお膳を、　　何と呼ぶ？ | ハコ膳 / ハマ膳 / オノ膳 / ハナ膳
+; R
+Q: What was the tray used at formal meals called?
+A: Hako-zen | Hama-zen | Ono-zen | Hana-zen
+
+#5290
+; JP: 神様が出雲へ行っていなくなる事から神無月と名付けられたのは何月？ | １０月 / １１月 / １２月 / ８月
+; R
+Q: Which month is "godless" since the gods go to Izumo?
+A: October | November | December | August
+
+#5291
+; JP: すべての宗教に通用する香典袋の　表書きは？ | 御霊前 / 御香典 / 御悔やみ / 御仏前
+; R
+Q: Which condolence envelope wording suits every religion?
+A: Goreizen | Gokoden | Gokuyami | Gobutsuzen
+
+#5292
+; JP: 所ジョージ監修で作られた、「デイトナパーク」はどこにある？ | 町田市 / 所沢市 / 川崎市 / 川口市
+; R
+Q: Where is George Tokoro's "Daytona Park"?
+A: Machida | Tokorozawa | Kawasaki | Kawaguchi
+
+#5293
+; JP: その昔、町火消しは、普段何をしていた人たち？ | 鳶職 / 神主 / 博徒 / ヤクザ
+; R
+Q: What was the everyday job of Edo's town firemen?
+A: Steeplejack | Priest | Gambler | Yakuza
+
+#5294
+; JP: 中国で皇帝に仕える為、男性のシンボルを切った人の事を何と呼んだ？ | カンガン / センバ / タマナシ / イカンガ
+; K
+Q: What were men castrated to serve China's emperor called?
+A: Eunuchs | Senba | Tamanashi | Ikanga
+
+#5295
+; JP: 建立されて千年以上たつ、法隆寺　本殿に使用された材木は何？ | ひのき / つげ / 竹 / 松
+; R
+Q: Which wood was used for Horyuji, over 1,000 years old?
+A: Hinoki | Boxwood | Bamboo | Pine
+
+#5296
+; JP: 次のうち、スウィート・ルームの　意味で正しい物はどれ？ | ひと揃いの / お菓子の家 / 重要な / 蜜蜂の巣
+; K
+Q: What does "suite" mean, as in a hotel suite?
+A: A set | Candy house | Important | Beehive
+
+#5297
+; JP: 岐阜県でママゴトを表す言葉は、　次のうちのどれ？ | クバリゴト / コメイジリ / ガッサンサン / オジママ
+; R
+Q: Which word means "playing house" in Gifu?
+A: Kubarigoto | Komeijiri | Gassansan | Ojimama
+
+#5298
+; JP: 踊りの師匠から名前をもらう事を　何という？ | なとり / せんどう / わくい / あだち
+; R
+Q: What is getting a name from one's dance master called?
+A: Natori | Sendo | Wakui | Adachi
+
+#5299
+; JP: 「子馬の尻尾」という意味をもつ　髪型は？ | ポニーテール / ボブカット / リーゼント / アイパー
+; K
+Q: Which hairstyle's name means "a little horse's tail"?
+A: Ponytail | Bob cut | Regent | Punch perm
+
+#5300
+; JP: ベルトや靴の紐を通す為にあけた　穴を何という？ | はとめ / かぎさき / ピンフォール / 紐通し
+; K
+Q: What are the holes for belts or shoelaces called?
+A: Eyelets | Kagizaki | Pinfall | Lace holes
+
+#5301
+; JP: 次のうち、天皇の尊敬語でこの世に姿を現した神を意味する語は？ | あきつかみ / はるつかみ / なつつかみ / ふゆつかみ
+; R
+Q: Which honorific for the emperor means a god in human form?
+A: Akitsukami | Harutsukami | Natsutsukami | Fuyutsukami
+
+#5302
+; JP: インド産の生地で、デニムに似た　物といえばどれ？ | ダンガリー / シャンブレー / ヒッコリー / タータン
+; K
+Q: Which fabric from India is a lot like denim?
+A: Dungaree | Chambray | Hickory | Tartan
+
+#5303
+; JP: 元素記号ではＰＴ。貴金属として　有名な、この元素の名前は何？ | プラチナ / 真珠 / ルビー / ガーネット
+; K
+Q: Its symbol is Pt. Which precious metal is it?
+A: Platinum | Pearl | Ruby | Garnet
+
+#5304
+; JP: 竹や籐等で編んだバッグや篭の事を何という？ | バスケット / ビスケット / クリケット / ネットバック
+; K
+Q: What is a bag woven of bamboo or rattan called?
+A: Basket | Biscuit | Cricket | Net bag
+
+#5305
+; JP: 次のうち、カウボーイがホコリよけに使った物はどれ？ | バンダナ / キルト / ネッカチーフ / ダッフル
+; K
+Q: What did cowboys use to keep out the dust?
+A: Bandana | Kilt | Neckerchief | Duffel
+
+#5306
+; JP: 「窒息させる」という意味のある　服飾品は何？ | チョーカー / ネクタイ / ティアラ / カッターシャツ
+; K
+Q: Which accessory's name means "one who strangles"?
+A: Choker | Necktie | Tiara | Dress shirt
+
+#5307
+; JP: 親指の部分だけが分かれている手袋を何という？ | ミトン / ムトン / マトン / ムートン
+; K
+Q: What is a glove with only the thumb separate called?
+A: Mitten | Muton | Mutton | Mouton
+
+#5308
+; JP: 針の様に細いヒールの事を、　　　何という？ | ピンヒール / ニードルヒール / カットヒール / プリックヒール
+; R
+Q: What is a heel as thin as a needle called in Japan?
+A: Pin heel | Needle heel | Cut heel | Prick heel
+
+#5309
+; JP: ボクシングでよく使われる言葉で、腕の長さの事を何という？ | リーチ / ジャブ / レングス / キドニー
+; K
+Q: In boxing, what is the length of the arm called?
+A: Reach | Jab | Length | Kidney
+
+#5310
+; JP: 甲州産の渋柿を原料にした干し柿を何という？ | コロガキ / コノガキ / イシガキ / コラガキ
+; R
+Q: What are dried persimmons from Koshu called?
+A: Korogaki | Konogaki | Ishigaki | Koragaki
+
+#5311
+; JP: 美ヶ原高原美術館で鳴っているのは何？ | アモーレの鐘 / ラセーヌの星 / みちのく一人旅 / ゴング
+; R
+Q: What rings at the Utsukushigahara Open-Air Museum?
+A: Bell of Amore | Star of Seine | Michinoku | A gong
+
+#5312
+; JP: その奇妙な風体から名が付いた、　雄が出産する海中生物は何？ | タツノオトシゴ / カマドウマ / ムツゴロウ / シオマネキ
+; K
+Q: Which odd-shaped sea creature has the males give birth?
+A: Seahorse | Camel cricket | Mudskipper | Fiddler crab
+
+#5313
+; JP: 鹿児島県・池田湖で目撃され、話題になった首長竜の呼び名は何？ | イッシー / ネッシー / クッシー / アッシー
+; R
+Q: What is the lake monster sighted in Lake Ikeda called?
+A: Issie | Nessie | Kussie | Assie
+
+#5314
+; JP: 広島の山奥に住んでいるといわれる野人は、何と呼ばれている？ | ヒバゴン / ヒロゴン / ヒロポン / ヒロリン
+; R
+Q: What is the wild man said to live in Hiroshima's hills?
+A: Hibagon | Hirogon | Hiropon | Hirorin
+
+#5315
+; JP: 当時の技術では作れないと言われる不思議な創造物を何という？ | Ｏパーツ / ＵＭＡ / ＵＦＯ / Ｐパーツ
+; K
+Q: What are mysterious objects too advanced for their era?
+A: OOPArts | UMA | UFO | P-parts
+
+#5316
+; JP: 日本でのＵＦＯ研究の第一人者と　いえば誰？ | 矢追純一 / 大槻教授 / 宜保愛子 / 吉村作治
+; R
+Q: Who is Japan's best-known UFO researcher?
+A: Junichi Yaoi | Prof. Otsuki | Aiko Gibo | S. Yoshimura
+
+#5317
+; JP: マッコウクジラの糞の色は？ | 赤 / 緑 / グレー / コバルトブルー
+; K - unverified
+Q: What color is sperm whale dung?
+A: Red | Green | Gray | Cobalt blue
+
+#5318
+; JP: 駅の掃除に使われているものは？ | おが屑 / カンナ屑 / 灯油 / 飼料
+; R
+Q: What is used to clean train stations?
+A: Sawdust | Wood shavings | Kerosene | Feed
+
+#5319
+; JP: ナゲットとは本来どういう意味？ | 貴金属の塊 / 重要なもの / さつまいも / 唐揚げ
+; K
+Q: What did "nugget" originally mean?
+A: Lump of metal | Something vital | Sweet potato | Fried chicken
+
+#5320
+; JP: 手術で近視を治すという今話題の　術法の名前は？ | ＲＫ法 / ＰＫ法 / ＦＫ法 / ＧＫ法
+; K
+Q: What is the much-talked-about surgery to fix nearsightedness?
+A: RK | PK | FK | GK
+
+#5321
+; JP: 昔、“痔”の民間療法で、膨らんだイボの治療法は、次のうちのどれ？ | ヒルに吸わせる / 指でつぶす / 犬に舐ませる / 糸でちぎる
+; R
+Q: In old folk cures, how were swollen hemorrhoids treated?
+A: With leeches | By squeezing | A dog's lick | With thread
+
+#5322
+; JP: みかんを食べ過ぎると手が黄色く　なるのは何が原因？ | カロチン / 肝臓が悪化 / 体温の変化 / 皮膚の溶解
+; K
+Q: Eating too many mandarins turns hands yellow. Why?
+A: Carotene | Bad liver | Body heat | Skin melting
+
+#5323
+; JP: うるしを触るとかぶれるが、　　　何の成分の作用か？ | ウルシオール / インドメタシン / カブレオール / シトロマイセン
+; K
+Q: Which substance in lacquer trees causes the rash?
+A: Urushiol | Indomethacin | Kabureol | Citromycin
+
+#5324
+; JP: 次のうち、大きなものは全長９ｍにもなる大型の蛇はどれ？ | アナコンダ / ハブ / キングコブラ / ヒャッポダ
+; K
+Q: Which big snake can grow up to 9 meters long?
+A: Anaconda | Habu | King cobra | Hyappoda
+
+#5325
+; JP: 江戸っ子が大好きな物で“目に青葉山ホトトギス”に続く物は何？ | 初鰹 / 春鰹 / 土佐鰹 / 焼き鰹
+; R
+Q: "Green leaves, a mountain cuckoo, and ____" for Edoites?
+A: First bonito | Spring bonito | Tosa bonito | Grilled bonito
+
+#5326
+; JP: フランス国旗の三色が示す物は自由・平等と、後一つは何？ | 博愛 / 勝利 / 友情 / 爆殺
+; K
+Q: The French flag stands for liberty, equality and what?
+A: Fraternity | Victory | Friendship | Bombing
+
+#5327
+; JP: 左右二枚の扉が中央で合わさる様に作った開き戸を何という？ | 観音開き / 大黒開き / 弁天開き / 大股開き
+; R
+Q: What are double doors that meet in the middle called?
+A: Kannon-biraki | Daikoku-biraki | Benten-biraki | Omata-biraki
+
+#5328
+; JP: アルファベットとはどんな言葉を　並べた造語？ | アルファとベータ / アホとバカ / アレフとベスパ / アッカンとベー
+; K
+Q: Which two words make up the word "alphabet"?
+A: Alpha and beta | Aho and baka | Aleph and Vespa | Akkan and be
+
+#5329
+; JP: 映画のアカデミー賞に匹敵するブロードウェイ演劇の年間賞は？ | トニー賞 / グラミー賞 / ブルーリボン賞 / ＣＢＣ賞
+; K
+Q: Which Broadway award is like the movies' Academy Awards?
+A: Tony | Grammy | Blue Ribbon | CBC
+
+#5330
+; JP: アイボリーとは何色の事を指す？ | 象牙色 / 純白色 / 肌色 / 黒色
+; K
+Q: What color is ivory?
+A: Elephant tusk | Pure white | Skin color | Black
+
+#5331
+; JP: 最初にアメリカに渡った人達の生活を何・アメリカンという？ | アーリー / ビギナー / ファースト / ニュー
+; K
+Q: The life of America's first settlers is "____ American".
+A: Early | Beginner | First | New
+
+#5332
+; JP: 「出かける時は忘れずに」のＣＭで有名なのは、何エキスプレス？ | アメリカン / シシリアン / オリエント / スーパー
+; K
+Q: Which "Express" said "Don't leave home without it"?
+A: American | Sicilian | Orient | Super
+
+#5333
+; JP: 解説もして、司会もする報道番組の要の人を何という？ | アンカーマン / レポーター / プロデューサー / ＡＤ
+; K
+Q: What is the key person who hosts and explains the news?
+A: Anchorman | Reporter | Producer | AD
+
+#5334
+; JP: アメリカの“陸軍仕官学校”は、　ウエスト[?][?]と呼ばれる？ | ポイント / １３ / ガード / パンパン
+; K
+Q: The US Military Academy is called "West ____".
+A: Point | 13 | Guard | Panpan
+
+#5335
+; JP: 表紙を飾ればスターの証といわれる米国のファッション雑誌は？ | ヴォーグ / プレイボーイ / コスモポリタン / 主婦の友
+; K
+Q: Which fashion magazine's cover makes you a star in the US?
+A: Vogue | Playboy | Cosmopolitan | Shufu no Tomo
+
+#5336
+; JP: 世界的な通信社で各新聞社の分担金で運営される非営利組織の名は？ | ＡＰ / ＵＰ / ＰＰ / ＩＢＭ
+; K
+Q: Which news agency is a nonprofit owned by its newspapers?
+A: AP | UP | PP | IBM
+
+#5337
+; JP: 米国に居住した小数民族を指す言葉で料理にも使われる名前は？ | エスニック / エニックス / アスミック / エスパルス
+; K
+Q: Which word for minority peoples is also used for food?
+A: Ethnic | Enix | Asmik | S-Pulse
+
+#5338
+; JP: 次のうち、アウトドアシューズで、有名な世界的チェーン店は？ | Ｌ．Ｌ．ビーン / ナイキ / Ｂ．Ｂ．キング / アシックス
+; K
+Q: Which of these is a famous outdoor shoe chain?
+A: L.L. Bean | Nike | B.B. King | Asics
+
+#5339
+; JP: 日本ではガソリンスタンド。では、アメリカではガス何と呼ぶ？ | ステーション / スタンド / サプライヤー / バイヤー
+; R
+Q: A Japanese "gasoline stand" is a "gas ____" in the US.
+A: Station | Stand | Supplier | Buyer
+
+#5340
+; JP: アメリカで最も権威のある世論調査機関の名前は？ | ギャロップ / キャロット / ダンロップ / ギャートルズ
+; K
+Q: What is the most respected US opinion poll company?
+A: Gallup | Carrot | Dunlop | Gyatoruzu
+
+#5341
+; JP: 「コスモス」の著者カール・セーガンの職業は？ | 天文学者 / プロレスラー / 植物学者 / コスモ石油会長
+; K
+Q: What was Carl Sagan, author of "Cosmos"?
+A: Astronomer | Pro wrestler | Botanist | Cosmo Oil chief
+
+#5342
+; JP: 複合企業体という意味の合併・吸収で巨大化する企業を何という？ | コングロマリット / トラスト / コンツェルン / ヨシモトニアン
+; K
+Q: What is a giant company built by mergers called?
+A: Conglomerate | Trust | Konzern | Yoshimotonian
+
+#5343
+; JP: ダイエットと対をなす、能動的機能回復訓練、わかり易くいうと何？ | シェイプアップ / ビルドアップ / セットアップ / ホールドアップ
+; K
+Q: Besides dieting, what is active training to get fit called?
+A: Shape-up | Build-up | Set-up | Hold-up
+
+#5344
+; JP: コーンフレークの別名は？ | シリアル / シリコン / リアル / マニュアル
+; K
+Q: What is another name for corn flakes?
+A: Cereal | Silicon | Real | Manual
+
+#5345
+; JP: 仮想経験する事を何という？ | シミュレーション / ロールプレイング / シューティング / アクション
+; K
+Q: What is the word for a pretend experience?
+A: Simulation | Role-playing | Shooting | Action
+
 ; ---- General knowledge, tier 3 ----
 #5442
 Q: What is Saigon, in former South Vietnam, called now?
