@@ -1923,6 +1923,102 @@ A: Expo '70 | Nishikyogoku | Osaka Castle | Nagai Stadium
 Q: Which team won the first stage of the 1993 J.League?
 A: Antlers | Verdy | S-Pulse | Flugels
 
+#0320
+; JP: ジュビロ磐田のＦＷで、愛称ゴン　といえば？ | 中山雅史 / スキラッチ / 森下申一 / 中山儀助
+; R
+Q: Which Jubilo Iwata forward is nicknamed "Gon"?
+A: M. Nakayama | Schillaci | S. Morishita | G. Nakayama
+
+#0321
+; JP: サッカーＷ杯予選後に全日本監督を勇退したジュビロの監督といえば？ | オフト / 森 / ファルカン / 清雲
+; R
+Q: Which ex-Japan coach went on to manage Jubilo?
+A: Ooft | Mori | Falcao | Seiun
+
+#0322
+; JP: 広島の高木や川崎の永井らの、一流サッカー選手を輩出する高校は？ | 国見 / 鹿児島実 / 島原商 / 沖縄水産
+; R
+Q: Which high school produced pro soccer stars Takagi and Nagai?
+A: Kunimi | Kagoshima Jitsu | Shimabara Sho | Okinawa Suisan
+
+#0323
+; JP: サッカーで、点取り屋のことを　　何という？ | ストライカー / ファイター / ポインター / ガリ勉君
+; K
+Q: In soccer, what is a goal scorer called?
+A: Striker | Fighter | Pointer | Nerd
+
+#0324
+; JP: 横浜フリューゲルスのＧＫで、　　レゲェ君といえば？ | 森　敦彦 / 下川健一 / ハーフナー / 前川和也
+; R
+Q: Which Yokohama Flugels goalie is called "Reggae-kun"?
+A: Atsuhiko Mori | K. Shimokawa | Haffner | Kazuya Maekawa
+
+#0325
+; JP: レンタル選手第一号として、浦和に移った、元ヴェルディのＭＦは？ | 菊原志郎 / 浅野哲也 / 加藤　久 / ラモス
+; R
+Q: Which ex-Verdy midfielder became the first loan player, to Urawa?
+A: Shiro Kikuhara | Tetsuya Asano | Hisashi Kato | Ramos
+
+#0326
+; JP: アメフトチームの愛称で、京大は　ギャングスターズ。では日大は何？ | フェニックス / バッカニアズ / ビルズ / バッファローズ
+; R
+Q: Kyoto Univ. football team is the Gangsters. Nihon Univ. is?
+A: Phoenix | Buccaneers | Bills | Buffaloes
+
+#0327
+; JP: アメフトは一回の攻撃で[?][?]ヤード進めば、次の攻撃権を得られる？ | １０ / ８ / １ / ５
+; K
+Q: In American football, how many yards earn a new first down?
+A: 10 | 8 | 1 | 5
+
+#0328
+; JP: アメフトで、パス成功のことを　　パス・[?][?]という？ | コンプリート / インコンプリート / オーケー / キャッチ
+; K
+Q: In American football, a caught pass is a pass ____.
+A: Completion | Incompletion | OK | Catch
+
+#0329
+; JP: アメフトでフィールドゴールによる得点は、[?][?]点？ | ３ / ２ / １ / ６
+; K - localized: repeats localized #0008
+Q: In American football, how many points is a field goal?
+A: 3 | 2 | 1 | 6
+
+#0330
+; JP: ９４年現在、ジョー・モンタナが　所属するチームは？ | チーフス / ４９ｅｒ’Ｓ / バッカニアーズ / オイラーズ
+; K
+Q: As of 1994, which team does Joe Montana play for?
+A: Chiefs | 49ers | Buccaneers | Oilers
+
+#0331
+; JP: アメフトの学生日本一を東西の代表が争う試合を[?][?]ボールという？ | 甲子園 / 後楽園 / ライス / サラダ
+; R
+Q: Which bowl game decides Japan's college football title?
+A: Koshien Bowl | Korakuen Bowl | Rice Bowl | Salad Bowl
+
+#0332
+; JP: アメフトで学生と社会人の代表同士が戦う試合を[?][?]ボールという？ | ライス / 甲子園 / オレンジ / ローズ
+; R
+Q: In Japan, which bowl game has college play pro football?
+A: Rice Bowl | Koshien Bowl | Orange Bowl | Rose Bowl
+
+#0333
+; JP: 本名をチャド・ローエン、　　　　幕内最長身の力士のシコ名は？ | 曙 / 高見山 / 琴天太 / 星安出寿
+; K
+Q: Which sumo wrestler was born Chad Rowan?
+A: Akebono | Takamiyama | Kotoamaterasu | Hoshiandesu
+
+#0334
+; JP: 日本のスピードスケート選手で、　初めて五輪のメダルをとったのは？ | 北沢欣二 / 黒岩彰 / 井上悟 / 宮部保範
+; R - the winner is Yoshihiro Kitazawa; the original's answer reads "Kinji"
+Q: Who won Japan's first Olympic speed skating medal?
+A: Y. Kitazawa | Akira Kuroiwa | Satoru Inoue | Yasunori Miyabe
+
+#0335
+; JP: サッカーで、ペレ得意のオーバー　ヘッドキックは何シュートだった？ | バイシクル / スパイラル / バナナ / タイガー
+; K
+Q: Pele's famous overhead kick was what kind of shot?
+A: Bicycle | Spiral | Banana | Tiger
+
 ; ---- Sports, tier 2 ----
 #0336
 Q: In which country is Albertville, host of the 1992 Winter Games?
@@ -2394,6 +2490,102 @@ A: Stayer | Nagaiyer | Longest | Hustler
 Q: Racehorses are mainly Thoroughbreds and which breed?
 A: Arab | Mixed | Texas | French
 
+#0416
+; JP: 競馬の「馬番連勝」。１枚の馬券に表記できるのは何通りまで？ | ５通り / ８通り / ６通り / １０通り
+; R
+Q: How many combos can one "umaren" horse racing ticket hold?
+A: 5 | 8 | 6 | 10
+
+#0417
+; JP: 相撲協会の理事は誰？ | 出羽海親方 / 陣幕親方 / 北ノ海親方 / 藤島親方
+; R
+Q: Who is a director of the Japan Sumo Association?
+A: Dewanoumi | Jinmaku | Kitanoumi | Fujishima
+
+#0418
+; JP: 次のうち、芝のコートで行われる　テニスの大会は？ | 全英 / 全米 / 全豪 / 全仏
+; K
+Q: Which of these tennis majors is played on grass?
+A: Wimbledon | US Open | Aussie Open | French Open
+
+#0419
+; JP: 大相撲で、十両以上は８勝勝ち越しですが、幕下以下は何勝？ | ４勝 / １５勝 / ６勝 / ８勝
+; R
+Q: How many wins make a winning record below sumo's juryo?
+A: 4 | 15 | 6 | 8
+
+#0420
+; JP: 相撲で、力士が突っ張りの稽古に　使う柱を？ | 鉄砲柱 / 張り柱 / 大黒柱 / 殴り柱
+; R
+Q: What is the post sumo wrestlers use to practice thrusting?
+A: Teppo pillar | Hari pillar | Daikoku pillar | Punching pillar
+
+#0421
+; JP: 大相撲の技で「ピポットスロー」と英語で言われる技は？ | うっちゃり / 体落し / ねこだまし / またわり
+; R
+Q: Which sumo move is called a "pivot throw" in English?
+A: Utchari | Taiotoshi | Nekodamashi | Matawari
+
+#0422
+; JP: 大相撲の人気力士・旭道山の　　　ニックネームは？ | 南海のハブ / 南海のインド象 / 南海のクジラ / 南海のトド
+; R
+Q: What is sumo star Kyokudozan's nickname?
+A: South Sea Habu | S. Sea Elephant | South Sea Whale | South Sea Lion
+
+#0423
+; JP: 大相撲の痩せ型力士「そっぷ」の　語源といわれるのは？ | スープ / イソップ物語 / 石鹸 / 空豆
+; R
+Q: Thin sumo wrestlers are "soppu". Where is this said to come from?
+A: Soup | Aesop's Fables | Soap | Broad beans
+
+#0424
+; JP: 大相撲の太り形力士「あんこ」の　語源といわれるものは？ | アンコウ / ダルマ / 饅頭 / あんころ餅
+; R
+Q: Fat sumo wrestlers are "anko". Where is this said to come from?
+A: Anglerfish | Daruma | Manju | Ankoro mochi
+
+#0425
+; JP: 大相撲、智ノ花の本名は？ | 成松伸哉 / 花田光司 / 山田太郎 / 塩田八十助
+; R
+Q: What is sumo wrestler Tomonohana's real name?
+A: S. Narimatsu | Koji Hanada | Taro Yamada | Yasosuke Shioda
+
+#0426
+; JP: 卓球で、台の端をかすったボールのことをなんと呼ぶ？ | エッジボール / ロスボール / ラッキーボール / カットボール
+; K
+Q: In table tennis, what is a ball that clips the table's edge?
+A: Edge ball | Loss ball | Lucky ball | Cut ball
+
+#0427
+; JP: 本当にある、相撲の決まり手は？ | つまどり / くまどり / さみどり / こまどり
+; R
+Q: Which of these is a real sumo winning move?
+A: Tsumadori | Kumadori | Samidori | Komadori
+
+#0428
+; JP: 野球で、投手が盗塁やスクイズを　警戒して故意に投げる捨て球を？ | ウエストボール / フォアボール / ネックボール / ピンボール
+; K
+Q: In baseball, what is a pitch thrown wide on purpose?
+A: Waste pitch | Four balls | Neck ball | Pinball
+
+#0429
+; JP: 日本が、冬季オリンピックに　　　初参加した大会は？ | サンモリッツ / サラエボ / カルガリ / リレハンメル
+; K
+Q: Japan first took part in the Winter Olympics at which Games?
+A: St. Moritz | Sarajevo | Calgary | Lillehammer
+
+#0430
+; JP: サッカーＷ杯アメリカ大会で大活躍のルーマニアの指令塔といえば？ | ハジ / バジ / タジ / マジ
+; K
+Q: Who was Romania's playmaking star at World Cup USA '94?
+A: Hagi | Bagi | Tagi | Magi
+
+#0431
+; JP: Ｗ杯アメリカ大会で初勝利を獲得した後、準決勝まで進んだチームは？ | ブルガリア / スウェーデン / イタリア / デンマーク
+; K
+Q: Which team got its first World Cup win in 1994?
+A: Bulgaria | Sweden | Italy | Denmark
+
 ; ---- Sports, tier 3 ----
 #0432
 ; JP: ’９２年の皐月賞、日本ダービーを逃げきった馬の名前は？ | ミホノブルボン / ミホシンザン / ライスシャワー / トウカイテイオー
@@ -2673,6 +2865,102 @@ A: Konishiki | Futabayama | Asashio | Kimenzan
 Q: What is sumo wrestler Mainoumi's real name?
 A: Shuhei Nagao | Masato Koizumi | S. Namioka | H. Matsuzawa
 
+#0480
+; JP: 大相撲の用語で、１日おきに勝ち、白星と黒星が交互に並ぶことを？ | ヌケヌケ / トビトビ / マタマタ / シロクロ
+; R
+Q: In sumo, what are wins and losses on alternate days called?
+A: Nukenuke | Tobitobi | Matamata | Shirokuro
+
+#0481
+; JP: 投手として、１シーズン９完封勝利の記録を持つ大リーグの強打者は？ | Ｂ・ルース / Ｗ・クロマティ / Ｈ・アーロン / Ｎ・ライアン
+; K
+Q: Which slugger once pitched 9 shutouts in a season?
+A: Babe Ruth | W. Cromartie | Hank Aaron | Nolan Ryan
+
+#0482
+; JP: 日本の競馬史上、初の三冠牝馬に　なった馬の名前は？ | メジロラモーヌ / メジロセリーヌ / メジロライアン / メジロラーマ
+; R
+Q: Which horse was Japan's first Fillies' Triple Crown winner?
+A: Mejiro Ramonu | Mejiro Serene | Mejiro Ryan | Mejiro Rama
+
+#0483
+; JP: 日本競馬界で、「皇帝」と言われた７冠馬は？ | シンボリルドルフ / ハイセイコー / トウカイテイオー / ライスシャワー
+; R
+Q: Which 7-time G1 winner is called "the Emperor"?
+A: Symboli Rudolf | Haiseiko | Tokai Teio | Rice Shower
+
+#0484
+; JP: 悲運の名馬テンポイントが、　　　１９７８年に骨折したレースは？ | 日経新春杯 / 有馬記念 / 報知杯弥生賞 / 金杯
+; R
+Q: In which race did Ten Point break its leg in 1978?
+A: Nikkei Shinshun | Arima Kinen | Yayoi Sho | Kinpai
+
+#0485
+; JP: 普通スクラムに加わらないラグビーのポジションは？ | スクラムハーフ / ロック / プロップ / ナンバー８
+; K
+Q: Which rugby position does not join a normal scrum?
+A: Scrum half | Lock | Prop | Number 8
+
+#0486
+; JP: 本名エドソン・アランテス・ド・ナシメントというサッカーの神様は？ | ペレ / マラドーナ / ジーコ / ベッケンバウアー
+; K
+Q: Which soccer legend's real name is Edson Arantes do Nascimento?
+A: Pele | Maradona | Zico | Beckenbauer
+
+#0487
+; JP: 木村健吾、小林邦昭らと新日正規軍に立ち向かう平成維震軍首領は？ | 越中詩郎 / 馳浩 / 武藤敬司 / 藤波辰爾
+; R
+Q: Who leads the Heisei Ishingun against New Japan's regulars?
+A: Shiro Koshinaka | Hiroshi Hase | Keiji Muto | T. Fujinami
+
+#0488
+; JP: 野球の「ボーク」は別の競技で使われていた用語だが、その競技とは？ | 馬術 / フェンシング / アーチェリー / クロッケー
+; K - unverified
+Q: Baseball's "balk" first came from which other sport?
+A: Horse riding | Fencing | Archery | Croquet
+
+#0489
+; JP: 有酸素運動は「エアロビクス」。　では無酸素運動のことを何という？ | アネロビクス / アクロビクス / ノネロビクス / レアロビクス
+; K
+Q: If aerobic exercise is "aerobics", anaerobic is what?
+A: Anaerobics | Acrobics | Nonerobics | Rarerobics
+
+#0490
+; JP: 「我が人生のホームラン」という　本を書いたのは、誰の母親？ | 秋山幸二 / 長島茂雄 / 王貞治 / 清原和博
+; R - unverified
+Q: "Home Run of My Life" is by which player's mother?
+A: Koji Akiyama | S. Nagashima | Sadaharu Oh | K. Kiyohara
+
+#0491
+; JP: アルベールビル五輪・男子回転で、トンバの五輪Ｖ２を阻止したのは？ | ヤッゲ / シュナイダー / ニエミネン / 三浦雄一郎
+; K
+Q: Who stopped Tomba's 2nd slalom gold at Albertville 1992?
+A: Jagge | Schneider | Nieminen | Yuichiro Miura
+
+#0492
+; JP: １９５６年、冬季五輪で日本人初のメダリストとなったのは？ | 猪谷千春 / 笠谷幸生 / 黒岩彰 / 松山千春
+; R
+Q: Who became Japan's first Winter Olympic medalist in 1956?
+A: Chiharu Igaya | Yukio Kasaya | Akira Kuroiwa | C. Matsuyama
+
+#0493
+; JP: 札幌五輪７０ｍ級ジャンプで、　　金をとったのは笠谷幸生、銀は誰？ | 金野昭二 / 青池清二 / 秋元博 / 東輝
+; R
+Q: At Sapporo 1972, Kasaya won the 70 m jump. Who took silver?
+A: Akitsugu Konno | Seiji Aochi | Hiroshi Akimoto | Teru Azuma
+
+#0494
+; JP: ラグビーのオーストラリアチームの愛称は？ | ワラビーズ / オールブラッグス / スプリングボクス / ビルズ
+; K
+Q: What is Australia's rugby team called?
+A: Wallabies | All Blacks | Springboks | Bills
+
+#0495
+; JP: 野球のバット。最も太い部分の太さは直径何センチ以内？ | ７センチ / ６．５センチ / ８センチ / ７．５センチ
+; K - the limit was 2.75 in (about 7 cm) in 1995
+Q: How thick may a baseball bat be at its thickest?
+A: 7 cm | 6.5 cm | 8 cm | 7.5 cm
+
 ; ---- Sports, tier 4 ----
 #0496
 ; JP: １９９２年に誕生した、読売巨人軍・桑田投手の子供の名前は？ | 真樹 / 真直 / 真人 / 真道
@@ -2856,3 +3144,99 @@ A: 21 | 20 | 22 | 23
 ; R - Tatsunami
 Q: Which stable was the great yokozuna Futabayama from?
 A: Tatsunami | Futagoyama | Takasago | Dewanoumi
+
+#0528
+; JP: 新体操の団体競技は何人で行なう？ | ６人 / ７人 / ８人 / ５人
+; K - unverified; groups were cut from 6 to 5 around this time
+Q: How many gymnasts make up a rhythmic gymnastics group?
+A: 6 | 7 | 8 | 5
+
+#0529
+; JP: 水泳のメドレーの種目のスタートはどの泳ぎから？ | 背泳ぎ / バタフライ / クロール / 平泳ぎ
+; K
+Q: Which stroke starts a swimming medley relay?
+A: Backstroke | Butterfly | Freestyle | Breaststroke
+
+#0530
+; JP: 水球の１クォーターは何分？ | ７分 / ８分 / ９分 / １０分
+; K - 7 minutes in 1995; later 8
+Q: How long is one quarter in water polo?
+A: 7 min | 8 min | 9 min | 10 min
+
+#0531
+; JP: 大リーグのフリーエージェント制で対象選手は在籍何年？ | ６年 / ５年 / ３年 / ４年
+; K
+Q: How many years of service make an MLB player a free agent?
+A: 6 | 5 | 3 | 4
+
+#0532
+; JP: 大相撲で、力士が勝負に勝つことを海の生き物に例えて？ | イカ / カツオ / エビ / タイ
+; R - unverified
+Q: In sumo, winning is likened to which sea creature?
+A: Squid | Bonito | Shrimp | Sea bream
+
+#0533
+; JP: 大相撲の懸賞は２６本が最高だが、栃ノ海と誰の取り組み？ | 大鵬 / 若ノ花 / 千代の富士 / 双葉山
+; R
+Q: The 26-prize sumo record bout was Tochinoumi against whom?
+A: Taiho | Wakanohana | Chiyonofuji | Futabayama
+
+#0534
+; JP: 大相撲の第１代横綱は？ | 明石 / 綾川 / 丸山 / 谷風
+; R
+Q: Who was sumo's first yokozuna?
+A: Akashi | Ayagawa | Maruyama | Tanikaze
+
+#0535
+; JP: 第１８回オリンピック・東京大会の日本の金メダル獲得数は？ | １６個 / ７個 / １８個 / ２２個
+; K
+Q: How many golds did Japan win at the 1964 Tokyo Olympics?
+A: 16 | 7 | 18 | 22
+
+#0536
+; JP: 第１回オリンピック・アテネ大会で行われたのは何種目？ | ７ / ８ / ９ / ６
+; K - FIXED: the original's answer is 7; 1896 Athens had 9 sports
+Q: How many sports were held at the first Olympics in Athens?
+A: 9 | 8 | 7 | 6
+
+#0537
+; JP: 卓球のボールの回転は最高で１秒間に、どれ位に達するといわれる？ | １８０回転 / １５０回転 / １４０回転 / １９０回転
+; K - unverified
+Q: About how fast can a table tennis ball spin, per second?
+A: 180 turns | 150 turns | 140 turns | 190 turns
+
+#0538
+; JP: 日本が初参加したオリンピックは、第５回のどこでの大会か？ | ストックホルム / パリ / ローマ / ヘルシンキ
+; K
+Q: Japan's first Olympics were the 5th Games, held where?
+A: Stockholm | Paris | Rome | Helsinki
+
+#0539
+; JP: 日本のプロ野球史上、第１号の　　逆転満塁ホームランを打ったのは？ | 川上哲治 / 青田昇 / 水原茂 / 別所穀彦
+; R
+Q: Who hit Japan's first go-ahead grand slam?
+A: T. Kawakami | Noboru Aota | S. Mizuhara | T. Bessho
+
+#0540
+; JP: 日本のプロ野球選手で、　　　　　「最高殊勲賞」第１号といえば？ | 沢村英治 / 川上哲治 / 苅田久徳 / 鶴岡一人
+; R
+Q: Who was Japanese pro baseball's first MVP?
+A: Eiji Sawamura | T. Kawakami | Hisanori Karita | Kazuto Tsuruoka
+
+#0541
+; JP: 日本の競馬で決められているムチの長さは何センチ以内？ | ７０ｃｍ / ８０ｃｍ / ９０ｃｍ / ６０ｃｍ
+; R
+Q: How long may a jockey's whip be in Japanese racing?
+A: 70 cm | 80 cm | 90 cm | 60 cm
+
+#0542
+; JP: 日本プロ野球、最多勝利打点の　　最高記録保持者は？ | バース / 落合博満 / ブライアント / 掛布雅之
+; R
+Q: Who holds Japan's record for game-winning RBIs in a season?
+A: Bass | H. Ochiai | Bryant | Masayuki Kakefu
+
+#0543
+; JP: 馬上で球を打ち合う球技「ポロ」、試合中１チームは何人？ | ４人 / ５人 / ６人 / ７人
+; K
+Q: How many players does a polo team have on the field?
+A: 4 | 5 | 6 | 7

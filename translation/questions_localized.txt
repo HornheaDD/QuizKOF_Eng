@@ -3065,6 +3065,76 @@ A: None (strike) | Braves | Blue Jays | Expos
 Src: https://en.wikipedia.org/wiki/1994_World_Series
 Status: ok
 
+#0320
+; WAS: Which Jubilo Iwata forward is nicknamed "Gon"? | M. Nakayama
+Q: Which red-bearded defender starred for the US at USA '94?
+A: Alexi Lalas | Tony Meola | Eric Wynalda | Tab Ramos
+Src: https://en.wikipedia.org/wiki/Alexi_Lalas
+Status: ok
+
+#0321
+; WAS: Which ex-Japan coach went on to manage Jubilo? | Ooft
+Q: Which team won the NHL's Stanley Cup in June 1995?
+A: Devils | Red Wings | Flyers | Blackhawks
+Src: https://en.wikipedia.org/wiki/1995_Stanley_Cup_Finals
+Status: ok
+
+#0322
+; WAS: Which high school produced pro soccer stars Takagi and Nagai? | Kunimi
+Q: Which college football team is the "Cornhuskers"?
+A: Nebraska | Iowa | Kansas | Oklahoma
+Src: https://en.wikipedia.org/wiki/Nebraska_Cornhuskers_football
+Status: ok
+
+#0324
+; WAS: Which Yokohama Flugels goalie is called "Reggae-kun"? | Atsuhiko Mori
+Q: Which Colombian goalie was famed for his scorpion kick?
+A: Higuita | Valderrama | Asprilla | Rincon
+Src: https://en.wikipedia.org/wiki/René_Higuita
+Status: ok
+
+#0325
+; WAS: Which ex-Verdy midfielder became the first loan player, to Urawa? | Shiro Kikuhara
+Q: Which NBA center is nicknamed "the Admiral"?
+A: David Robinson | P. Ewing | H. Olajuwon | Shaq O'Neal
+Src: https://en.wikipedia.org/wiki/David_Robinson_(basketball)
+Status: ok
+
+#0326
+; WAS: Kyoto Univ. football team is the Gangsters. Nihon Univ. is? | Phoenix
+Q: Which NFL team plays its home games at Lambeau Field?
+A: Packers | Bears | Vikings | Lions
+Src: https://en.wikipedia.org/wiki/Lambeau_Field
+Status: ok
+
+#0329
+; WAS: In American football, how many points is a field goal? | 3
+Q: In American football, how many points is a safety worth?
+A: 2 | 1 | 3 | 6
+Src: https://en.wikipedia.org/wiki/Safety_(gridiron_football_score)
+Status: ok
+
+#0331
+; WAS: Which bowl game decides Japan's college football title? | Koshien Bowl
+Q: Which college bowl game is played in Pasadena?
+A: Rose Bowl | Orange Bowl | Sugar Bowl | Cotton Bowl
+Src: https://en.wikipedia.org/wiki/Rose_Bowl_Game
+Status: ok
+
+#0332
+; WAS: In Japan, which bowl game has college play pro football? | Rice Bowl
+Q: What is the NFL's all-star game called?
+A: Pro Bowl | Super Bowl | Rose Bowl | Star Bowl
+Src: https://en.wikipedia.org/wiki/Pro_Bowl
+Status: ok
+
+#0334
+; WAS: Who won Japan's first Olympic speed skating medal? | Y. Kitazawa
+Q: Which US speed skater won at last in 1994, after 1988 falls?
+A: Dan Jansen | Eric Heiden | Bonnie Blair | Johann Koss
+Src: https://en.wikipedia.org/wiki/Dan_Jansen
+Status: ok
+
 ; ---- Sports tier 2 (#0337-#0375): JRA racing, high school baseball, J.League, NPB, and repeats of #0164/#0187/#0210 -> Western sport
 #0337
 ; WAS: Which horse beat Biwa Hayahide in the 1993 Arima Kinen? | Tokai Teio
@@ -3336,6 +3406,76 @@ A: Conn Smythe | Hart Trophy | Vezina Trophy | Art Ross Trophy
 Src: https://en.wikipedia.org/wiki/Conn_Smythe_Trophy
 Status: ok
 
+#0416
+; WAS: How many combos can one "umaren" horse racing ticket hold? | 5
+Q: What is a perfect score in ten-pin bowling?
+A: 300 | 200 | 250 | 360
+Src: https://en.wikipedia.org/wiki/Perfect_game_(bowling)
+Status: ok
+
+#0417
+; WAS: Who is a director of the Japan Sumo Association? | Dewanoumi
+Q: Gary Bettman became commissioner of which league in 1993?
+A: NHL | NBA | NFL | MLB
+Src: https://en.wikipedia.org/wiki/Gary_Bettman
+Status: ok
+
+#0419
+; WAS: How many wins make a winning record below sumo's juryo? | 4
+Q: In tennis, how many games must you win to take a set?
+A: 6 | 4 | 5 | 7
+Src: https://en.wikipedia.org/wiki/Tennis_scoring_system
+Status: ok
+
+#0420
+; WAS: What is the post sumo wrestlers use to practice thrusting? | Teppo pillar
+Q: In boxing, what is the small, fast punching bag called?
+A: Speed bag | Heavy bag | Sandbag | Jab bag
+Src: https://en.wikipedia.org/wiki/Punching_bag
+Status: ok
+
+#0421
+; WAS: Which sumo move is called a "pivot throw" in English? | Utchari
+Q: Which pro wrestler's finishing move is the Atomic Leg Drop?
+A: Hulk Hogan | Randy Savage | Ric Flair | Bret Hart
+Src: https://en.wikipedia.org/wiki/Hulk_Hogan
+Status: ok
+
+#0422
+; WAS: What is sumo star Kyokudozan's nickname? | South Sea Habu
+Q: What was boxer Roberto Duran's nickname?
+A: Hands of Stone | Iron Fist | Hitman | Manassa Mauler
+Src: https://en.wikipedia.org/wiki/Roberto_Durán
+Status: ok
+
+#0423
+; WAS: Thin sumo wrestlers are "soppu". Where is this said to come from? | Soup
+Q: In golf, which club is used on the green?
+A: Putter | Driver | Wedge | Iron
+Src: https://en.wikipedia.org/wiki/Putter
+Status: ok
+
+#0424
+; WAS: Fat sumo wrestlers are "anko". Where is this said to come from? | Anglerfish
+Q: Which boxer is nicknamed "the Real Deal"?
+A: E. Holyfield | Riddick Bowe | Lennox Lewis | Michael Moorer
+Src: https://en.wikipedia.org/wiki/Evander_Holyfield
+Status: ok
+
+#0425
+; WAS: What is sumo wrestler Tomonohana's real name? | S. Narimatsu
+Q: What is golfer Tiger Woods's real first name?
+A: Eldrick | Edward | Elliot | Eric
+Src: https://en.wikipedia.org/wiki/Tiger_Woods
+Status: ok
+
+#0427
+; WAS: Which of these is a real sumo winning move? | Tsumadori
+Q: Which of these is a real wrestling hold?
+A: Half nelson | Half wellington | Half drake | Half lincoln
+Src: https://en.wikipedia.org/wiki/Nelson_hold
+Status: ok
+
 ; ---- Sports tier 3 (#0432-#0479): NPB, puroresu, J.League, sumo, JRA racing and repeats of #0106 -> US sport, golf, soccer
 #0432
 ; WAS: Which front-runner won the 1992 Satsuki Sho and Derby? | Mihono Bourbon
@@ -3526,6 +3666,62 @@ A: Deion Sanders | Bo Jackson | Jerry Rice | Emmitt Smith
 Src: https://en.wikipedia.org/wiki/Deion_Sanders
 Status: ok
 
+#0480
+; WAS: In sumo, what are wins and losses on alternate days called? | Nukenuke
+Q: In cricket, what is a score of zero called?
+A: Duck | Love | Nil | Egg
+Src: https://en.wikipedia.org/wiki/Duck_(cricket)
+Status: ok
+
+#0482
+; WAS: Which horse was Japan's first Fillies' Triple Crown winner? | Mejiro Ramonu
+Q: Which Swede won Wimbledon five years in a row (1976-80)?
+A: Bjorn Borg | Stefan Edberg | Mats Wilander | Ivan Lendl
+Src: https://en.wikipedia.org/wiki/Björn_Borg
+Status: ok
+
+#0483
+; WAS: Which 7-time G1 winner is called "the Emperor"? | Symboli Rudolf
+Q: Which NHL star is nicknamed "Super Mario"?
+A: Mario Lemieux | Mark Messier | Jaromir Jagr | Steve Yzerman
+Src: https://en.wikipedia.org/wiki/Mario_Lemieux
+Status: ok
+
+#0484
+; WAS: In which race did Ten Point break its leg in 1978? | Nikkei Shinshun
+Q: A hip injury in 1991 ended which two-sport star's NFL career?
+A: Bo Jackson | Deion Sanders | Walter Payton | Eric Dickerson
+Src: https://en.wikipedia.org/wiki/Bo_Jackson
+Status: ok
+
+#0487
+; WAS: Who leads the Heisei Ishingun against New Japan's regulars? | Shiro Koshinaka
+Q: Which pro wrestler is called "the Heartbreak Kid"?
+A: Shawn Michaels | Bret Hart | Razor Ramon | Diesel
+Src: https://en.wikipedia.org/wiki/Shawn_Michaels
+Status: ok
+
+#0490
+; WAS: "Home Run of My Life" is by which player's mother? | Koji Akiyama
+Q: Which tennis great's memoir is "Days of Grace"?
+A: Arthur Ashe | Jimmy Connors | John McEnroe | Bjorn Borg
+Src: https://en.wikipedia.org/wiki/Arthur_Ashe
+Status: ok
+
+#0492
+; WAS: Who became Japan's first Winter Olympic medalist in 1956? | Chiharu Igaya
+Q: Which American skater won Olympic gold in 1948 and 1952?
+A: Dick Button | Scott Hamilton | Brian Boitano | Hayes Jenkins
+Src: https://en.wikipedia.org/wiki/Dick_Button
+Status: ok
+
+#0493
+; WAS: At Sapporo 1972, Kasaya won the 70 m jump. Who took silver? | Akitsugu Konno
+Q: Which British ski jumper was nicknamed "the Eagle"?
+A: Eddie Edwards | Matti Nykanen | Jens Weissflog | Espen Bredesen
+Src: https://en.wikipedia.org/wiki/Michael_Edwards_(ski_jumper)
+Status: ok
+
 #0496
 ; WAS: What did Giants pitcher Kuwata name his son, born in 1992? | Masaki
 Q: Which MLB star played in the 1990 outfield with his father?
@@ -3650,6 +3846,55 @@ Status: ok
 Q: Which NHL team did Wayne Gretzky join in his 1988 trade?
 A: LA Kings | Edmonton Oilers | St. Louis Blues | NY Rangers
 Src: https://en.wikipedia.org/wiki/The_Trade_(ice_hockey)
+Status: ok
+
+#0532
+; WAS: In sumo, winning is likened to which sea creature? | Squid
+Q: Which NHL team, founded in 1991, is named after a fish?
+A: Sharks | Penguins | Mighty Ducks | Whalers
+Src: https://en.wikipedia.org/wiki/San_Jose_Sharks
+Status: ok
+
+#0533
+; WAS: The 26-prize sumo record bout was Tochinoumi against whom? | Taiho
+Q: In which country did Ali fight Foreman in 1974?
+A: Zaire | Nigeria | Ghana | Kenya
+Src: https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle
+Status: ok
+
+#0534
+; WAS: Who was sumo's first yokozuna? | Akashi
+Q: Who was baseball's first Commissioner?
+A: K. M. Landis | Ford Frick | Happy Chandler | Bowie Kuhn
+Src: https://en.wikipedia.org/wiki/Kenesaw_Mountain_Landis
+Status: ok
+
+#0539
+; WAS: Who hit Japan's first go-ahead grand slam? | T. Kawakami
+Q: Who hit the first grand slam in World Series history?
+A: Elmer Smith | Babe Ruth | Ty Cobb | Tris Speaker
+Src: https://en.wikipedia.org/wiki/Elmer_Smith
+Status: ok
+
+#0540
+; WAS: Who was Japanese pro baseball's first MVP? | Eiji Sawamura
+Q: Who won baseball's first Cy Young Award in 1956?
+A: Don Newcombe | Whitey Ford | Warren Spahn | Sandy Koufax
+Src: https://en.wikipedia.org/wiki/Cy_Young_Award
+Status: ok
+
+#0541
+; WAS: How long may a jockey's whip be in Japanese racing? | 70 cm
+Q: How long is a cricket pitch?
+A: 22 yards | 20 yards | 24 yards | 18 yards
+Src: https://en.wikipedia.org/wiki/Cricket_pitch
+Status: ok
+
+#0542
+; WAS: Who holds Japan's record for game-winning RBIs in a season? | Bass
+Q: In 1995, Cal Ripken broke whose consecutive games record?
+A: Lou Gehrig | Babe Ruth | Ty Cobb | Joe DiMaggio
+Src: https://en.wikipedia.org/wiki/Cal_Ripken_Jr.
 Status: ok
 
 ; ---- Anime & manga
