@@ -16285,3 +16285,318 @@ Q: Which oat cereal is shaped like little O's?
 A: Cheerios | Froot Loops | Wheaties | Rice Krispies
 Src: https://en.wikipedia.org/wiki/Cheerios
 Status: ok
+
+#5350
+; WAS: What is the hearty miso soup with chunks of carp called? | Koikoku
+Q: Which Louisiana stew is thickened with okra?
+A: Gumbo | Chowder | Chili | Goulash
+Src: https://en.wikipedia.org/wiki/Gumbo
+Status: ok
+
+#5351
+; WAS: Riddle: which "kappa" surprises no one in town? | Raincoat
+Q: What do the British call a raincoat, after its inventor?
+A: Mackintosh | Burberry | Anorak | Parka
+Src: https://en.wikipedia.org/wiki/Raincoat
+Status: ok
+
+#5352
+; WAS: "Musk", "Prince" and "Yubari" bring to mind which fruit? | Melon
+Q: Which melon has pale green flesh and a smooth rind?
+A: Honeydew | Cantaloupe | Watermelon | Casaba
+Src: https://en.wikipedia.org/wiki/Honeydew_(melon)
+Status: ok
+
+#5353
+; WAS: Which of these does bread have, in Japanese? | Ears
+Q: What is the end slice of a loaf of bread called?
+A: The heel | The toe | The knee | The elbow
+Src: https://en.wiktionary.org/wiki/heel
+Status: ok
+
+#5354
+; WAS: What was faked 479 times in Korea? | 10,000-yen bill
+Q: Which US coin is worth ten cents?
+A: Dime | Nickel | Penny | Quarter
+Src: https://en.wikipedia.org/wiki/Dime_(United_States_coin)
+Status: ok
+
+#5357
+; WAS: The film "A Class to Remember" is set in a ____ school. | Night
+Q: Which TV teacher taught the "Sweathogs"?
+A: Mr. Kotter | Mr. Belding | Mr. Feeny | Mr. Hall
+Src: https://en.wikipedia.org/wiki/Welcome_Back,_Kotter
+Status: ok
+
+#5359
+; WAS: Going over budget is said to make what "come out"? | Legs
+Q: A business losing money is "in the ____".
+A: Red | Black | Blue | Pink
+Src: https://en.wiktionary.org/wiki/in_the_red
+Status: ok
+
+#5360
+; WAS: What is "ginger" in English? | Shoga
+Q: Which pink pickle is served with sushi?
+A: Ginger | Radish | Garlic | Onion
+Src: https://en.wikipedia.org/wiki/Gari_(ginger)
+Status: ok
+
+#5361
+; WAS: "A homeless one lives in a pregnant belly": who eats a lot? | Pregnant women
+Q: Someone with a huge appetite "eats like a ____".
+A: Horse | Bird | Mouse | Cat
+Src: https://en.wiktionary.org/wiki/eat_like_a_horse
+Status: ok
+
+#5362
+; WAS: By old saying, who must not eat autumn eggplant? | Daughter-in-law
+Q: Whose cow was blamed for the Great Chicago Fire?
+A: Mrs. O'Leary | Mrs. Murphy | Mrs. Kelly | Mrs. Doyle
+Src: https://en.wikipedia.org/wiki/Great_Chicago_Fire
+Status: ok
+
+#5364
+; WAS: Talk of what makes the demons laugh? | Next year
+Q: "Speak of the ____, and he shall appear."
+A: Devil | Angel | Wolf | King
+Src: https://en.wiktionary.org/wiki/speak_of_the_devil
+Status: ok
+
+#5365
+; WAS: Riddle: what can a lazy man sell while taking breaks? | Oil
+Q: Someone who stays up late is a "night ____".
+A: Owl | Hawk | Bat | Crow
+Src: https://en.wiktionary.org/wiki/night_owl
+Status: ok
+
+#5366
+; WAS: Who can call up the spirits of the dead at Osorezan? | Itako
+Q: Which board game is said to cause family arguments?
+A: Monopoly | Scrabble | Clue | Sorry
+Src: https://en.wikipedia.org/wiki/Monopoly_(game)
+Status: ok
+
+#5367
+; WAS: Riddle: who hides under first-floor boards? | Strong man
+Q: Riddle: what has keys but can't open locks?
+A: A piano | A jail | A car | A map
+Src: https://en.wikipedia.org/wiki/Piano
+Status: ok
+
+#5368
+; WAS: Riddle: which tool is old as soon as it's made? | Sieve
+Q: Riddle: what has hands but can't clap?
+A: A clock | A glove | A statue | A robot
+Src: https://en.wikipedia.org/wiki/Clock
+Status: ok
+
+#5371
+; WAS: What are raised seats for watching a play called? | Sajiki
+Q: What are the cheap, open seats at a ballpark called?
+A: Bleachers | Box seats | Dugout | Bullpen
+Src: https://en.wikipedia.org/wiki/Bleacher
+Status: ok
+
+#5373
+; WAS: Riddle: which legendary creature can you meet at a sushi bar? | Kappa
+Q: Riddle: what has a head and a tail but no body?
+A: A coin | A snake | A comet | A kite
+Src: https://en.wikipedia.org/wiki/Coin_flipping
+Status: ok
+
+#5374
+; WAS: Which radio station broadcasts English 24 hours a day? | FEN
+Q: Which radio network broadcasts for US troops overseas?
+A: AFN | BBC | NPR | CNN
+Src: https://en.wikipedia.org/wiki/American_Forces_Network
+Status: ok
+
+#5376
+; WAS: Riddle: which flowers bloom all over pachinko halls? | Tulips
+Q: Which flower caused a wild price bubble in 1630s Holland?
+A: Tulip | Rose | Daisy | Orchid
+Src: https://en.wikipedia.org/wiki/Tulip_mania
+Status: ok
+
+#5377
+; WAS: What is "udetate-fuse" in English? | Push-up
+Q: Which exercise, lying on your back, works the stomach?
+A: Sit-up | Push-up | Chin-up | Jumping jack
+Src: https://en.wikipedia.org/wiki/Sit-up
+Status: ok
+
+#5380
+; WAS: In horse riding, where do you put your feet? | Stirrups
+Q: Which riding style uses a big saddle with a horn?
+A: Western | English | Dressage | Polo
+Src: https://en.wikipedia.org/wiki/Western_saddle
+Status: ok
+
+#5386
+; WAS: What is the last line of a joke called in English? | Punch line
+Q: What is a joke repeated all through a show called?
+A: Running gag | Sight gag | One-liner | Pun
+Src: https://en.wikipedia.org/wiki/Running_gag
+Status: ok
+
+#5394
+; WAS: "Hate the monk, and you'll hate even his ____." | Robe
+Q: Don't "throw the baby out with the ____".
+A: Bathwater | Diaper | Crib | Blanket
+Src: https://en.wiktionary.org/wiki/throw_the_baby_out_with_the_bathwater
+Status: ok
+
+#5395
+; WAS: Which autumn red leaf is likened to a baby's hand? | Momiji
+Q: What do "leaf peepers" travel to New England to see?
+A: Fall colors | Tulips | Whales | Snow
+Src: https://en.wikipedia.org/wiki/Leaf_peeping
+Status: ok
+
+#5396
+; WAS: Which maker's computers are the PC-9801 series? | NEC
+Q: Which company makes the ThinkPad laptop?
+A: IBM | Compaq | Dell | Apple
+Src: https://en.wikipedia.org/wiki/ThinkPad
+Status: ok
+
+#5397
+; WAS: What is a spring party under the cherry trees called? | Hanami
+Q: Which city's cherry trees were a 1912 gift from Tokyo?
+A: Washington | Boston | Chicago | Seattle
+Src: https://en.wikipedia.org/wiki/National_Cherry_Blossom_Festival
+Status: ok
+
+#5398
+; WAS: What is the capital of Argentina? | Buenos Aires
+Q: What is the capital of Brazil?
+A: Brasilia | Rio de Janeiro | Sao Paulo | Buenos Aires
+Src: https://en.wikipedia.org/wiki/Brasília
+Status: ok
+
+#5400
+; WAS: In the 3-way standoff, it's frog, snake and what? | Slug
+Q: In rock-paper-scissors, what beats rock?
+A: Paper | Scissors | Rock | Nothing
+Src: https://en.wikipedia.org/wiki/Rock_paper_scissors
+Status: ok
+
+#5401
+; WAS: Which bird is on Papua New Guinea's flag? | Paradise bird
+Q: Which bird is on the back of the US quarter?
+A: Eagle | Turkey | Owl | Dove
+Src: https://en.wikipedia.org/wiki/Quarter_(United_States_coin)
+Status: ok
+
+#5403
+; WAS: On which island stands the Statue of Liberty? | Liberty Island
+Q: Which island was the gateway for US immigrants?
+A: Ellis Island | Staten Island | Long Island | Rhode Island
+Src: https://en.wikipedia.org/wiki/Ellis_Island
+Status: ok
+
+#5404
+; WAS: Uncle Jam made Anpanman. Who made Pinocchio? | Geppetto
+Q: In Disney's "Pinocchio", who carves the puppet?
+A: Geppetto | Stromboli | Jiminy | Figaro
+Src: https://en.wikipedia.org/wiki/Pinocchio_(1940_film)
+Status: ok
+
+#5405
+; WAS: Which country is the folk dance "Mayim Mayim" from? | Israel
+Q: Which dance comes from Bohemia, now Czech?
+A: Polka | Tango | Flamenco | Waltz
+Src: https://en.wikipedia.org/wiki/Polka
+Status: ok
+
+#5406
+; WAS: Which of these grasses is real? | Kazunoko-gusa
+Q: Which grass gives Kentucky its nickname?
+A: Bluegrass | Crabgrass | Ryegrass | Switchgrass
+Src: https://en.wikipedia.org/wiki/Poa_pratensis
+Status: ok
+
+#5408
+; WAS: What are the monster-shaped spouts of Notre-Dame called? | Gargoyles
+Q: What is the carved figure on a ship's bow called?
+A: Figurehead | Gargoyle | Mascot | Totem
+Src: https://en.wikipedia.org/wiki/Figurehead_(object)
+Status: ok
+
+#5409
+; WAS: Napoleon, Takasago, Hinode and Sato Nishiki are kinds of? | Cherries
+Q: What kind of fruit is a Granny Smith?
+A: Apple | Pear | Plum | Grape
+Src: https://en.wikipedia.org/wiki/Granny_Smith
+Status: ok
+
+#5416
+; WAS: Which tropical fruit is written {jp:蕃}{jp:瓜}{jp:樹} in kanji? | Papaya
+Q: Which fruit is called "pawpaw" in some countries?
+A: Papaya | Mango | Guava | Durian
+Src: https://en.wikipedia.org/wiki/Papaya
+Status: ok
+
+#5417
+; WAS: "O-esu", the tug-of-war cheer, comes from which language? | French
+Q: What do sailors shout when pulling a rope together?
+A: Heave-ho | Ahoy | Mayday | Avast
+Src: https://en.wiktionary.org/wiki/heave-ho
+Status: ok
+
+#5422
+; WAS: Ooka Tadasuke's Nishi-Ohira domain was in which prefecture? | Aichi
+Q: Which judge called himself "the Law West of the Pecos"?
+A: Roy Bean | Isaac Parker | Wyatt Earp | Doc Holliday
+Src: https://en.wikipedia.org/wiki/Roy_Bean
+Status: ok
+
+#5423
+; WAS: In the Edo era, what did a "13 shop" sell? | Combs
+Q: Which shop's sign is three golden balls?
+A: Pawn | Barber | Baker | Tailor
+Src: https://en.wikipedia.org/wiki/Pawnbroker
+Status: ok
+
+#5440
+; WAS: What is on board JR East's "Hokutosei" sleeper train? | Rental videos
+Q: Which famous train runs from London to Edinburgh?
+A: Flying Scotsman | Super Chief | Blue Comet | Silver Bullet
+Src: https://en.wikipedia.org/wiki/Flying_Scotsman_(train)
+Status: ok
+
+#5441
+; WAS: "Noshi" on gift wrapping is short for what? | Noshi-awabi
+Q: What is the big shopping day after Thanksgiving?
+A: Black Friday | Boxing Day | Good Friday | Labor Day
+Src: https://en.wikipedia.org/wiki/Black_Friday_(shopping)
+Status: ok
+
+#5443
+; WAS: By saying, what is lucky for a bride to meet on her way? | A funeral
+Q: A bride wears "something old, something new" and what color?
+A: Blue | Red | Gold | Green
+Src: https://en.wikipedia.org/wiki/Something_old
+Status: ok
+
+#5445
+; WAS: Which flower is designed into Japan's Order of Culture? | Tachibana
+Q: Which flower is a national symbol of Wales?
+A: Daffodil | Thistle | Rose | Shamrock
+Src: https://en.wikipedia.org/wiki/Daffodil
+Status: ok
+
+#5446
+; WAS: Aborigines are from Australia. Where are the Maori from? | New Zealand
+Q: Which Arctic people built igloos?
+A: Inuit | Navajo | Maori | Cherokee
+Src: https://en.wikipedia.org/wiki/Igloo
+Status: ok
+
+#5447
+; WAS: About how many sites does the AMeDAS weather system have? | About 1,300
+Q: Which cable channel shows weather 24 hours a day?
+A: Weather Channel | CNN | ESPN | MTV
+Src: https://en.wikipedia.org/wiki/The_Weather_Channel
+Status: ok

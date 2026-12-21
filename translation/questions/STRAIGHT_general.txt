@@ -10867,30 +10867,606 @@ A: Cereal | Silicon | Real | Manual
 Q: What is the word for a pretend experience?
 A: Simulation | Role-playing | Shooting | Action
 
+#5346
+; JP: 日本の国旗は日の丸ですがアメリカの国旗は何と呼ばれる？ | 星条旗 / トリコロール / ユニオンジャック / 正常位
+; K
+Q: Japan's flag is the Hinomaru. What is the US flag called?
+A: Stars & Stripes | Tricolore | Union Jack | Missionary
+
+#5347
+; JP: 地震動の初期微動の事をアルファベットの一文字を使って何波という？ | Ｐ波 / Ｓ波 / Ｎ波 / Ｆ波
+; K
+Q: Which letter names the first, faint waves of an earthquake?
+A: P wave | S wave | N wave | F wave
+
+#5348
+; JP: ブロードウェイの中心にある広場はタイムズ何と呼ばれる？ | スクウェア / ファルコム / イマジニア / アベニュー
+; K
+Q: The square at the heart of Broadway is Times ____.
+A: Square | Falcom | Imagineer | Avenue
+
+#5349
+; JP: オゾン層を破壊するといわれているのは何ガス？ | フロン / メタン / 炭酸 / 都市
+; K
+Q: Which gas is said to destroy the ozone layer?
+A: CFCs | Methane | CO2 | City gas
+
+#5350
+; JP: 鯉のぶつ切りを入れた豪快な味噌汁の名前は何？ | 鯉こく / 鯉汁 / 鯉上り / 鯉わずらい
+; R
+Q: What is the hearty miso soup with chunks of carp called?
+A: Koikoku | Koijiru | Koinobori | Koiwazurai
+
+#5351
+; JP: とんち問題です。町で見かけても、驚かれない河童の仲間は？ | レインコート / ガッパ / イオンコート / メインコート
+; R - pun: "kappa" is also a raincoat
+Q: Riddle: which "kappa" surprises no one in town?
+A: Raincoat | Gappa | Ion coat | Main coat
+
+#5352
+; JP: “マスク”“プリンス”“夕張”といって連想される果物は？ | メロン / レモン / スイカ / メローフルーツ
+; R
+Q: "Musk", "Prince" and "Yubari" bring to mind which fruit?
+A: Melon | Lemon | Watermelon | Mellow fruit
+
+#5353
+; JP: パンについているものは？ | 耳 / 鼻 / 目 / 口
+; R - the crust is called the "ears" in Japanese
+Q: Which of these does bread have, in Japanese?
+A: Ears | Nose | Eyes | Mouth
+
+#5354
+; JP: 韓国で４７９枚も偽造されていて、大騒ぎになったものは次のどれ？ | １万円札 / 宮沢りえ写真集 / 内田有紀写真集 / 裕木奈江写真集
+; R
+Q: What was faked 479 times in Korea?
+A: 10,000-yen bill | Miyazawa photos | Uchida photos | Yuki photos
+
+#5355
+; JP: 国家社会主義ドイツ労働党が正式名のヒトラーが結成した組織は何？ | ナチス / マチス / チフス / チーズ
+; K
+Q: Which party, led by Hitler, was the National Socialists?
+A: Nazis | Matisse | Typhus | Cheese
+
+#5356
+; JP: モトローラー方式、ＮＴＴ方式と　いえば何の方式？ | 携帯電話 / ＦＡＸ / ＣＰＵ / 電話線の付け方
+; K
+Q: "Motorola" and "NTT" are standards for what?
+A: Mobile phones | Fax | CPU | Phone wiring
+
+#5357
+; JP: 映画「学校」の舞台になった学校は[?][?]学校？ | やかん / どびん / けとる / ポット
+; R
+Q: The film "A Class to Remember" is set in a ____ school.
+A: Night | Teapot | Kettle | Pot
+
+#5358
+; JP: 次のうち、コーヒーに含まれている成分はどれ？ | カフェイン / フェロモン / カロチン / アリシン
+; K
+Q: Which of these is found in coffee?
+A: Caffeine | Pheromones | Carotene | Allicin
+
+#5359
+; JP: 予算がオーバーした時には何が出たという？ | あし / て / なき / つき
+; R
+Q: Going over budget is said to make what "come out"?
+A: Legs | Hands | Tears | Moon
+
+#5360
+; JP: 英語でジンジャーといえば何？ | ショウガ / ししとう / 炭酸水 / 神社
+; R
+Q: What is "ginger" in English?
+A: Shoga | Shishito | Soda water | Shrine
+
+#5361
+; JP: 諺「子持ちの腹に宿無しがいる」　とは、どういう意味？ | 妊婦の大食い / 馬鹿の大食い / やせの大食い / ガキの大食い
+; R
+Q: "A homeless one lives in a pregnant belly": who eats a lot?
+A: Pregnant women | Fools | Thin people | Brats
+
+#5362
+; JP: 昔からの言伝えで、秋ナスは誰に食べさせてはいけないといっている？ | 嫁 / 恋人 / 娘 / スペイン人
+; R
+Q: By old saying, who must not eat autumn eggplant?
+A: Daughter-in-law | Lover | Daughter | Spaniard
+
+#5363
+; JP: 次のうち、外国人が日本の狭い家を見て表現した言葉はどれ？ | うさぎ小屋 / 馬小屋 / 豚小屋 / 寺小屋
+; K
+Q: What did foreigners call Japan's small homes?
+A: Rabbit hutches | Stables | Pigsties | Temple schools
+
+#5364
+; JP: 鬼が笑うといわれるのは何をした時といわれる？ | 来年の話 / 失恋 / 競馬で負けた / くすぐった
+; R
+Q: Talk of what makes the demons laugh?
+A: Next year | Heartbreak | Losing at races | Tickling
+
+#5365
+; JP: とんち問題です。怠け者でも休憩　しながら売れる物は何？ | 油 / 豆腐 / 野菜 / 体
+; R - pun: "selling oil" means slacking off
+Q: Riddle: what can a lazy man sell while taking breaks?
+A: Oil | Tofu | Vegetables | His body
+
+#5366
+; JP: 恐山にいる、死人の霊を呼び出す力のあるといわれる人を何という？ | イタコ / イタチ / ウタコ / 橋幸雄
+; R
+Q: Who can call up the spirits of the dead at Osorezan?
+A: Itako | Itachi | Utako | Yukio Hashi
+
+#5367
+; JP: とんち問題です。一階の床板を上げると隠れている人は？ | 力持ち / 薬売り / 美人キャスター / アイドル歌手
+; R - pun: "the strong man under the floor", an unsung hero
+Q: Riddle: who hides under first-floor boards?
+A: Strong man | Medicine seller | Newscaster | Pop idol
+
+#5368
+; JP: とんち問題です。作ったばかりなのに、既に古くなっている道具は何？ | ふるい / 料理 / 子供 / 家
+; R - pun: "furui" means both "sieve" and "old"
+Q: Riddle: which tool is old as soon as it's made?
+A: Sieve | Cooking | Child | House
+
+#5369
+; JP: 次のうち、部屋の中で体を焼く時に使う道具はどれ？ | 紫外線ランプ / 電子レンジ / 魚焼き器 / ガスコンロ
+; K
+Q: Which of these is used to tan your body indoors?
+A: UV lamp | Microwave | Fish grill | Gas stove
+
+#5370
+; JP: トンボの幼虫は何？ | ヤゴ / アメンボ / タガメ / サナギマン
+; K
+Q: What is the larva of a dragonfly called?
+A: Nymph | Water strider | Water bug | Saginaman
+
+#5371
+; JP: 芝居を観るのに、ちょっと高い所に設けられた席は？ | さじき / はじき / くじき / こじき
+; R
+Q: What are raised seats for watching a play called?
+A: Sajiki | Hajiki | Kujiki | Kojiki
+
+#5372
+; JP: 下剤の原料で、頭に塗るポマードの原料にもなっているのは何？ | ひまし油 / ブリリ油 / 菜種油 / 正露油
+; K
+Q: Which laxative oil is also used in hair pomade?
+A: Castor oil | Buriri oil | Rapeseed oil | Seiro oil
+
+#5373
+; JP: とんち問題です。寿司屋で会える　伝説の生き物は、次のどれ？ | 河童 / 竜 / 獅子 / 孫悟空
+; R - pun: cucumber rolls are "kappa-maki"
+Q: Riddle: which legendary creature can you meet at a sushi bar?
+A: Kappa | Dragon | Lion | Monkey King
+
+#5374
+; JP: ２４時間英語ばかりを放送しているラジオ局は？ | ＦＥＮ / ＢＥＮ / ＦＭ８０２ / ＯＰＥＣ
+; R
+Q: Which radio station broadcasts English 24 hours a day?
+A: FEN | BEN | FM802 | OPEC
+
+#5375
+; JP: 畑の中に一本足で立っている鳥避けの道具は何？ | かかし / たわし / たかし / わたし
+; K
+Q: What stands on one leg in a field to scare off birds?
+A: Scarecrow | Scrub brush | Takashi | Me
+
+#5376
+; JP: とんち問題です。パチンコ屋で咲き乱れている花は何？ | チューリップ / シャクヤク / シャクナゲ / ヒガンバナ
+; R - pachinko machines have "tulip" pockets
+Q: Riddle: which flowers bloom all over pachinko halls?
+A: Tulips | Peonies | Azaleas | Spider lilies
+
+#5377
+; JP: 腕立て伏せを英語で何という？ | プッシュアップ / シェイプアップ / シットアップ / ホールドアップ
+; R
+Q: What is "udetate-fuse" in English?
+A: Push-up | Shape-up | Sit-up | Hold-up
+
+#5378
+; JP: 登山道具でザイルの連結に使用する道具の名前は何？ | カラビナ / ハーケン / ピッケル / チェンソー
+; K
+Q: Which climbing tool links ropes together?
+A: Carabiner | Piton | Ice axe | Chainsaw
+
+#5379
+; JP: 渓流で疑似餌を使ってやる釣りを　何フィッシングという？ | フライ / ストロー / モスキート / バンタム
+; K
+Q: What is fishing in streams with fake bait called?
+A: Fly | Straw | Mosquito | Bantam
+
+#5380
+; JP: 乗馬で、足を乗せておく馬具の事を何という？ | あぶみ / くら / くつわ / たずな
+; K
+Q: In horse riding, where do you put your feet?
+A: Stirrups | Saddle | Bit | Reins
+
+#5381
+; JP: ギャロップは馬のどういう状態を　指す言葉？ | 疾走している / 寝ている / 交尾している / ポーズをとってる
+; K
+Q: What is a horse doing when it gallops?
+A: Running fast | Sleeping | Mating | Posing
+
+#5382
+; JP: 絵画で絵を固定しておく道具を　　何という？ | イーゼル / カルトン / パステル / フレスコ
+; K
+Q: What holds a painting while the artist works on it?
+A: Easel | Carton | Pastel | Fresco
+
+#5383
+; JP: 虹の色で一番外側にある色は何？ | 赤色 / 黄色 / 黒色 / 紫色
+; K
+Q: Which color is on the outside of a rainbow?
+A: Red | Yellow | Black | Purple
+
+#5384
+; JP: 円形の陶器を作る時に使う回転円盤のある台を何という？ | ろくろ / からかさ / ぬりかべ / ぬらりひょん
+; K
+Q: What is the spinning table for making round pottery?
+A: Potter's wheel | Karakasa | Nurikabe | Nurarihyon
+
+#5385
+; JP: アメリカの漫画の吹き出しの事を、その形から何という？ | バルーン / クラウド / ゴースト / ウェーブ
+; K
+Q: What is a speech bubble in American comics called?
+A: Balloon | Cloud | Ghost | Wave
+
+#5386
+; JP: 落ちのセリフの事を英語で、　　　何という？ | パンチライン / オーバーライン / ドロップライン / トンチライン
+; K
+Q: What is the last line of a joke called in English?
+A: Punch line | Over line | Drop line | Tonchi line
+
+#5387
+; JP: ＷＨＡＭ！英語で、これは何をした時の音？ | 殴った音 / 拍手 / 唄を歌った / 飛び込んだ
+; K
+Q: "WHAM!" in English is the sound of what?
+A: A punch | Clapping | Singing | Diving
+
+#5388
+; JP: ＣＨＯＯ！英語で、これは何をした時の音？ | クシャミ / キス / ドラゴンキック / 首締め
+; K
+Q: "CHOO!" in English is the sound of what?
+A: A sneeze | A kiss | Dragon kick | A choke
+
+#5389
+; JP: トリコロールといえばどこの国旗？ | フランス / ドイツ / イタリア / トルコ
+; K
+Q: Which country's flag is the "Tricolore"?
+A: France | Germany | Italy | Turkey
+
+#5390
+; JP: 透けて見えてしまうファッションの事を何という？ | シースルー / ピーピング / ソフトモザイク / フラッシュバック
+; K
+Q: What is fashion you can see through called?
+A: See-through | Peeping | Soft mosaic | Flashback
+
+#5391
+; JP: 羽毛布団の原料となっているのは、何の羽？ | ガチョウ / 白蟻 / かもめ / 鶴
+; K
+Q: Feathers of which bird fill down quilts?
+A: Goose | Termite | Gull | Crane
+
+#5392
+; JP: ビゼーのオペラでも有名な情熱的な女の名前は？ | カルメン / シンドバット / マルガリータ / ペッパー
+; K
+Q: What is the fiery heroine of Bizet's opera called?
+A: Carmen | Sinbad | Margarita | Pepper
+
+#5393
+; JP: 時計の長針と短針は一日のうちに、何回重なる？ | ２４回 / １２回 / ８回 / １３回
+; K - FIXED: the original says 24; the hands overlap 22 times
+Q: How many times a day do a clock's hands overlap?
+A: 22 | 12 | 8 | 13
+
+#5394
+; JP: 坊主が憎いと、これまで憎くなるといわれる物は？ | けさ / あさ / ひる / よる
+; R
+Q: "Hate the monk, and you'll hate even his ____."
+A: Robe | Morning | Noon | Night
+
+#5395
+; JP: 赤ん坊の手に例えられる、秋に赤く色づいた葉は何という？ | モミジ / イチョウ / ヤツデ / フキ
+; R
+Q: Which autumn red leaf is likened to a baby's hand?
+A: Momiji | Ginkgo | Yatsude | Fuki
+
+#5396
+; JP: ＰＣ９８０１シリーズといえば、　どこのメーカーのパソコン？ | 日本電気 / コンパック / ＩＢＭ / アップル
+; R
+Q: Which maker's computers are the PC-9801 series?
+A: NEC | Compaq | IBM | Apple
+
+#5397
+; JP: 春になって、桜の下でやる宴会の事を何という？ | 花見 / 月見 / 花火 / 一盃口
+; R
+Q: What is a spring party under the cherry trees called?
+A: Hanami | Tsukimi | Hanabi | Iipeiko
+
+#5398
+; JP: アルゼンチンの首都はどこ？ | ブエノスアイレス / サンチアゴ / アスンシオン / アルゼンチーナ
+; K
+Q: What is the capital of Argentina?
+A: Buenos Aires | Santiago | Asuncion | Argentina City
+
+#5399
+; JP: 卵白と砂糖を泡立てて作った、料理に使う物といえば何？ | メレンゲ / オムレット / ホワイトソース / ひよこ
+; K
+Q: What is made by whipping egg whites and sugar?
+A: Meringue | Omelet | White sauce | Chick
+
+#5400
+; JP: 三すくみの逸話に出てくる生き物は蛙と蛇と何？ | ナメクジ / マングース / アライグマ / 犬
+; R
+Q: In the 3-way standoff, it's frog, snake and what?
+A: Slug | Mongoose | Raccoon | Dog
+
+#5401
+; JP: パプアニューギニアの国旗に描かれている鳥は何？ | 極楽鳥 / ドードー鳥 / アホウ鳥 / エミュー
+; K
+Q: Which bird is on Papua New Guinea's flag?
+A: Paradise bird | Dodo | Albatross | Emu
+
+#5402
+; JP: 共同企業体をジョイント・ベンチャーと言いますが、これを略すと？ | ＪＶ / ＪＡ / ＪＶＣ / ＧＥ
+; K
+Q: What is a "joint venture" abbreviated to?
+A: JV | JA | JVC | GE
+
+#5403
+; JP: 自由の女神があるのは何島？ | リバティ島 / エリス島 / ポート島 / 大島
+; K
+Q: On which island stands the Statue of Liberty?
+A: Liberty Island | Ellis Island | Port Island | Oshima
+
+#5404
+; JP: “アンパンマン”はジャムおじさん“ピノキオ”を作ったのは誰？ | ゼペット / ゼットン / ゼッパチ / セッツァー
+; R
+Q: Uncle Jam made Anpanman. Who made Pinocchio?
+A: Geppetto | Zetton | Zeppachi | Setzer
+
+#5405
+; JP: フォークダンスのマイムマイムは　どこの国のダンス？ | イスラエル / スウェーデン / スイス / スペイン
+; K
+Q: Which country is the folk dance "Mayim Mayim" from?
+A: Israel | Sweden | Switzerland | Spain
+
+#5406
+; JP: 実際にあるイネ科の植物は？ | カズノコグサ / イクラグサ / スジコグサ / タラコグサ
+; R
+Q: Which of these grasses is real?
+A: Kazunoko-gusa | Ikura-gusa | Sujiko-gusa | Tarako-gusa
+
+#5407
+; JP: 「地上のライオン」という意味が付けられたハ虫類は？ | カメレオン / コブラ / アリゲーター / イグアナ
+; K
+Q: Which reptile's name means "lion on the ground"?
+A: Chameleon | Cobra | Alligator | Iguana
+
+#5408
+; JP: ノートルダム寺院などに見られる怪物を型どった水落し口は？ | ガーゴイル / サイデル / ライカーガス / アークデーモン
+; K
+Q: What are the monster-shaped spouts of Notre-Dame called?
+A: Gargoyles | Seidel | Lykargus | Arch Demon
+
+#5409
+; JP: ナポレオン、高砂、日の出、佐藤錦といえば、どんな果実の種類？ | サクランボ / ナシ / スイカ / ブドウ
+; R
+Q: Napoleon, Takasago, Hinode and Sato Nishiki are kinds of?
+A: Cherries | Pears | Watermelons | Grapes
+
+#5410
+; JP: 飛行機の発着回数世界一のオヘア空港はアメリカのどこの都市にある？ | シカゴ / アンカレッジ / ワシントン / リオデジャネイロ
+; K
+Q: In which city is O'Hare, the world's busiest airport?
+A: Chicago | Anchorage | Washington | Rio de Janeiro
+
+#5411
+; JP: 布地を間隔をおいて縫い、下糸を　引締めギャザーをよせたものを？ | シャーリング / ダーツ / パイピング / プリーツ
+; K
+Q: What is gathering cloth by pulling stitched threads?
+A: Shirring | Darts | Piping | Pleats
+
+#5412
+; JP: かつて「ヘラクレスの柱」と　　　呼ばれた海峡は何海峡？ | ジブラルタル海峡 / 間宮海峡 / 英仏海峡 / 津軽海峡
+; K
+Q: Which strait was once called "the Pillars of Hercules"?
+A: Gibraltar | Tatar | English Channel | Tsugaru
+
+#5413
+; JP: ポンポン、ダクタス、コラレット　とはどんな花の咲き方を表す言葉？ | ダリア / チューリップ / 朝顔 / ヒマワリ
+; K
+Q: Pompon, cactus and collarette are forms of which flower?
+A: Dahlia | Tulip | Morning glory | Sunflower
+
+#5414
+; JP: ラッティ、ノイハウス、ゴディバはどんなお菓子の有名ブランド？ | チョコレート / プリン / チーズケーキ / カステラ
+; K
+Q: Ratti, Neuhaus and Godiva are famous brands of what?
+A: Chocolate | Pudding | Cheesecake | Castella
+
+#5415
+; JP: 昔、刃物を研ぐ砥石の代わりに　　使われたという植物は？ | トクサ / ハクサイ / ヤマイモ / ヒマワリ
+; K
+Q: Which plant was once used as a whetstone for blades?
+A: Horsetail | Napa cabbage | Yam | Sunflower
+
+#5416
+; JP: 漢字で「蕃瓜樹」と書くトロピカルフルーツは？ | パパイア / ガヴァ / カボチャ / ドリアン
+; R
+Q: Which tropical fruit is written {jp:蕃}{jp:瓜}{jp:樹} in kanji?
+A: Papaya | Guava | Pumpkin | Durian
+
+#5417
+; JP: 綱引きによく使う「オーエス」と　いう掛け声は、どこの国の言葉？ | フランス / イラク / ミャンマー / トルコ
+; R
+Q: "O-esu", the tug-of-war cheer, comes from which language?
+A: French | Iraqi | Burmese | Turkish
+
+#5418
+; JP: 「１１月２０日通り」はメキシコ　シティ、では「７月９日通り」は？ | ブエノスアイレス / 北京 / バグダット / ヘルシンキ
+; K
+Q: "Nov. 20 Avenue" is in Mexico City. "July 9 Avenue"?
+A: Buenos Aires | Beijing | Baghdad | Helsinki
+
+#5419
+; JP: 歴史に名高いワーテルローの戦いのワーテルローは、現在どこの国？ | ベルギー / イギリス / ロシア / アルバニア
+; K
+Q: In which country is Waterloo, site of the famous battle?
+A: Belgium | Britain | Russia | Albania
+
+#5420
+; JP: ボッカチオ、カミュ、デファーから連想される伝染病は？ | ペスト / Ｂ型肝炎 / 黄熱病 / ツツガムシ病
+; K
+Q: Boccaccio, Camus and Defoe bring to mind which disease?
+A: Plague | Hepatitis B | Yellow fever | Scrub typhus
+
+#5421
+; JP: １８１４年にインドネシアのジャワ島で発見された８世紀頃の仏跡は？ | ボロブデュール / インカ / アンコールワット / アトランティス
+; K
+Q: Which 8th-century Buddhist site in Java was found in 1814?
+A: Borobudur | Inca | Angkor Wat | Atlantis
+
+#5422
+; JP: 大岡忠相が大名になった西大平藩は今の何県にあった？ | 愛知県 / 福岡県 / 沖縄県 / 青森県
+; R
+Q: Ooka Tadasuke's Nishi-Ohira domain was in which prefecture?
+A: Aichi | Fukuoka | Okinawa | Aomori
+
+#5423
+; JP: 江戸時代「一三屋」といえば、　　どんな物を売っていた店？ | 櫛 / 階段 / ふんどし / 呉服
+; R - 9 (ku) + 4 (shi) = 13, "kushi" is a comb
+Q: In the Edo era, what did a "13 shop" sell?
+A: Combs | Stairs | Loincloths | Kimono cloth
+
 ; ---- General knowledge, tier 3 ----
+#5440
+; JP: ＪＲ東日本のブルートレイン、　　「北斗星」の中にあるのは？ | レンタルビデオ / クリーニング屋 / カラオケボックス / ショットバー
+; R - unverified
+Q: What is on board JR East's "Hokutosei" sleeper train?
+A: Rental videos | Dry cleaner | Karaoke box | Shot bar
+
+#5441
+; JP: お中元やお歳暮に使われる「のし」この「のし」とは何の略？ | のしあわび / のしこんぶ / のしさざえ / のしひとで
+; R
+Q: "Noshi" on gift wrapping is short for what?
+A: Noshi-awabi | Noshi-konbu | Noshi-sazae | Noshi-hitode
+
 #5442
+; JP: かつての南ベトナムの都市サイゴンは、現在は何と呼ばれている？ | ホーチミン市 / トンキン市 / ハノイ市 / コーチシナ市
+; K
 Q: What is Saigon, in former South Vietnam, called now?
 A: Ho Chi Minh | Tonkin City | Hanoi | Cochinchina
 
+#5443
+; JP: ことわざで、嫁入り前の途中に会うと縁起が良いものは？ | 葬式 / キツネ / 夕立 / お祭り
+; R
+Q: By saying, what is lucky for a bride to meet on her way?
+A: A funeral | A fox | A shower | A festival
+
+#5444
+; JP: 林檎の花の花ことばは？ | 誘惑 / 清い心 / 愛 / 用心棒
+; K
+Q: What does apple blossom mean in the language of flowers?
+A: Temptation | Pure heart | Love | Bodyguard
+
+#5445
+; JP: わが国の文化勲章にデザインされている花は？ | 橘 / 菊 / 桜 / チューリップ
+; R
+Q: Which flower is designed into Japan's Order of Culture?
+A: Tachibana | Chrysanthemum | Cherry | Tulip
+
 #5446
+; JP: アボリジニはオーストラリアの　　先住民。では、マオリ族は？ | ニュージーランド / インドネシア / ニューギニア / フィリピン
+; K
 Q: Aborigines are from Australia. Where are the Maori from?
 A: New Zealand | Indonesia | New Guinea | Philippines
 
+#5447
+; JP: アメダス・地域気象観測システムは全国何ヶ所で観測している？ | 約１３００ / 約６００ / 約１７００ / 約２０００
+; R
+Q: About how many sites does the AMeDAS weather system have?
+A: About 1,300 | About 600 | About 1,700 | About 2,000
+
 #5448
-Q: The Mississippi flows into the Gulf of what?
+; JP: アメリカで最も長い川である、　　ミシシッピー川が注ぐのは[?][?]湾？ | メキシコ / フロリダ / アラスカ / ボスニア
+; K
+Q: The Mississippi, the longest US river, flows into the Gulf of?
 A: Mexico | Florida | Alaska | Bosnia
 
 #5449
+; JP: アメリカ空軍で、頭文字に「Ｆ」がつくと戦闘機。では「Ｂ」つくと？ | 爆撃機 / 偵察機 / 護衛機 / 守備機
+; K
 Q: In the US Air Force, "F" means fighter. What does "B" mean?
 A: Bomber | Scout | Escort | Defender
 
 #5450
+; JP: アルカリ性の「アルカリ」には　　どんな意味がある？ | 灰 / 炭 / すす / タール
+; K
 Q: What does the word "alkali" originally mean?
 A: Ashes | Charcoal | Soot | Tar
 
+#5451
+; JP: イギリスとアメリカの下院議員の　ことを英語でなんという？ | スピーカー / チェアマン / プレジデント / ボイス
+; K - FIXED: the original asks for "a member of the lower house"; the Speaker is its head
+Q: What is the head of the US or UK lower house called?
+A: Speaker | Chairman | President | Voice
+
+#5452
+; JP: イタリアの高速道路はアウトスト　ラーダ、ではスペインは？ | アウトピスト / アウトバーン / アウトレーン / アウトドーロ
+; K
+Q: Italy's highways are "autostrada". What are Spain's?
+A: Autopista | Autobahn | Autolane | Autodoro
+
+#5453
+; JP: イタリア語で「貝殻」の意味を持つショート・パスタは？ | コンキリエ / ニョッキ / コルタ / ペンネ
+; K
+Q: Which small pasta's name means "shells" in Italian?
+A: Conchiglie | Gnocchi | Corta | Penne
+
 #5454
-Q: Which famous river flows through Baghdad, the capital of Iraq?
+; JP: イラクの首都バグダットが面して　いる有名な川は？ | チグリス川 / アマゾン川 / ナイル川 / ガンジス川
+; K
+Q: Which famous river flows through Baghdad, Iraq's capital?
 A: Tigris | Amazon | Nile | Ganges
+
+#5455
+; JP: インドで生まれたチェックは、　　[?][?]チェック？ | マドラス / タータン / ギンガム / タカサン
+; K
+Q: Which check pattern was born in India?
+A: Madras | Tartan | Gingham | Takasan
+
+#5456
+; JP: インド洋のサイクロンで、特に　　フィリピンを襲うものを何という？ | バギオ / バギコ / バギゾウ / バギスケ
+; K - FIXED: the original says Indian Ocean; these storms come from the Pacific
+Q: What were typhoons hitting the Philippines called?
+A: Baguio | Bagiko | Bagizo | Bagisuke
+
+#5457
+; JP: オリオン座の星の中で、色が白い　ため、源氏星と呼ばれるのは？ | リゲル / ペテルギウス / カペラ / カストル
+; K
+Q: Which white star in Orion is Japan's "Genji star"?
+A: Rigel | Betelgeuse | Capella | Castor
+
+#5458
+; JP: カミュの名作「異邦人」で主人公が殺人を犯した理由は？ | 太陽のせい / 月光のせい / 流れ星のせい / 季節風のせい
+; K
+Q: In Camus's "The Stranger", why does the hero kill?
+A: The sun | Moonlight | A shooting star | The monsoon
+
+#5459
+; JP: 次のうち、カリブ海で発生する、　暴風雨を何という？ | ハリケーン / モンスーン / サイクロン / タイフーン
+; K
+Q: What is a violent storm born in the Caribbean called?
+A: Hurricane | Monsoon | Cyclone | Typhoon
+
+#5460
+; JP: カリブ海に面していない国は？ | エルサルバドル / ホンジュラス / ニカラグア / コスタリカ
+; K
+Q: Which of these countries is not on the Caribbean Sea?
+A: El Salvador | Honduras | Nicaragua | Costa Rica
+
+#5461
+; JP: キューバの鉱山の名前が付いた、　カクテルは？ | ダイキリ / マルガリータ / マティーニ / キール
+; K
+Q: Which cocktail is named after a mine in Cuba?
+A: Daiquiri | Margarita | Martini | Kir
 
 ; ---- General knowledge, tier 4 ----
 #5763
