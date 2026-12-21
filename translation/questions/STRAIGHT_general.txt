@@ -11468,6 +11468,606 @@ A: El Salvador | Honduras | Nicaragua | Costa Rica
 Q: Which cocktail is named after a mine in Cuba?
 A: Daiquiri | Margarita | Martini | Kir
 
+#5462
+; JP: ゲルマニウムの元素記号を、　　　アルファベットで表すと？ | Ｇｅ / Ｇａ / Ｇ１ / Ｇ
+; K
+Q: What is the chemical symbol for germanium?
+A: Ge | Ga | G1 | G
+
+#5463
+; JP: コーヒーの原産地ブルーマウンテンはジャマイカ、コナはどこ？ | ハワイ / ケニア / コロンビア / グアム
+; K
+Q: Blue Mountain coffee is from Jamaica. Where is Kona from?
+A: Hawaii | Kenya | Colombia | Guam
+
+#5464
+; JP: コスモスの原産地は？ | メキシコ / トルコ / モンゴル / 南アフリカ
+; K
+Q: Where do cosmos flowers originally come from?
+A: Mexico | Turkey | Mongolia | South Africa
+
+#5465
+; JP: コロンブスが航海に先立ちスペイン王室と結んだ協約は？ | サンタフェ協約 / バルセロナ協約 / マドリッド協約 / マジョルカ協約
+; K
+Q: What pact did Columbus sign with Spain's crown before sailing?
+A: Santa Fe | Barcelona | Madrid | Majorca
+
+#5466
+; JP: サルの仲間で「アカショウジョウ」と呼ばれる物は？ | オランウータン / マントヒヒ / ゴリラ / チンパンジー
+; R
+Q: Which ape is called "akashojo" in Japanese?
+A: Orangutan | Hamadryas | Gorilla | Chimpanzee
+
+#5467
+; JP: サンシャイン水族館で、１９９２年初公開されたのは？ | 白いワニ / 白いカメ / 白いタコ / 白いイルカ
+; R
+Q: What did Sunshine Aquarium first show in 1992?
+A: White alligator | White turtle | White octopus | White dolphin
+
+#5468
+; JP: サンフランシスコの大邸宅が並ぶ　ノブ・ヒルの「ノブ」の意味は？ | お金持ち / 貧乏 / 栄光 / 挫折
+; K
+Q: What does "nob" in San Francisco's Nob Hill mean?
+A: Rich man | Poor man | Glory | Failure
+
+#5469
+; JP: シーボルト、ハッタという種類が　ある生き物は？ | ミミズ / ツチノコ / ナメクジ / ムカデ
+; R
+Q: "Siebold" and "Hatta" are kinds of which creature?
+A: Earthworm | Tsuchinoko | Slug | Centipede
+
+#5470
+; JP: タイの通貨単位はバーツですが、　補助通貨単位は何か？ | サタン / エンジェル / アクマ / テンシ
+; K
+Q: Thailand's currency is the baht. What is its subunit?
+A: Satang | Angel | Devil | Cherub
+
+#5471
+; JP: 国境を越えて他国から流入してくるテレビ放送を何という？ | 越境テレビ / 国境テレビ / 国外テレビ / 外国テレビ
+; R
+Q: What is TV that crosses borders from other countries called?
+A: Spillover TV | Border TV | Overseas TV | Foreign TV
+
+#5472
+; JP: チェス１セットで一番多い駒は？ | ポーン / ルーク / ナイト / キング
+; K
+Q: Which piece is most numerous in a chess set?
+A: Pawn | Rook | Knight | King
+
+#5473
+; JP: テレビの音声多重放送での、目の　不自由な人の為の解説サービスを？ | アイパートナー / アイメイト / アイフレンド / アイサービス
+; R
+Q: What is the TV audio service describing scenes for the blind?
+A: Eye Partner | Eye Mate | Eye Friend | Eye Service
+
+#5474
+; JP: ドイツ人建築家、ブルーノ・タウトが世界に広めたのは？ | 桂離宮 / 金閣寺 / 修学院離宮 / 江戸城
+; R
+Q: Which place did German architect Bruno Taut make famous?
+A: Katsura Villa | Kinkakuji | Shugakuin | Edo Castle
+
+#5475
+; JP: ドミニカ共和国と同じ島にある、　世界最初の黒人共和国は？ | ハイチ共和国 / ナウル共和国 / ケニア共和国 / コスタリカ共和国
+; K
+Q: Which first black republic shares an island with the D.R.?
+A: Haiti | Nauru | Kenya | Costa Rica
+
+#5476
+; JP: ナイチンゲールは、その献身的な　介護から[?][?]の天使と呼ばれた？ | クリミア / イギリス / 戦場 / 白い
+; K
+Q: For her devotion, Nightingale was called "the angel of ____".
+A: Crimea | Britain | Battle | White
+
+#5477
+; JP: ノーベル賞の中で、一番新しく　　設立されたのは？ | 経済学 / 医学生理学 / 平和 / 音楽
+; K
+Q: Which Nobel Prize was the most recently founded?
+A: Economics | Medicine | Peace | Music
+
+#5478
+; JP: ハワイの観光名所で裏オアフを見渡せる、常に強風が吹いている所は？ | ヌアヌパリ / ハナウマ / ハレクラニ / ワイキキ
+; K
+Q: Which windy Hawaiian lookout gives a view of windward Oahu?
+A: Nuuanu Pali | Hanauma | Halekulani | Waikiki
+
+#5479
+; JP: バス法、ローリング法といえば、　どんな身だしなみに関する方法？ | 歯磨き / 朝シャン / ブラッシング / 鼻毛抜き
+; K
+Q: The Bass and rolling methods are ways to do what?
+A: Brush teeth | Wash hair | Brush hair | Pluck nose hair
+
+#5480
+; JP: バルト三国といえば、エストニア、ラトビアともうひとつは？ | リトアニア / スロベニア / ロシア / セルビア
+; K
+Q: The Baltic states are Estonia, Latvia and what?
+A: Lithuania | Slovenia | Russia | Serbia
+
+#5481
+; JP: バロック時代の音楽の中心楽器は？ | バイオリン / オルガン / ピアノ / フルート
+; K - unverified
+Q: What was the central instrument of Baroque music?
+A: Violin | Organ | Piano | Flute
+
+#5482
+; JP: パリの地下鉄の「一日中乗り放題　チケット」の通称は？ | フォーミュラー１ / ル・マン / Ｆ３０００ / パリ・ダカ
+; K
+Q: What is the Paris metro's all-day pass nicknamed?
+A: Formule 1 | Le Mans | F3000 | Paris-Dakar
+
+#5483
+; JP: ビール工場で、「キレ」「コク」等の味を見分ける技師の呼び名は？ | パネラー / バーテン / ソムリエ / シャブリ
+; R
+Q: What are the brewery tasters of "kire" and "koku" called?
+A: Panelers | Bartenders | Sommeliers | Chablis
+
+#5484
+; JP: フランス語で「稲妻」という意味のお菓子は？ | エクレア / プディング / マドレーヌ / ミルフィーユ
+; K
+Q: Which pastry's French name means "lightning"?
+A: Eclair | Pudding | Madeleine | Mille-feuille
+
+#5485
+; JP: フローレンス・ノーチェ（聖なる花）と呼ばれる花は？ | ポインセチア / マーガレット / フリージア / パンジー
+; K
+Q: Which flower is called "Flor de Nochebuena"?
+A: Poinsettia | Marguerite | Freesia | Pansy
+
+#5486
+; JP: ホテルのフロントにあたるものを、旅館では何という？ | 帳場 / 下足場 / 板場 / フロ場
+; R
+Q: What is the front desk of a ryokan inn called?
+A: Choba | Gesokuba | Itaba | Furoba
+
+#5487
+; JP: ポケットチーフの飾り方は大別して「パフドスタイル」と何スタイル？ | クラッシュド / スクラッチ / ウィンザー / ラビットテイル
+; K - unverified
+Q: Pocket squares are worn "puffed" or what?
+A: Crushed | Scratched | Windsor | Rabbit tail
+
+#5488
+; JP: メキシコの国旗にデザインされて　いる植物といえば？ | サボテン / 綿 / アロエ / コーヒー
+; K
+Q: Which plant is on the flag of Mexico?
+A: Cactus | Cotton | Aloe | Coffee
+
+#5489
+; JP: ラクダの仲間で、南米に棲息して　いるのは？ | アルパカ / ラマ / ヒトコブラクダ / フタコブラクダ
+; K - FIXED: the original's llama distractor also lives in South America
+Q: Which member of the camel family lives in South America?
+A: Alpaca | Dromedary | Bactrian | Okapi
+
+#5490
+; JP: リンの元素記号をアルファベットで表すと？ | Ｐ / Ｒ / Ｌ / Ｒｎ
+; K
+Q: What is the chemical symbol for phosphorus?
+A: P | R | L | Rn
+
+#5491
+; JP: レンズの屈折率を表す単位は？ | ディオプトリ / プルーフ / レム / ジオメトリ
+; K
+Q: Which unit measures the power of a lens?
+A: Diopter | Proof | Rem | Geometry
+
+#5492
+; JP: ロシアで行われる冬のお祭りは？ | ヨールカ / ヒールカ / アーサカ / サールカ
+; K
+Q: What is Russia's winter festival called?
+A: Yolka | Hiruka | Asaka | Saruka
+
+#5493
+; JP: 亜寒帯の針葉樹林一帯に分布する、酸性土壌のことを？ | ポドソル / ツンドラ / ラテライト / アスパルテーム
+; K
+Q: What is the acidic soil of northern conifer forests?
+A: Podzol | Tundra | Laterite | Aspartame
+
+#5494
+; JP: 一人当りの医療費が最も高い、　　都道府県は？ | 高知県 / 東京都 / 北海道 / 秋田県
+; R
+Q: Which prefecture has the highest medical costs per person?
+A: Kochi | Tokyo | Hokkaido | Akita
+
+#5495
+; JP: 一年で、一番早く誕生日をお迎えになられるのは？ | 紀宮さま / 紀子妃殿下 / 雅子妃殿下 / 眞子さま
+; R
+Q: Whose birthday comes first in the year?
+A: Princess Nori | Princess Kiko | Princess Masako | Princess Mako
+
+#5496
+; JP: 宇宙科学研究所がスペースシャトルを使って大気圏に作ったのは？ | 人工オーロラ / 人工太陽 / 人工オゾン / 人工地球
+; R
+Q: What did ISAS make in the sky using the Space Shuttle?
+A: Man-made aurora | Man-made sun | Man-made ozone | Man-made Earth
+
+#5497
+; JP: 英語で「キャット・クレイドル（猫のゆりかご）」と呼ばれる遊びは？ | あやとり / シーソー / お手玉 / かんけり
+; R
+Q: Which game is called "cat's cradle" in English?
+A: Ayatori | Seesaw | Otedama | Kankeri
+
+#5498
+; JP: 英語で、「ポルトガルの軍艦」とも表現される生き物は？ | 電気クラゲ / ピラニア / 電気ウナギ / サメ
+; K
+Q: Which creature is called "the Portuguese man-of-war"?
+A: Jellyfish | Piranha | Electric eel | Shark
+
+#5499
+; JP: 英語で「トースト（Ｔｏａｓｔ）」とは？ | 乾杯 / フライパン / 休業 / 食パン
+; R
+Q: What is a "toast" in English, besides bread?
+A: A drink salute | Frying pan | Day off | Sliced bread
+
+#5500
+; JP: 園芸品種も多い常緑多年草・おもと（万年青）は[?][?]科の植物？ | ユリ / イネ / ソテツ / バラ
+; R
+Q: The omoto, a popular evergreen, is in the ____ family.
+A: Lily | Grass | Cycad | Rose
+
+#5501
+; JP: 沖縄名産「泡盛」の原料は？ | 米 / とうもろこし / サトウキビ / サボテン
+; R
+Q: What is Okinawa's awamori liquor made from?
+A: Rice | Corn | Sugarcane | Cactus
+
+#5502
+; JP: 何度も頭を下げて人に物事を頼む事の例えは「三拝[?][?]拝」？ | 九 / 三 / 六 / 十
+; R
+Q: Begging again and again is "san-pai ____-hai".
+A: Kyu (9) | San (3) | Roku (6) | Ju (10)
+
+#5503
+; JP: 果物のキウイは[?][?]科？ | マタタビ / バラ / フトモモ / ショウガ
+; K
+Q: The kiwi fruit is in the ____ family.
+A: Silvervine | Rose | Myrtle | Ginger
+
+#5504
+; JP: 会計検査局に指摘された、最も無駄使いの多い省庁は？ | 厚生省 / 大蔵省 / 農林水産省 / 郵政省
+; R
+Q: Which ministry did the Board of Audit find most wasteful?
+A: Health | Finance | Agriculture | Posts
+
+#5505
+; JP: 株式会社の設立は、[?][?]人以上の　発起人が必要？ | １ / ２ / １０ / ７
+; R
+Q: How many promoters are needed to set up a company?
+A: 1 | 2 | 10 | 7
+
+#5506
+; JP: 関西国際新空港の開港時期延期の　理由は？ | 地盤沈下 / 水質汚濁 / 大気汚染 / バブル崩壊
+; R
+Q: Why was Kansai International Airport's opening delayed?
+A: Sinking ground | Water pollution | Air pollution | Bubble burst
+
+#5507
+; JP: 牛乳の成分で水分の次に多いのは？ | 糖質 / 脂質 / たんぱく質 / カルシウム
+; K
+Q: After water, what does milk contain the most of?
+A: Sugars | Fat | Protein | Calcium
+
+#5508
+; JP: 極楽１丁目、２丁目という地名が　ある都市は？ | 名古屋市 / 広島市 / 仙台市 / 千葉市
+; R
+Q: Which city has the place names "Gokuraku" (Paradise) 1 and 2?
+A: Nagoya | Hiroshima | Sendai | Chiba
+
+#5509
+; JP: 空港にある「駐機場」の別名は？ | エプロン / ネクタイ / ソックス / スカート
+; K
+Q: What is the parking area for planes at an airport called?
+A: Apron | Necktie | Socks | Skirt
+
+#5510
+; JP: 熊の種類で最も小さいのは？ | マレーグマ / ネズミグマ / メガネグマ / コグマ
+; K
+Q: Which is the smallest kind of bear?
+A: Sun bear | Mouse bear | Spectacled | Bear cub
+
+#5511
+; JP: 栗本慎一郎が書いた暴露本の　　　タイトルは？ | 明治大学退職始末 / 明治大学釈明会見 / 明治大学裏口入学 / 明大替え玉暮し
+; R
+Q: What was Shinichiro Kurimoto's tell-all book?
+A: Meiji Exit | Meiji Apology | Meiji Back Door | Meiji Ringer
+
+#5512
+; JP: 警視庁が承認試験の受験対策に　　作ったものは？ | 刑法かるた / 刑法すごろく / 刑法マージャン / 刑法トランプ
+; R
+Q: What did Tokyo police make to help officers study for exams?
+A: Penal karuta | Penal sugoroku | Penal mahjong | Penal cards
+
+#5513
+; JP: 結婚記念日で５年目を何という？ | 木婚式 / 書籍婚式 / 鉄婚式 / 革婚式
+; K
+Q: Which wedding anniversary is the 5th?
+A: Wood | Books | Iron | Leather
+
+#5514
+; JP: 犬のスピッツ、ボクサーは、どこの国の原産？ | ドイツ / スウェーデン / イギリス / スイス
+; K
+Q: Which country do the Spitz and Boxer dogs come from?
+A: Germany | Sweden | Britain | Switzerland
+
+#5515
+; JP: 元素記号「Ａｌ」はアルミニウム。では、「Ａｒ」は？ | アルゴン / 金 / アルコール / アルバイト
+; K
+Q: "Al" is aluminum. What is "Ar"?
+A: Argon | Gold | Alcohol | Arbeit
+
+#5516
+; JP: 原子番号１００番の元素にもその名を残す、イタリアの物理学者は？ | フェルミ / メンデル / キュリー / ノーベル
+; K
+Q: Which Italian physicist names element 100?
+A: Fermi | Mendel | Curie | Nobel
+
+#5517
+; JP: 弦楽三重奏の一般的な編成はチェロバイオリンと何？ | ビオラ / コントラバス / クラリネット / ピアノ
+; K
+Q: A string trio is usually cello, violin and what?
+A: Viola | Double bass | Clarinet | Piano
+
+#5518
+; JP: 現在の日本のお札に書かれている　人物でネクタイをしていないのは？ | 福沢諭吉 / 新渡戸稲造 / 夏目漱石 / 伊藤博文
+; R
+Q: Who on today's Japanese bills wears no necktie?
+A: Y. Fukuzawa | Inazo Nitobe | Soseki Natsume | Hirobumi Ito
+
+#5519
+; JP: 現在東北新幹線と上越新幹線の両方が停車する駅は全部でいくつ？ | ３つ / １つ / ５つ / ７つ
+; R
+Q: How many stations do the Tohoku and Joetsu bullet trains share?
+A: 3 | 1 | 5 | 7
+
+#5520
+; JP: 高速道路のサービスエリアで、実際に売られている商品名は？ | コーソクドーナツ / ジュウたいやき / 快ソーダ / ハイウエハース
+; R
+Q: Which of these is really sold at highway rest areas?
+A: Kosoku Donuts | Jutai Taiyaki | Kai Soda | High Wafers
+
+#5521
+; JP: 広島の動物園で、「子だくさん世界記録」を更新した動物は？ | クロサイ / キリン / シマウマ / ニシン
+; R
+Q: Which animal set a "most babies" record at a Hiroshima zoo?
+A: Black rhino | Giraffe | Zebra | Herring
+
+#5522
+; JP: 国際刑事警察機構が発行する「赤色手配書」とは何の手配書？ | 逮捕 / 捜索願 / 護送 / 極刑
+; K
+Q: What is Interpol's "red notice" for?
+A: Arrest | Missing person | Transfer | Execution
+
+#5523
+; JP: 国連大学の本部がある都市は？ | 東京 / ロンドン / モスクワ / ローザンヌ
+; K
+Q: In which city is the UN University's headquarters?
+A: Tokyo | London | Moscow | Lausanne
+
+#5524
+; JP: 今世紀最大の噴火をしたピナトゥボ火山がある国は？ | フィリピン / インドネシア / マレーシア / シンガポール
+; K
+Q: Which country is Pinatubo, this century's biggest eruption, in?
+A: Philippines | Indonesia | Malaysia | Singapore
+
+#5525
+; JP: 佐渡ヶ島にある市は両津市ですが、奄美大島にあるのは[?][?]市？ | 名瀬 / 名護 / 福江 / 奄美
+; R
+Q: Sado's city is Ryotsu. What is Amami Oshima's city?
+A: Naze | Nago | Fukue | Amami
+
+#5526
+; JP: 最も古い日本画の団体は？ | 日本美術院 / 日展 / 二科会 / 日本画会
+; R
+Q: What is the oldest group of Nihonga painters?
+A: Japan Art Inst. | Nitten | Nika-kai | Nihonga-kai
+
+#5527
+; JP: 最上川、富士川と共に日本三急流の一つであり、八代海に注ぐ川は？ | 球磨川 / 筑後川 / 江川 / 吉野川
+; R
+Q: Which of Japan's 3 rapid rivers flows into the Yatsushiro Sea?
+A: Kuma | Chikugo | Gonokawa | Yoshino
+
+#5528
+; JP: 酸とアルカリの数値Ｐｈは、どんな物質のイオン濃度から求める？ | 水素 / 酸素 / 塩素 / 窒素
+; K
+Q: pH is found from the ion concentration of which element?
+A: Hydrogen | Oxygen | Chlorine | Nitrogen
+
+#5529
+; JP: 四日市市があるのは三重県ですが、八日市市があるのは[?][?]県？ | 滋賀 / 千葉 / 兵庫 / 広島
+; R
+Q: Yokkaichi is in Mie. Youkaichi is in which prefecture?
+A: Shiga | Chiba | Hyogo | Hiroshima
+
+#5530
+; JP: 子どもの遊びの「ままごと」の　　「まま」の意味は？ | ご飯 / 真似 / 継母 / 家
+; R
+Q: In the game "mamagoto", what does "mama" mean?
+A: Rice | Imitation | Stepmother | House
+
+#5531
+; JP: 紫外線を防ぐ化粧品に書いてある　「日焼け止め指数」の略称は？ | ＳＰＦ / ＳＰＣ / ＳＰＸ / ＳＰＱ
+; K
+Q: What is the sunscreen protection index abbreviated to?
+A: SPF | SPC | SPX | SPQ
+
+#5532
+; JP: 次にあげる都市のうち、地下鉄が　走っていない都市は？ | バンコク / ピョンヤン / シンガポール / 香港
+; K
+Q: Which of these cities has no subway?
+A: Bangkok | Pyongyang | Singapore | Hong Kong
+
+#5533
+; JP: 次のうち、シリウスを主星とする　星座は？ | おおいぬ座 / おうし座 / さそり座 / はくちょう座
+; K
+Q: Which constellation has Sirius as its main star?
+A: Canis Major | Taurus | Scorpius | Cygnus
+
+#5534
+; JP: 次のうち、ビタミンＢ１を最も多く含むのは？ | 豚肉 / 鶏肉 / 牛肉 / 馬肉
+; K
+Q: Which of these has the most vitamin B1?
+A: Pork | Chicken | Beef | Horse meat
+
+#5535
+; JP: 次のうち、バラ科でない花は？ | ヒマワリ / ウメ / リンゴ / ユキヤナギ
+; K
+Q: Which of these is NOT in the rose family?
+A: Sunflower | Ume | Apple | Spiraea
+
+#5536
+; JP: 次のうち、ヒメジ科の魚で実際に　いるのは？ | オジサン / オバサン / ムスメサン / ムスコサン
+; R
+Q: Which goatfish really exists in Japan?
+A: Ojisan | Obasan | Musumesan | Musukosan
+
+#5537
+; JP: 次のうち、大黒柱が鎮座している　神社は？ | 出雲神社 / 北野天満宮 / 巌島神社 / 八坂神社
+; R
+Q: Which shrine has a great "daikoku" pillar in it?
+A: Izumo | Kitano | Itsukushima | Yasaka
+
+#5538
+; JP: 次のうち、本当にある植物の名は？ | ウマノアシガタ / ヒトノアシガタ / ウシノアシガタ / イヌノアシガタ
+; R
+Q: Which of these is a real plant name?
+A: Umanoashigata | Hitonoashigata | Ushinoashigata | Inunoashigata
+
+#5539
+; JP: 次のうち、正しい四字熟語は？ | 自画自賛 / 自我自賛 / 自画自産 / 自画持参
+; R
+Q: Which is the correct four-kanji idiom for self-praise?
+A: {jp:自}{jp:画}{jp:自}{jp:賛} | {jp:自}{jp:我}{jp:自}{jp:賛} | {jp:自}{jp:画}{jp:自}{jp:産} | {jp:自}{jp:画}{jp:持}{jp:参}
+
+#5540
+; JP: 次の中で最も年上の人のお祝いは？ | 上寿 / 卒寿 / 傘寿 / 古寿
+; R
+Q: Which of these celebrates the oldest age?
+A: Joju | Sotsuju | Sanju | Koju
+
+#5541
+; JP: 次の中で実際にいたとされる恐竜の名前は？ | アリガトレラス / ゴメンナサイラス / シツレイダドン / ヤダモンネス
+; R - unverified
+Q: Which of these is said to be a real dinosaur name?
+A: Arigatorelas | Gomennasairus | Shitsureidadon | Yadamonnes
+
+#5542
+; JP: 自然界に微量しかない糖の一種で、大豆などから抽出するものは？ | オリゴ糖 / ブドウ糖 / バクガ糖 / 砂糖
+; K
+Q: Which rare sugar is extracted from soybeans and more?
+A: Oligosaccharide | Glucose | Maltose | Sugar
+
+#5543
+; JP: 自然現象で、プレー、ブルカノ、　ストロンボリ式といえば何の種類？ | 噴火 / 地震 / 津波 / 台風
+; K
+Q: Pelean, Vulcanian and Strombolian are kinds of what?
+A: Eruptions | Earthquakes | Tsunami | Typhoons
+
+#5544
+; JP: 自然現象で、「坂東太郎」「丹波　太郎」の異名を持つのは？ | 入道雲 / 熱帯低気圧 / 津波 / 雷
+; R
+Q: What natural thing is nicknamed "Bando Taro" and "Tanba Taro"?
+A: Thunderheads | Tropical lows | Tsunami | Lightning
+
+#5545
+; JP: 七福神の中で、唯一実在したと　　いわれる神は？ | 布袋 / 弁財天 / えびす / 大黒天
+; R
+Q: Which of the Seven Lucky Gods was a real person?
+A: Hotei | Benzaiten | Ebisu | Daikokuten
+
+#5546
+; JP: 写真を貼る「アルバム」とは、元々どんな色を意味する言葉？ | 白 / 黒 / 茶 / 赤
+; K
+Q: What color does the word "album" originally mean?
+A: White | Black | Brown | Red
+
+#5547
+; JP: 手へのキスは「敬意」、では額は？ | 尊敬 / 愛情 / 友情 / 怒り
+; K - FIXED: in Grillparzer's poem, the forehead is friendship
+Q: A kiss on the hand means respect. On the forehead?
+A: Friendship | Reverence | Love | Anger
+
+#5548
+; JP: 手紙の冒頭に使われない言葉は？ | 謹言 / 前略 / 拝啓 / 謹啓
+; R
+Q: Which word is not used at the start of a letter?
+A: Kingen | Zenryaku | Haikei | Kinkei
+
+#5549
+; JP: 重力とは引力に何を足したもの？ | 遠心力 / 大気の重さ / 浮力 / 揚力
+; K
+Q: Gravity is gravitation plus what?
+A: Centrifugal | Air weight | Buoyancy | Lift
+
+#5550
+; JP: 初のエッセー集「Ｍｉｓｏｊｉの　ひとりごと」の著者は？ | 紺野美沙子 / 田中美佐子 / 浅野ゆう子 / 浅野温子
+; R
+Q: Who wrote the essay book "Misoji no Hitorigoto"?
+A: Misako Konno | Misako Tanaka | Yuko Asano | Atsuko Asano
+
+#5551
+; JP: 昭和１５年に誕生した国産第１号の蛍光灯が設置されたのはどこ？ | 法隆寺 / 東京駅 / グラバー邸 / 国会議事堂
+; R
+Q: Where was Japan's first fluorescent lamp put in 1940?
+A: Horyuji | Tokyo Station | Glover House | The Diet
+
+#5552
+; JP: 次のうち食虫植物「モウセンゴケ」の花言葉は？ | 詐欺 / 窃盗 / 逮捕 / スリ
+; K
+Q: In the language of flowers, what does the sundew mean?
+A: Fraud | Theft | Arrest | Pickpocket
+
+#5553
+; JP: 上野動物園で１９９４年３月初めて人工授精した雌のパンダの名前は？ | トントン / リンリン / カンカン / ランラン
+; R
+Q: Which Ueno panda was first artificially bred in March 1994?
+A: Tong Tong | Ling Ling | Kang Kang | Lan Lan
+
+#5554
+; JP: 食物の消化に役立つ消化管ホルモンの一つは？ | ガストリン / セキユトリン / デンキトリン / ガソリントン
+; K
+Q: Which gut hormone helps digest food?
+A: Gastrin | Sekiyutrin | Denkitrin | Gasolinton
+
+#5555
+; JP: 新選組局長、近藤勇が愛用したことで有名な刀の名前は？ | 虎徹 / 獅子徹 / 龍徹 / 牛徹
+; R
+Q: What was the famous sword of Shinsengumi chief Kondo Isami?
+A: Kotetsu | Shishitetsu | Ryutetsu | Ushitetsu
+
+#5556
+; JP: 真田十勇士でおなじみの猿飛佐助は何という流派の忍者？ | 甲賀流 / 伊賀流 / 服部流 / サスケ流
+; R
+Q: Which ninja school was Sarutobi Sasuke from?
+A: Koga | Iga | Hattori | Sasuke
+
+#5557
+; JP: 神社の仏殿にあり、参拝する時に鳴らす大きな金属製の鈴を何という？ | わに口 / とかげ口 / へび口 / かば口
+; R
+Q: What is the big metal bell rung at a shrine called?
+A: Waniguchi | Tokageguchi | Hebiguchi | Kabaguchi
+
+#5558
+; JP: 身動きの取れない「がんじがらめ」状態の“がんじ”を漢字にすると？ | 雁字 / 頑字 / 厳字 / 願字
+; R
+Q: How is "ganji" in "ganjigarame" written in kanji?
+A: {jp:雁}{jp:字} | {jp:頑}{jp:字} | {jp:厳}{jp:字} | {jp:願}{jp:字}
+
+#5559
+; JP: 人気の花「カラー」は[?][?]科の花？ | サトイモ / ユリ / ヒガンバナ / バラ
+; K
+Q: The calla lily is in which plant family?
+A: Arum | Lily | Amaryllis | Rose
+
+#5560
+; JP: 数学のノーベル賞のフィールズ賞、授賞資格は何歳まで？ | ４０歳 / ４５歳 / ５０歳 / ５５歳
+; K
+Q: Up to what age can you win the Fields Medal?
+A: 40 | 45 | 50 | 55
+
+#5561
+; JP: 世界で最初に印刷された本は、　　どんな本？ | 聖書 / 楽譜集 / 法典 / 歴史書
+; K - FIXED: the original asks for the world's first printed book; it was the first major book from Gutenberg's press
+Q: What was the first major book from Gutenberg's press?
+A: The Bible | Music book | Law code | History book
+
 ; ---- General knowledge, tier 4 ----
 #5763
 Q: Which element's name means "heavy stone" in Swedish?

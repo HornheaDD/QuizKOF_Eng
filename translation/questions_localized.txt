@@ -16600,3 +16600,339 @@ Q: Which cable channel shows weather 24 hours a day?
 A: Weather Channel | CNN | ESPN | MTV
 Src: https://en.wikipedia.org/wiki/The_Weather_Channel
 Status: ok
+
+#5466
+; WAS: Which ape is called "akashojo" in Japanese? | Orangutan
+Q: Which small ape swings through trees on long arms?
+A: Gibbon | Gorilla | Orangutan | Baboon
+Src: https://en.wikipedia.org/wiki/Gibbon
+Status: ok
+
+#5467
+; WAS: What did Sunshine Aquarium first show in 1992? | White alligator
+Q: Which white whale is a popular aquarium star?
+A: Beluga | Orca | Narwhal | Humpback
+Src: https://en.wikipedia.org/wiki/Beluga_whale
+Status: ok
+
+#5469
+; WAS: "Siebold" and "Hatta" are kinds of which creature? | Earthworm
+Q: What are the big earthworms sold as fishing bait?
+A: Nightcrawlers | Mealworms | Inchworms | Silkworms
+Src: https://en.wikipedia.org/wiki/Lumbricus_terrestris
+Status: ok
+
+#5471
+; WAS: What is TV that crosses borders from other countries called? | Spillover TV
+Q: Which British broadcaster is nicknamed "Auntie"?
+A: BBC | ITV | Channel 4 | Sky
+Src: https://en.wikipedia.org/wiki/BBC
+Status: ok
+
+#5473
+; WAS: What is the TV audio service describing scenes for the blind? | Eye Partner
+Q: In movie ratings, what does the "G" stand for?
+A: General | Good | Grown-up | Gentle
+Src: https://en.wikipedia.org/wiki/Motion_Picture_Association_film_rating_system
+Status: ok
+
+#5474
+; WAS: Which place did German architect Bruno Taut make famous? | Katsura Villa
+Q: Which architect designed the house Fallingwater?
+A: F. L. Wright | I. M. Pei | Le Corbusier | Mies
+Src: https://en.wikipedia.org/wiki/Fallingwater
+Status: ok
+
+#5483
+; WAS: What are the brewery tasters of "kire" and "koku" called? | Panelers
+Q: Which city is home to the Anheuser-Busch brewery?
+A: St. Louis | Milwaukee | Denver | Chicago
+Src: https://en.wikipedia.org/wiki/Anheuser-Busch
+Status: ok
+
+#5486
+; WAS: What is the front desk of a ryokan inn called? | Choba
+Q: Which hotel staffer books shows and tables for guests?
+A: Concierge | Bellhop | Valet | Porter
+Src: https://en.wikipedia.org/wiki/Concierge
+Status: ok
+
+#5494
+; WAS: Which prefecture has the highest medical costs per person? | Kochi
+Q: Which famous clinic is in Rochester, Minnesota?
+A: Mayo Clinic | Cleveland | Johns Hopkins | Betty Ford
+Src: https://en.wikipedia.org/wiki/Mayo_Clinic
+Status: ok
+
+#5495
+; WAS: Whose birthday comes first in the year? | Princess Nori
+Q: Whose "official birthday" is marked in June in Britain?
+A: The Queen | Prince Charles | Princess Diana | Prince Philip
+Src: https://en.wikipedia.org/wiki/Queen's_Official_Birthday
+Status: ok
+
+#5497
+; WAS: Which game is called "cat's cradle" in English? | Ayatori
+Q: Which string game has a figure called "Jacob's ladder"?
+A: Cat's cradle | Jacks | Hopscotch | Pick-up sticks
+Src: https://en.wikipedia.org/wiki/Cat's_cradle
+Status: ok
+
+#5499
+; WAS: What is a "toast" in English, besides bread? | A drink salute
+Q: What do you raise when you "propose a toast"?
+A: A glass | A hand | A fork | A flag
+Src: https://en.wikipedia.org/wiki/Toast_(honor)
+Status: ok
+
+#5500
+; WAS: The omoto, a popular evergreen, is in the ____ family. | Lily
+Q: Which flower is the state flower of Hawaii?
+A: Hibiscus | Orchid | Plumeria | Lotus
+Src: https://en.wikipedia.org/wiki/Hibiscus_brackenridgei
+Status: ok
+
+#5501
+; WAS: What is Okinawa's awamori liquor made from? | Rice
+Q: Which Caribbean liquor is made from sugarcane?
+A: Rum | Gin | Vodka | Sake
+Src: https://en.wikipedia.org/wiki/Rum
+Status: ok
+
+#5502
+; WAS: Begging again and again is "san-pai ____-hai". | Kyu (9)
+Q: To beg humbly is to ask "on bended ____".
+A: Knee | Elbow | Back | Foot
+Src: https://en.wiktionary.org/wiki/on_bended_knee
+Status: ok
+
+#5504
+; WAS: Which ministry did the Board of Audit find most wasteful? | Health
+Q: Proxmire's "Golden ____" award mocked wasteful spending.
+A: Fleece | Hammer | Goose | Calf
+Src: https://en.wikipedia.org/wiki/Golden_Fleece_Award
+Status: ok
+
+#5505
+; WAS: How many promoters are needed to set up a company? | 1
+Q: What does "Inc." after a company name stand for?
+A: Incorporated | Income | Industry | Insured
+Src: https://en.wikipedia.org/wiki/Incorporation_(business)
+Status: ok
+
+#5506
+; WAS: Why was Kansai International Airport's opening delayed? | Sinking ground
+Q: Which US city's new airport opened 16 months late in 1995?
+A: Denver | Dallas | Atlanta | Chicago
+Src: https://en.wikipedia.org/wiki/Denver_International_Airport
+Status: ok
+
+#5508
+; WAS: Which city has the place names "Gokuraku" (Paradise) 1 and 2? | Nagoya
+Q: Which state's name is Spanish for "snow-covered"?
+A: Nevada | Montana | Colorado | Florida
+Src: https://en.wikipedia.org/wiki/Nevada
+Status: ok
+
+#5511
+; WAS: What was Shinichiro Kurimoto's tell-all book? | Meiji Exit
+Q: Who wrote "Mommie Dearest" about her famous mother?
+A: C. Crawford | Kitty Kelley | B. D. Hyman | Patti Davis
+Src: https://en.wikipedia.org/wiki/Mommie_Dearest
+Status: ok
+
+#5512
+; WAS: What did Tokyo police make to help officers study for exams? | Penal karuta
+Q: Which board game asks who did it, where and with what?
+A: Clue | Sorry | Risk | Life
+Src: https://en.wikipedia.org/wiki/Cluedo
+Status: ok
+
+#5518
+; WAS: Who on today's Japanese bills wears no necktie? | Y. Fukuzawa
+Q: Which president is on the US $20 bill?
+A: Andrew Jackson | Abe Lincoln | U. S. Grant | A. Hamilton
+Src: https://en.wikipedia.org/wiki/United_States_twenty-dollar_bill
+Status: ok
+
+#5519
+; WAS: How many stations do the Tohoku and Joetsu bullet trains share? | 3
+Q: Which New York station has a ceiling painted with stars?
+A: Grand Central | Penn Station | Union Station | South Station
+Src: https://en.wikipedia.org/wiki/Grand_Central_Terminal
+Status: ok
+
+#5520
+; WAS: Which of these is really sold at highway rest areas? | Kosoku Donuts
+Q: Which turnpike restaurant chain had orange roofs?
+A: Howard Johnson | Denny's | Stuckey's | Shoney's
+Src: https://en.wikipedia.org/wiki/Howard_Johnson's
+Status: ok
+
+#5521
+; WAS: Which animal set a "most babies" record at a Hiroshima zoo? | Black rhino
+Q: What is a baby goose called?
+A: Gosling | Cygnet | Duckling | Chick
+Src: https://en.wikipedia.org/wiki/Goose
+Status: ok
+
+#5524
+; WAS: Which country is Pinatubo, this century's biggest eruption, in? | Philippines
+Q: On which island is the volcano Mount Etna?
+A: Sicily | Sardinia | Corsica | Crete
+Src: https://en.wikipedia.org/wiki/Mount_Etna
+Status: ok
+
+#5525
+; WAS: Sado's city is Ryotsu. What is Amami Oshima's city? | Naze
+Q: What is the capital of Hawaii?
+A: Honolulu | Hilo | Lahaina | Kona
+Src: https://en.wikipedia.org/wiki/Honolulu
+Status: ok
+
+#5526
+; WAS: What is the oldest group of Nihonga painters? | Japan Art Inst.
+Q: Which D.C. museum displays the Wright Flyer?
+A: Air and Space | Natural History | The Getty | MoMA
+Src: https://en.wikipedia.org/wiki/National_Air_and_Space_Museum
+Status: ok
+
+#5527
+; WAS: Which of Japan's 3 rapid rivers flows into the Yatsushiro Sea? | Kuma
+Q: Which river forms much of the US-Mexico border?
+A: Rio Grande | Colorado | Pecos | Red River
+Src: https://en.wikipedia.org/wiki/Rio_Grande
+Status: ok
+
+#5529
+; WAS: Yokkaichi is in Mie. Youkaichi is in which prefecture? | Shiga
+Q: Which city sits in both Texas and Arkansas?
+A: Texarkana | Dallas | Little Rock | El Paso
+Src: https://en.wikipedia.org/wiki/Texarkana
+Status: ok
+
+#5530
+; WAS: In the game "mamagoto", what does "mama" mean? | Rice
+Q: In which kids' game might you shout "Olly olly oxen free"?
+A: Hide-and-seek | Tag | Red Rover | Hopscotch
+Src: https://en.wikipedia.org/wiki/Hide-and-seek
+Status: ok
+
+#5536
+; WAS: Which goatfish really exists in Japan? | Ojisan
+Q: Which fish is also called mahi-mahi?
+A: Dolphinfish | Swordfish | Tuna | Marlin
+Src: https://en.wikipedia.org/wiki/Mahi-mahi
+Status: ok
+
+#5537
+; WAS: Which shrine has a great "daikoku" pillar in it? | Izumo
+Q: Which column style has a scroll-shaped top?
+A: Ionic | Doric | Corinthian | Tuscan
+Src: https://en.wikipedia.org/wiki/Ionic_order
+Status: ok
+
+#5538
+; WAS: Which of these is a real plant name? | Umanoashigata
+Q: Which of these is a real flower?
+A: Snapdragon | Snapcat | Snapwolf | Snapbear
+Src: https://en.wikipedia.org/wiki/Antirrhinum
+Status: ok
+
+#5539
+; WAS: Which is the correct four-kanji idiom for self-praise? | {jp:自}{jp:画}{jp:自}{jp:賛}
+Q: Someone conceited is "too big for their ____".
+A: Britches | Boots | Hats | Own good
+Src: https://en.wiktionary.org/wiki/too_big_for_one's_britches
+Status: ok
+
+#5540
+; WAS: Which of these celebrates the oldest age? | Joju
+Q: What is a person aged 100 or more called?
+A: Centenarian | Octogenarian | Nonagenarian | Septuagenarian
+Src: https://en.wikipedia.org/wiki/Centenarian
+Status: ok
+
+#5541
+; WAS: Which of these is said to be a real dinosaur name? | Arigatorelas
+Q: Which of these dinosaurs really existed?
+A: Triceratops | Biceratops | Quadceratops | Hexaceratops
+Src: https://en.wikipedia.org/wiki/Triceratops
+Status: ok
+
+#5544
+; WAS: What natural thing is nicknamed "Bando Taro" and "Tanba Taro"? | Thunderheads
+Q: What are towering thunderstorm clouds called?
+A: Cumulonimbus | Cirrus | Stratus | Altocumulus
+Src: https://en.wikipedia.org/wiki/Cumulonimbus_cloud
+Status: ok
+
+#5545
+; WAS: Which of the Seven Lucky Gods was a real person? | Hotei
+Q: Which saint inspired Santa Claus?
+A: St. Nicholas | St. Patrick | St. George | St. Valentine
+Src: https://en.wikipedia.org/wiki/Saint_Nicholas
+Status: ok
+
+#5548
+; WAS: Which word is not used at the start of a letter? | Kingen
+Q: What does "P.S." at the end of a letter stand for?
+A: Postscript | Post sent | Please see | Personal
+Src: https://en.wikipedia.org/wiki/Postscript
+Status: ok
+
+#5550
+; WAS: Who wrote the essay book "Misoji no Hitorigoto"? | Misako Konno
+Q: Who wrote "The 7 Habits of Highly Effective People"?
+A: Stephen Covey | Dale Carnegie | Tony Robbins | Zig Ziglar
+Src: https://en.wikipedia.org/wiki/The_7_Habits_of_Highly_Effective_People
+Status: ok
+
+#5551
+; WAS: Where was Japan's first fluorescent lamp put in 1940? | Horyuji
+Q: Which gas glows red-orange in classic signs?
+A: Neon | Argon | Helium | Xenon
+Src: https://en.wikipedia.org/wiki/Neon_sign
+Status: ok
+
+#5553
+; WAS: Which Ueno panda was first artificially bred in March 1994? | Tong Tong
+Q: Ling-Ling's panda mate at the National Zoo was?
+A: Hsing-Hsing | Chi-Chi | Kang-Kang | Lan-Lan
+Src: https://en.wikipedia.org/wiki/Ling-Ling_and_Hsing-Hsing
+Status: ok
+
+#5555
+; WAS: What was the famous sword of Shinsengumi chief Kondo Isami? | Kotetsu
+Q: Which Alamo hero gave his name to a big knife?
+A: Jim Bowie | Davy Crockett | Sam Houston | W. B. Travis
+Src: https://en.wikipedia.org/wiki/Bowie_knife
+Status: ok
+
+#5556
+; WAS: Which ninja school was Sarutobi Sasuke from? | Koga
+Q: Which Wild West outlaw was known as "the Kid"?
+A: Billy | Jesse | Butch | Wyatt
+Src: https://en.wikipedia.org/wiki/Billy_the_Kid
+Status: ok
+
+#5557
+; WAS: What is the big metal bell rung at a shrine called? | Waniguchi
+Q: What is a set of tuned bells in a tower called?
+A: Carillon | Calliope | Harmonium | Organ
+Src: https://en.wikipedia.org/wiki/Carillon
+Status: ok
+
+#5558
+; WAS: How is "ganji" in "ganjigarame" written in kanji? | {jp:雁}{jp:字}
+Q: In a tight spot, you're between a rock and a hard ____.
+A: Place | Wall | Stone | Floor
+Src: https://en.wiktionary.org/wiki/between_a_rock_and_a_hard_place
+Status: ok
+
+#5561
+; WAS: What was the first major book from Gutenberg's press? | The Bible
+Q: What did Noah Webster famously publish in 1828?
+A: A dictionary | A Bible | An almanac | An atlas
+Src: https://en.wikipedia.org/wiki/Noah_Webster
+Status: ok
