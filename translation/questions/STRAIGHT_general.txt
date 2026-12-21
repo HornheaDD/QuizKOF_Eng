@@ -6066,6 +6066,606 @@ A: Decoy | Weathercock | Decoupage | Figurine
 Q: What is an extra small coffee cup called?
 A: Demitasse | Mug | Nabisco Cup | Pay cup
 
+#4530
+; JP: 登山者たちの言葉で「キジを撃つ」とは何をすること？ | トイレにいく / おならをする / 寝る / 食事のしたく
+; R
+Q: What do Japanese climbers mean by "shooting a pheasant"?
+A: Toilet break | Passing gas | Sleeping | Cooking
+
+#4531
+; JP: 下剤として使われる、「ひまし油」とは何の種子からとった油？ | トウゴマ / トウガラシ / ナス / ヒマワリ
+; K - togoma = castor bean; togarashi = chili pepper
+Q: Castor oil, a laxative, is pressed from which seeds?
+A: Castor beans | Chili peppers | Eggplants | Sunflowers
+
+#4532
+; JP: アワビによく似た形で、カラの穴はアワビより多い小型の貝は？ | トコブシ / サザエ / ホヤ / ハマグリ
+; R
+Q: Which small shellfish is like an abalone with more holes?
+A: Tokobushi | Sazae | Hoya | Hamaguri
+
+#4533
+; JP: カクテル「ブラッディマリー」は、何にウォッカをまぜたもの？ | トマトジュース / ワイン / ビール / アセロラドリンク
+; K
+Q: A Bloody Mary is vodka mixed with what?
+A: Tomato juice | Wine | Beer | Acerola drink
+
+#4534
+; JP: 眼の病気で実際にあるものは？ | トラコーマ / ウシコーマ / サルコーマ / カメコーマ
+; K - puns: tora (tiger), ushi (cow), saru (monkey), kame (turtle)
+Q: Which of these is a real eye disease?
+A: Trachoma | Cowchoma | Monkeychoma | Turtlechoma
+
+#4535
+; JP: イヌなどの美容師をなんという？ | トリマー / アラマー / ノミトリマー / エステティシャン
+; K
+Q: Who trims the fur of dogs for a living?
+A: Groomer | Alarmer | Flea trimmer | Beautician
+
+#4536
+; JP: 写真の構図を考えて、上下左右の　不要な部分をカットすることを？ | トリミング / ズーム / シェイプ / カッティング
+; K
+Q: What is cutting off the unwanted edges of a photo called?
+A: Cropping | Zooming | Shaping | Splicing
+
+#4537
+; JP: ピラフはもともとどこの国の料理？ | トルコ / 日本 / ギリシャ / インド
+; K
+Q: Which country is pilaf usually said to come from?
+A: Turkey | Japan | Greece | India
+
+#4538
+; JP: ペリカン、モンブラン等の万年筆の一流品は、どこの国のメーカー？ | ドイツ / スウェーデン / モロッコ / ペルー
+; K
+Q: Pelikan and Montblanc pens are from which country?
+A: Germany | Sweden | Morocco | Peru
+
+#4539
+; JP: 漢字表記で「避球」と表される　　スポーツは？ | ドッジボール / ピンポン / バドミントン / バスケットボール
+; K
+Q: Which sport is written "avoid ball" in kanji?
+A: Dodgeball | Ping-Pong | Badminton | Basketball
+
+#4540
+; JP: 金属製の打楽器の一つで、船の出航等の合図に打ち鳴らされるのは？ | ドラ / シンバル / カスタネット / モッキン
+; K
+Q: Which metal instrument is struck when a ship sails?
+A: Gong | Cymbals | Castanets | Xylophone
+
+#4541
+; JP: 熱処理してあるビールをラガーと　いうのに対し生ビールを何という？ | ドラフト / モルツ / ビガー / ルーキー
+; K
+Q: What is beer that has not been heat-treated called?
+A: Draft | Malts | Bigger | Rookie
+
+#4542
+; JP: その味覚から、「天国の味、　　　地獄の香り」といわれる果物は？ | ドリアン / パンノミ / ヤシノミ / マンゴ
+; K
+Q: Which fruit "tastes like heaven and smells like hell"?
+A: Durian | Breadfruit | Coconut | Mango
+
+#4543
+; JP: ベトナム社会主義共和国の　　　　通貨単位は？ | ドン / ウォン / ペソ / ドル
+; K
+Q: What is the currency of Vietnam?
+A: Dong | Won | Peso | Dollar
+
+#4544
+; JP: 寝る前に少しだけ飲む寝酒のことを英語で俗に何という？ | ナイトキャップ / ハンチング / ストローハット / オグリキャップ
+; K - Oguri Cap is a racehorse
+Q: What is a small drink just before bed called?
+A: Nightcap | Hunting cap | Straw hat | Oguri Cap
+
+#4545
+; JP: ピラミッドなどエジプトの古代遺跡が多く残るのは[?][?]川の流域？ | ナイル / 利根 / チグリス / ユーフラテス
+; K
+Q: Egypt's ancient ruins lie along which river?
+A: Nile | Tone | Tigris | Euphrates
+
+#4546
+; JP: 「ペンペン草」と呼ばれ、実の形が三味線のバチに似てる春の七草は？ | ナズナ / セリ / ゴギョウ / ハコベラ
+; R
+Q: Which of the spring seven herbs is called "penpen-gusa"?
+A: Nazuna | Seri | Gogyo | Hakobera
+
+#4547
+; JP: 社交ダンスで左に回るのはリバースターン、では右に回るのは？ | ナチュラルターン / Ｕターン / クイックターン / スライスターン
+; K
+Q: In ballroom, a left turn is a "reverse turn". A right turn?
+A: Natural turn | U-turn | Quick turn | Slice turn
+
+#4548
+; JP: 日本三大珍味の一つ「コノワタ」は何の内臓を塩辛にしたもの？ | ナマコ / ウサギ / アメフラシ / シャモ
+; R
+Q: The delicacy "konowata" is the salted guts of what?
+A: Sea cucumber | Rabbit | Sea hare | Gamecock
+
+#4549
+; JP: 裾口をバンドなどで締めた膝下迄の長さのゆったりしたズボンを？ | ニッカボッカー / バミューダー / ブルマー / ジャージ
+; K
+Q: Which baggy trousers are gathered just below the knee?
+A: Knickerbockers | Bermudas | Bloomers | Sweatpants
+
+#4550
+; JP: 先住民族の名を取ってマリオランドとも呼ばれる南半球の国は？ | ニュージーランド / 南アフリカ / コスタリカ / ニューギニア
+; K
+Q: "Maoriland" is a nickname for which country?
+A: New Zealand | South Africa | Costa Rica | New Guinea
+
+#4551
+; JP: プレーンノット、ウィンザーノットといえば、どんなものの結び方？ | ネクタイ / 靴ひも / 釣り糸 / ふろしき
+; K
+Q: Plain knots and Windsor knots are used to tie what?
+A: Neckties | Shoelaces | Fishing line | Wrapping cloth
+
+#4552
+; JP: クリスマスのことをフランス語で、何という？ | ノエル / カエル / フエル / サエル
+; K - the others are nonsense that rhymes
+Q: What is the French word for Christmas?
+A: Noel | Kael | Fuel | Sael
+
+#4553
+; JP: 船が１時間に１海里進むスピードを基本の単位とする速度表示は？ | ノット / マイル / ヤード / フィート
+; K
+Q: Which unit means one nautical mile per hour?
+A: Knot | Mile | Yard | Foot
+
+#4554
+; JP: 夫より妻の方が大きい夫婦を、　　[?][?]の夫婦という？ | ノミ / バッタ / アリ / おしどり
+; R - female fleas are bigger than males
+Q: A couple with a bigger wife is a "____ couple".
+A: Flea | Grasshopper | Ant | Mandarin duck
+
+#4555
+; JP: 宝塚音楽学校の校章に、デザイン　されている楽器といえば？ | ハープ / トランペット / バンジョー / ウクレレ
+; R
+Q: Which instrument is on the Takarazuka school badge?
+A: Harp | Trumpet | Banjo | Ukulele
+
+#4556
+; JP: ドラマーが使用する、ペダル付きの２枚重ねのシンバルを何という？ | ハイハット / バスドラ / ツインハット / スネア
+; K
+Q: What are a drummer's two cymbals with a pedal called?
+A: Hi-hat | Bass drum | Twin hat | Snare
+
+#4557
+; JP: 蜜蜂が分泌する、諸病に効果のある油性物質プロポリスは日本語で？ | ハチ蝋 / ハチミツ / ロイヤルゼリー / 蜂油
+; R
+Q: What is the Japanese name for propolis, made by bees?
+A: Hachi-ro (wax) | Hachimitsu | Royal jelly | Hachi-yu (oil)
+
+#4558
+; JP: 焼鳥やホルモン焼きなどに使われる鶏や牛などの心臓のことを？ | ハツ / タン / センマイ / コブクロ
+; R - from the English "hearts"
+Q: At a yakitori shop, what is heart called?
+A: Hatsu | Tan | Senmai | Kobukuro
+
+#4559
+; JP: 日本に生息している鳥で、動物性の餌を一切食べない唯一の鳥は？ | ハト / スズメ / カモメ / キツツキ
+; K
+Q: Which bird in Japan is said to eat no animal food at all?
+A: Pigeon | Sparrow | Seagull | Woodpecker
+
+#4560
+; JP: オイスターチャウダーのメイン材料はカキ、ではクラムチャウダーは？ | ハマグリ / マッシュルーム / ジャガイモ / トマト
+; K
+Q: Oyster chowder has oysters. What does clam chowder have?
+A: Clams | Mushrooms | Potatoes | Tomatoes
+
+#4561
+; JP: 流行語の一つで、セクハラをする　人のことを何という？ | ハラッサー / ムネッサー / テッサー / 塩田丸男
+; R - 1989 slang; the others are puns and a food critic
+Q: What was the slang for a man who sexually harasses women?
+A: Harasser | Breaster | Toucher | Maruo Shioda
+
+#4562
+; JP: フィリピンに、実際にある　　　　デザートは？ | ハロハロ / ボロボロ / プリプリ / ムッチムチ
+; K
+Q: Which of these is a real dessert in the Philippines?
+A: Halo-halo | Boro-boro | Puri-puri | Mutchi-muchi
+
+#4563
+; JP: マリー・ジャコブが初めてブラジャーを作った時、使った２枚の布は？ | ハンカチ / ネッカチーフ / ふんどし / テーブルクロス
+; K
+Q: Mary Jacob made her first bra from two of what?
+A: Handkerchiefs | Neckerchiefs | Loincloths | Tablecloths
+
+#4564
+; JP: 世界で国語として使われている文字で唯一作者がわかっているものは？ | ハングル文字 / クサビ形文字 / 漢字 / アルファベット
+; K
+Q: Which national script has a known inventor?
+A: Hangul | Cuneiform | Kanji | The alphabet
+
+#4565
+; JP: 漢字表記で「送球」と表される、　スポーツは？ | ハンドボール / ボウリング / ドッジボール / カーリング
+; K
+Q: Which sport is written "send ball" in kanji?
+A: Handball | Bowling | Dodgeball | Curling
+
+#4566
+; JP: 俗に「三大ウイスキー」と呼ばれるのは、アイリッシュ、スコッチと？ | バーボン / ウォッカ / テキーラ / ブランディ
+; K
+Q: The "three great whiskeys" are Irish, Scotch and?
+A: Bourbon | Vodka | Tequila | Brandy
+
+#4567
+; JP: トウモロコシを主原料に麦をまぜ、発酵、蒸留したウイスキーは？ | バーボン / ウォッカ / テキーラ / ブランディ
+; K
+Q: Which whiskey is made mostly from corn?
+A: Bourbon | Vodka | Tequila | Brandy
+
+#4568
+; JP: 表面が木の年輪のように見える　　ドイツ名産のケーキは？ | バウムクーヘン / ガトー・バスク / ミルフィーユ / ドンタコス
+; K - Don Tacos is a Japanese snack
+Q: Which German cake has rings like a tree?
+A: Baumkuchen | Gateau Basque | Mille-feuille | Don Tacos
+
+#4569
+; JP: 雑誌等で発売期間が過ぎてしまった古い号を、英語で何という？ | バックナンバー / ブックナンバー / バックアップ / ボックスナンバー
+; K
+Q: What is an old issue of a magazine called?
+A: Back number | Book number | Backup | Box number
+
+#4570
+; JP: 英語で「強く叩く」を意味し、　　「日本叩き」等で使われる言葉は？ | バッシング / プッシング / ペッシング / ポッシング
+; K
+Q: Attacking a country in words is called Japan-____.
+A: Bashing | Pushing | Pressing | Poshing
+
+#4571
+; JP: １９８６年１０月７日、正式に　　アメリカの国花になった花は？ | バラ / サクラ / シソ / チューリップ
+; K
+Q: Which flower became the US national flower in 1986?
+A: Rose | Cherry blossom | Shiso | Tulip
+
+#4572
+; JP: 男性の声で、テノールとバスの間の音域を何という？ | バリトン / ソプラノ / ファルセット / アルト
+; K
+Q: Which male voice is between tenor and bass?
+A: Baritone | Soprano | Falsetto | Alto
+
+#4573
+; JP: 洋食の添え物のように、どこにでもあって目立たない男を指して何君？ | パセリ / ステーキ / ミニトマト / おイモ
+; R
+Q: A man who is always there but never noticed is "Mr. ____".
+A: Parsley | Steak | Cherry tomato | Potato
+
+#4574
+; JP: 色や大きさの違う布片をつぎ合わせ変化に富んだ模様を作る手芸を？ | パッチワーク / ホームレス / つぎはぎ / トールペイント
+; K - one wrong answer, "homeless", softened
+Q: What is sewing scraps of cloth into patterns called?
+A: Patchwork | Rag picking | Mending | Tole painting
+
+#4575
+; JP: 女性がスカートを広げる為に入れるペチコートの一種を何という？ | パニエ / ブルマー / スコート / ハリガーネ
+; K - the last answer is "wire"
+Q: Which hoop petticoat spreads a woman's skirt?
+A: Pannier | Bloomers | Tennis skirt | Harigane
+
+#4576
+; JP: 漢字で「海狸」と表される川や沼で暮らす動物は？ | ビーバー / ラッコ / アシカ / 半魚人
+; K
+Q: Which river animal is written "sea raccoon dog" in kanji?
+A: Beaver | Sea otter | Sea lion | Merman
+
+#4577
+; JP: イギリスの国会議事堂の時計台の　名称を何という？ | ビッグ・ベン / グレート・デン / グリニッジ / カチコチ
+; K
+Q: What is the clock tower of Britain's Parliament called?
+A: Big Ben | Great Dane | Greenwich | Ticktock
+
+#4578
+; JP: ロサンゼルスにあるアメリカ屈指の高級住宅街は？ | ビバリーヒルズ / ホノルル / ディズニーランド / アシヤ
+; K - Ashiya is a rich suburb of Kobe
+Q: Which rich neighborhood is in Los Angeles County?
+A: Beverly Hills | Honolulu | Disneyland | Ashiya
+
+#4579
+; JP: 乳製品以外の飲料でアルコール分が含まれていない飲物の総称は？ | ビバレッジ / コーラ / ラガー / カクテル
+; K - the original's definition left out dairy drinks
+Q: Which English word means any kind of drink?
+A: Beverage | Cola | Lager | Cocktail
+
+#4580
+; JP: まつ毛を挟んでカールさせるための道具のことをなんという？ | ビューラー / ドライヤー / マスカラ / ルージュ
+; K
+Q: What do you use to curl your eyelashes?
+A: Lash curler | Hair dryer | Mascara | Rouge
+
+#4581
+; JP: キャロムテーブルとポケットテーブルの２種類の台を使用する競技は？ | ビリヤード / 卓球 / 麻雀 / 腕相撲
+; K
+Q: Which game uses carom tables and pocket tables?
+A: Billiards | Table tennis | Mahjong | Arm wrestling
+
+#4582
+; JP: 国連活動、ＰＫＯの「Ｐ」は、　　どんな英単語の略？ | ピース / ボジティブ / パーフェクト / パトリオット
+; K
+Q: In the UN's "PKO", what does the "P" stand for?
+A: Peace | Positive | Perfect | Patriot
+
+#4583
+; JP: ティンカーベルという妖精が　　　登場する、おなじみの童話は？ | ピーターパン / 宝島 / シンデレラ / アラジン
+; K
+Q: The fairy Tinker Bell appears in which story?
+A: Peter Pan | Treasure Island | Cinderella | Aladdin
+
+#4584
+; JP: 船で横揺れのことを「ローリング」というが、縦揺れのことは？ | ピッチング / ヒーリング / カーリング / 縦揺れ夫
+; K - pun: tateyure-fu
+Q: A ship rocking side to side rolls. Rocking front to back?
+A: Pitching | Healing | Curling | Mr. Updown
+
+#4585
+; JP: 次のうちアマゾン川に棲み、群れで牛をも食いつくす魚は？ | ピラニア / ピラルク / 電気ナマズ / シャチ
+; K
+Q: Which Amazon fish are said to strip a cow in a pack?
+A: Piranhas | Pirarucu | Shock catfish | Killer whales
+
+#4586
+; JP: 重さ２．５ｔの石を２７０万個　　使って作られた世界最大の墓とは？ | ピラミッド / 仁徳天皇陵 / マヤ神殿 / 中村家之墓
+; K
+Q: Which giant tombs used millions of 2.5-ton stones?
+A: Pyramids | Nintoku's tomb | Mayan temples | Nakamura grave
+
+#4587
+; JP: 布を切る時、糸がほつれないように切れ目がジグザグになるハサミを？ | ピンキングハサミ / タチバサミ / 舌切りバサミ / カニバサミ
+; K - the others are from fabric, a folk tale and crabs
+Q: Which scissors cut a zigzag edge in cloth?
+A: Pinking shears | Tailor's shears | Tongue-cutters | Crab claws
+
+#4588
+; JP: 他チームのファンを襲ったり過激な行動をするサッカーの応援団を？ | フーリガン / サポーター / アナキスト / ジェントルマン
+; K
+Q: What are violent soccer fans called?
+A: Hooligans | Supporters | Anarchists | Gentlemen
+
+#4589
+; JP: 山を越えた風が乾燥し高温となって吹き下りる現象を？ | フェーン現象 / モンスーン / エルニーニョ現象 / ハリケーン
+; K
+Q: What is the hot, dry wind that blows down a mountain?
+A: Foehn | Monsoon | El Nino | Hurricane
+
+#4590
+; JP: チーズを溶かし、パンにからめて　食べる、スイス名物の料理は？ | フォンデュ / シチュー / ピザ / リゾット
+; K
+Q: Which Swiss dish is melted cheese with bread dipped in it?
+A: Fondue | Stew | Pizza | Risotto
+
+#4591
+; JP: ナガヤ、シマ、トラなどがあり、　免許がなければ調理できない魚は？ | フグ / アンコウ / スッポン / ネコ
+; K
+Q: Which fish may only be prepared by a licensed cook?
+A: Blowfish | Monkfish | Softshell | Cat
+
+#4592
+; JP: 次の中で、ルアーフィッシングの　対象とならない魚は？ | スズキ / イワナ / ブルーギル / ブラックバス
+; K - FIXED: the original's answer was sea bass, a favorite target of lure fishing
+Q: Which of these is NOT usually caught with lures?
+A: Crucian carp | Char | Bluegill | Black bass
+
+#4593
+; JP: 次の中で川や湖に生息する魚は？ | フナ / タイ / クジラ / イワシ
+; K
+Q: Which of these lives in rivers and lakes?
+A: Crucian carp | Sea bream | Whale | Sardine
+
+#4594
+; JP: ＩＣＥはドイツの高速鉄道。では、ＴＧＶはどこの国の高速鉄道？ | フランス / アメリカ / 韓国 / フィジー
+; K
+Q: Germany has the ICE. Which country has the TGV?
+A: France | USA | South Korea | Fiji
+
+#4595
+; JP: ボウリングで１ゲームに１０回ある投球回数の区切りを何という？ | フレーム / セット / ガーター / ステージ
+; K
+Q: What are the 10 parts of a bowling game called?
+A: Frames | Sets | Gutters | Stages
+
+#4596
+; JP: 従業員が自由な時間に出退社できるのは[?][?]タイム制度？ | フレックス / ノンポリ / アナーキー / フリー＆フリー
+; K
+Q: Choosing your own work hours is called "____time".
+A: Flex | Nonpoli | Anarchy | Free-and-free
+
+#4597
+; JP: 新幹線の定期券の愛称は？ | フレックス / 定期君 / ひかり号 / 車掌さん
+; R
+Q: What is the bullet train commuter pass called?
+A: Frex | Pass-kun | Hikari | Mr. Conductor
+
+#4598
+; JP: 食パンに卵と牛乳をしみこませて　フライパンで焼くのは何トースト？ | フレンチ / ロシアン / インディアン / アメリカン
+; K
+Q: Bread soaked in egg and milk, then fried, is "____ toast".
+A: French | Russian | Indian | American
+
+#4599
+; JP: 靴で、カウボーイ、グラニー、　　コンバット等の種類があるのは？ | ブーツ / スニーカー / スパイク / 安全靴
+; K
+Q: Cowboy, granny and combat are types of what?
+A: Boots | Sneakers | Spikes | Safety shoes
+
+#4600
+; JP: ホエールウォッチングで鯨が水面に高く躍りでることを何という？ | ブリーチ / ブッタマゲ / ピョンキチ / ヨコズナジャンプ
+; K
+Q: What is it called when a whale leaps out of the water?
+A: Breach | Big surprise | Frog hop | Yokozuna jump
+
+#4601
+; JP: タイの紙幣に必ず肖像が描かれて　いるタイ国王の名は？ | プミポン / マルコス / カメハメハ / ヨハネ・パウロ
+; K - king until 2016
+Q: Which Thai king is on all of Thailand's bills?
+A: Bhumibol | Marcos | Kamehameha | John Paul
+
+#4602
+; JP: 中に具が入っていないオムレツの　ことを[?][?]オムレツという？ | プレーン / ノーマル / オンリー / タマゴ
+; K
+Q: What is an omelet with nothing in it called?
+A: Plain | Normal | Only | Egg
+
+#4603
+; JP: 顕微鏡で、観察するために材料を　２枚のガラスで挟んだ物のことを？ | プレパラート / 実験君 / スライス / フラスコ
+; K
+Q: What is the piece of glass you put under a microscope?
+A: Slide | Mr. Science | Slice | Flask
+
+#4604
+; JP: アメリカの高校生が卒業記念に開くダンスパーティーを何という？ | プロム / キャリー / ダンパ / ゴーコン
+; K - "Carrie" is set at one
+Q: What is the formal dance at the end of US high school?
+A: Prom | Carrie | Dance party | Group date
+
+#4605
+; JP: 冬瓜と書いて「とうがん」と読むが糸瓜と書いて、なんと読む？ | ヘチマ / サツマイモ / キュウリ / イトガン
+; R
+Q: Which plant is written "thread melon" in kanji?
+A: Loofah | Sweet potato | Cucumber | Thread gourd
+
+#4606
+; JP: 酸素を体のすみずみに運ぶ役割を　持つ、赤血球の中にあるものは？ | ヘモグロビン / タクハイビン / ギュウニュウビン / ペリカンビン
+; K - puns on "bin", which also means bottle or delivery
+Q: What in red blood cells carries oxygen?
+A: Hemoglobin | Parcelbin | Milkglobin | Pelicanbin
+
+#4607
+; JP: 時間切れはタイム・アップ、では　基本賃金の引き上げは[?][?]アップ？ | ベース / ハング / アップ / ギブ
+; R
+Q: In Japanese-English, what is a rise in basic pay? "____ up"
+A: Base | Hang | Up | Give
+
+#4608
+; JP: マルコ・ポーロ空港があるのは　　水の都といわれるイタリアのどこ？ | ベネチア / ローマ / ジェノア / 南港
+; K - Nanko is in Osaka
+Q: Marco Polo Airport is in which Italian city?
+A: Venice | Rome | Genoa | Nanko
+
+#4609
+; JP: イギリスの地名から名が付いた、　ジェリービーンズに似た模様は？ | ペイズリー / パリ / ドーバー / リバプール
+; K
+Q: Which teardrop pattern is named after a Scottish town?
+A: Paisley | Paris | Dover | Liverpool
+
+#4610
+; JP: キャンプでテントを固定するために地面に打ち込む棒状の物を？ | ペグ / パグ / ピングー / プー
+; K
+Q: What do you drive into the ground to hold a tent?
+A: Pegs | Pugs | Pingu | Pooh
+
+#4611
+; JP: ビールの苦みをだす、クワ科の　　植物は？ | ホップ / 麦芽 / ビート / サトウキビ
+; K
+Q: Which plant gives beer its bitter taste?
+A: Hops | Malt | Beets | Sugar cane
+
+#4612
+; JP: 「テッペンカケタカ」と、　　　　鳴くといわれる鳥は？ | ホトトギス / インコ / カラス / スズメ
+; R - the call is like "teppen kaketaka"
+Q: Which bird is said to call "teppen kaketaka"?
+A: Little cuckoo | Parakeet | Crow | Sparrow
+
+#4613
+; JP: タヒチに実際にある島は、　　　　次の内どれ？ | ボラボラ / サメサメ / タイタイ / タコタコ
+; K - puns: same (shark), tai (bream), tako (octopus)
+Q: Which of these is a real island near Tahiti?
+A: Bora Bora | Same Same | Tai Tai | Tako Tako
+
+#4614
+; JP: 鍋料理で「ねぎま鍋」といえば、　使われる主な材料はネギとなに？ | マグロ / ドジョウ / イノシシ / カモ
+; R
+Q: "Negima" hot pot is made of leeks and what?
+A: Tuna | Loach | Wild boar | Duck
+
+#4615
+; JP: 赤腹ともいわれる両性類はイモリ、では腹赤と呼ばれるサケ科の魚は？ | マス / サンマ / タイ / カラスミ
+; R
+Q: Newts are "red belly". Which salmon relative is "belly red"?
+A: Trout | Saury | Sea bream | Mullet roe
+
+#4616
+; JP: 妊産婦用の腹部にゆとりをもたせた服を英語で？ | マタニティー / ノースリーブ / ボディコン / ボンデージ
+; K
+Q: What are clothes for pregnant women called?
+A: Maternity wear | Sleeveless | Bodycon | Bondage wear
+
+#4617
+; JP: 世界の三大茶といえば、紅茶、緑茶と何茶？ | マテ茶 / イケ茶 / カト茶 / ムギ茶
+; K - puns: ike-cha, and comedian Cha Kato
+Q: The world's 3 great teas: black, green and?
+A: Mate | Ike | Kato | Barley
+
+#4618
+; JP: 取り外すことが禁止されている自動車の排気音を小さくする部品は？ | マフラー / スカーフ / ボウシ / スカート
+; K
+Q: Which car part quiets the exhaust?
+A: Muffler | Scarf | Hat | Skirt
+
+#4619
+; JP: フィリピンのマニラにある、現在は大統領官邸になっている宮殿は？ | マラカニアン / マルコス / ベルサイユ / マニラ
+; K
+Q: What is the presidential palace in Manila called?
+A: Malacanang | Marcos | Versailles | Manila
+
+#4620
+; JP: 港などにある、ヨットやボートを　係留しておく基地を？ | マリーナ / マミーナ / マリーム / ラーマ
+; K - the third answer is a coffee creamer
+Q: What is a harbor for yachts and small boats called?
+A: Marina | Mamina | Marim | Rama
+
+#4621
+; JP: ネコイタチともよばれ、コブラとの死闘でも知られる動物は？ | マングース / ハブ / ゾウ / ウサギ
+; K
+Q: Which animal is famous for fighting cobras?
+A: Mongoose | Habu snake | Elephant | Rabbit
+
+#4622
+; JP: ランプなどの光源部分のことを　　なんという？ | マントル / コンドル / スワッテル / ファイヤー
+; K - puns
+Q: What is the glowing part of a gas lamp called?
+A: Mantle | Condor | Squattle | Fire
+
+#4623
+; JP: 日本の蜜蜂の蜜源植物で、　　　　最も多いのは？ | ミカン / ドクダミ / 大蜜草 / バナナ
+; R
+Q: Which flower gives Japan's honeybees the most honey?
+A: Mikan orange | Dokudami | Big honeywort | Banana
+
+#4624
+; JP: 腕などに巻いて、願いがかなうと　切れるといわれるヒモ状の物は？ | ミサンガ / ブレスレット / アンクレット / 数珠
+; R
+Q: Which string bracelet grants a wish when it breaks?
+A: Misanga | Bangle | Anklet | Prayer beads
+
+#4625
+; JP: 焼肉屋のメニューにある、牛の第一胃袋のことをなんという？ | ミノ / タン / ハツ / トンソク
+; R
+Q: At a yakiniku shop, what is a cow's first stomach called?
+A: Mino | Tan | Hatsu | Tonsoku
+
+#4626
+; JP: 真珠の粒の大きさを表す単位は？ | ミリ / インチ / 寸 / カラット
+; K
+Q: In what unit are pearls measured?
+A: Millimeters | Inches | Sun | Carats
+
+#4627
+; JP: 「天の川」を英語で何という？ | ミルキーウェイ / エンジェルスター / ヘブンリバー / オオヨドガワ
+; K
+Q: What is "Ama no Gawa", the band of stars, in English?
+A: Milky Way | Angel Star | Heaven River | Oyodo River
+
+#4628
+; JP: ベトナム、ホーチミン市を　　　　流れるのは[?][?]川？ | メコン / メナム / ガンジス / ウラル
+; K - FIXED: the original said it flows through Ho Chi Minh City, which is on the Saigon River
+Q: Which great river reaches the sea in southern Vietnam?
+A: Mekong | Menam | Ganges | Ural
+
+#4629
+; JP: 数が多いことを、群れ集まる習性を持つ鳥の名前から「[?][?]押し」？ | メジロ / キツツキ / カッコウ / ツル
+; R - mejiro (white-eye) birds perch in a tight row
+Q: Crowding in a row is "____ pushing", after which bird?
+A: White-eye | Woodpecker | Cuckoo | Crane
+
 ; ---- General knowledge, tier 2 ----
 #4881
 Q: Which antibiotic did Fleming report in 1929?

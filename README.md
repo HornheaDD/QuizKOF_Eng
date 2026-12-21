@@ -5,7 +5,7 @@ Fan translation of Quiz King of Fighters (Saurus/SNK, 1995, Neo-Geo). HornheaDD,
 ## Status: playable demo slice
 
 - All dialogue: story through the ending, help texts, shop and item messages, character profiles
-- 3,972 of the 6,069 questions translated, about 65% (Games, Neo Geo, Movies, Cars & Bikes, Sports,
+- 4,072 of the 6,069 questions translated, about 67% (Games, Neo Geo, Movies, Cars & Bikes, Sports,
   Anime, Showbiz & Music, Politics & Economy, Literature & History complete; General Knowledge in progress). The demo build repeats translated questions to fill the untranslated slots, so you'll see repeats
 - Chapter titles, attract-mode story crawl, How to Play screen, continue screen
 - Pre-drawn graphics: title logo, mode select, quiz screen labels (CORRECT, ROUND N, CONTINUE?), brush-lettered

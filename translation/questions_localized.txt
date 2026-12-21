@@ -13387,3 +13387,192 @@ Q: What do you use to open a bottle of wine?
 A: Corkscrew | Crowbar | Nutcracker | Can opener
 Src: https://en.wikipedia.org/wiki/Corkscrew
 Status: ok
+
+#4530
+; WAS: What do Japanese climbers mean by "shooting a pheasant"? | Toilet break
+Q: What do sailors call the toilet on a ship?
+A: The head | The poop deck | The galley | The brig
+Src: https://en.wikipedia.org/wiki/Head_(watercraft)
+Status: ok
+
+#4532
+; WAS: Which small shellfish is like an abalone with more holes? | Tokobushi
+Q: What is calamari made from?
+A: Squid | Clams | Crab | Lobster
+Src: https://en.wikipedia.org/wiki/Squid_as_food
+Status: ok
+
+#4546
+; WAS: Which of the spring seven herbs is called "penpen-gusa"? | Nazuna
+Q: Which plant is lucky if you find one with four leaves?
+A: Clover | Ivy | Poison oak | Fern
+Src: https://en.wikipedia.org/wiki/Four-leaf_clover
+Status: ok
+
+#4548
+; WAS: The delicacy "konowata" is the salted guts of what? | Sea cucumber
+Q: "Chitlins" come from which part of a pig?
+A: Intestines | Ears | Feet | Cheeks
+Src: https://en.wikipedia.org/wiki/Chitterlings
+Status: ok
+
+#4551
+; WAS: Plain knots and Windsor knots are used to tie what? | Neckties
+Q: What do kids learn to tie with "bunny ears"?
+A: Shoelaces | Neckties | Balloons | Kites
+Src: https://en.wikipedia.org/wiki/Shoelaces
+Status: ok
+
+#4554
+; WAS: A couple with a bigger wife is a "____ couple". | Flea
+Q: "____ attract."
+A: Opposites | Twins | Enemies | Lovers
+Src: https://en.wikipedia.org/wiki/Wiktionary:opposites_attract
+Status: ok
+
+#4555
+; WAS: Which instrument is on the Takarazuka school badge? | Harp
+Q: Which instrument is the symbol of Ireland?
+A: Harp | Bagpipes | Banjo | Fiddle
+Src: https://en.wikipedia.org/wiki/Coat_of_arms_of_Ireland
+Status: ok
+
+#4557
+; WAS: What is the Japanese name for propolis, made by bees? | Hachi-ro (wax)
+Q: What do bees build their honeycombs from?
+A: Wax | Mud | Pollen | Sugar
+Src: https://en.wikipedia.org/wiki/Honeycomb
+Status: ok
+
+#4558
+; WAS: At a yakitori shop, what is heart called? | Hatsu
+Q: Which meat is classically served with onions?
+A: Liver | Tongue | Tripe | Kidney
+Src: https://en.wikipedia.org/wiki/Liver_and_onions
+Status: ok
+
+#4559
+; WAS: Which bird in Japan is said to eat no animal food at all? | Pigeon
+Q: Which bird was once used to send/recv messages?
+A: Pigeon | Sparrow | Seagull | Woodpecker
+Src: https://en.wikipedia.org/wiki/Homing_pigeon
+Status: ok
+
+#4561
+; WAS: What was the slang for a man who sexually harasses women? | Harasser
+Q: An annoying know-it-all is a "smart ____".
+A: Ass | Arthur | Angus | Albert
+Src: https://en.wiktionary.org/wiki/smart-ass
+Status: ok
+
+#4566
+; WAS: The "three great whiskeys" are Irish, Scotch and? | Bourbon
+Q: What is burned to give some Scotch its smoky taste?
+A: Peat | Charcoal | Straw | Pine cones
+Src: https://en.wikipedia.org/wiki/Scotch_whisky
+Status: ok
+
+#4568
+; WAS: Which German cake has rings like a tree? | Baumkuchen
+Q: Which Mardi Gras cake has a tiny plastic baby inside?
+A: King cake | Angel food | Pound cake | Cheesecake
+Src: https://en.wikipedia.org/wiki/King_cake
+Status: ok
+
+#4573
+; WAS: A man who is always there but never noticed is "Mr. ____". | Parsley
+Q: What is the green leafy garnish on a restaurant plate?
+A: Parsley | Catnip | Clover | Holly
+Src: https://en.wikipedia.org/wiki/Parsley
+Status: ok
+
+#4588
+; WAS: What are violent soccer fans called? | Hooligans
+Q: What is a man who shouts to draw crowds at a carnival?
+A: A barker | A roadie | A heckler | A carny cop
+Src: https://en.wikipedia.org/wiki/Barker_(occupation)
+Status: ok
+
+#4594
+; WAS: Germany has the ICE. Which country has the TGV? | France
+Q: The Channel Tunnel links France with which country?
+A: Britain | Ireland | Belgium | Spain
+Src: https://en.wikipedia.org/wiki/Channel_Tunnel
+Status: ok
+
+#4597
+; WAS: What is the bullet train commuter pass called? | Frex
+Q: What did you drop in a New York subway turnstile in 1995?
+A: A token | A quarter | A ticket | A dollar
+Src: https://en.wikipedia.org/wiki/New_York_City_Subway_tokens
+Status: ok
+
+#4605
+; WAS: Which plant is written "thread melon" in kanji? | Loofah
+Q: What is a natural loofah sponge made from?
+A: A gourd | Coral | Seaweed | Rubber
+Src: https://en.wikipedia.org/wiki/Luffa
+Status: ok
+
+#4607
+; WAS: In Japanese-English, what is a rise in basic pay? "____ up" | Base
+Q: What is extra pay for working long hours called?
+A: Overtime | Overdraft | Overhaul | Overlap
+Src: https://en.wikipedia.org/wiki/Overtime
+Status: ok
+
+#4612
+; WAS: Which bird is said to call "teppen kaketaka"? | Little cuckoo
+Q: Which bird says "Nevermore" in Edgar Allan Poe's poem?
+A: A raven | An owl | A crow | A parrot
+Src: https://en.wikipedia.org/wiki/The_Raven
+Status: ok
+
+#4614
+; WAS: "Negima" hot pot is made of leeks and what? | Tuna
+Q: "Surf and turf" is seafood and what?
+A: Steak | Salad | Potatoes | Pasta
+Src: https://en.wikipedia.org/wiki/Surf_and_turf
+Status: ok
+
+#4615
+; WAS: Newts are "red belly". Which salmon relative is "belly red"? | Trout
+Q: "Rainbow", "brook" and "lake" are kinds of which fish?
+A: Trout | Tuna | Cod | Bass
+Src: https://en.wikipedia.org/wiki/Trout
+Status: ok
+
+#4623
+; WAS: Which flower gives Japan's honeybees the most honey? | Mikan orange
+Q: Which US state is called "the Beehive State"?
+A: Utah | Iowa | Georgia | Nevada
+Src: https://en.wikipedia.org/wiki/Utah
+Status: ok
+
+#4624
+; WAS: Which string bracelet grants a wish when it breaks? | Misanga
+Q: What are the woven string bracelets kids trade at camp?
+A: Friendship | Charm | Tennis | Slap
+Src: https://en.wikipedia.org/wiki/Friendship_bracelet
+Status: ok
+
+#4625
+; WAS: At a yakiniku shop, what is a cow's first stomach called? | Mino
+Q: Tripe comes from which part of a cow?
+A: Stomach | Tail | Tongue | Shoulder
+Src: https://en.wikipedia.org/wiki/Tripe
+Status: ok
+
+#4627
+; WAS: What is "Ama no Gawa", the band of stars, in English? | Milky Way
+Q: How many planets did our solar system have in 1995?
+A: 9 | 8 | 10 | 12
+Src: https://en.wikipedia.org/wiki/Pluto
+Status: ok
+
+#4629
+; WAS: Crowding in a row is "____ pushing", after which bird? | White-eye
+Q: A crowded train is "packed like ____".
+A: Sardines | Suitcases | Penguins | Pickles
+Src: https://en.wikipedia.org/wiki/Wiktionary:packed_like_sardines
+Status: ok
