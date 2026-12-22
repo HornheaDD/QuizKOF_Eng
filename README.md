@@ -42,7 +42,7 @@ The story, menus and graphics are the same; only the questions differ. Pick one:
   window) or the `xdelta3` command-line tool.
 - For MAME: the Neo-Geo BIOS (`neogeo.zip`), as for any Neo-Geo game.
 
-No game data is included here. You need your own copy of the game.
+No game data is included here, only patches. You need your own copy of the game.
 
 ## Patching
 
@@ -73,23 +73,18 @@ may quietly load the Japanese set instead.
 MAME warns that some files have wrong checksums when the game starts. That's expected for any patched game: press a
 key to continue (or start MAME with `-skip_gameinfo`).
 
-### Darksoft Neo-Geo multi-cart
+### Darksoft Neo-Geo multi-cart, MiSTer, NeoSD
 
-Tested on real hardware. A Darksoft game folder needs the files converted (renamed, joined, and the graphics files
-reordered), which `tools/darksoft.py` in this repository does (needs Python 3):
+Only the patches are distributed, so convert the patched set yourself the way you do for any other game: Darksoft's
+conversion steps for the multi-cart, TerraOnion's NeoBuilder for a `.neo` file (MiSTer NeoGeo core, NeoSD).
+Start from the ten patched files, zipped as `quizkof.zip` if your tool wants a MAME zip.
 
-    python3 tools/darksoft.py --src <folder with the ten patched files> --out <output folder>
+The Darksoft version has been tested on real hardware. MiSTer and NeoSD haven't been tested yet.
 
-Copy the `quizkof` folder it creates to the multi-cart's SD card like any other game.
+If you have Python 3, two scripts in this repository do the conversion from a folder of the ten patched files:
 
-### MiSTer and NeoSD (.neo file)
-
-`tools/mkneo.py` packs the ten patched files into a `.neo` file (needs Python 3):
-
-    python3 tools/mkneo.py --src <folder with the ten patched files> -o quizkof_en.neo
-
-MiSTer: copy the `.neo` to `games/NeoGeo/` and load it from the NeoGeo core. NeoSD: copy it to the SD card.
-Not yet tested on either.
+    python3 tools/darksoft.py --src <folder with the patched files> --out <output folder>   # Darksoft folder "quizkof"
+    python3 tools/mkneo.py --src <folder with the patched files> -o quizkof_en.neo          # .neo for MiSTer / NeoSD
 
 ### Other emulators
 
