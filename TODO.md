@@ -4,7 +4,7 @@
 - [x] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
 - [x] Review priority (user, 2026-12-04): the localized replacements were reviewed batch by batch. A separate
       STRAIGHT_ review pass was dropped (user, 2026-12-21). Reviewed so far: STRAIGHT_games.txt #1696-#1795.
-- [ ] Localized Games policy (decided 2026-12-04): 106 of 400 Games questions are Dragon Quest. Keep DQ I-IV /
+- [x] Localized Games policy (decided 2026-12-04): 106 of 400 Games questions are Dragon Quest. Keep DQ I-IV /
       general DQ ones a Dragon Warrior player could answer; replace DQ V/VI, Torneko and Japanese-only details,
       and thin the tier-2 run #1977-#2022 (46 DQ in a row) to about half. Replacements favour series that are
       scarce in the category (Zelda, Sonic, Mortal Kombat, Castlevania, DKC, Mega Man...), not more Mario.
@@ -13,7 +13,7 @@
       of text pool free, straight 6,822: keep rewordings short)
 - [x] Translate questions block by block (translation/questions/STRAIGHT_<subject>.txt = straight translation of every question); replacements
       go in translation/questions_localized.txt with Src: + Status: draft/ok for review
-- [ ] Localized Movies tiers 2-4 (user, 2026-12-05): add Star Trek replacements (films/TV before 1995), spread by
+- [x] Localized Movies tiers 2-4 (user, 2026-12-05): add Star Trek replacements (films/TV before 1995), spread by
   difficulty since tiers are adaptive levels (docs/TECHNICAL.md): e.g. "Khaaan!" (Star Trek II), Kirk's middle name
   Tiberius, Picard / Data (TNG), Klingon homeworld. Lit/History #3095 (Blish "Uchuu Daisakusen" = Star Trek) -> R.
 - [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
@@ -21,18 +21,18 @@
       quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
 - [x] Names confirmed by the user (2026-12-21): the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Gran-Mar";
       the Ryo/Robert fence pun (#1267-1268) is localized, not literal
-- [ ] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
+- [x] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
       Japanese (questions x1.00, dialogue x1.01); original Japanese leaves 18.3 KB free, full English projected
       ~462 KB of the 484 KB pool (~20 KB spare). "558 bytes free" was the demo filler (build now also prints the real
       figure). Watch the real figure as replacements come in; reserves if needed: move the dialogue pointer table
       (5 KB) to the 0xFF block at 0x20B24, drop line padding (~16 KB, needs decoder changes), 4 KB at 0x3B002.
-- [ ] Pair tiles: ~1700 distinct pairs projected for the full text vs 3075 font codes once all Japanese is gone.
+- [x] Pair tiles: ~1700 distinct pairs projected for the full text vs 3075 font codes once all Japanese is gone.
       Full builds fit since all questions are translated (2026-12-21); --demo is no longer needed.
 - [x] Leftover 16-bit "UI strings" in the program: scanned the whole P ROM (kana-heavy runs, strides 2-8, original
       vs built) — 2026-12-07. Only one real list was left: boss names at 0xBD48 (no reader found, translated
       anyway in ui.txt). Still worth a look during the endings play-test, since a table we don't know about loses
       its glyphs silently (its codes become pair tiles).
-- [ ] Identify the level-2 kanji tiles 0xD60+ (unmapped codes in the dumps)
+- [x] Identify the level-2 kanji tiles 0xD60+: read from the font as needed (sprview.py), all questions done
 - [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
 
 ## Graphics (pre-drawn text)
