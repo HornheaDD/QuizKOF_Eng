@@ -670,7 +670,7 @@ Back Elbow!\nMai deals {num}{num} damage!
 Haoh Sho-ko-ken!\nRyo deals {num}{num} damage!
 
 #0222
-Ko-oh-ken!\nRyo deals {num}{num} damage!
+Ko-Ou Ken!\nRyo deals {num}{num} damage!
 
 #0223
 Zanretsuken!\nRyo deals {num}{num} damage!
@@ -679,7 +679,7 @@ Zanretsuken!\nRyo deals {num}{num} damage!
 Hien Shippu Kyaku!\nRyo deals {num}{num} damage!
 
 #0225
-Ko-hou!\nRyo deals {num}{num} damage!
+Ko-Hou!\nRyo deals {num}{num} damage!
 
 #0226
 Jump Kick!\nRyo deals {num}{num} damage!
@@ -988,7 +988,7 @@ Night Light Thrust!\nGeese deals {num}{num} damage!
 Haoh Shiko-ken!\nTakuma deals {num}{num} damage!
 
 #0328
-Ko-oh-ken!\nTakuma deals {num}{num} damage!
+Ko-Ou Ken!\nTakuma deals {num}{num} damage!
 
 #0329
 Jump Kick!\nTakuma deals {num}{num} damage!
@@ -3046,7 +3046,7 @@ Ko-Ou Ken + Kogetsuzan - Mozu Otoshi: input 4 times.
 P1: →↙↓↘ + A (Kogetsuzan)\nP2: ←↘↓↙ + A
 
 #1014
-Input Ahm Beh Yatoro's lever command upside down 4 times!
+Input Amube Yatoro's lever command upside down 4 times!
 
 #1015
 P1: →↗↑↖← + A\nP2: ←↖↑↗→ + A

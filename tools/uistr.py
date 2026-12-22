@@ -79,9 +79,46 @@ def apply(d, entries, alloc):
             blob = (len(codes) - 1).to_bytes(2, 'big') + b''.join(c.to_bytes(2, 'big') for c in codes)
             d[a:a + len(blob)] = blob
         elif kind == 'reloc':
+            flag = None
+            if key in GOLD_NAMES:
+                # a name with an even letter count followed by a space ends in a half-empty pair tile, which shows
+                # as a double space before "got": write such names bare, flagged so goldfix picks " got " instead
+                name = text.rstrip(' ')
+                flag = 8 if len(name) % 2 == 0 else 0
+                codes = entext.encode_lines(name if flag else name + ' ', alloc, strip=False)[0]
             blob = (len(codes) - 1).to_bytes(2, 'big') + b''.join(c.to_bytes(2, 'big') for c in codes)
+            if flag is not None: blob += flag.to_bytes(2, 'big')
             if free + len(blob) > FREE_END: errors.append('ui: free space full'); continue
             d[free:free + len(blob)] = blob
             d[SPEC[key][1]:SPEC[key][1] + 4] = free.to_bytes(4, 'big')
             free += len(blob)
+    if all(k in entries for k in ('gold.single', 'gold.team')):
+        free = goldfix(d, entries, alloc, free, errors)
     return errors
+
+
+GOLD_NAMES = ('gold.Haohmaru', 'gold.Ryo', 'gold.Terry', 'gold.Mai', 'gold.Robert', 'gold.Nakoruru')
+GOLD_STUB = 0x6232      # the original Japanese name strings (0x6232-0x626D), unused once relocated
+GOLD_CALL = 0x60F8      # movea.l $6174(pc,d1.w),a1 : picks は / たちは (d1 = 0 or 4), a1 = just past the name
+
+
+def goldfix(d, entries, alloc, free, errors):
+    """After a flagged (even-length) name, use a variant of "got" / "& co. got" with a leading space."""
+    assert d[GOLD_CALL:GOLD_CALL + 4] == bytes.fromhex('227b107a'), 'gold: unexpected code at 0x60F8'
+    ptrs = [int.from_bytes(d[0x6174:0x6178], 'big'), int.from_bytes(d[0x6178:0x617C], 'big')]
+    for key in ('gold.single', 'gold.team'):
+        codes = entext.encode_lines(' ' + entries[key], alloc, strip=False)[0]
+        blob = (len(codes) - 1).to_bytes(2, 'big') + b''.join(c.to_bytes(2, 'big') for c in codes)
+        if free + len(blob) > FREE_END: errors.append('ui: free space full'); return free
+        d[free:free + len(blob)] = blob; ptrs.append(free); free += len(blob)
+    table = GOLD_STUB + 12
+    stub = (bytes.fromhex('d251')                                                    # add.w (a1),d1   ; + flag
+            + bytes.fromhex('43fa') + (table - (GOLD_STUB + 4)).to_bytes(2, 'big')   # lea table(pc),a1
+            + bytes.fromhex('22711000')                                              # movea.l (a1,d1.w),a1
+            + bytes.fromhex('4e75'))                                                 # rts
+    blob = stub + b''.join(p.to_bytes(4, 'big') for p in ptrs)
+    assert table + 16 <= 0x626E
+    assert len(stub) == table - GOLD_STUB
+    d[GOLD_STUB:GOLD_STUB + len(blob)] = blob
+    d[GOLD_CALL:GOLD_CALL + 4] = bytes.fromhex('4eba') + (GOLD_STUB - (GOLD_CALL + 2)).to_bytes(2, 'big')   # jsr stub(pc)
+    return free

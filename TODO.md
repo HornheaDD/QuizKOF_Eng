@@ -16,7 +16,11 @@
 - [x] Localized Movies tiers 2-4 (user, 2026-12-05): add Star Trek replacements (films/TV before 1995), spread by
   difficulty since tiers are adaptive levels (docs/TECHNICAL.md): e.g. "Khaaan!" (Star Trek II), Kirk's middle name
   Tiberius, Picard / Data (TNG), Klingon homeworld. Lit/History #3095 (Blish "Uchuu Daisakusen" = Star Trek) -> R.
-- [ ] Play-test the new dialogue in place: chapters 2-4, the Colosseum and the endings (all 6 characters), the
+- [x] Story play-through in MAME (2026-12-21, auto-play with screenshots, localized build): all 6 characters from the
+      start to the credits incl. the endings; map events, shops, items, fight quizzes, command/mash/spot/slot quizzes.
+      Found and fixed: double space in "<name> got" for Robert/Haohmaru/Nakoruru; Ryo's Ko-Ou Ken / Ko-Hou and
+      Nakoruru's Amube Yatoro spelled two ways.
+- [ ] Still to check in place: the
       character profile database (#0875-#1229: MODE SELECT > PROFILES, console mode only — tools/consolemode.lua), the command-input quiz (#0997-#1021), VS win
       quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
 - [x] Names confirmed by the user (2026-12-21): the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Gran-Mar";

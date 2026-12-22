@@ -53,6 +53,12 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
   `word count-1, codes...`. Name pointers at 0x615C-0x6170 (the code indexes 0x6158 + char*4, char from 1;
   0x6158 itself is code), は/たちは pointers at 0x6174/0x6178, amounts via 0x61A4+, suffix at 0x621E (9 codes max).
   Names are relocated to 0x21000+ (inside the 0xFF run 0x20B24-0x25FFF, verified never read in play).
+  Pair tiles hold two letters, so a name with an even letter count plus a space ends in a half-empty tile (a double
+  space before "got"). uistr.py writes such names bare with a flag word 8 after the string (0 for odd names), and
+  patches 0x60F8 (`movea.l $6174(pc,d1.w),a1`) to `jsr $6232`: `add.w (a1),d1 ; lea table ; movea.l (a1,d1.w),a1`,
+  table = は, たちは, " got ", " & co. got " (the stub and table sit in the old Japanese name strings 0x6232-0x626D).
+- Scene 92 is the ending (sub 0, state table 0x12B8, script 0x28DAE run from 0x1A68) followed by the credits (sub 4,
+  0x1F1C0). The ending scripts are longs (0x1D6E wait, 0x1D08 message = id*4, ...) at 0x28DAE-0x2A5xx.
 - Scanning for kana-heavy 16-bit runs (strides 2-8, original vs built ROM) finds one more real list: boss names
   クラウザー / ギース / 天草四郎 at 0xBD48+ (pointers 0xBD3C-0xBD44). No reader found (MAME read tap: nothing in
   boss fights, story or slot play); relocated in English by uistr.py anyway. The other hits are code and data.
