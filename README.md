@@ -86,9 +86,10 @@ If you have Python 3, two scripts in this repository do the conversion from a fo
     python3 tools/darksoft.py --src <folder with the patched files> --out <output folder>   # Darksoft folder "quizkof"
     python3 tools/mkneo.py --src <folder with the patched files> -o quizkof_en.neo          # .neo for MiSTer / NeoSD
 
-### Other emulators
+### FinalBurn Neo and other emulators
 
-FinalBurn Neo and other emulators have not been tested yet.
+FinalBurn Neo: tested, works. Use the patched `quizkof.zip` as for MAME (and keep the original out of its ROM
+folders). Other emulators haven't been tested.
 
 ## Playing tips
 

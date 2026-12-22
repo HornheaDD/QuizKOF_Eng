@@ -72,7 +72,7 @@
 ## Release
 - [x] Patch format: one xdelta per changed MAME file per edition (tools/mkpatch.py -> release/<edition>/, verified by
       applying back); Darksoft / .neo made from the patched set with darksoft.py / mkneo.py --src — 2026-12-22
-- [ ] README: patching instructions written (2026-12-22), for the user to review; test on other emulators / hardware (Darksoft multi-cart: both editions
+- [ ] README: patching instructions written (2026-12-22), for the user to review; test on other emulators / hardware (FinalBurn Neo confirmed working by the user, 2026-12-22. Darksoft multi-cart: both editions
       confirmed working on real hardware by the user, 2026-12-22)
 
 ## Done
