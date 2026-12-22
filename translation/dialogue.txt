@@ -3724,31 +3724,31 @@ Hmph, is that all? Train harder and come back!{page}Gauge flashing: →←↙↓
 None can match me, blessed by the dark god!{page}Gauge flashing: ←↗+AC: Super\nEngoku Shiryo Jin! (2P mirrored)
 
 #1240
-Everyone will come for you after this!{page}Hahaha... Gather, heroes! And bow down before me!
+You won't get away with this! Everyone will come after you!{page}Bwa ha ha! Then let them come and kneel before me!
 
 #1241
-Well? What are you waiting for? Sweep away this pesky trash!
+What's the hold up here? Get rid of this pesky trash!
 
 #1242
-Behold, Yuri. The source of my power: the Gran-Mar!{page}With this, I can brainwash every person in the world!
+Behold, Yuri! The true source of my power: The Gran-Mar!{page}With this power, I can brainwash anyone in the world!
 
 #1243
-What are you dawdling for? Geese!
+Geese, why are you wasting time?
 
 #1244
-What are you dawdling for? Krauser!
+Krauser, why are you wasting time?
 
 #1245
-What are you dawdling for? Amakusa!
+Amakusa, why are you wasting time?
 
 #1246
-...Seems I've finally woken up.{page}I may be evil, but being this guy's lackey? Never!{page}See who he really is!
+...Hmph. Looks like I've finally come to my senses.{page}I may be evil, but I'm nobody's henchman - least of all his!{page}Now see him for what he really is!
 
 #1247
-Seems I was having a bad dream. I am the true emperor!{page}Even in a dream, I will not allow it!{page}See who he really is!
+A bad dream, it seems. I am the one true Emperor!{page}Dream or not, such an insult cannot be forgiven!{page}Now see him for what he really is!
 
 #1248
-What a pleasant dream you showed me!{page}Though for a servant of my dark god, it was lacking...{page}Behold his true face, and pity your own weakness!
+What a delightful dream you showed me...{page}Though for a servant of my dark god, this one was lacking...{page}Gaze upon his true face, and despair at your own weakness!
 
 #1249
 Before you stands the doddering scientist who fled the lab...{page}Kyurich!
@@ -3757,10 +3757,10 @@ Before you stands the doddering scientist who fled the lab...{page}Kyurich!
 Wahahaha! My ambition to rule the world has no end!{page}Gran-Mar! Grant me power! Wrap the world in terror!
 
 #1251
-The Emperor transforms before your eyes!{page}Life {num}{num}{num}. Fight quiz, go!
+The Emperor changes before your eyes!{page}Life {num}{num}{num}.\nPrepare for a Quiz Fight!
 
 #1252
-Learn to fear me!{page}Not just Quiz City... I'll bury the whole world in darkness!
+All will tremble before me!{page}Not just here in Quiz City - but the entire world will tremble!
 
 #1253
 This is the root of all evil!
