@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, creditlogo, jinglevol, numfix
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, creditlogo, jinglevol, numfix, darksoft
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -252,6 +252,8 @@ def main():
         for f in sorted(os.listdir(OUT)): z.write(os.path.join(OUT, f), f)
     print('-> %s' % OUT)
     print('-> %s%s' % (ZIP, '  (%s, DEMO build)' % edition if demo else '  (%s)' % edition))
+    if OUT == out_paths(edition)[0]:
+        darksoft.make(edition)              # Darksoft multi-cart folder next to the MAME files
 
 
 if __name__ == '__main__':
