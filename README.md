@@ -79,7 +79,7 @@ Only the patches are distributed, so convert the patched set yourself the way yo
 conversion steps for the multi-cart, TerraOnion's NeoBuilder for a `.neo` file (MiSTer NeoGeo core, NeoSD).
 Start from the ten patched files, zipped as `quizkof.zip` if your tool wants a MAME zip.
 
-The Darksoft version has been tested on real hardware. MiSTer and NeoSD haven't been tested yet.
+Tested: Darksoft on real hardware, and the `.neo` in the MiSTer NeoGeo core. NeoSD hasn't been tested yet.
 
 If you have Python 3, two scripts in this repository do the conversion from a folder of the ten patched files:
 
