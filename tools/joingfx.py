@@ -248,3 +248,64 @@ def stripe_block(placed, W=64, H=64, shadow=3):
             elif any(0 <= y - d and 0 <= x - d and body[y - d][x - d] for d in range(1, shadow + 1)):
                 can[y][x] = 0xF
     return can
+
+
+# ---- P1 versions of both boxes. The game draws the same box on whichever side is free: with player 2 playing alone
+# (player 1 out of lives), the join box on player 1's side said "P2". The original OK / 途中参加 named no player.
+# New tiles P1_TILES (C3/C4 padding, page 0xFB) hold P1 / PRESS / START! and P1 / PLEASE / WAIT; two new sprite-part
+# records + data live in free P ROM at P1_AT. The part lookup in the object renderer (0x11AC8: lea $45008,a1, then
+# adda.w d0,a1 with d0 = part*4) becomes jsr P1_STUB: for part 530 (join box, d0 = 0x848) or 531 (please wait, 0x84C)
+# on an object left of screen centre (x at 6(a2) < 0xA0; player 1's box sits at x 0x30, player 2's on the right),
+# a1 is pointed at the P1 records instead.
+P1_TILES = 0xFBD3               # 40 tiles 0xFBD3-0xFBFA (tourneygfx's pool stops at 0xFBD3)
+P1_AT = 0x25B80                 # stub, 2 records, 2 x 22 bytes of part data (0x25B80-0x25BFF, free; uistr stops below)
+LOOKUP = 0x11AC8
+PART_JOIN, PART_WAIT = 530, 531
+
+
+def apply_p1(d, c3, c4):
+    assert d[LOOKUP:LOOKUP + 6] == bytes.fromhex('43f900045008'), 'joingfx: part lookup moved'
+    assert all(v == 0xFF for v in d[P1_AT:P1_AT + 0x80]), 'joingfx: P1 area not free'
+    for t in range(P1_TILES, P1_TILES + 40):
+        assert not any(any(r) for r in titlegfx.tile_px(c3, c4, t - 0x8000)), 'joingfx: tile %X not free' % t
+    boxes = [(PART_JOIN, FIRST, [('P1',) + LINES[0][1:]] + LINES[1:], {}),
+             (PART_WAIT, WAIT_FIRST, [('P1',) + WAIT_LINES[0][1:]] + WAIT_LINES[1:], dict(holes=WAIT_HOLES, cw_over={'W': 2.0}))]
+    recs, datas = [], []
+    for k, (part, first, lines, kw) in enumerate(boxes):
+        rec = d[0x45008 + 4 * part:0x45008 + 4 * part + 4]
+        ptr = int.from_bytes(rec, 'big') & 0xFFFFF
+        assert d[ptr:ptr + 2] == bytes.fromhex('8521') and d[ptr + 2] == first & 0xFF, 'joingfx: part %d data moved' % part
+        # the P2 box is already redrawn in place (apply / apply_wait run first): read its frame back, swap the number
+        can = render(read(c3, c4, first), lines, **kw)
+        t0 = P1_TILES + 20 * k
+        for c in range(4):
+            for r in range(5):
+                pairfont.put_tile(c3, c4, t0 + c * 5 + r - 0x8000, [row[c * 16:c * 16 + 16] for row in can[r * 16:r * 16 + 16]])
+        recs.append(rec[:1]); datas.append(bytes([t0 >> 8, d[ptr + 1]]) + bytes((t0 + i) & 0xFF for i in range(20)))
+    stub_len = 36
+    rec_at = P1_AT + stub_len
+    data_at = [rec_at + 8, rec_at + 8 + 22]
+    out = bytearray()
+    for k, part in enumerate((PART_JOIN, PART_WAIT)):
+        rec = d[0x45008 + 4 * part:0x45008 + 4 * part + 4]
+        hi = (rec[0] << 24) | ((rec[1] & 0xF0) << 16)
+        out += (hi | data_at[k]).to_bytes(4, 'big')
+    recs_bytes = bytes(out)
+    base = rec_at - 4 * PART_JOIN
+    stub = bytearray()
+    stub += bytes.fromhex('43f900045008')                       # lea $45008,a1
+    stub += bytes.fromhex('0c40') + (4 * PART_JOIN).to_bytes(2, 'big')   # cmpi.w #$848,d0
+    j1 = len(stub); stub += b'\x65\x00'                         # bcs.s done
+    stub += bytes.fromhex('0c40') + (4 * PART_WAIT).to_bytes(2, 'big')   # cmpi.w #$84c,d0
+    j2 = len(stub); stub += b'\x62\x00'                         # bhi.s done
+    stub += bytes.fromhex('0c6a00a00006')                       # cmpi.w #$a0,6(a2)
+    j3 = len(stub); stub += b'\x64\x00'                         # bcc.s done
+    stub += bytes.fromhex('43f9') + base.to_bytes(4, 'big')     # lea P1 records - $848,a1
+    done = len(stub); stub += bytes.fromhex('4e75')             # rts
+    for j in (j1, j2, j3): stub[j + 1] = done - (j + 2)
+    assert len(stub) <= stub_len
+    stub += b'\xff' * (stub_len - len(stub))
+    blob = bytes(stub) + recs_bytes + datas[0] + datas[1]
+    assert len(blob) <= 0x80
+    d[P1_AT:P1_AT + len(blob)] = blob
+    d[LOOKUP:LOOKUP + 6] = bytes.fromhex('4eb9') + P1_AT.to_bytes(4, 'big')     # jsr P1_STUB

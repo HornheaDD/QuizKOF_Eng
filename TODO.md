@@ -43,9 +43,12 @@
 ## Graphics (pre-drawn text)
 - [ ] Old Japanese graphics still in the ROM but with no known use (title logo, story text, VS names, slot reels, attack
       bar, genre plates, bouts, chapter headings, fonts; tile ranges in docs/TECHNICAL.md): watch for them in play
-- [ ] Check BOUT 2 / FINAL BOUT in-game (rendered from the ROM only)
-- [ ] Find where the small leftover texts appear (leftovergfx.py: boss names in the fighter-name bar, sprite CONTINUE?,
-      CONTINUE / START OVER / RETURNING TO STORY) and check them on screen
+- [x] BOUT 2 / FINAL BOUT checked in MAME (VS match split 1-1 into a final bout) — 2026-12-22
+- [x] Join box said "P2 PRESS START!" on player 1's side when player 2 plays alone: P1 versions of the join and
+      please-wait boxes, picked by side (joingfx.apply_p1) — 2026-12-22
+- [ ] Find where the small leftover texts appear (leftovergfx.py) and check them on screen. Sprite CONTINUE? seen
+      (VS loss, story continue). Still unseen: boss names in the fighter-name bar, the CONTINUE / START OVER /
+      RETURNING TO STORY list (probably after a mid-story VS challenge; not reached by script)
 - [x] VS tie banner: DRAW (drawgfx.py); full audit of sprites and backgrounds for leftover Japanese — 2026-12-11
 - [x] Tournament table and banners: MATCH 1 / MATCH 2 / SEMIFINAL / FINAL (tourneygfx.py) — 2026-12-10
 

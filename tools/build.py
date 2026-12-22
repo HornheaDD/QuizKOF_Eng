@@ -166,6 +166,7 @@ def main():
     mashgfx.apply(c3, c4)
     joingfx.apply(c3, c4)
     joingfx.apply_wait(c3, c4)
+    joingfx.apply_p1(d, c3, c4)          # P1 versions of both boxes, picked by side
     attackgfx.apply(d, c3, c4)
     profilegfx.apply(c3, c4)
     vsgfx.apply(d, c3, c4)

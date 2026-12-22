@@ -22,7 +22,7 @@ TABLE = [('MATCH 1', 0x774C4, 0x00), ('MATCH 2', 0x774D6, 0x0F), ('SEMIFINAL', 0
 ROUNDS = [('MATCH 1', 0x7750C), ('MATCH 2', 0x7753C)]
 FINALS = [('SEMIFINAL', 0x7756C, 16), ('FINAL', 0x775EE, 14)]          # address of the `04 00` word, columns
 TABLE_TILES = [t for t in range(0xE2AD, 0xE2FD) if t != BLANK]
-FINAL_TILES = list(range(0xE2FD, 0xE32D)) + list(range(0xFB9C, 0xFC00))
+FINAL_TILES = list(range(0xE2FD, 0xE32D)) + list(range(0xFB9C, 0xFBD3))   # 0xFBD3+: joingfx P1 boxes
 ROUND_TILES = list(range(0xFD93, 0xFE00))
 
 

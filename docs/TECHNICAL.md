@@ -160,6 +160,13 @@ the option labels are read from the ROM each time.
   -> BOUT 1 / BOUT 2 / FINAL BOUT in brush (new tiles 0xFD60..); fight-start 始め (`B4 02` at 0x6734C / 0x6735E) -> READY / GO!
   in place, brush lettering sized by joingfx.brush_fit to keep off GO!'s blank cell (same for YOU / WIN, wingfx.py).
   VS mode reached in MAME: 3 coins, 2 Players Start, one Down on MODE SELECT, then A on both sides.
+- P1 versions of the join / please-wait boxes (`joingfx.apply_p1`): the game draws the same box (sprite parts 530 / 531,
+  shape frames at 0x7EC1C / 0x7EC24, format 2 = page+palette word then one low byte per tile) on whichever side is
+  free, so with player 2 alone (player 1 out of lives) player 1's side said "P2 PRESS START!". New tiles 0xFBD3-0xFBFA
+  hold P1 / PRESS / START! and P1 / PLEASE / WAIT; the part lookup in the object renderer (0x11AC8 `lea $45008,a1`)
+  is now `jsr $25B80`: for part*4 = 0x848 / 0x84C on an object left of centre (x at 6(a2) < 0xA0; player 1's box sits
+  at 0x30), a1 points at two new part records at 0x25BA4 instead. Checked in MAME: P1 box with player 2 alone, P2 box
+  unchanged in a one-player game. The please-wait box was only checked as tiles (not reached in a test run).
 - Colosseum tournament (`tools/tourneygfx.py`): table rows 第一試合 / 第二試合 / 準決勝 / 決勝 (`E2 pp` + 16 low bytes at
   0x774C4 + 18n, 128x32) and the banner before each fight (0x7750C, 0x7753C: `E2 03` + 45 low bytes, 240x48; 0x7756C,
   0x775EE: `04 00` + 64 / 56 tile words, 256x64 / 224x64) -> MATCH 1 / MATCH 2 / SEMIFINAL / FINAL in brush lettering.
