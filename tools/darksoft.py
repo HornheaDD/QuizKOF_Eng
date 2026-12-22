@@ -9,7 +9,9 @@
 
 Both editions confirmed working on a real Darksoft kit (2026-12-22).
 
-Usage: python3 tools/darksoft.py [localized|straight ...]   (default: both)
+Usage: python3 tools/darksoft.py [localized|straight ...]   (default: both; from the build output)
+       python3 tools/darksoft.py --src DIR --out DIR      (any folder with the ten patched 080-*.* MAME files;
+                                                          writes DIR/quizkof)
 """
 import os, sys
 
@@ -25,9 +27,9 @@ def crom_pair(a, b):
     return out
 
 
-def make(edition):
-    src = os.path.join(ROOT, 'build', edition, 'mame', 'quizkof')
-    dst = os.path.join(ROOT, 'build', edition, 'darksoft', 'quizkof')
+def make(edition=None, src=None, out=None):
+    src = src or os.path.join(ROOT, 'build', edition, 'mame', 'quizkof')
+    dst = os.path.join(out or os.path.join(ROOT, 'build', edition, 'darksoft'), 'quizkof')
     os.makedirs(dst, exist_ok=True)
     rd = lambda n: open(os.path.join(src, '080-%s.%s' % (n, n)), 'rb').read()
     files = {
@@ -44,5 +46,9 @@ def make(edition):
 
 
 if __name__ == '__main__':
-    for ed in sys.argv[1:] or ['localized', 'straight']:
-        make(ed)
+    a = sys.argv[1:]
+    if '--src' in a:
+        make(src=a[a.index('--src') + 1], out=a[a.index('--out') + 1] if '--out' in a else '.')
+    else:
+        for ed in a or ['localized', 'straight']:
+            make(ed)

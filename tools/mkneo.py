@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Pack a built edition into a TerraOnion NeoBuilder .neo file (NeoSD cartridges; also loads in the MiSTer NeoGeo core).
 
-usage: mkneo.py [--edition localized|straight] [-o OUT]
-Input:  build/<edition>/mame/quizkof/ (run build.py first)
+usage: mkneo.py [--edition localized|straight] [--src DIR] [-o OUT]
+Input:  build/<edition>/mame/quizkof/ (run build.py first), or --src: any folder holding the ten patched
+        080-*.* files of the MAME set (e.g. after applying the release patches)
 Output: Mister/quizkof_en.neo (localized) or Mister/quizkof_en_straight.neo (straight) unless -o is given.
 
 .neo layout (checked against a NeoBuilder-made file): 4096-byte header, then P, S, M, V, C.
@@ -43,9 +44,10 @@ def build(src, out, title):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--edition', choices=NAMES, default='localized')
+    ap.add_argument('--src', help='folder with the patched MAME files (default: the build output)')
     ap.add_argument('-o', '--out')
     a = ap.parse_args()
-    src = os.path.join(ROOT, 'build', a.edition, 'mame', 'quizkof')
+    src = a.src or os.path.join(ROOT, 'build', a.edition, 'mame', 'quizkof')
     if not os.path.isdir(src):
         raise SystemExit('%s not found: run tools/build.py --edition %s first' % (src, a.edition))
     out = a.out or os.path.join(ROOT, 'Mister', NAMES[a.edition])

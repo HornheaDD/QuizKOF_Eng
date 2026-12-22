@@ -70,8 +70,9 @@
       now bold; the user chose bold over italic, outlined and brush from a mockup.
 
 ## Release
-- [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
-- [ ] README with patching instructions; test on other emulators / hardware (Darksoft multi-cart: both editions
+- [x] Patch format: one xdelta per changed MAME file per edition (tools/mkpatch.py -> release/<edition>/, verified by
+      applying back); Darksoft / .neo made from the patched set with darksoft.py / mkneo.py --src — 2026-12-22
+- [ ] README: patching instructions written (2026-12-22), for the user to review; test on other emulators / hardware (Darksoft multi-cart: both editions
       confirmed working on real hardware by the user, 2026-12-22)
 
 ## Done
