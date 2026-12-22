@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pack a built edition into a TerraOnion NeoBuilder .neo file (loads directly in the MiSTer NeoGeo core).
+"""Pack a built edition into a TerraOnion NeoBuilder .neo file (NeoSD cartridges; also loads in the MiSTer NeoGeo core).
 
 usage: mkneo.py [--edition localized|straight] [-o OUT]
 Input:  build/<edition>/mame/quizkof/ (run build.py first)
@@ -31,7 +31,7 @@ def build(src, out, title):
     h = bytearray(4096)
     h[0:4] = b'NEO\x01'
     struct.pack_into('<6I', h, 0x04, len(P), len(S), len(M), len(V), 0, len(C))
-    struct.pack_into('<4I', h, 0x1C, 1995, 0, 0, 0x080)       # year, genre (other), screenshot, NGH 080
+    struct.pack_into('<4I', h, 0x1C, 1995, 8, 0, 0x080)       # year, genre (8 = quiz), screenshot, NGH 080
     name = title.encode()[:32]; h[0x2C:0x2C + len(name)] = name
     h[0x4D:0x4D + 6] = b'Saurus'
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -49,5 +49,5 @@ if __name__ == '__main__':
     if not os.path.isdir(src):
         raise SystemExit('%s not found: run tools/build.py --edition %s first' % (src, a.edition))
     out = a.out or os.path.join(ROOT, 'Mister', NAMES[a.edition])
-    title = 'Quiz King of Fighters (English)' if a.edition == 'localized' else 'Quiz King of Fighters (Eng, straight)'
+    title = 'Quiz King of Fighters (English)' if a.edition == 'localized' else 'Quiz King of Fighters (Straight)'     # header holds 32 characters
     print('->', build(src, out, title), '(%s)' % a.edition)
