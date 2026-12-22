@@ -7841,6 +7841,118 @@ A: Pamela Anderson | Nicole Eggert | Yasmine Bleeth | Erika Eleniak
 Src: https://en.wikipedia.org/wiki/C._J._Parker
 Status: ok
 
+#1296
+; WAS: Reiko Kato, Dacho Club and Alcindo shared ads for what? | Wig maker
+Q: Which singer starred in Diet Pepsi's "Uh-huh" ads?
+A: Ray Charles | Stevie Wonder | Lionel Richie | Ray Parker Jr.
+Src: https://en.wikipedia.org/wiki/Ray_Charles
+Status: ok
+
+#1297
+; WAS: In the drama "Hotel", what is Ippei's hotel called? | Platon
+Q: In "Newhart", what is the name of Dick's inn?
+A: Stratford Inn | Bates Motel | Shady Rest | Overlook
+Src: https://en.wikipedia.org/wiki/Newhart
+Status: ok
+
+#1298
+; WAS: Which actor stars in "Okane ga Nai" and sings its theme? | Yuji Oda
+Q: Which "Family Matters" nerd says "Did I do that?"
+A: Steve Urkel | Carl Winslow | Eddie Winslow | Waldo Faldo
+Src: https://en.wikipedia.org/wiki/Steve_Urkel
+Status: ok
+
+#1299
+; WAS: In "Ai to Iu Na no Moto ni", what is Atsushi's nickname? | Choro
+Q: In "Cheers", what is Norm's last name?
+A: Peterson | Crane | Clavin | Malone
+Src: https://en.wikipedia.org/wiki/Norm_Peterson
+Status: ok
+
+#1300
+; WAS: Who is a member of ICE BOX? | Satoshi Ikeda
+Q: Who was a member of the Traveling Wilburys?
+A: Roy Orbison | Eric Clapton | Paul Simon | Neil Young
+Src: https://en.wikipedia.org/wiki/Traveling_Wilburys
+Status: ok
+
+#1301
+; WAS: Which actress plays a stripper in "Kita no Kuni kara"? | Rie Miyazawa
+Q: Which "Saved by the Bell" star led the film "Showgirls"?
+A: E. Berkley | T. Thiessen | Lark Voorhies | Mario Lopez
+Src: https://en.wikipedia.org/wiki/Showgirls
+Status: ok
+
+#1302
+; WAS: Which actor plays the gourmet chairman of "Iron Chef"? | Takeshi Kaga
+Q: Which TV chef hosts "Yan Can Cook"?
+A: Martin Yan | Ming Tsai | Wolfgang Puck | Jeff Smith
+Src: https://en.wikipedia.org/wiki/Martin_Yan
+Status: ok
+
+#1303
+; WAS: Who ran the marathon on Nippon TV's "24 Hour TV" in 1994? | Dacho Club
+Q: Who hosts the yearly Labor Day telethon for MDA?
+A: Jerry Lewis | Dean Martin | Bob Hope | Danny Thomas
+Src: https://en.wikipedia.org/wiki/MDA_Labor_Day_Telethon
+Status: ok
+
+#1304
+; WAS: Who is the wife of "Naruhodo the World" host Kinya Aikawa? | Midori Utsumi
+Q: Which singer is Sonny Bono's famous ex-wife?
+A: Cher | Tina Turner | Ronnie Spector | Darlene Love
+Src: https://en.wikipedia.org/wiki/Sonny_Bono
+Status: ok
+
+#1305
+; WAS: Who led the relief concerts for Okushiri and Mt. Unzen? | S. Izumiya
+Q: Who organized the Live Aid concerts in 1985?
+A: Bob Geldof | Bono | Sting | Phil Collins
+Src: https://en.wikipedia.org/wiki/Live_Aid
+Status: ok
+
+#1306
+; WAS: Which ex-idol is in the Ebara pickle ads with Kandagawa? | Shizue Abe
+Q: Which supermodel had a famous 1992 Pepsi Super Bowl ad?
+A: Cindy Crawford | C. Schiffer | Naomi Campbell | Kate Moss
+Src: https://en.wikipedia.org/wiki/Cindy_Crawford
+Status: ok
+
+#1307
+; WAS: A hit corner of "Rasta Tunnels '94" was "Giant ____". | Showgi
+Q: Which late-night host has "Stupid Human Tricks"?
+A: David Letterman | Jay Leno | Conan O'Brien | Arsenio Hall
+Src: https://en.wikipedia.org/wiki/David_Letterman
+Status: ok
+
+#1308
+; WAS: Which star is popular in DoCoMo pager and Taiho ads? | Riona Hazuki
+Q: Who was the longtime TV pitchman for Jell-O pudding?
+A: Bill Cosby | Bob Hope | Dick Clark | Ed McMahon
+Src: https://en.wikipedia.org/wiki/Bill_Cosby
+Status: ok
+
+#1309
+; WAS: Who is Miho Nakayama's sister? | Shinobu
+Q: Who is actor Warren Beatty's older sister?
+A: S. MacLaine | Jane Fonda | Faye Dunaway | Julie Christie
+Src: https://en.wikipedia.org/wiki/Shirley_MacLaine
+Status: ok
+
+#1310
+; WAS: Which actress is the daughter of Teruhiko Saigo and Mari Henmi? | Emiri Henmi
+Q: Who is Elvis Presley's only daughter?
+A: Lisa Marie | Priscilla | Gladys | Mary Lou
+Src: https://en.wikipedia.org/wiki/Lisa_Marie_Presley
+Status: ok
+
+#1311
+; WAS: What was ZARD's Izumi Sakai's name before her debut? | Sachiko Kamachi
+Q: What is U2 singer Bono's real name?
+A: Paul Hewson | Paul Evans | David Evans | Adam Clayton
+Src: https://en.wikipedia.org/wiki/Bono
+Status: ok
+
 #1312
 ; WAS: Which "Fairy Age" idol married Hirohide Yakumaru? | Hidemi Ishikawa
 Q: Which rock drummer married Pamela Anderson in 1995?
@@ -8625,6 +8737,111 @@ A: Frank Gifford | Joe Namath | O.J. Simpson | Terry Bradshaw
 Src: https://en.wikipedia.org/wiki/Frank_Gifford
 Status: ok
 
+#1456
+; WAS: Which of these is a real TV show? | Yabo-yama
+Q: Which of these is a real TV show?
+A: Twin Peaks | Twin Rivers | Twin Lakes | Twin Pines
+Src: https://en.wikipedia.org/wiki/Twin_Peaks
+Status: ok
+
+#1457
+; WAS: Who chairs "Heisei Kyoiku Iinkai" now? | Miho Nakai
+Q: Which game show has the "Showcase Showdown"?
+A: Price Is Right | Wheel | Jeopardy! | Family Feud
+Src: https://en.wikipedia.org/wiki/The_Price_Is_Right
+Status: ok
+
+#1459
+; WAS: Who is Koume of the Geisha Girls? | H. Matsumoto
+Q: Which "SNL" comedian played the androgynous Pat?
+A: Julia Sweeney | Jan Hooks | V. Jackson | Nora Dunn
+Src: https://en.wikipedia.org/wiki/Julia_Sweeney
+Status: ok
+
+#1460
+; WAS: Which Verdy Kawasaki player signed with Horipro? | Nobuhiro Takeda
+Q: Which NFL quarterback played himself in "Ace Ventura"?
+A: Dan Marino | Joe Montana | John Elway | Troy Aikman
+Src: https://en.wikipedia.org/wiki/Ace_Ventura:_Pet_Detective
+Status: ok
+
+#1461
+; WAS: Which actress got engaged to star jockey Yutaka Take? | Ryoko Sano
+Q: Which actress was married to Burt Reynolds from 1988?
+A: Loni Anderson | Sally Field | Dinah Shore | Judy Carne
+Src: https://en.wikipedia.org/wiki/Loni_Anderson
+Status: ok
+
+#1462
+; WAS: Which of these is a hit song by THE BOOM? | Blanka
+Q: Which video game became a 1994 film with Van Damme?
+A: Street Fighter | Mortal Kombat | Double Dragon | Final Fight
+Src: https://en.wikipedia.org/wiki/Street_Fighter_(1994_film)
+Status: ok
+
+#1463
+; WAS: Which drama uses a Simon & Garfunkel song? | Ningen Shikkaku
+Q: Which film made "Unchained Melody" a hit again in 1990?
+A: Ghost | Pretty Woman | Dirty Dancing | Top Gun
+Src: https://en.wikipedia.org/wiki/Unchained_Melody
+Status: ok
+
+#1464
+; WAS: Who plays Asami in "Kimi to Ita Natsu" and stars in Kiriri ads? | Asaka Seto
+Q: Which "Friends" star made "the Rachel" haircut famous?
+A: J. Aniston | Courteney Cox | Lisa Kudrow | Matt LeBlanc
+Src: https://en.wikipedia.org/wiki/Jennifer_Aniston
+Status: ok
+
+#1465
+; WAS: In NHK's drama "Piano", what is Piano's job? | Story writer
+Q: In "Murphy Brown", what is Murphy's job?
+A: TV journalist | Lawyer | Doctor | Teacher
+Src: https://en.wikipedia.org/wiki/Murphy_Brown
+Status: ok
+
+#1466
+; WAS: Who once cried on "Sanma no Manma"? | Noriko Sakai
+Q: Who co-hosts a morning talk show with Kathie Lee Gifford?
+A: Regis Philbin | Phil Donahue | Geraldo Rivera | Larry King
+Src: https://en.wikipedia.org/wiki/Regis_Philbin
+Status: ok
+
+#1467
+; WAS: What is Nanbara and Ishiguro's fight news show? | Ring no Tamashi
+Q: Which TV show has Nitro and Laser fighting challengers?
+A: AmerGladiators | Ninja Warrior | Battle Dome | Wide World
+Src: https://en.wikipedia.org/wiki/American_Gladiators
+Status: ok
+
+#1468
+; WAS: Who is the current 9th host of "Kuishinbo! Banzai"? | S. Yamashita
+Q: Which actor played the fourth Doctor in "Doctor Who"?
+A: Tom Baker | Jon Pertwee | Peter Davison | Colin Baker
+Src: https://en.wikipedia.org/wiki/Tom_Baker
+Status: ok
+
+#1469
+; WAS: Which of these is NOT a returnee from abroad? | Rie Miyazawa
+Q: Which of these singers is NOT Canadian?
+A: Paula Abdul | Celine Dion | Bryan Adams | k.d. lang
+Src: https://en.wikipedia.org/wiki/Paula_Abdul
+Status: ok
+
+#1470
+; WAS: Who once swam in the Junior Olympics? | Hikari Ishida
+Q: Which Tarzan actor was an Olympic swimming champion?
+A: J. Weissmuller | Buster Crabbe | Lex Barker | Ron Ely
+Src: https://en.wikipedia.org/wiki/Johnny_Weissmuller
+Status: ok
+
+#1471
+; WAS: Who sings the C.C. Lemon ad song? | Kiyoko Suizenji
+Q: Which group sang Coke's "Teach the World to Sing"?
+A: New Seekers | The Seekers | Carpenters | Partridges
+Src: https://en.wikipedia.org/wiki/I'd_Like_to_Teach_the_World_to_Sing_(In_Perfect_Harmony)
+Status: ok
+
 #1472
 ; WAS: Who was the first guest on Tamori's "Telephone Shocking"? | Junko Sakurada
 Q: Who was the first guest on "Late Night with David Letterman"?
@@ -9157,6 +9374,118 @@ A: Nirvana | Pearl Jam | Soundgarden | Alice in Chains
 Src: https://en.wikipedia.org/wiki/Nirvana_(band)
 Status: ok
 
+#1584
+; WAS: Which Yumi Matsutoya hit begins "It melts me to the bone"? | Manatsu no Yoru
+Q: Which Queen song begins "She keeps Moet et Chandon"?
+A: Killer Queen | Radio Ga Ga | Under Pressure | Bicycle Race
+Src: https://en.wikipedia.org/wiki/Killer_Queen
+Status: ok
+
+#1585
+; WAS: Which ex-politician debuted in the drama "Otama Kozo"? | Koichi Hamada
+Q: Which "Love Boat" actor became a congressman in 1986?
+A: Fred Grandy | Gavin MacLeod | Ted Lange | Bernie Kopell
+Src: https://en.wikipedia.org/wiki/Fred_Grandy
+Status: ok
+
+#1586
+; WAS: Which Moritaka song begins "I want to go somewhere far"? | Kaze ni Fukare
+Q: Which Madonna hit begins "I made it through the wilderness"?
+A: Like a Virgin | Vogue | Holiday | Material Girl
+Src: https://en.wikipedia.org/wiki/Like_a_Virgin_(song)
+Status: ok
+
+#1587
+; WAS: Who had the hits "MELODY" and "SORRY BABY"? | M. Fukuyama
+Q: Who had the hits "Vision of Love" and "Hero"?
+A: Mariah Carey | Whitney Houston | Celine Dion | Paula Abdul
+Src: https://en.wikipedia.org/wiki/Mariah_Carey
+Status: ok
+
+#1588
+; WAS: Where does the folk song "Soran Bushi" come from? | Hokkaido
+Q: Which state's song is "Home on the Range"?
+A: Kansas | Texas | Wyoming | Montana
+Src: https://en.wikipedia.org/wiki/Home_on_the_Range
+Status: ok
+
+#1589
+; WAS: Who is NHK's drama "Kore de Ii no da" based on? | Fujio Akatsuka
+Q: Which 1994 Tim Burton film is about a famously bad director?
+A: Ed Wood | Batman Returns | Beetlejuice | Mars Attacks!
+Src: https://en.wikipedia.org/wiki/Ed_Wood_(film)
+Status: ok
+
+#1590
+; WAS: Which SMAP member plays Murakami in "Todai Monogatari"? | Goro Inagaki
+Q: Which actor-rapper is New Kid Donnie Wahlberg's brother?
+A: Mark Wahlberg | Jordan Knight | Joey McIntyre | Danny Wood
+Src: https://en.wikipedia.org/wiki/Mark_Wahlberg
+Status: ok
+
+#1591
+; WAS: Who wrote the drama "Ore wa O-gata Ohitsujiza"? | Mieko Osanai
+Q: Who does Kyle MacLachlan play in "Twin Peaks"?
+A: Dale Cooper | Bobby Briggs | Leland Palmer | Harry Truman
+Src: https://en.wikipedia.org/wiki/Dale_Cooper
+Status: ok
+
+#1592
+; WAS: In "Hitori de Dekirumon", which girl took over from Mai? | Ren-chan
+Q: Who replaced Valerie Harper on the sitcom "Valerie"?
+A: Sandy Duncan | Betty White | Doris Roberts | Lucie Arnaz
+Src: https://en.wikipedia.org/wiki/Sandy_Duncan
+Status: ok
+
+#1593
+; WAS: What is Fuji TV announcer Kikue Nishiyama's family business? | Inn
+Q: Which TV host co-starred in "The Color Purple"?
+A: Oprah Winfrey | Sally Jessy | Joan Rivers | Ricki Lake
+Src: https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)
+Status: ok
+
+#1594
+; WAS: Which TPD member was in both Gorbies and Harajuku Jennu? | Ryoko Shinohara
+Q: Who played the Live Aid shows in both London and Philly?
+A: Phil Collins | Mick Jagger | Bob Dylan | Bono
+Src: https://en.wikipedia.org/wiki/Live_Aid
+Status: ok
+
+#1595
+; WAS: Which group was singer Julia Matsuda once in? | BABY'S
+Q: Which band is fronted by Eddie Vedder?
+A: Pearl Jam | Soundgarden | Nirvana | Alice in Chains
+Src: https://en.wikipedia.org/wiki/Eddie_Vedder
+Status: ok
+
+#1596
+; WAS: What do Julia Matsuda, Honami Suzuki and SHIHO share? | Momoko Club
+Q: Eddie Murphy and Adam Sandler were on which show?
+A: SNL | In Living Color | SCTV | Tonight Show
+Src: https://en.wikipedia.org/wiki/Adam_Sandler
+Status: ok
+
+#1597
+; WAS: Who studied photography at Nihon University's art college? | Nene Otsuka
+Q: Which "Alien" star studied at the Yale School of Drama?
+A: S. Weaver | J. Lee Curtis | Linda Hamilton | Geena Davis
+Src: https://en.wikipedia.org/wiki/Sigourney_Weaver
+Status: ok
+
+#1598
+; WAS: Which announcer had a big role in the drama "Dokyusei"? | Miho Nakai
+Q: Which TV news anchor is married to Maury Povich?
+A: Connie Chung | Diane Sawyer | Barbara Walters | Katie Couric
+Src: https://en.wikipedia.org/wiki/Connie_Chung
+Status: ok
+
+#1599
+; WAS: Shinsuke Shimada's show is "____! Nandemo Kanteidan". | Kaiun
+Q: The BBC show where experts value heirlooms is "Antiques ____".
+A: Roadshow | Hunt | Trail | Market
+Src: https://en.wikipedia.org/wiki/Antiques_Roadshow
+Status: ok
+
 #1601
 ; WAS: Who produced the album "Crazy Cats Deluxe"? | Eiichi Ohtaki
 Q: Who produced the Beatles' "Let It Be" album as released?
@@ -9547,6 +9876,111 @@ Status: ok
 Q: Which of these singers is the youngest?
 A: Mariah Carey | Janet Jackson | Whitney Houston | Madonna
 Src: https://en.wikipedia.org/wiki/Mariah_Carey
+Status: ok
+
+#1680
+; WAS: Which of these actresses is the oldest? | Nae Yuki
+Q: Which of these actors is the oldest?
+A: Paul Newman | Robert Redford | Dustin Hoffman | Al Pacino
+Src: https://en.wikipedia.org/wiki/Paul_Newman
+Status: ok
+
+#1681
+; WAS: Which university does young Oshin's Ayako Kobayashi attend? | Ritsumeikan
+Q: Which "X-Files" star has a Yale master's degree?
+A: D. Duchovny | G. Anderson | M. Pileggi | W. B. Davis
+Src: https://en.wikipedia.org/wiki/David_Duchovny
+Status: ok
+
+#1683
+; WAS: What is Kaori Okui's theme for the drama "Otoko no Ibasho"? | Kiseki no Toki
+Q: Which band had a 1993 hit with "Shine"?
+A: CollectiveSoul | Counting Crows | Live | Gin Blossoms
+Src: https://en.wikipedia.org/wiki/Collective_Soul
+Status: ok
+
+#1684
+; WAS: Who wrote the original of NHK's "Jujihan Sui Jikencho"? | I. Shiraishi
+Q: Who wrote the novels behind the "Sharpe" TV films?
+A: B. Cornwell | P. O'Brian | C. S. Forester | Ken Follett
+Src: https://en.wikipedia.org/wiki/Bernard_Cornwell
+Status: ok
+
+#1685
+; WAS: Who was Joji Abe's grade school classmate? | R. Hashimoto
+Q: Which actor was Al Gore's college roommate at Harvard?
+A: Tommy Lee Jones | John Lithgow | Fred Gwynne | Jack Lemmon
+Src: https://en.wikipedia.org/wiki/Tommy_Lee_Jones
+Status: ok
+
+#1686
+; WAS: Who was NOT a student in "Yuhigaoka no Sori Daijin"? | Yuko Saito
+Q: Who was NOT a Sweathog on "Welcome Back, Kotter"?
+A: Potsie | Barbarino | Horshack | Epstein
+Src: https://en.wikipedia.org/wiki/Welcome_Back,_Kotter
+Status: ok
+
+#1687
+; WAS: Which children's song singer is Saori Yuki's real sister? | Sachiko Yasuda
+Q: Which group sang "Jump (for My Love)"?
+A: Pointer Sisters | Sister Sledge | Andrews Sisters | McGuire Sisters
+Src: https://en.wikipedia.org/wiki/The_Pointer_Sisters
+Status: ok
+
+#1688
+; WAS: Who played the heroine Otsuyu in Fuji TV's "Botan Doro"? | Maki Mizuno
+Q: Who played Mina in "Bram Stoker's Dracula" (1992)?
+A: Winona Ryder | Sadie Frost | Julia Roberts | Bridget Fonda
+Src: https://en.wikipedia.org/wiki/Bram_Stoker's_Dracula
+Status: ok
+
+#1689
+; WAS: Who took over "3-Minute Cooking" in April 1994? | Kazue Sannomaru
+Q: Which homemaking star's TV show began in 1993?
+A: Martha Stewart | Julia Child | Betty Crocker | Heloise
+Src: https://en.wikipedia.org/wiki/Martha_Stewart
+Status: ok
+
+#1690
+; WAS: Which "Kuishinbo! Banzai" host ate his way around the most? | M. Tomotake
+Q: Which TV chef is famous for shouting "Bam!"?
+A: Emeril Lagasse | Justin Wilson | Jeff Smith | Paul Prudhomme
+Src: https://en.wikipedia.org/wiki/Emeril_Lagasse
+Status: ok
+
+#1691
+; WAS: Takarazuka's 80th year staged Tezuka's "Phoenix" and what? | Black Jack
+Q: Which Lloyd Webber musical of 1993 came from a film?
+A: Sunset Blvd. | Aspects of Love | Starlight | Cats
+Src: https://en.wikipedia.org/wiki/Sunset_Boulevard_(musical)
+Status: ok
+
+#1692
+; WAS: What is Iron Chef French Hiroyuki Sakai's restaurant? | La Rochelle
+Q: Stallone, Willis and Arnold backed Planet ____.
+A: Hollywood | Rock | Earth | Movie
+Src: https://en.wikipedia.org/wiki/Planet_Hollywood
+Status: ok
+
+#1693
+; WAS: Which Kansai Chinese chef first beat an Iron Chef? | Kazuhiko Tei
+Q: Which Cajun TV cook says "I gar-on-tee!"?
+A: Justin Wilson | Paul Prudhomme | Emeril Lagasse | Jeff Smith
+Src: https://en.wikipedia.org/wiki/Justin_Wilson_(chef)
+Status: ok
+
+#1694
+; WAS: Which ex-idol hosts the "Tamiya RC Car Grand Prix"? | Asuka Fukita
+Q: Which "Charlie's Angels" star was married to Lee Majors?
+A: Farrah Fawcett | Jaclyn Smith | Kate Jackson | Cheryl Ladd
+Src: https://en.wikipedia.org/wiki/Farrah_Fawcett
+Status: ok
+
+#1695
+; WAS: Who was the 1992 Miss Sophia who became a popular weather girl? | Keiko Kubo
+Q: In "L.A. Story", what is Steve Martin's job?
+A: Weatherman | DJ | Policeman | Chef
+Src: https://en.wikipedia.org/wiki/L.A._Story
 Status: ok
 
 ; ---- Politics & economy ----

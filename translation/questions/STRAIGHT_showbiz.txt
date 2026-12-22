@@ -1926,6 +1926,102 @@ A: R | Again | Once More | Continued
 Q: Which former adult star is popular on "Gilgamesh Night"?
 A: Ai Iijima | Ai Ijima | Ay Iijima | Mei Iijima
 
+#1296
+; JP: かとうれいこ、ダチョウ倶楽部、　アルシンド。さて、共通のＣＭは？ | かつらメーカー / 育毛剤 / 脱毛剤 / 帽子屋
+; R
+Q: Reiko Kato, Dacho Club and Alcindo shared ads for what?
+A: Wig maker | Hair tonic | Hair remover | Hat shop
+
+#1297
+; JP: ドラマ「ホテル」で、一平達が　　勤めているホテルの名前は？ | プラトン / シェラトン / ヒルトン / プランチャー
+; R
+Q: In the drama "Hotel", what is Ippei's hotel called?
+A: Platon | Sheraton | Hilton | Plancha
+
+#1298
+; JP: ドラマ「お金がない」に主演。　　主題歌も歌っている人気男優は？ | 織田裕二 / 東幹久 / 江口洋介 / 的場浩司
+; R
+Q: Which actor stars in "Okane ga Nai" and sings its theme?
+A: Yuji Oda | Mikihisa Azuma | Yosuke Eguchi | Koji Matoba
+
+#1299
+; JP: 「愛という名のもとに」で、　　　中野英雄演ずる篤の愛称は？ | チョロ / ダフリ / テンプラ / ＪＪ
+; R
+Q: In "Ai to Iu Na no Moto ni", what is Atsushi's nickname?
+A: Choro | Dafuri | Tempura | JJ
+
+#1300
+; JP: 次のうち、「ＩＣＥ　ＢＯＸ」の　メンバーは誰？ | 池田　聡 / いしだ壱成 / 飛鳥　涼 / 桜　金造
+; R
+Q: Who is a member of ICE BOX?
+A: Satoshi Ikeda | Issei Ishida | Ryo Aska | Kinzo Sakura
+
+#1301
+; JP: 「北の国から」でストリッパー役に挑戦する女優は誰？ | 宮沢りえ / 葉月里緒菜 / 千葉麗子 / 塩沢とき
+; R
+Q: Which actress plays a stripper in "Kita no Kuni kara"?
+A: Rie Miyazawa | Riona Hazuki | Reiko Chiba | Toki Shiozawa
+
+#1302
+; JP: 「料理の達人」で、美食アカデミー主宰を名乗る男優は？ | 鹿賀丈史 / 堺正章 / 桂文珍 / 加賀まりこ
+; R
+Q: Which actor plays the gourmet chairman of "Iron Chef"?
+A: Takeshi Kaga | M. Sakai | Bunchin Katsura | Mariko Kaga
+
+#1303
+; JP: ’９４年日テレ「２４時間テレビ」で、マラソンに挑戦したのは？ | ダチョウ倶楽部 / 間寛平 / 上岡龍太郎 / 牧瀬里穂
+; R
+Q: Who ran the marathon on Nippon TV's "24 Hour TV" in 1994?
+A: Dacho Club | Kanpei Hazama | R. Kamioka | Riho Makise
+
+#1304
+; JP: 「なるほど・ザ・ワールド」の　　名司会者、愛川欽也の奥さんは誰？ | うつみ宮土理 / 伊藤みどり / 五月みどり / 内海桂子
+; R
+Q: Who is the wife of "Naruhodo the World" host Kinya Aikawa?
+A: Midori Utsumi | Midori Ito | Midori Satsuki | Keiko Utsumi
+
+#1305
+; JP: 奥尻島・普賢岳救済コンサートの　中心となっている人物は？ | 泉谷しげる / 梶原しげる / 水木しげる / 和泉修
+; R
+Q: Who led the relief concerts for Okushiri and Mt. Unzen?
+A: S. Izumiya | S. Kajiwara | Shigeru Mizuki | Osamu Izumi
+
+#1306
+; JP: エバラ浅漬けの素のＣＭで神田川　俊郎と出演する元アイドルは？ | あべ静江 / 秋野よう子 / 天地真理 / 浅丘めぐみ
+; R
+Q: Which ex-idol is in the Ebara pickle ads with Kandagawa?
+A: Shizue Abe | Yoko Akino | Mari Amachi | Megumi Asaoka
+
+#1307
+; JP: 「ラスタとんねるず’９４」の人気コーナーは「ＧＩＡＮＴ[?][?]」？ | ＳＨＯＷＧＩ / ＳＨＯＵＧＩ / ＣＨＥＳＳ / しょーぎ
+; R
+Q: A hit corner of "Rasta Tunnels '94" was "Giant ____".
+A: Showgi | Shougi | Chess | Shogi
+
+#1308
+; JP: ドコモのポケベルや大鵬薬品の　　ＣＭで、人気のタレントは？ | 葉月里緒菜 / 坂井真紀 / 安室奈美恵 / 大塚寧々
+; R
+Q: Which star is popular in DoCoMo pager and Taiho ads?
+A: Riona Hazuki | Maki Sakai | Namie Amuro | Nene Otsuka
+
+#1309
+; JP: 中山美穂の妹は誰？ | 中山忍 / 中山博子 / 中山恵理香 / ゴン中山
+; R
+Q: Who is Miho Nakayama's sister?
+A: Shinobu | Hiroko | Erika | Gon
+
+#1310
+; JP: 西郷輝彦と辺見マリの娘で、「湘南女子寮物語」等で知られる女優は？ | 辺見えみり / 高橋かおり / 鈴木蘭々 / 西野妙子
+; R
+Q: Which actress is the daughter of Teruhiko Saigo and Mari Henmi?
+A: Emiri Henmi | Kaori Takahashi | Ranran Suzuki | Taeko Nishino
+
+#1311
+; JP: ＺＡＲＤの坂井泉水が歌手デビューする前の名前は？ | 蒲地幸子 / 蒲地法子 / 小林幸子 / 松田聖子
+; R
+Q: What was ZARD's Izumi Sakai's name before her debut?
+A: Sachiko Kamachi | Noriko Kamachi | S. Kobayashi | Seiko Matsuda
+
 ; ---- Showbiz & music, tier 2 ----
 
 #1312
@@ -2792,6 +2888,102 @@ A: Junichi Ishida | M. Ishida | He has none | Hikari's father
 Q: Which ex-badminton star co-hosts "Sports WAVE" with Takada?
 A: K. Jinnouchi | M. Jinnouchi | Miho Nakai | K. Jinnonouchi
 
+#1456
+; JP: 次の中で実在する番組はどれ？ | 野望山馳参寺 / 完全人体張本勲 / 鉄形平次 / テレビの玉様
+; R
+Q: Which of these is a real TV show?
+A: Yabo-yama | Jintai Harimoto | Tetsugata Heiji | Terebi Tamasama
+
+#1457
+; JP: たけし・逸見の平成教育委員会の　現在の委員長は？ | 中井美穂 / 近藤サト / 中井貴恵 / 大坪千夏
+; R
+Q: Who chairs "Heisei Kyoiku Iinkai" now?
+A: Miho Nakai | Sato Kondo | Kie Nakai | Chinatsu Otsubo
+
+#1458
+; JP: 交響曲第９番ホ単調作品９５　　　「新世界から」。さて、誰の作品？ | ドボルザーク / ベートーベン / シューマン / ヘンデル
+; K
+Q: Who wrote Symphony No. 9 in E minor, "From the New World"?
+A: Dvorak | Beethoven | Schumann | Handel
+
+#1459
+; JP: ＧＥＩＳＨＡＧＩＲＬＳの小梅って一体誰？ | 坂本龍一 / 浜田雅功 / 松本人志 / ヘタレ山崎
+; R
+Q: Who is Koume of the Geisha Girls?
+A: H. Matsumoto | R. Sakamoto | M. Hamada | Hetare Yamazaki
+
+#1460
+; JP: ヴェルディ川崎の選手でホリプロと契約している選手は誰？ | 武田修宏 / 北沢豪 / 藤吉信次 / ビスマルク
+; R
+Q: Which Verdy Kawasaki player signed with Horipro?
+A: Nobuhiro Takeda | T. Kitazawa | S. Fujiyoshi | Bismarck
+
+#1461
+; JP: 天才ジョッキー武豊と、婚約した　女優は誰？ | 佐野量子 / 酒井法子 / 中山忍 / 佐野史郎
+; R
+Q: Which actress got engaged to star jockey Yutaka Take?
+A: Ryoko Sano | Noriko Sakai | S. Nakayama | Shiro Sano
+
+#1462
+; JP: 次のうち、ＢＯＯＭのヒット曲の　タイトルはどれ？ | ブランカ / キャミイ / ザンギエフ / ＤＪ
+; R
+Q: Which of these is a hit song by THE BOOM?
+A: Blanka | Cammy | Zangief | DJ
+
+#1463
+; JP: 次のうち、挿入歌がサイモン＆　　ガーファンクルの曲のドラマは？ | 人間・失格 / カミング・ホーム / 男嫌い / 水戸黄門
+; R
+Q: Which drama uses a Simon & Garfunkel song?
+A: Ningen Shikkaku | Coming Home | Otoko Girai | Mito Komon
+
+#1464
+; JP: 「君といた夏」で朝美役を演じ、　“きりり”のＣＭに出ているのは？ | 瀬戸朝香 / 松下由樹 / アジャ・コング / 宍戸絵梨花
+; R
+Q: Who plays Asami in "Kimi to Ita Natsu" and stars in Kiriri ads?
+A: Asaka Seto | Yuki Matsushita | Aja Kong | Erika Shishido
+
+#1465
+; JP: ＮＨＫ連続テレビ小説「ぴあの」でぴあのの仕事は何？ | 童話作家 / ピアノの先生 / 音楽の先生 / 女王様
+; R
+Q: In NHK's drama "Piano", what is Piano's job?
+A: Story writer | Piano teacher | Music teacher | Dominatrix
+
+#1466
+; JP: 次のうち、「さんまのまんま」で、さんまに泣かされた事があるのは？ | 酒井法子 / 酒井和歌子 / ぜんじろう / 山田邦子
+; R
+Q: Who once cried on "Sanma no Manma"?
+A: Noriko Sakai | Wakako Sakai | Zenjiro | Kuniko Yamada
+
+#1467
+; JP: 南原清隆と石黒賢がでてくる、　　格闘情報番組のタイトルは？ | リングの魂 / リングにかけろ / 組長御乱心 / リングの塊
+; R
+Q: What is Nanbara and Ishiguro's fight news show?
+A: Ring no Tamashi | Ring ni Kakero | Kumicho Ranshin | Ring Katamari
+
+#1468
+; JP: 「くいしん坊！万才」で現在継続中の９代目くいしん坊といえば？ | 山下真司 / 辰巳琢郎 / 村野武憲 / 梅宮辰夫
+; R
+Q: Who is the current 9th host of "Kuishinbo! Banzai"?
+A: S. Yamashita | Takuro Tatsumi | Takenori Murano | Tatsuo Umemiya
+
+#1469
+; JP: 次のうち、帰国子女でないのは誰？ | 宮沢りえ / 葉月里緒菜 / 田村恵理子 / 西田ひかる
+; R
+Q: Which of these is NOT a returnee from abroad?
+A: Rie Miyazawa | Riona Hazuki | Eriko Tamura | Hikaru Nishida
+
+#1470
+; JP: 水泳のジュニアオリンピックに　　出場経験のあるのは、次のうち誰？ | 石田ひかり / 坂本一生 / デビット伊東 / 井上晴美
+; R
+Q: Who once swam in the Junior Olympics?
+A: Hikari Ishida | Issei Sakamoto | David Ito | Harumi Inoue
+
+#1471
+; JP: Ｃ・ＣレモンのＣＭソングを歌っているのは誰？ | 水前寺清子 / 都はるみ / 素人さん / 田中陽子
+; R
+Q: Who sings the C.C. Lemon ad song?
+A: Kiyoko Suizenji | Harumi Miyako | An amateur | Yoko Tanaka
+
 ; ---- Showbiz & music, tier 3 ----
 #1472
 ; JP: 「笑っていいとも」のテレフォン　ショッキングの第一回のゲストは？ | 桜田淳子 / 山口百恵 / タモリ / 山田邦子
@@ -3465,6 +3657,102 @@ A: Hiroyuki Itsuki | Taichi Yamada | So Kuramoto | Yasushi Akimoto
 Q: Which trio of Komuro, Utsunomiya and Kine split in May 1994?
 A: TMN | YMO | DEEN | TUBE
 
+#1584
+; JP: 「骨まで溶けるよな〜」で、始まる松任谷由実のヒット曲は？ | 真夏の夜の夢 / 海を見ていた午後 / 夏の日の１９９３ / ロマンスの神様
+; R
+Q: Which Yumi Matsutoya hit begins "It melts me to the bone"?
+A: Manatsu no Yoru | Umi wo Miteita | Natsu 1993 | Romance no Kami
+
+#1585
+; JP: 日テレ「お玉・幸造夫婦です」で、ドラマ初出演となった元政治家は？ | 浜田幸一 / 中曽根康弘 / 田中角栄 / 横山ノック
+; R
+Q: Which ex-politician debuted in the drama "Otama Kozo"?
+A: Koichi Hamada | Y. Nakasone | Kakuei Tanaka | Knock Yokoyama
+
+#1586
+; JP: 「遠い所へ行きたい、どこか〜」で始まる森高千里の曲は？ | 風に吹かれて / ハエ男 / 気分爽快 / 夏の日
+; R
+Q: Which Moritaka song begins "I want to go somewhere far"?
+A: Kaze ni Fukare | Hae Otoko | Kibun Sokai | Natsu no Hi
+
+#1587
+; JP: 「ＭＥＬＯＤＹ」「ＳＯＲＲＹ　　ＢＡＢＹ」等をヒットさせたのは？ | 福山雅治 / 石川さゆり / 槙原敬之 / 清水アキラ
+; R
+Q: Who had the hits "MELODY" and "SORRY BABY"?
+A: M. Fukuyama | Sayuri Ishikawa | N. Makihara | Akira Shimizu
+
+#1588
+; JP: 民謡ソーラン節はどこの民謡？ | 北海道 / 九州 / 四国 / 沖縄
+; R
+Q: Where does the folk song "Soran Bushi" come from?
+A: Hokkaido | Kyushu | Shikoku | Okinawa
+
+#1589
+; JP: ＮＨＫドラマ新銀河「これでいいのだ」は誰をモデルにした作品？ | 赤塚不二夫 / 藤子不二雄 / 常田富士雄 / 山本富士子
+; R
+Q: Who is NHK's drama "Kore de Ii no da" based on?
+A: Fujio Akatsuka | Fujiko Fujio | Fujio Tokita | Fujiko Yamamoto
+
+#1590
+; JP: ドラマ「東京大学物語」で村上役を演じるＳＭＡＰのメンバーは誰？ | 稲垣吾郎 / 森且行 / 木村拓哉 / 香取慎吾
+; R
+Q: Which SMAP member plays Murakami in "Todai Monogatari"?
+A: Goro Inagaki | Katsuyuki Mori | Takuya Kimura | Shingo Katori
+
+#1591
+; JP: ドラマ「おれはＯ型・牡羊座」で、脚本を書いたのは誰？ | 小山内美江子 / 石井ふく子 / 橋田寿賀子 / 井沢満
+; R
+Q: Who wrote the drama "Ore wa O-gata Ohitsujiza"?
+A: Mieko Osanai | Fukuko Ishii | Sugako Hashida | Mitsuru Izawa
+
+#1592
+; JP: 「ひとりでできるもん」で舞ちゃんに替わって登場した女の子の名は？ | 恋ちゃん / 愛ちゃん / 魅衣ちゃん / 優ちゃん
+; R
+Q: In "Hitori de Dekirumon", which girl took over from Mai?
+A: Ren-chan | Ai-chan | Mii-chan | Yu-chan
+
+#1593
+; JP: フジテレビアナウンサー西山喜久恵の実家の職業は？ | 旅館 / 料亭 / 肉屋 / 魚屋
+; R
+Q: What is Fuji TV announcer Kikue Nishiyama's family business?
+A: Inn | Restaurant | Butcher | Fishmonger
+
+#1594
+; JP: ＴＰＤのメンバーでゴルビーズ、　原宿ジェンヌの両方にいるのは？ | 篠原涼子 / 米光美保 / 穴井夕子 / 市井由理
+; R
+Q: Which TPD member was in both Gorbies and Harajuku Jennu?
+A: Ryoko Shinohara | Miho Yonemitsu | Yuko Anai | Yuri Ichii
+
+#1595
+; JP: 人気歌手松田樹里亜がかつていた、グループは次のどれ？ | ＢＡＢＹ’Ｓ / Ｍｅｌｏｄｙ / Ｃｏｔｔｏｎ / Ｔｕｎｅ’ｓ
+; R
+Q: Which group was singer Julia Matsuda once in?
+A: BABY'S | Melody | Cotton | Tune's
+
+#1596
+; JP: 松田樹里亜、鈴木保奈美、　　　　ＳＨＩＨＯの３人に共通するのは？ | モモコクラブ出身 / 大学が同じ / 高校が同じ / テニス部に所属
+; R
+Q: What do Julia Matsuda, Honami Suzuki and SHIHO share?
+A: Momoko Club | Same college | Same school | Tennis club
+
+#1597
+; JP: 日大芸術学部写真学科出身という、経歴をもつのは次の誰？ | 大塚寧々 / 近藤サト / 藤田朋子 / 吉田真希子
+; R
+Q: Who studied photography at Nihon University's art college?
+A: Nene Otsuka | Sato Kondo | Tomoko Fujita | Makiko Yoshida
+
+#1598
+; JP: ドラマ「同級生」に準主役級で出演していたアナウンサーは誰？ | 中井美穂 / 河野景子 / 有賀さつき / 永井美奈子
+; R
+Q: Which announcer had a big role in the drama "Dokyusei"?
+A: Miho Nakai | Keiko Kono | Satsuki Aruga | Minako Nagai
+
+#1599
+; JP: 島田紳助、石坂浩二らが司会の番組は「[?][?]！なんでも鑑定団」？ | 開運 / 金作 / 出張 / 熱血
+; R
+Q: Shinsuke Shimada's show is "____! Nandemo Kanteidan".
+A: Kaiun | Kinsaku | Shutcho | Nekketsu
+
 ; ---- Showbiz & music, tier 4 ----
 #1600
 ; JP: ３３回転ＬＰを発売したのは、　　コロンビア、４５回転レコードは？ | ＲＣＡビクター / ワーナー / ポリドール / ＢＧＭビクター
@@ -3945,3 +4233,99 @@ A: Hotaru Kuroita | Hotaru Kurosaka | Hotaru Akaita | Hotaru Sakagami
 ; R - not verified
 Q: Which of these is the youngest?
 A: Misa Shimizu | Shizuka Kudo | Maki Sakai | Mayu Tsuruta
+
+#1680
+; JP: 次のうち、一番年上は誰？ | 裕木奈江 / 工藤夕貴 / 清水美砂 / 中嶋朋子
+; R
+Q: Which of these actresses is the oldest?
+A: Nae Yuki | Yuki Kudo | Misa Shimizu | Tomoko Nakajima
+
+#1681
+; JP: 「おしん」の少女時代を熱演した、小林綾子が通う大学はどこ？ | 立命館大学 / 亜細亜大学 / 京都芸術大学 / 仏教大学
+; R
+Q: Which university does young Oshin's Ayako Kobayashi attend?
+A: Ritsumeikan | Asia University | Kyoto Art Univ. | Bukkyo Univ.
+
+#1682
+; JP: 歌劇「売られた花嫁」や、交響詩　「わが祖国から」の作曲者は？ | スメタナ / ムソルグスキー / ドストエフスキー / ドボルザーク
+; K
+Q: Who wrote "The Bartered Bride" and "My Country"?
+A: Smetana | Mussorgsky | Dostoevsky | Dvorak
+
+#1683
+; JP: ドラマ「おとこの居場所」で奥居香が歌う主題歌のタイトルは？ | 奇跡の時 / おとこの居場所 / 晴れた日に / 枯葉
+; R
+Q: What is Kaori Okui's theme for the drama "Otoko no Ibasho"?
+A: Kiseki no Toki | Otoko no Ibasho | Hareta Hi ni | Kareha
+
+#1684
+; JP: ＮＨＫ「十時半睡事件帖」の　　　原作者は誰？ | 白石一郎 / 司馬遼太郎 / 吉川英治 / 山田風太郎
+; R
+Q: Who wrote the original of NHK's "Jujihan Sui Jikencho"?
+A: I. Shiraishi | Ryotaro Shiba | Eiji Yoshikawa | Futaro Yamada
+
+#1685
+; JP: 次のうち、安部譲二の小学校時代の同級生は？ | 橋本龍太郎 / 亀井静香 / 石原慎太郎 / 大内啓伍
+; R
+Q: Who was Joji Abe's grade school classmate?
+A: R. Hashimoto | Shizuka Kamei | S. Ishihara | Keigo Ouchi
+
+#1686
+; JP: 次のうち「ゆうひが丘の総理大臣」に生徒役で出演していないのは？ | 斉藤ゆう子 / 神保美喜 / 井上純一 / 藤谷美和子
+; R
+Q: Who was NOT a student in "Yuhigaoka no Sori Daijin"?
+A: Yuko Saito | Miki Jinbo | Junichi Inoue | Miwako Fujitani
+
+#1687
+; JP: 由紀さおりの実の姉で、　　　　　同じく童謡歌手といえば誰？ | 安田祥子 / 安田洋子 / 安田志織 / 安田由美
+; R
+Q: Which children's song singer is Saori Yuki's real sister?
+A: Sachiko Yasuda | Yoko Yasuda | Shiori Yasuda | Yumi Yasuda
+
+#1688
+; JP: フジ系「怪談・牡丹燈篭」で、　　主人公、お露を演じた女優は？ | 水野真紀 / 水野美紀 / 藤谷美紀 / 中谷美紀
+; R
+Q: Who played the heroine Otsuyu in Fuji TV's "Botan Doro"?
+A: Maki Mizuno | Miki Mizuno | Miki Fujitani | Miki Nakatani
+
+#1689
+; JP: ９４年４月から「３分クッキング」担当になった女子アナは？ | 山王丸和恵 / 角田久美子 / 豊田順子 / 笛吹雅子
+; R
+Q: Who took over "3-Minute Cooking" in April 1994?
+A: Kazue Sannomaru | Kumiko Tsunoda | Junko Toyoda | Masako Usui
+
+#1690
+; JP: 「くいしん坊！万才」で、一番多く食べ歩いた歴代くいしん坊は誰？ | 友竹正則 / 梅宮辰夫 / 村野武範 / 宍戸錠
+; R
+Q: Which "Kuishinbo! Banzai" host ate his way around the most?
+A: M. Tomotake | Tatsuo Umemiya | Takenori Murano | Jo Shishido
+
+#1691
+; JP: 宝塚８０周年を記念して演じられた手塚治虫作品は、火の鳥と何？ | ブラックジャック / リボンの騎士 / アドルフに告ぐ / ワンダー３
+; R
+Q: Takarazuka's 80th year staged Tezuka's "Phoenix" and what?
+A: Black Jack | Princess Knight | Adolf | Wonder 3
+
+#1692
+; JP: 「料理の鉄人」のフレンチの鉄人、坂井宏行がオーナーの店の名は？ | ラ・ロシェル / ＡＭＡＰＯＬＡ / ル・シノワ / シェ・サカイ
+; R
+Q: What is Iron Chef French Hiroyuki Sakai's restaurant?
+A: La Rochelle | Amapola | Le Chinois | Chez Sakai
+
+#1693
+; JP: 「料理の鉄人」で、最初に鉄人を　破った関西中華料理の有名人は？ | 程一彦 / 周富輝 / 陳健一 / 森野熊八
+; R
+Q: Which Kansai Chinese chef first beat an Iron Chef?
+A: Kazuhiko Tei | Tomiteru Shu | Kenichi Chin | K. Morino
+
+#1694
+; JP: 「タミヤＲＣカーグランプリ」の　司会の元女性アイドルといえば？ | 吹田明日香 / 岩井小百合 / 北原佐和子 / 相川恵理
+; R
+Q: Which ex-idol hosts the "Tamiya RC Car Grand Prix"?
+A: Asuka Fukita | Sayuri Iwai | Sawako Kitahara | Eri Aikawa
+
+#1695
+; JP: お天気お姉さんとして人気のあった９２年、ミス上智といえば誰？ | 久保恵子 / 角田久美子 / 永井美奈子 / 渡辺真理
+; R
+Q: Who was the 1992 Miss Sophia who became a popular weather girl?
+A: Keiko Kubo | Kumiko Tsunoda | Minako Nagai | Mari Watanabe
