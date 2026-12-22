@@ -7,6 +7,8 @@
   vroma0  v1 + v2 + v3
   fpga    "10" (standard bankswitching, full C ROM address: Darksoft's default for an unprotected game)
 
+Both editions confirmed working on a real Darksoft kit (2026-12-22).
+
 Usage: python3 tools/darksoft.py [localized|straight ...]   (default: both)
 """
 import os, sys

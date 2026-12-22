@@ -71,7 +71,8 @@
 
 ## Release
 - [ ] Patch format (per-file xdelta/IPS for the MAME set; .neo for MiSTer/Darksoft?)
-- [ ] README with patching instructions; test on other emulators / hardware
+- [ ] README with patching instructions; test on other emulators / hardware (Darksoft multi-cart: both editions
+      confirmed working on real hardware by the user, 2026-12-22)
 
 ## Done
 - [x] Answer-jingle volume OFF / QUIET / NORMAL / ORIGINAL with left / right on MODE SELECT, saved (jinglevol.py)
