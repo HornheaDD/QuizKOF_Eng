@@ -487,6 +487,102 @@ A: Shizuka Ijuin | Hikaru Ijuin | S. Minamoto | Kageki Shimoda
 Q: Who wrote "Night on the Galactic Railroad"?
 A: Kenji Miyazawa | Mickey Yoshino | Leiji Matsumoto | Y. Takekawa
 
+#3152
+; JP: 天下分け目の関ヶ原の合戦が起こったのはいつ？ | １６００年 / １６０８年 / １５９８年 / １１９２年
+; R
+Q: When was the decisive Battle of Sekigahara?
+A: 1600 | 1608 | 1598 | 1192
+
+#3153
+; JP: 豊臣秀吉のあだ名は猿。では、徳川家康は何？ | タヌキ / キツネ / ゴリラ / イヌ
+; R
+Q: Hideyoshi's nickname was "Monkey". What was Ieyasu's?
+A: Raccoon dog | Fox | Gorilla | Dog
+
+#3154
+; JP: 作家ラフカディオ・ハーンの日本での名前は？ | 小泉八雲 / 陸奥八雲 / 小泉九十九 / 九十九一
+; R
+Q: What was writer Lafcadio Hearn's Japanese name?
+A: Yakumo Koizumi | Yakumo Mutsu | Tsukumo Koizumi | Hajime Tsukumo
+
+#3155
+; JP: 「マクベス」で王位を奪う為に殺害した国王の名は？ | ダンカン / ラッシャー / ユーレイ / ソノマンマ
+; K
+Q: In "Macbeth", which king is murdered for the throne?
+A: Duncan | Rasher | Yurei | Sonomanma
+
+#3156
+; JP: Ｊ・Ｍ・バリー原作でフック船長やウェンディーが活躍する童話は？ | ピーターパン / 三銃士 / ディンカーベル / 沖本姉妹
+; K
+Q: In which J. M. Barrie tale do Captain Hook and Wendy appear?
+A: Peter Pan | 3 Musketeers | Tinker Bell | Okimoto Sisters
+
+#3157
+; JP: 荘園制度があった時代の言葉。　　「泣く子と[?][?]には勝てない」？ | 地頭 / 地蔵 / 地主 / 地下鉄
+; R
+Q: An old saying: "You can't beat a crying child or a ____."
+A: Jito | Jizo | Landlord | Subway
+
+#3158
+; JP: 嘉永６年、ペリーが率いていた船を日本人はなんと呼んだ？ | 黒船 / 赤船 / 白船 / 青船
+; K
+Q: In 1853, what did the Japanese call Perry's ships?
+A: Black ships | Red ships | White ships | Blue ships
+
+#3159
+; JP: 赤川次郎の推理小説でホームズと　いえば、どんな生き物？ | 三毛猫 / ペルシャ猫 / 土佐犬 / 人間
+; R
+Q: In Jiro Akagawa's mysteries, what kind of animal is Holmes?
+A: Calico cat | Persian cat | Tosa dog | Human
+
+#3160
+; JP: 宮沢賢治が高田三郎をめぐる不思議な事件を描いた小説の題名は？ | 風の又三郎 / 風の谷のナウシカ / 風と共に去りぬ / 風のヒューイ
+; R
+Q: Which Kenji Miyazawa tale tells of a strange boy, Saburo?
+A: Matasaburo | Nausicaa | Gone with Wind | Kaze no Huey
+
+#3161
+; JP: リンカーン大統領が暗殺された劇場の名前は？ | フォード / クライスラー / ダットサン / ホンダ
+; K
+Q: In which theater was President Lincoln shot?
+A: Ford's | Chrysler's | Datsun's | Honda's
+
+#3162
+; JP: 「西遊記」で孫悟空が食べた、不老長寿の果物は？ | 桃 / バナナ / メロン / アボガド
+; K
+Q: In "Journey to the West", which fruit of long life did Goku eat?
+A: Peach | Banana | Melon | Avocado
+
+#3163
+; JP: ナチス・ドイツを別の呼び方で、　何という？ | 第三帝国 / 第一帝国 / 第二帝国 / 第四帝国
+; K
+Q: What is another name for Nazi Germany?
+A: Third Reich | First Reich | Second Reich | Fourth Reich
+
+#3164
+; JP: 「我輩は猫である」猫の死因は？ | ビールを飲んだ / 事故 / 病気 / 犬に噛まれた
+; R
+Q: In "I Am a Cat", how does the cat die?
+A: Drinks beer | Accident | Illness | Dog bite
+
+#3165
+; JP: 織田信長が桶狭間の戦いで討ち取った戦国大名は？ | 今川義元 / 松平元康 / 今川氏真 / 三好長慶
+; R
+Q: Which warlord did Nobunaga kill at Okehazama?
+A: Imagawa | Matsudaira | Imagawa Ujizane | Miyoshi
+
+#3166
+; JP: 室町幕府、最後の将軍となった人物は誰？ | 足利義昭 / 足利尊氏 / 足利義輝 / 足利義視
+; R
+Q: Who was the last Ashikaga (Muromachi) shogun?
+A: Yoshiaki | Takauji | Yoshiteru | Yoshimi
+
+#3167
+; JP: 武田信玄と上杉謙信が争った有名な古戦場は？ | 川中島 / 姉川 / 長島 / 川中島悟
+; R
+Q: Where did Takeda Shingen and Uesugi Kenshin famously fight?
+A: Kawanakajima | Anegawa | Nagashima | Satoru Kawanaka
+
 ; ---- Literature & history, tier 2 ----
 #3168
 ; JP: 世界で最初に印刷された本は？ | 聖書 / 童話 / 絵本 / カーマスートラ
@@ -775,6 +871,102 @@ A: Himeji | Osaka | Edo | Hatabota
 ; R
 Q: Which of these did Mitsukuni Mito really compile?
 A: Dai Nihonshi | Ezo Nikki | Hosomichi | Shokoku Manyuki
+
+#3216
+; JP: 八代将軍徳川吉宗は、その手腕から[?][?]将軍と呼ばれた？ | 米 / 闇 / いも / 暴れん坊
+; R
+Q: For his skill, 8th shogun Yoshimune was the ____ Shogun.
+A: Rice | Dark | Potato | Abarenbo
+
+#3217
+; JP: 「誰が為に鐘がなる」などの作品で知られるノーベル賞作家は？ | ヘミングウェイ / スタインベック / アラン・ポー / 川端康成
+; K
+Q: Which Nobel author wrote "For Whom the Bell Tolls"?
+A: Hemingway | Steinbeck | Allan Poe | Kawabata
+
+#3218
+; JP: 大正七年、最初に米騒動が起こった富山県の町は？ | 魚津 / 氷見 / 富山 / 金沢
+; R
+Q: In which Toyama town did the 1918 Rice Riots begin?
+A: Uozu | Himi | Toyama | Kanazawa
+
+#3219
+; JP: 不思議の国のアリスの作者ルイス・キャロルが教鞭をとった大学は？ | オックスフォード / ケンブリッジ / 東京 / ミラノ
+; K
+Q: At which university did Lewis Carroll teach?
+A: Oxford | Cambridge | Tokyo | Milan
+
+#3220
+; JP: 夏目漱石が勤めていた新聞社は？ | 朝日新聞 / 東京スポーツ / ナイガイタイムス / 東京日日新聞
+; R
+Q: Which newspaper did Soseki Natsume work for?
+A: Asahi | Tokyo Sports | Naigai Times | Nichinichi
+
+#3221
+; JP: １９８８年、直木賞を受賞した放送作家は？ | 景山民夫 / 高田文夫 / 鎌田敏夫 / 秋元康
+; R
+Q: Which TV writer won the Naoki Prize in 1988?
+A: Tamio Kageyama | Fumio Takada | Toshio Kamata | Yasushi Akimoto
+
+#3222
+; JP: 名探偵、明智小五郎の生みの親は？ | 江戸川乱歩 / 横溝正史 / Ｅ・Ａ・ポー / 西村京太郎
+; R
+Q: Who created the detective Kogoro Akechi?
+A: Edogawa Rampo | Seishi Yokomizo | E. A. Poe | K. Nishimura
+
+#3223
+; JP: 蕉門の十哲といったら、だれの弟子のこと？ | 松尾芭蕉 / 十返舎一九 / 木下順庵 / 種田山頭火
+; R
+Q: The "Ten Wise Disciples" were whose students?
+A: Matsuo Basho | Jippensha Ikku | Kinoshita Junan | Santoka
+
+#3224
+; JP: イギリスと薩摩藩との間に起こった事件はどれ？ | 生麦 / 生米 / 生卵 / 生本番
+; R
+Q: Which incident was between Britain and Satsuma?
+A: Namamugi | Namagome | Namatamago | Namahonban
+
+#3225
+; JP: 「箱根八里は馬でも越すが、越すに越されぬ[?][?]」といわれた場所は？ | 大井川 / 天竜川 / 隅田川 / 太田川
+; R
+Q: "A horse can cross Hakone, but not the ____." Which river?
+A: Oi | Tenryu | Sumida | Ota
+
+#3226
+; JP: 徳川を滅ぼす妖刀として有名で、　ウィザードリィにも登場する刀は？ | 村正 / 村雨 / 正宗 / 虎徹
+; R
+Q: Which cursed sword, said to doom the Tokugawa, is in Wizardry?
+A: Muramasa | Murasame | Masamune | Kotetsu
+
+#3227
+; JP: フランス革命の時、マリー・アントワネットを処刑した器具はどれ？ | ギロチン / 電気イス / 十字架 / 三角木馬
+; K
+Q: What was used to execute Marie Antoinette in the Revolution?
+A: Guillotine | Electric chair | Cross | Wooden horse
+
+#3228
+; JP: 「ゴッドファーザー」の原作者は？ | マリオ・フーゾ / 梶井基次郎 / ゴルバチョフ / クーンツ
+; K
+Q: Who wrote "The Godfather"?
+A: Mario Puzo | Kajii Motojiro | Gorbachev | Koontz
+
+#3229
+; JP: 実録の犯罪者との会見を元にした　ベストセラー「ＦＢＩ[?][?]」？ | 心理捜査官 / 特別捜査官 / 心理試験 / 犯罪の群れ
+; C - Japanese title "FBI Shinri Sosakan" -> English title
+Q: Robert Ressler's FBI memoir is "Whoever Fights ____".
+A: Monsters | Demons | Shadows | Crime
+
+#3230
+; JP: 次のうち谷崎潤一郎の作品は？ | 刺青 / あんた / 砂の器 / 硬骨の人
+; R
+Q: Which of these is by Jun'ichiro Tanizaki?
+A: The Tattooer | Anta | Suna no Utsuwa | Kokotsu no Hito
+
+#3231
+; JP: 後北条氏に使えた忍軍の頭領の名は？ | 風魔小太郎 / 風魔小次郎 / 服部半蔵 / 飛鳥武蔵
+; R
+Q: Who led the ninja serving the Later Hojo clan?
+A: Fuma Kotaro | Fuma Kojiro | Hattori Hanzo | Asuka Musashi
 
 ; ---- Literature & history, tier 3 ----
 #3232
@@ -1065,6 +1257,102 @@ A: Woodpecker | Cuckoo | Bush warbler | Chicken
 Q: Where did Ieyasu camp in the Winter Siege of Osaka?
 A: Chausuyama | Ikomayama | Iwawakisan | Kongosan
 
+#3280
+; JP: 「黄色い牙」で、第８３回直木賞を受賞した作家は？ | 志茂田景樹 / 伊集院静 / 邱永漢 / 山本周五郎
+; R
+Q: Who won the 83rd Naoki Prize for "Kiiroi Kiba"?
+A: Kageki Shimoda | Shizuka Ijuin | Qiu Yonghan | S. Yamamoto
+
+#3281
+; JP: 「ライ麦畑でつかまえて」の作者である、ユダヤ系アメリカ人作家は？ | サリンジャー / フランク / ライプニッツ / ガロワ
+; K
+Q: Which Jewish-American author wrote "The Catcher in the Rye"?
+A: Salinger | Frank | Leibniz | Galois
+
+#3282
+; JP: 辞世の句が「おもしろきこともなき世をおもしろく」の長州藩士は？ | 高杉晋作 / 桂小五郎 / 久坂玄瑞 / 吉田松陰
+; R
+Q: Whose death poem began "Omoshiroki koto mo naki"?
+A: Takasugi | Katsura | Kusaka | Yoshida Shoin
+
+#3283
+; JP: 「オリエント急行殺人事件」の犯人は何人？ | １２人 / ２人 / １人 / ６人
+; K
+Q: How many killers are in "Murder on the Orient Express"?
+A: 12 | 2 | 1 | 6
+
+#3284
+; JP: 「ナイル殺人事件」の犯人は何人？ | ２人 / １２人 / １人 / ６人
+; K
+Q: How many killers are in "Death on the Nile"?
+A: 2 | 12 | 1 | 6
+
+#3285
+; JP: 俳句の季語「麦秋」は、どの季節の言葉？ | 初夏 / 初秋 / 晩夏 / 晩秋
+; R
+Q: In haiku, which season is "bakushu" (wheat autumn)?
+A: Early summer | Early autumn | Late summer | Late autumn
+
+#3286
+; JP: 先日、他界した「不意の出来事」で知られる作家は？ | 吉行淳之介 / 菊池寛 / 手塚治虫 / クライトン
+; R
+Q: Which "Fui no Dekigoto" author passed away recently?
+A: Yoshiyuki | Kikuchi Kan | Tezuka Osamu | Crichton
+
+#3287
+; JP: 日本初、百科事典の編集は誰が行った？ | 源順 / 岩波荘吉 / 北条時頼 / 平凡有清
+; R
+Q: Who edited Japan's first encyclopedia?
+A: M. Shitagau | Iwanami Sokichi | Hojo Tokiyori | Heibon
+
+#3288
+; JP: 醍醐味とは、何の味の意味をあらわしたもの？ | チーズ / ワイン / ヨーグルト / 納豆
+; R
+Q: "Daigomi" (true delight) first meant the taste of what?
+A: Cheese | Wine | Yogurt | Natto
+
+#3289
+; JP: 徳川吉宗が栽培を勧めたのはカンシャ・カンショ・朝鮮人参と何？ | ハゼ / トマト / キウイ / カモメ
+; R
+Q: Yoshimune pushed sugarcane, sweet potato, ginseng and what?
+A: Wax tree | Tomato | Kiwi | Seagull
+
+#3290
+; JP: ヨーロッパで初めて稲を栽培した国はどこ？ | イタリア / スペイン / フランス / ブラジル
+; K - unverified
+Q: Which country first grew rice in Europe?
+A: Italy | Spain | France | Brazil
+
+#3291
+; JP: フランス外人部隊にいた経験を元に小説を書いているのは？ | 柘植久慶 / 大薮春彦 / 大沢在昌 / 夢枕獏
+; R
+Q: Who writes novels from his time in the French Foreign Legion?
+A: Hisayoshi Tsuge | Haruhiko Oyabu | Arimasa Osawa | Baku Yumemakura
+
+#3292
+; JP: 多重人格の青年を描いたノンフィクション「[?][?]のビリーミリガン」？ | ２４人の / 悲しみの / バラバラの / 心の
+; C - Japanese title "24-nin no Billy Milligan" -> question on the number
+Q: How many people live in Billy Milligan, in Keyes' book?
+A: 24 | 12 | 8 | 30000
+
+#3293
+; JP: 「何かが道をやってくる」の原作者は誰？ | ブラッドベリ / ハインライン / ウェルズ / 吉行淳之介
+; K
+Q: Who wrote "Something Wicked This Way Comes"?
+A: Bradbury | Heinlein | Wells | Yoshiyuki
+
+#3294
+; JP: 聖徳太子は一度に何人の話が聞けたという？ | ７人 / ５人 / １０人 / ３万人
+; R
+Q: How many people could Prince Shotoku listen to at once?
+A: 7 | 5 | 10 | 30000
+
+#3295
+; JP: 信長と共に本能寺で果てた美少年は誰？ | 森蘭丸 / 天草四郎 / 忌野清志郎 / 伊達正宗
+; R
+Q: Which beautiful page died with Nobunaga at Honnoji?
+A: Mori Ranmaru | Amakusa Shiro | K. Imawano | Date Masamune
+
 ; ---- Literature & history, tier 4 ----
 #3296
 ; JP: ローマ人とガリア人の戦闘を記録　した「ガリア戦記」の作者は？ | シーザー / アレキサンダー / ブルータス / アントニウス
@@ -1257,3 +1545,99 @@ A: Hachiro Iba | K. Sakakibara | Yozo Mori | D. Kurokochi
 ; R
 Q: What was Benkei's childhood name?
 A: Oniwaka | Ryuki | Unwaka | Unryu
+
+#3328
+; JP: ムーミンの原作者は？ | トーベ・ヤンソン / ルイス・キャロル / アンリ・デュナン / エリア・カザン
+; K
+Q: Who created the Moomins?
+A: Tove Jansson | Lewis Carroll | Henri Dunant | Elia Kazan
+
+#3329
+; JP: 「山羊の歌」「在りし日の歌」で、知られる詩人は？ | 中原中也 / 種田山頭火 / 島崎藤村 / 宮沢賢治
+; R
+Q: Which poet wrote "Song of the Goat"?
+A: Nakahara Chuya | Santoka | Toson Shimazaki | Kenji Miyazawa
+
+#3330
+; JP: 三国志で呂布が乗っていた名馬は？ | 赤兎 / 的慮 / 騅 / 星友
+; K
+Q: In "Three Kingdoms", which famous horse did Lu Bu ride?
+A: Red Hare | Dilu | Wuzhui | Xingyou
+
+#3331
+; JP: 日本ペンクラブの初代会長は？ | 島崎藤村 / 夏目漱石 / 幸徳秋水 / 芥川龍之介
+; R
+Q: Who was the first president of the Japan P.E.N. Club?
+A: Toson Shimazaki | Soseki Natsume | Kotoku Shusui | Akutagawa
+
+#3332
+; JP: 「豊玉発句集」という句集を残した幕末の志士といえば？ | 土方歳三 / 沖田総司 / 陸奥宗光 / 高杉晋作
+; R
+Q: Which samurai left the haiku book "Hogyoku Hokkushu"?
+A: Hijikata | Okita | Mutsu | Takasugi
+
+#3333
+; JP: 猿飛佐助といえば真田十勇士。では山中鹿之助、早川鮎之助といえば？ | 尼子十勇士 / 大友十勇士 / 里見八剣士 / 雑賀十勇士
+; R
+Q: Shikanosuke and Ayunosuke were whose Ten Braves?
+A: Amago Braves | Otomo Braves | Satomi Swords | Saika Braves
+
+#3334
+; JP: 津本陽の小説で「巨人伝」といえば誰を主人公にしたもの？ | 南方熊楠 / 長嶋茂雄 / 織田信長 / 沢村栄治
+; R
+Q: Who is the hero of Yo Tsumoto's novel "Kyojinden"?
+A: Minakata | Nagashima | Oda Nobunaga | Sawamura Eiji
+
+#3335
+; JP: 近藤勇の持っていた刀のあだ名は？ | 胴狸 / 菩薩剣 / 虎徹 / 斬鉄剣
+; R
+Q: What was the nickname of Isami Kondo's sword?
+A: Dodanuki | Bosatsu Sword | Kotetsu | Zantetsuken
+
+#3336
+; JP: 中国の最終皇帝とされる人は？ | フギ / ハギ / ヒギ / ヘギ
+; K
+Q: Who is considered China's last emperor?
+A: Puyi | Hagi | Higi | Hegi
+
+#3337
+; JP: 享保の頃、文人や学者の間で流行　した絵をなんという？ | 文人画 / 聖人画 / 京画 / 浮世絵
+; R
+Q: Which style of painting was popular with Kyoho-era scholars?
+A: Bunjinga | Seijinga | Kyoga | Ukiyo-e
+
+#3338
+; JP: 明治維新の三傑に入らない人物は？ | 坂本龍馬 / 桂小五郎 / 大久保利通 / 西郷隆盛
+; R
+Q: Who is NOT one of the Three Heroes of the Restoration?
+A: Sakamoto Ryoma | Katsura Kogoro | Okubo | Saigo Takamori
+
+#3339
+; JP: 童話「眠りの森の美女」で眠りに　ついている姫の名は？ | オーロラ姫 / マリー姫 / フローラ姫 / アンリ姫
+; K
+Q: In "Sleeping Beauty", what is the sleeping princess called?
+A: Aurora | Marie | Flora | Henri
+
+#3340
+; JP: １６１６年ヌルハチにより、建国　された国の名前は？ | 後金国 / 李朝朝戦 / 太平天国 / 阪朝越南国
+; K
+Q: Which state did Nurhaci found in 1616?
+A: Later Jin | Joseon | Taiping | Nguyen
+
+#3341
+; JP: 次のうち、江戸時代初頭の「大阪夏の陣」で若くして討死した武将は？ | 木村重成 / 長曽我部元親 / 明石全登 / 浅野長政
+; R
+Q: Which young general died in the Summer Siege of Osaka?
+A: Kimura | Chosokabe | Akashi | Asano
+
+#3342
+; JP: 「大阪夏の陣」で真田幸村が、討ち破った武将は？ | 松平忠直 / 松平忠輝 / 浅野長政 / 井伊直政
+; R
+Q: In the Summer Siege of Osaka, whom did Yukimura Sanada defeat?
+A: Tadanao | Tadateru | Asano Nagamasa | Ii Naomasa
+
+#3343
+; JP: 「関ヶ原の戦い」で小早川秀秋軍が最初に討ち取った武将は？ | 大谷吉継 / 大野治長 / 加藤清政 / 大野治房
+; R
+Q: At Sekigahara, whom did Kobayakawa first attack?
+A: Otani | Ono Harunaga | Kato Kiyomasa | Ono Harufusa

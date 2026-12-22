@@ -11175,6 +11175,76 @@ A: C.S. Lewis | J.R.R. Tolkien | Roald Dahl | L. Frank Baum
 Src: https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia
 Status: ok
 
+#3152
+; WAS: When was the decisive Battle of Sekigahara? | 1600
+Q: In which year was the Battle of Hastings?
+A: 1066 | 1086 | 1166 | 1215
+Src: https://en.wikipedia.org/wiki/Battle_of_Hastings
+Status: ok
+
+#3153
+; WAS: Hideyoshi's nickname was "Monkey". What was Ieyasu's? | Raccoon dog
+Q: Which English king signed the Magna Carta in 1215?
+A: King John | Richard I | Henry II | Edward I
+Src: https://en.wikipedia.org/wiki/Magna_Carta
+Status: ok
+
+#3154
+; WAS: What was writer Lafcadio Hearn's Japanese name? | Yakumo Koizumi
+Q: What is the real name of George Eliot, author of "Middlemarch"?
+A: Mary Ann Evans | Mary Shelley | Jane Austen | Anne Bronte
+Src: https://en.wikipedia.org/wiki/George_Eliot
+Status: ok
+
+#3157
+; WAS: An old saying: "You can't beat a crying child or a ____." | Jito
+Q: Complete: "All that glitters is not ____."
+A: Gold | Silver | Treasure | Diamond
+Src: https://en.wikipedia.org/wiki/All_that_glitters_is_not_gold
+Status: ok
+
+#3159
+; WAS: In Jiro Akagawa's mysteries, what kind of animal is Holmes? | Calico cat
+Q: Which detective did Raymond Chandler create?
+A: Philip Marlowe | Sam Spade | Mike Hammer | Lew Archer
+Src: https://en.wikipedia.org/wiki/Philip_Marlowe
+Status: ok
+
+#3160
+; WAS: Which Kenji Miyazawa tale tells of a strange boy, Saburo? | Matasaburo
+Q: Who wrote "The Call of the Wild"?
+A: Jack London | Mark Twain | Bret Harte | Jules Verne
+Src: https://en.wikipedia.org/wiki/The_Call_of_the_Wild
+Status: ok
+
+#3164
+; WAS: In "I Am a Cat", how does the cat die? | Drinks beer
+Q: In "Alice in Wonderland", which cat fades away, leaving a grin?
+A: Cheshire Cat | Dinah | Mad Hatter | March Hare
+Src: https://en.wikipedia.org/wiki/Cheshire_Cat
+Status: ok
+
+#3165
+; WAS: Which warlord did Nobunaga kill at Okehazama? | Imagawa
+Q: Which French heroine was burned at the stake in 1431?
+A: Joan of Arc | Marie Curie | M. Antoinette | Josephine
+Src: https://en.wikipedia.org/wiki/Joan_of_Arc
+Status: ok
+
+#3166
+; WAS: Who was the last Ashikaga (Muromachi) shogun? | Yoshiaki
+Q: Who was the last tsar of Russia?
+A: Nicholas II | Peter the Great | Alexander III | Ivan IV
+Src: https://en.wikipedia.org/wiki/Nicholas_II
+Status: ok
+
+#3167
+; WAS: Where did Takeda Shingen and Uesugi Kenshin famously fight? | Kawanakajima
+Q: Where did Custer make his famous "last stand"?
+A: Little Bighorn | Gettysburg | The Alamo | Wounded Knee
+Src: https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn
+Status: ok
+
 #3170
 ; WAS: Which disciple traveled with Basho on "Oku no Hosomichi"? | Sora
 Q: Who was Don Quixote's faithful squire?
@@ -11413,6 +11483,83 @@ A: Julius Caesar | Augustus | Nero | Cicero
 Src: https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico
 Status: ok
 
+#3216
+; WAS: For his skill, 8th shogun Yoshimune was the ____ Shogun. | Rice
+Q: Which English queen was called "Bloody Mary"?
+A: Mary I | Elizabeth I | Victoria | Anne
+Src: https://en.wikipedia.org/wiki/Mary_I_of_England
+Status: ok
+
+#3218
+; WAS: In which Toyama town did the 1918 Rice Riots begin? | Uozu
+Q: In which city was the 1773 Tea Party?
+A: Boston | New York | Philadelphia | Baltimore
+Src: https://en.wikipedia.org/wiki/Boston_Tea_Party
+Status: ok
+
+#3220
+; WAS: Which newspaper did Soseki Natsume work for? | Asahi
+Q: Which London newspaper was nicknamed "The Thunderer"?
+A: The Times | The Guardian | Daily Mail | The Sun
+Src: https://en.wikipedia.org/wiki/The_Times
+Status: ok
+
+#3221
+; WAS: Which TV writer won the Naoki Prize in 1988? | Tamio Kageyama
+Q: What is America's top prize for journalism and novels?
+A: Pulitzer | Booker | Goncourt | Hugo
+Src: https://en.wikipedia.org/wiki/Pulitzer_Prize
+Status: ok
+
+#3222
+; WAS: Who created the detective Kogoro Akechi? | Edogawa Rampo
+Q: Which Agatha Christie detective is Belgian?
+A: Hercule Poirot | Miss Marple | Tommy Beresford | Parker Pyne
+Src: https://en.wikipedia.org/wiki/Hercule_Poirot
+Status: ok
+
+#3223
+; WAS: The "Ten Wise Disciples" were whose students? | Matsuo Basho
+Q: Which poem form has 14 lines?
+A: Sonnet | Limerick | Haiku | Ballad
+Src: https://en.wikipedia.org/wiki/Sonnet
+Status: ok
+
+#3224
+; WAS: Which incident was between Britain and Satsuma? | Namamugi
+Q: Which Spanish fleet tried to invade England in 1588?
+A: Armada | Flotilla | Conquista | Galleon
+Src: https://en.wikipedia.org/wiki/Spanish_Armada
+Status: ok
+
+#3225
+; WAS: "A horse can cross Hakone, but not the ____." Which river? | Oi
+Q: Which river did Caesar cross, saying "The die is cast"?
+A: Rubicon | Tiber | Rhine | Danube
+Src: https://en.wikipedia.org/wiki/Crossing_the_Rubicon
+Status: ok
+
+#3226
+; WAS: Which cursed sword, said to doom the Tokugawa, is in Wizardry? | Muramasa
+Q: Which knight of the Round Table loved Queen Guinevere?
+A: Lancelot | Gawain | Galahad | Percival
+Src: https://en.wikipedia.org/wiki/Lancelot
+Status: ok
+
+#3230
+; WAS: Which of these is by Jun'ichiro Tanizaki? | The Tattooer
+Q: Who wrote "The Grapes of Wrath"?
+A: Steinbeck | Faulkner | Fitzgerald | Hemingway
+Src: https://en.wikipedia.org/wiki/The_Grapes_of_Wrath
+Status: ok
+
+#3231
+; WAS: Who led the ninja serving the Later Hojo clan? | Fuma Kotaro
+Q: Who led the great slave revolt against Rome in 73 BC?
+A: Spartacus | Brutus | Hannibal | Nero
+Src: https://en.wikipedia.org/wiki/Spartacus
+Status: ok
+
 #3238
 ; WAS: Issa wrote frog haiku. Who is famous for frog poems? | Shinpei Kusano
 Q: Who wrote the poem "The Road Not Taken"?
@@ -11553,6 +11700,76 @@ A: Boston | Philadelphia | New York | Baltimore
 Src: https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill
 Status: ok
 
+#3280
+; WAS: Who won the 83rd Naoki Prize for "Kiiroi Kiba"? | Kageki Shimoda
+Q: Who wrote the 1897 novel "Dracula"?
+A: Bram Stoker | Mary Shelley | Edgar A. Poe | H. G. Wells
+Src: https://en.wikipedia.org/wiki/Dracula
+Status: ok
+
+#3282
+; WAS: Whose death poem began "Omoshiroki koto mo naki"? | Takasugi
+Q: Whose dying words are "Et tu, Brute?" in Shakespeare?
+A: Julius Caesar | Mark Antony | Macbeth | King Lear
+Src: https://en.wikipedia.org/wiki/Julius_Caesar_(play)
+Status: ok
+
+#3285
+; WAS: In haiku, which season is "bakushu" (wheat autumn)? | Early summer
+Q: Which Dickens miser cries "Bah! Humbug!"?
+A: Scrooge | Fagin | Marley | Gradgrind
+Src: https://en.wikipedia.org/wiki/Ebenezer_Scrooge
+Status: ok
+
+#3286
+; WAS: Which "Fui no Dekigoto" author passed away recently? | Yoshiyuki
+Q: Which "Charlie and the Chocolate Factory" author died in 1990?
+A: Roald Dahl | Dr. Seuss | C. S. Lewis | E. B. White
+Src: https://en.wikipedia.org/wiki/Roald_Dahl
+Status: ok
+
+#3287
+; WAS: Who edited Japan's first encyclopedia? | M. Shitagau
+Q: Who wrote the great English dictionary of 1755?
+A: Samuel Johnson | Noah Webster | James Boswell | Daniel Defoe
+Src: https://en.wikipedia.org/wiki/A_Dictionary_of_the_English_Language
+Status: ok
+
+#3288
+; WAS: "Daigomi" (true delight) first meant the taste of what? | Cheese
+Q: In "Treasure Island", who is the one-legged cook?
+A: John Silver | Billy Bones | Ben Gunn | Jim Hawkins
+Src: https://en.wikipedia.org/wiki/Long_John_Silver
+Status: ok
+
+#3289
+; WAS: Yoshimune pushed sugarcane, sweet potato, ginseng and what? | Wax tree
+Q: By legend, who brought tobacco and potatoes to England?
+A: Walter Raleigh | Francis Drake | Captain Cook | John Cabot
+Src: https://en.wikipedia.org/wiki/Walter_Raleigh
+Status: ok
+
+#3291
+; WAS: Who writes novels from his time in the French Foreign Legion? | Hisayoshi Tsuge
+Q: Which novel about the Foreign Legion did P. C. Wren write?
+A: Beau Geste | Beau Brummell | Le Legion | Desert Song
+Src: https://en.wikipedia.org/wiki/Beau_Geste
+Status: ok
+
+#3294
+; WAS: How many people could Prince Shotoku listen to at once? | 7
+Q: How many wives did Henry VIII have?
+A: 6 | 4 | 5 | 8
+Src: https://en.wikipedia.org/wiki/Henry_VIII
+Status: ok
+
+#3295
+; WAS: Which beautiful page died with Nobunaga at Honnoji? | Mori Ranmaru
+Q: In "Hamlet", who is the girl Hamlet loves?
+A: Ophelia | Gertrude | Juliet | Cordelia
+Src: https://en.wikipedia.org/wiki/Ophelia
+Status: ok
+
 #3296
 ; WAS: Who wrote "The Gallic War"? | Caesar
 Q: Which Carthaginian general crossed the Alps with elephants?
@@ -11656,6 +11873,83 @@ Status: ok
 Q: Which US president was nicknamed "Old Hickory"?
 A: A. Jackson | A. Lincoln | T. Roosevelt | U.S. Grant
 Src: https://en.wikipedia.org/wiki/Andrew_Jackson
+Status: ok
+
+#3329
+; WAS: Which poet wrote "Song of the Goat"? | Nakahara Chuya
+Q: Who wrote the poem "The Raven"?
+A: Edgar Allan Poe | Walt Whitman | Robert Frost | Emily Dickinson
+Src: https://en.wikipedia.org/wiki/The_Raven
+Status: ok
+
+#3331
+; WAS: Who was the first president of the Japan P.E.N. Club? | Toson Shimazaki
+Q: Who wrote the epic poem "Paradise Lost"?
+A: John Milton | John Donne | W. Shakespeare | Lord Byron
+Src: https://en.wikipedia.org/wiki/Paradise_Lost
+Status: ok
+
+#3332
+; WAS: Which samurai left the haiku book "Hogyoku Hokkushu"? | Hijikata
+Q: Who shot Billy the Kid in 1881?
+A: Pat Garrett | Wyatt Earp | Wild Bill | Doc Holliday
+Src: https://en.wikipedia.org/wiki/Pat_Garrett
+Status: ok
+
+#3333
+; WAS: Shikanosuke and Ayunosuke were whose Ten Braves? | Amago Braves
+Q: Athos, Porthos and Aramis are the Three ____.
+A: Musketeers | Stooges | Amigos | Wise Men
+Src: https://en.wikipedia.org/wiki/The_Three_Musketeers
+Status: ok
+
+#3334
+; WAS: Who is the hero of Yo Tsumoto's novel "Kyojinden"? | Minakata
+Q: Who wrote "Moby-Dick"?
+A: Herman Melville | Mark Twain | Jack London | N. Hawthorne
+Src: https://en.wikipedia.org/wiki/Moby-Dick
+Status: ok
+
+#3335
+; WAS: What was the nickname of Isami Kondo's sword? | Dodanuki
+Q: In "Don Quixote", what is the knight's horse called?
+A: Rocinante | Bucephalus | Dapple | Silver
+Src: https://en.wikipedia.org/wiki/Rocinante
+Status: ok
+
+#3337
+; WAS: Which style of painting was popular with Kyoho-era scholars? | Bunjinga
+Q: Who painted the "Mona Lisa"?
+A: Da Vinci | Raphael | Botticelli | Rembrandt
+Src: https://en.wikipedia.org/wiki/Mona_Lisa
+Status: ok
+
+#3338
+; WAS: Who is NOT one of the Three Heroes of the Restoration? | Sakamoto Ryoma
+Q: Which of these was NOT a Bronte sister?
+A: Mary | Charlotte | Emily | Anne
+Src: https://en.wikipedia.org/wiki/Bronte_family
+Status: ok
+
+#3341
+; WAS: Which young general died in the Summer Siege of Osaka? | Kimura
+Q: Which English king was killed at Bosworth in 1485?
+A: Richard III | Henry VI | Edward IV | Henry VII
+Src: https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field
+Status: ok
+
+#3342
+; WAS: In the Summer Siege of Osaka, whom did Yukimura Sanada defeat? | Tadanao
+Q: Which British queen led a revolt against Rome?
+A: Boudicca | Cleopatra | Matilda | Zenobia
+Src: https://en.wikipedia.org/wiki/Boudica
+Status: ok
+
+#3343
+; WAS: At Sekigahara, whom did Kobayakawa first attack? | Otani
+Q: Which admiral won at Trafalgar but died there?
+A: Nelson | Drake | Wellington | Raleigh
+Src: https://en.wikipedia.org/wiki/Horatio_Nelson
 Status: ok
 
 ; ---- General knowledge ----
