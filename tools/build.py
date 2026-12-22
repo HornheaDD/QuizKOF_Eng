@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, jinglevol
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, creditlogo, jinglevol
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -173,6 +173,7 @@ def main():
     p2modegfx.apply_card(d, c3, c4)
     attractgfx.apply(d, s1)
     creditgfx.apply(d, s1)                  # ending credits: names in brush lettering
+    creditlogo.apply(d, c3, c4)             # ending credits: one more page, TRANSLATION BY + logo
     jinglevol.apply(d)                      # answer-jingle volume on MODE SELECT (left / right)
     tourneygfx.apply(d, c3, c4)
     leftovergfx.apply(d, c3, c4)

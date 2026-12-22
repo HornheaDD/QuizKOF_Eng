@@ -207,7 +207,8 @@ pointer - this pointer); the pointer tables can live anywhere below 0x100000. Un
 
 `python3 tools/build.py --demo` fills every untranslated question with a copy of a translated one from the
 same genre+tier (else same genre, else any), so the game shows only English questions and no Japanese
-question text keeps kanji codes reserved. Demo only: it repeats questions.
+question text keeps kanji codes reserved. Demo only: it repeats questions. Since every askable question is
+translated (2026-12-21) it changes nothing; a plain build is the normal one.
 
 Every build (demo or not) fills the 21 slots the picker never reaches (#6048-6068) with a copy of the smallest translated question, so their Japanese reserves no font codes.
 Without this the full build runs out of pair tiles.
@@ -271,6 +272,13 @@ Without this the full build runs out of pair tiles.
   letter (0x420/0x430 + code, P-Z 0x440/0x450, digits 0x400/0x410); headings palette 15, names palette 14.
   `tools/creditgfx.py` points the 43 name records (not THANK YOU / PRESENTED) at brush-lettered copies of the 28
   letters they use, in empty bank-4 tiles 0x46A-0x4FE; the original font is untouched.
+  Page order is a state table (handler 0x1F1C0, 58 longs at 0x1F1CA: per page draw / fade in 0x1F30C / hold 0x1F338
+  / fade out + fix clear 0x1F2B2, then 0x1FB5E back to the title). `tools/creditlogo.py` points the handler at a copy
+  of the table with one more page before the end: TRANSLATION BY (credits font) and the HornHeaDD logo as 14x5
+  sprites written straight to VRAM (sprites 360-373, tiles 0xFCB4-0xFCF9, palette 48, faded in from a palette at
+  0x3BEC8 = table entry -10 of 0x3C008), code and data at 0x3B980. Checked in MAME: fades in and out with the page,
+  sprites hidden on the last fade-out frame, GAME OVER follows clean. Only about 69 fix tiles are empty in the
+  whole S ROM, so larger fix-layer art needs sprites.
 - Continue countdown コンティニュー?: fix tiles 0x362-0x369 / 0x372-0x379 (bank 3, palette 7, 64x16), redrawn as
   CONTINUE? by `tools/hudgfx.py`.
 - OK/途中参加, slot reels, shop menu — graphics, to be inventoried.

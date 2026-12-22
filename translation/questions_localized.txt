@@ -5566,9 +5566,9 @@ Status: ok
 
 #0827
 ; WAS: In "Akazukin Chacha", who teaches the Banana class? | Rascal
-Q: Which newspaper does Peter Parker work for?
-A: Daily Bugle | NY Times | LA Times | NY Daily News
-Src: https://en.wikipedia.org/wiki/Daily_Bugle
+Q: Who is Matt Murdock's law partner in "Daredevil"?
+A: Foggy Nelson | Ben Urich | Karen Page | Elektra
+Src: https://en.wikipedia.org/wiki/Foggy_Nelson
 Status: ok
 
 #0828

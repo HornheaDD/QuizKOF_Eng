@@ -1,15 +1,17 @@
 # To-do
 
 ## Next
-- [ ] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
-- [ ] Review priority (user, 2026-12-04): the localized replacements are reviewed batch by batch; the STRAIGHT_
-      files are reviewed later. Reviewed so far: STRAIGHT_games.txt #1696-#1795.
+- [x] Translation workflow: tag all 6069 questions K / C / R (sample: script/sample_tagged.txt, ~34% R)
+- [x] Review priority (user, 2026-12-04): the localized replacements were reviewed batch by batch. A separate
+      STRAIGHT_ review pass was dropped (user, 2026-12-21). Reviewed so far: STRAIGHT_games.txt #1696-#1795.
 - [ ] Localized Games policy (decided 2026-12-04): 106 of 400 Games questions are Dragon Quest. Keep DQ I-IV /
       general DQ ones a Dragon Warrior player could answer; replace DQ V/VI, Torneko and Japanese-only details,
       and thin the tier-2 run #1977-#2022 (46 DQ in a row) to about half. Replacements favour series that are
       scarce in the category (Zelda, Sonic, Mortal Kombat, Castlevania, DKC, Mega Man...), not more Mario.
       Naming: keep "Dragon Quest" and its Japanese-version names (not "Dragon Warrior"/Ragnar/Taloon).
-- [ ] Translate questions block by block (translation/questions/STRAIGHT_<subject>.txt = straight translation of every question); replacements
+- [x] (2026-12-21) All 6,048 askable questions translated in both editions; full builds work (localized 20,176 bytes
+      of text pool free, straight 6,822: keep rewordings short)
+- [x] Translate questions block by block (translation/questions/STRAIGHT_<subject>.txt = straight translation of every question); replacements
       go in translation/questions_localized.txt with Src: + Status: draft/ok for review
 - [ ] Localized Movies tiers 2-4 (user, 2026-12-05): add Star Trek replacements (films/TV before 1995), spread by
   difficulty since tiers are adaptive levels (docs/TECHNICAL.md): e.g. "Khaaan!" (Star Trek II), Kirk's middle name
@@ -25,7 +27,7 @@
       figure). Watch the real figure as replacements come in; reserves if needed: move the dialogue pointer table
       (5 KB) to the 0xFF block at 0x20B24, drop line padding (~16 KB, needs decoder changes), 4 KB at 0x3B002.
 - [ ] Pair tiles: ~1700 distinct pairs projected for the full text vs 3075 font codes once all Japanese is gone.
-      Partial non-demo builds run out (untranslated Japanese holds its kanji codes) — use --demo until most text is done.
+      Full builds fit since all questions are translated (2026-12-21); --demo is no longer needed.
 - [x] Leftover 16-bit "UI strings" in the program: scanned the whole P ROM (kana-heavy runs, strides 2-8, original
       vs built) — 2026-12-07. Only one real list was left: boss names at 0xBD48 (no reader found, translated
       anyway in ui.txt). Still worth a look during the endings play-test, since a table we don't know about loses
@@ -43,11 +45,13 @@
 - [x] Tournament table and banners: MATCH 1 / MATCH 2 / SEMIFINAL / FINAL (tourneygfx.py) — 2026-12-10
 
 ## Ideas for later (user, 2026-12-11)
-- [ ] Credits scroll: add translation credits after the original staff ("Translated by HornHeaDD", thanks to the
-      testers). Names to come from the user, best once testing is finished. Found: not a scroll but timed pages of
+- [x] Credits: TRANSLATION BY + the HornHeaDD logo as one more page after PRESENTED BY SAURUS (2026-12-21,
+      tools/creditlogo.py; logo cut from images/DDlogo.jpeg by tools/creditlogofit.py -> font/credit_logo.png).
+- [ ] Credits: thanks to the testers, once testing is finished (names from the user). Found: not a scroll but timed pages of
       fix-layer records, each page its own routine (0x1F400-0x1FB10, see TECHNICAL.md); a new page means a new
       routine + records. The font has A-Z, digits, ! and a middle dot.
-- [ ] Restored questions (after General Knowledge is done): 661 complete original questions the game never asks,
+- [x] (Superseded 2026-12-21: these blocks turned out to be asked already, see genre_tiers; all translated.)
+      Restored questions (after General Knowledge is done): 661 complete original questions the game never asks,
       in 40 blocks, one after each genre tier (16 each, e.g. #0320-#0335; the last, #6032-#6068, has 37). Raising a
       tier's block count in the picker table (0x14334) by one makes it use the block after it, so +16 questions per
       tier. More than one extra block per tier means renumbering. A block's 16 questions must all be translated

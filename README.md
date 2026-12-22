@@ -2,7 +2,7 @@
 
 Fan translation of Quiz King of Fighters (Saurus/SNK, 1995, Neo-Geo). HornheaDD, with Claude.
 
-## Status: playable demo slice
+## Status: complete, in testing (no release yet)
 
 - All dialogue: story through the ending, help texts, shop and item messages, character profiles
 - All 6,048 questions the game can ask translated, in both editions. The last 21 entries in the ROM are never
@@ -27,8 +27,8 @@ Two editions share the story, menus and graphics and differ only in the question
 **localized** (Japan-specific questions replaced with English-language ones, `translation/questions_localized.txt`)
 and **straight** (every original question translated as-is, `translation/questions/STRAIGHT_<subject>.txt`).
 
-    python3 tools/build.py --demo                      # localized edition (default)
-    python3 tools/build.py --demo --edition straight
+    python3 tools/build.py                             # localized edition (default)
+    python3 tools/build.py --edition straight
     mame quizkof -bios japan -rompath "build/localized/mame;work/roms"
 
 Each edition is written to `build/<edition>/mame/quizkof/` and `build/<edition>/zip/quizkof.zip` (the same set,
