@@ -1161,6 +1161,102 @@ A: One | None | 100 million | All of them
 Q: What is Vampire called outside Japan?
 A: Darkstalkers | Chicago | Bubsy | Baby Joe
 
+#1888
+; JP: 「クレイジークライマー」で空を飛びながら糞を落とす嫌なキャラは？ | とり / 塩田丸男 / ゴリラ / ビルの住人
+; K
+Q: In Crazy Climber, which pest drops poop as it flies?
+A: Bird | Maruo Shioda | Gorilla | Resident
+
+#1889
+; JP: 「スターフォース」の隠しキャラで１００万点ボーナスといえば？ | ゴーデス / ラリオス / ソラリス / テラリス
+; K
+Q: In Star Force, which hidden target gives a million points?
+A: Gordess | Larios | Solaris | Terraris
+
+#1890
+; JP: 「ゼビウス」アンドアジェネシスが初めて登場するエリアは？ | ４エリア / ８エリア / ２エリア / １６エリア
+; K
+Q: In Xevious, in which area does the Andor Genesis first appear?
+A: Area 4 | Area 8 | Area 2 | Area 16
+
+#1891
+; JP: 「ダライアス」Ｌゾーンのボス、　キーンベイオネットの体色は？ | 赤 / 黒 / 緑 / 黄
+; K
+Q: In Darius, what color is Keen Bayonet, the Zone L boss?
+A: Red | Black | Green | Yellow
+
+#1892
+; JP: 「ダライアス{II}」であじのひらきをモチーフにしたボスは？ | キラーヒジア / マザーホーク / バイオストロング / ヤマト
+; K
+Q: In Darius II, which boss is based on a dried fish?
+A: Killer Higia | Mother Hawk | Bio Strong | Yamato
+
+#1893
+; JP: 「ロックマン」ファミコンでは、　第何作まで発売された？ | ６作 / ５作 / ２作 / １９作
+; K
+Q: How many Mega Man games came out on the Famicom (NES)?
+A: 6 | 5 | 2 | 19
+
+#1894
+; JP: やるときはやる格闘アクション　　「カラテカ」、主人公は何者？ | カラテカ / 崖から落ちる人 / 鉄柵に挟まれる人 / おじぎする人
+; K
+Q: In Karateka, the game that delivers, who is the hero?
+A: A karateka | A cliff diver | A gate victim | A bowing man
+
+#1895
+; JP: 「Ｒ−ＴＹＰＥ」のオプション、　フォースとは一体何？ | 生命兵器 / 幽霊兵器 / 核兵器 / 磁力兵器
+; K
+Q: In R-Type, what is the Force option really?
+A: Bio weapon | Ghost weapon | Nuke weapon | Magnet weapon
+
+#1896
+; JP: 「ファンタジーゾーン」自機の名前は何という？ | オパオパ / パオパオ / ガンガン / ムッキー
+; K
+Q: In Fantasy Zone, what is your ship called?
+A: Opa-Opa | Pao-Pao | Gan-Gan | Mukki
+
+#1897
+; JP: 「トップハンター」の主人公は何かが伸び縮みします。それは何？ | 手 / 足 / もみあげ / 細川隆元
+; K
+Q: In Top Hunter, which part of the hero stretches?
+A: Arm | Leg | Sideburns | Ryugen Hosokawa
+
+#1898
+; JP: 「究極戦隊ダダンダーン」主題歌を歌っているのは誰？ | 子門真人 / 沢田研二 / 春日八郎 / 吉幾三
+; R
+Q: Who sings the theme of "Monster Maulers" (Dadandarn)?
+A: Masato Shimon | Kenji Sawada | Hachiro Kasuga | Ikuzo Yoshi
+
+#1899
+; JP: 「富士山バスター」で出てこない　キャラは？ | 武蔵 / 弁慶 / 天狗 / 鬼
+; R
+Q: Which character does NOT appear in "Fujiyama Buster"?
+A: Musashi | Benkei | Tengu | Oni
+
+#1900
+; JP: 「グラディウス」でバリアを装備する時必要なパワーカプセルの数は？ | ６個 / ２個 / ９個 / １４個
+; K
+Q: In Gradius, how many power capsules does the shield take?
+A: 6 | 2 | 9 | 14
+
+#1901
+; JP: 「グラディウス{II}」のモアイで実際に登場しないのはどれ？ | 笑顔で迎える奴 / モアイを吐く奴 / 起きあがる奴 / 振り向く奴
+; K
+Q: Which Moai does NOT appear in Gradius II?
+A: Smiling greeter | Moai spitter | Rising Moai | Turning Moai
+
+#1902
+; JP: 男の名作「空手道」。これを、２人対戦型にしたものを何と言う？ | 対戦空手道 / 激突空手道 / ＶＳ空手道 / 俺は！空手道
+; K
+Q: What is the 2-player version of Karate Do called?
+A: Taisen Karatedo | Gekitotsu | VS Karatedo | Ore wa Karatedo
+
+#1903
+; JP: ＤＥＣＯの人気キャラ「カルノフ」カルノフが登場しないのは？ | のぼらんか / ドラゴンニンジャ / トリオザパンチ / カルノフ
+; K
+Q: In which game does Data East's Karnov NOT appear?
+A: Noboranka | Dragon Ninja | Trio the Punch | Karnov
+
 
 ; ---- Games, tier 2 (1904-2031) ----
 #1904
@@ -1931,6 +2027,102 @@ A: Two-Handed | Block | Balloon | Popularity
 Q: In Final Fantasy V, which is a Monk ability?
 A: Chakra | Cross Counter | Motocross | Cross-legged
 
+#2032
+; JP: 「ＦＦ{V}」で、シーフのアビリティにあるのは？ | トンズラ / 忍び込む / 染み込む / 防ぐ
+; R
+Q: In Final Fantasy V, which is a Thief ability?
+A: Flee | Sneak In | Soak In | Defend
+
+#2033
+; JP: 「ＦＦ{V}」で、踊り子の魂が宿った武器は？ | ダンシングダガー / ジルバレイピア / シルバーレイ / ダンシングソード
+; R
+Q: In Final Fantasy V, which weapon holds a dancer's soul?
+A: Dancing Dagger | Jive Rapier | Silver Ray | Dancing Sword
+
+#2034
+; JP: 「ＦＦ{V}」で、魔法を跳ね返す魔法は？ | リフレク / シェル / シャッター / ハイレグ
+; R
+Q: In Final Fantasy V, which spell bounces magic back?
+A: Reflect | Shell | Shutter | High-leg
+
+#2035
+; JP: 「ＦＦ{V}」で、ブリンクと同じ効果を持っている防具は？ | ミラージュベスト / ミストラルコート / ホラージュベスト / トラベルセット
+; R
+Q: In Final Fantasy V, which armor works like the Blink spell?
+A: Mirage Vest | Mistral Coat | Horage Vest | Travel Set
+
+#2036
+; JP: 「ＦＦ{V}」で、炎を封じ込めている剣は？ | フレイムタン / ファイアブレード / グレムリン / ノンタン
+; R
+Q: In Final Fantasy V, which sword has fire sealed inside?
+A: Flametongue | Fire Blade | Gremlin | Nontan
+
+#2037
+; JP: 「ＦＦ{VI}」で、エドガーの「きかい」にない技はどれ？ | サンオイル / オートボウガン / エアアンカー / 回転のこぎり
+; K
+Q: In Final Fantasy VI, which is NOT one of Edgar's Tools?
+A: Sun Oil | Auto Crossbow | Air Anchor | Chainsaw
+
+#2038
+; JP: 「ＦＦ{VI}」で、攻撃魔法にあるのはどれ？ | バイオ / ブリザード / プリントサトウ / バイオセンザイ
+; K
+Q: In Final Fantasy VI, which of these is attack magic?
+A: Bio | Blizzard | Print Sato | Bio Detergent
+
+#2039
+; JP: 「ＦＦ{VI}」で、マッシュの持っている技はどれ？ | メテオストライク / オーラボンバー / プールバー / ストライクヘッズ
+; K
+Q: In Final Fantasy VI, which of these is a Sabin Blitz?
+A: Meteor Strike | Aura Bomber | Pool Bar | Strike Heads
+
+#2040
+; JP: 「ＦＦ{VI}」で、マッシュ専用の武器はどれ？ | ドラゴンクロー / メタルクロー / メタルダー / ドラゴングローブ
+; K
+Q: In Final Fantasy VI, which weapon only Sabin can use?
+A: Dragon Claw | Metal Claw | Metalder | Dragon Glove
+
+#2041
+; JP: 「ＦＦ{VI}」で、カイエンの専用武器はどれ？ | マサムネ / ビゼンオサフネ / ビゼンササフネ / トキムネ
+; K - FIXED: Bizen Osafune (US "Forged") is Cyan's too; that distractor is changed
+Q: In Final Fantasy VI, which weapon only Cyan can use?
+A: Masamune | Kanemune | Bizen Sasafune | Tokimune
+
+#2042
+; JP: 「ＦＦ{VI}」で、リルム専用道具は？ | マジカルブラシ / マジカルエミ / マジカルチェイス / レインボーハゲ
+; K
+Q: In Final Fantasy VI, which tool only Relm can use?
+A: Magical Brush | Magical Emi | Magical Chase | Rainbow Bald
+
+#2043
+; JP: 「ＦＦ{VI}」で、ストラゴスは[?][?]魔道士？ | 青 / 白 / 時空 / 黄色
+; K
+Q: In Final Fantasy VI, Strago is a ____ mage.
+A: Blue | White | Time | Yellow
+
+#2044
+; JP: 「ＦＦ{VI}」で、セリスのオリジナルコマンドは？ | 魔封剣 / 魔法剣 / 無風剣 / 誘惑剣
+; K
+Q: In Final Fantasy VI, what is Celes's own command?
+A: Runic | Spellblade | Windless Blade | Charm Blade
+
+#2045
+; JP: 「バーチャファイター」に登場するラウが使う技は、次のうちどれ？ | 斜上掌 / 天地頭落 / 倒身捜腿 / 流影脚
+; K
+Q: In Virtua Fighter, which of these is one of Lau's moves?
+A: Shajosho | Tenchi Toraku | Toshin Sotai | Ryueikyaku
+
+#2046
+; JP: 「究極戦隊ダダンダーン」で、登場するキャラは次のうちどれ？ | 小鉄 / 影丸 / 半蔵 / 呂布
+; K
+Q: Which character appears in "Monster Maulers" (Dadandarn)?
+A: Kotetsu | Kagemaru | Hanzo | Lu Bu
+
+#2047
+; JP: 「ツインイーグル{II}」作ったメーカーは？ | セタ / セガ / セイブ / カネコ
+; K
+Q: Which company made Twin Eagle II?
+A: Seta | Sega | Seibu | Kaneko
+
 
 ; ---- Games, tier 3 (2048-2095) and tier 4 (2112-2143) ----
 #2048
@@ -2221,6 +2413,102 @@ A: Daytona | Macbeth | Venom | Corneria
 Q: In Star Fox, which enemy has a weapon other than lasers?
 A: Venom Shuttle | Hide Gunner | Spinner | Space Vermin
 
+#2096
+; JP: 「ドラクエ」シリーズにでてこないお城は？ | フィガロ / エジンベア / サマルトリア / スタンシアラ
+; K
+Q: Which castle is NOT in the Dragon Quest series?
+A: Figaro | Edinbear | Samaltria | Stancia
+
+#2097
+; JP: 「ソニック・ザ・ヘッジホッグ２」のテイルス、本名はなに？ | マイルスパウアー / トニールックス / ティルトウェイト / スピール夫
+; K
+Q: In Sonic the Hedgehog 2, what is Tails's real name?
+A: Miles Prower | Tony Lux | Tiltowait | Spielo
+
+#2098
+; JP: 「ソニック・ザ・ヘッジホッグ」ソニックは何を元にデザインされた？ | ハリネズミ / アルマジロ / マリオ / ライオン
+; K
+Q: What was Sonic the Hedgehog designed after?
+A: A hedgehog | An armadillo | Mario | A lion
+
+#2099
+; JP: 「ドラクエ{V}」で、次のうち、一番高いアイテムは？ | ブラッドメイル / レースのビスチェ / 風神の盾 / 炎の爪
+; R
+Q: In Dragon Quest V, which item costs the most?
+A: Blood Mail | Lace Bustier | Wind God Shield | Flame Claw
+
+#2100
+; JP: 「ファイアーエムブレム」で、武器レベル１０でないと使えないのは？ | サイレス / Ｍシールド / アンロック / リザーブ
+; R
+Q: In Fire Emblem, which staff needs weapon level 10?
+A: Silence | M Shield | Unlock | Fortify
+
+#2101
+; JP: 「ドラクエ{V}」で、仲間になった時ＬＶ４なのはどれ？ | オークキング / ミニデーモン / キングスライム / グレイトドラゴン
+; R
+Q: In Dragon Quest V, which monster joins at level 4?
+A: Orc King | Mini Demon | King Slime | Great Dragon
+
+#2102
+; JP: 「ドラクエ{V}」で、次のうち一番　経験値を多く貰えるのは？ | ネクロマンサー / ボスガルム / マムー / デンタザウルス
+; R
+Q: In Dragon Quest V, which gives the most experience?
+A: Necromancer | Bosgalm | Mamu | Dentasaurus
+
+#2103
+; JP: 「イース{I}」のスタート地点は、　どの町？ | ミネア / ゼピック / クラーゼ / ロゼッティ
+; K
+Q: In Ys I, in which town do you start?
+A: Minea | Zepik | Kraze | Rozetti
+
+#2104
+; JP: 「ＭＯＴＨＥＲ」で、お金を手に　入れる為に必要なのはどれ？ | キャッシュカード / 引換券 / 銀行券 / 電話
+; R
+Q: In Mother (JPN), what do you need to get money?
+A: Cash card | Voucher | Bank note | Telephone
+
+#2105
+; JP: 「ＭＯＴＨＥＲ２」のゲーム内の　メッセージを作ったのは誰？ | 糸井重里 / プロデューサー / スポンサー / 監督
+; K
+Q: Who wrote the in-game text of Mother 2 (EarthBound)?
+A: S. Itoi | The producer | The sponsor | The director
+
+#2106
+; JP: 「ポピュラス２」では、信者達の　ことを何と呼ぶ？ | ウォーカー / シビリアン / フットマン / 原人
+; K
+Q: In Populous II, what are your followers called?
+A: Walkers | Civilians | Footmen | Cavemen
+
+#2107
+; JP: ７人の漫画家が、キャラデザインをしたゲームは？ | ライブアライブ / かまいたちの夜 / ポピュラス / サンサーラナーガ
+; R
+Q: Which game had characters designed by seven manga artists?
+A: Live A Live | Kamaitachi | Populous | Sansara Naga
+
+#2108
+; JP: 「トルネコの大冒険」敵に当たら　なかった矢は、その後どうなる？ | 落ちている / 壁に刺さる / 消える / 戻る
+; R
+Q: In Torneko (JPN), what happens to arrows that miss?
+A: They lie there | Stick in walls | They vanish | They return
+
+#2109
+; JP: 次の中で「真・女神転生{II}」に出てこなかったアイテムは？ | マッスルドリンク / あおまきがみ / ヒランヤ / きんたん
+; R
+Q: Which item was NOT in Shin Megami Tensei II (JPN)?
+A: Muscle Drink | Blue Scroll | Hiranya | Kintan
+
+#2110
+; JP: 「ファイアーエムブレム」ＨＰを、フルゲージ回復してくれるのは？ | リカバー / リブロー / リザーブ / リライブ
+; R
+Q: In Fire Emblem, which staff refills all of one unit's HP?
+A: Recover | Physic | Fortify | Mend
+
+#2111
+; JP: 「真・女神転生{II}」の武器で、女性には使えない武器はどれ？ | ソルブレード / ブリューナク / ゲイボルク / グレイプニル
+; R
+Q: In Shin Megami Tensei II (JPN), which weapon can women NOT use?
+A: Sol Blade | Brionac | Gae Bolg | Gleipnir
+
 #2112
 ; JP: 「ＳＵＰＥＲスト{II}」のキャミィのバストサイズはいくつ？ | ８６ / ８７ / ８８ / ８５
 ; K
@@ -2413,3 +2701,98 @@ A: Star Chimera | Lycant | Drohl Mage | Hell Ghost
 Q: In Dragon Quest II, which foe appears only in Wind Tower?
 A: Smoke | Tahodrakee | Mandrill | Man-eater
 
+#2144
+; JP: 「ＳＵＰＥＲスト{II}」でバストが、１２９あるのは誰？ | ベガ / サガット / バイソン / ザンギエフ
+; K
+Q: In Super Street Fighter II, whose bust is 129 cm?
+A: M. Bison | Sagat | Balrog | Zangief
+
+#2145
+; JP: 「ＳＵＰＥＲスト{II}」でウエストが８１なのは誰？ | リュウ / ケン / ガイル / バルログ
+; K
+Q: In Super Street Fighter II, whose waist is 81 cm?
+A: Ryu | Ken | Guile | Vega
+
+#2146
+; JP: 「ＳＵＰＥＲスト{II}」でヒップが、８９なのは誰？ | ガイル / ベガ / バルログ / ケン
+; K
+Q: In Super Street Fighter II, whose hips are 89 cm?
+A: Guile | M. Bison | Vega | Ken
+
+#2147
+; JP: 「ファイヤーエムブレム」第２部９章で敵が持っていないのはどの書？ | メテオ / サンダー / ファイアー / ウォーム
+; R
+Q: In Fire Emblem Book 2 Ch. 9, which tome do foes lack?
+A: Meteor | Thunder | Fire | Worm
+
+#2148
+; JP: 「エメラルドドラゴン」のヤマンの装備できる鎧はどれ？ | キルボアール / マジックローブ / プレートメイル / サジタリスパット
+; R
+Q: In Emerald Dragon (JPN), which armor can Yaman wear?
+A: Kill Boar | Magic Robe | Plate Mail | Sagittarius Pat
+
+#2149
+; JP: 「エメラルドドラゴン」のハスラムの装備できない剣は？ | ヴェンディダート / ホーリーブレード / グレートソード / ブロードソード
+; R
+Q: In Emerald Dragon (JPN), which sword can Hasram NOT use?
+A: Vendidart | Holy Blade | Great Sword | Broadsword
+
+#2150
+; JP: 次のうち「ドラクエ{III}」で、勇者と戦士しか装備できない防具は？ | ドラゴンメイル / 鉄の鎧 / 鎖かたびら / 鉄の盾
+; K
+Q: In Dragon Quest III, what can only the hero and soldier wear?
+A: Dragon Mail | Iron Armor | Chain Mail | Iron Shield
+
+#2151
+; JP: 「ドラクエ{III}」で賢さの種を持っているモンスターは？ | バリイドドッグ / ヒートギズモ / マーマン / シャーマン
+; K
+Q: In Dragon Quest III, who carries a Seed of Wisdom?
+A: Buried Dog | Heat Gizmo | Merman | Shaman
+
+#2152
+; JP: 「ドラクエ{IV}」で、羽帽子を装備　できないのは誰？ | クリフト / マーニャ / ミネア / アリーナ
+; K
+Q: In Dragon Quest IV, who can NOT wear the Feather Hat?
+A: Cristo | Manya | Minea | Alena
+
+#2153
+; JP: 「ドラクエ{IV}」で、ミネアが装備　できないのは？ | 鋼鉄の剣 / モーニングスター / 鎖がま / 毒蛾のナイフ
+; K
+Q: In Dragon Quest IV, which can Minea NOT equip?
+A: Steel Sword | Morning Star | Chain Sickle | Poison Moth
+
+#2154
+; JP: 「ドラクエ{V}」の破滅の盾を装備　できるのは誰？ | ピピン / フローラ / ヘンリー / ビアンカ
+; R
+Q: In Dragon Quest V, who can equip the Shield of Ruin?
+A: Pipin | Flora | Henry | Bianca
+
+#2155
+; JP: 次のうち「ドラクエ{V}」のサンチョが、装備できるのは？ | 幸せの帽子 / 鉄仮面 / ドラゴンシールド / シルバーメイル
+; R
+Q: In Dragon Quest V, which of these can Sancho equip?
+A: Happy Hat | Iron Mask | Dragon Shield | Silver Mail
+
+#2156
+; JP: 「雷電{II}」で、ＬＥＶＥＬ１のボスの地球側コードネームは？ | ウォーカー / アルバトロス / ゲルドバード / ゼルゼレイ
+; K
+Q: In Raiden II, what is Earth's code name for the Level 1 boss?
+A: Walker | Albatross | Geldbird | Zelzeray
+
+#2157
+; JP: 「レイフォース」で、ＡＲＥＡ１のボスの名前は？ | デュアルランス / ギラソル / アスラ / ギガ
+; K
+Q: In RayForce, what is the Area 1 boss called?
+A: Dual Lance | Girasol | Asura | Giga
+
+#2158
+; JP: 超時空要塞「マクロス{II}」の一面の舞台設定となっているのは？ | 万里の長城 / ピサの斜塔 / アルスの舟 / 首里城
+; R
+Q: In the arcade "Macross II", where is the first stage set?
+A: Great Wall | Leaning Tower | The Ark | Shuri Castle
+
+#2159
+; JP: 「マッスルボマー・デュオ」で、　ブドーに新たに加わった技は？ | 鬼斬 / ナックルガスト / レッグクラッカー / タイガーファング
+; K
+Q: In Muscle Bomber Duo, which move is new for Budo?
+A: Onikiri | Knuckle Gust | Leg Cracker | Tiger Fang

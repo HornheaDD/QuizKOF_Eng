@@ -361,6 +361,20 @@ A: Vampire | Chicago | Bubsy | Baby Joe
 Src: https://en.wikipedia.org/wiki/Darkstalkers
 Status: ok
 
+#1898
+; WAS: Who sings the theme of "Monster Maulers" (Dadandarn)? | Masato Shimon
+Q: Who composed the music for the first "Sonic the Hedgehog"?
+A: Masato Nakamura | Yuzo Koshiro | Koji Kondo | Tim Follin
+Src: https://en.wikipedia.org/wiki/Masato_Nakamura
+Status: ok
+
+#1899
+; WAS: Which character does NOT appear in "Fujiyama Buster"? | Musashi
+Q: Which of these is NOT a fighter in "Samurai Shodown"?
+A: Musashi | Haohmaru | Ukyo | Galford
+Src: https://en.wikipedia.org/wiki/Samurai_Shodown_(1993_video_game)
+Status: ok
+
 ; ---- Games tier 2 (#1904-#2031): Dragon Quest V, half of the Dragon Quest I-IV run, Final Fantasy V,
 ; ---- Romancing SaGa 2 and Japan-only games -> Western games of the time
 #1904
@@ -713,6 +727,41 @@ A: His armor | His sword | His horse | His helmet
 Src: https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_(video_game)
 Status: ok
 
+#2032
+; WAS: In Final Fantasy V, which is a Thief ability? | Flee
+Q: In Jaguar's "Alien vs Predator", who is NOT playable?
+A: Android | Alien | Predator | Marine
+Src: https://en.wikipedia.org/wiki/Alien_vs_Predator_(Atari_Jaguar_game)
+Status: ok
+
+#2033
+; WAS: In Final Fantasy V, which weapon holds a dancer's soul? | Dancing Dagger
+Q: In "Doom", which is the most powerful weapon?
+A: BFG 9000 | Rocket launcher | Plasma rifle | Chaingun
+Src: https://en.wikipedia.org/wiki/Doom_(1993_video_game)
+Status: ok
+
+#2034
+; WAS: In Final Fantasy V, which spell bounces magic back? | Reflect
+Q: In PC Engine "Bonk's Adventure", what does Bonk hit with?
+A: His head | His fists | A club | His feet
+Src: https://en.wikipedia.org/wiki/Bonk's_Adventure
+Status: ok
+
+#2035
+; WAS: In Final Fantasy V, which armor works like the Blink spell? | Mirage Vest
+Q: In "Mortal Kombat II", which fighter can turn invisible?
+A: Reptile | Baraka | Kitana | Kung Lao
+Src: https://en.wikipedia.org/wiki/Reptile_(Mortal_Kombat)
+Status: ok
+
+#2036
+; WAS: In Final Fantasy V, which sword has fire sealed inside? | Flametongue
+Q: Who is the hero of PC Engine's "Rondo of Blood"?
+A: Richter | Simon | Trevor | Alucard
+Src: https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood
+Status: ok
+
 ; ---- Games tiers 3-4 (#2048-#2143): Dragon Quest V, Final Fantasy V, Romancing SaGa 2, Japan-only PC/console
 ; ---- games and Japan-only trivia -> other consoles (PCE, Jaguar, Lynx, Saturn, Neo-Geo), arcade, Western games
 #2048
@@ -855,6 +904,76 @@ A: PC Engine | Mega Drive | Super Famicom | FM Towns
 Src: https://en.wikipedia.org/wiki/TurboGrafx-16
 Status: ok
 
+#2099
+; WAS: In Dragon Quest V, which item costs the most? | Blood Mail
+Q: Which handheld did Atari launch in 1989?
+A: Lynx | Portfolio | Jaguar | Game Gear
+Src: https://en.wikipedia.org/wiki/Atari_Lynx
+Status: ok
+
+#2100
+; WAS: In Fire Emblem, which staff needs weapon level 10? | Silence
+Q: Which company made "The Need for Speed" for the 3DO?
+A: Electronic Arts | Sega | Konami | Capcom
+Src: https://en.wikipedia.org/wiki/The_Need_for_Speed
+Status: ok
+
+#2101
+; WAS: In Dragon Quest V, which monster joins at level 4? | Orc King
+Q: Who designed "Tempest 2000" for the Atari Jaguar?
+A: Jeff Minter | Dave Theurer | Nolan Bushnell | John Carmack
+Src: https://en.wikipedia.org/wiki/Tempest_2000
+Status: ok
+
+#2102
+; WAS: In Dragon Quest V, which gives the most experience? | Necromancer
+Q: Who is the final boss of the first "Mortal Kombat"?
+A: Shang Tsung | Goro | Kano | Raiden
+Src: https://en.wikipedia.org/wiki/Shang_Tsung
+Status: ok
+
+#2104
+; WAS: In Mother (JPN), what do you need to get money? | Cash card
+Q: Which company made the Atari 2600 game "River Raid"?
+A: Activision | Imagic | Coleco | Mattel
+Src: https://en.wikipedia.org/wiki/River_Raid
+Status: ok
+
+#2107
+; WAS: Which game had characters designed by seven manga artists? | Live A Live
+Q: Which company made the 1993 hit "Myst"?
+A: Cyan | Sierra | LucasArts | Broderbund
+Src: https://en.wikipedia.org/wiki/Myst
+Status: ok
+
+#2108
+; WAS: In Torneko (JPN), what happens to arrows that miss? | They lie there
+Q: In "Lemmings", which skill builds a staircase?
+A: Builder | Basher | Climber | Floater
+Src: https://en.wikipedia.org/wiki/Lemmings_(video_game)
+Status: ok
+
+#2109
+; WAS: Which item was NOT in Shin Megami Tensei II (JPN)? | Muscle Drink
+Q: Which of these is NOT an item in "Doom"?
+A: Magic Lamp | Soulsphere | Berserk Pack | Radiation Suit
+Src: https://en.wikipedia.org/wiki/Doom_(1993_video_game)
+Status: ok
+
+#2110
+; WAS: In Fire Emblem, which staff refills all of one unit's HP? | Recover
+Q: In "Bomberman", which item makes your blasts longer?
+A: Fire | Bomb | Skate | Heart
+Src: https://en.wikipedia.org/wiki/Bomberman
+Status: ok
+
+#2111
+; WAS: In Shin Megami Tensei II (JPN), which weapon can women NOT use? | Sol Blade
+Q: The first Atari Lynx came with "____ Games".
+A: California | Winter | Summer | World
+Src: https://en.wikipedia.org/wiki/Atari_Lynx
+Status: ok
+
 #2119
 ; WAS: In Dragon Quest V, which monster is NOT in the Waterfall Cave? | Messala
 Q: Who animated the arcade game Dragon's Lair?
@@ -937,6 +1056,48 @@ Status: ok
 Q: In Asteroids, what flies across the screen and shoots at you?
 A: A saucer | A comet | A satellite | A rocket
 Src: https://en.wikipedia.org/wiki/Asteroids_(video_game)
+Status: ok
+
+#2147
+; WAS: In Fire Emblem Book 2 Ch. 9, which tome do foes lack? | Meteor
+Q: Who is the heroine of the first "Phantasy Star"?
+A: Alis | Nei | Rolf | Rika
+Src: https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)
+Status: ok
+
+#2148
+; WAS: In Emerald Dragon (JPN), which armor can Yaman wear? | Kill Boar
+Q: Which cartoon bobcat starred in games on the Jaguar?
+A: Bubsy | Zero | Sparkster | Aero
+Src: https://en.wikipedia.org/wiki/Bubsy
+Status: ok
+
+#2149
+; WAS: In Emerald Dragon (JPN), which sword can Hasram NOT use? | Vendidart
+Q: In the "Ultima" series, what is the hero called?
+A: The Avatar | The Stranger | The Chosen | The Warrior
+Src: https://en.wikipedia.org/wiki/Avatar_(Ultima)
+Status: ok
+
+#2154
+; WAS: In Dragon Quest V, who can equip the Shield of Ruin? | Pipin
+Q: Which fighting game's fighters are clay figures?
+A: ClayFighter | Primal Rage | Way of Warrior | Mortal Kombat
+Src: https://en.wikipedia.org/wiki/ClayFighter
+Status: ok
+
+#2155
+; WAS: In Dragon Quest V, which of these can Sancho equip? | Happy Hat
+Q: Which company made "Earthworm Jim"?
+A: Shiny | Virgin | Interplay | Sunsoft
+Src: https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)
+Status: ok
+
+#2158
+; WAS: In the arcade "Macross II", where is the first stage set? | Great Wall
+Q: In arcade "Strider", which city is the first stage?
+A: Kazakh | Siberia | Amazon | Moscow
+Src: https://en.wikipedia.org/wiki/Strider_(1989_arcade_game)
 Status: ok
 
 ; ---- Neo Geo (#3344-#3503): Japanese voice actors, TV ad, anime staff, Japan-only places/magazines and

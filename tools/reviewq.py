@@ -74,7 +74,9 @@ def place(path):
         idx = [i for i, (k, _) in enumerate(es) if k is not None and k < n]
         if not idx: raise SystemExit('no entry before #%d in %s' % (n, path))
         best = max(idx, key=lambda i: es[i][0])
-        es.insert(best + 1, [n, b + ['']])
+        pred = es[best][1]; trail = len(pred) - len(bare(pred))
+        es[best][1] = bare(pred) + ['']          # the predecessor's extra blank lines move after the new entry
+        es.insert(best + 1, [n, b + [''] * max(trail, 1)])
     out = '\n'.join(l for n, b in es for l in b).rstrip('\n') + '\n'
     open(path, 'w', encoding='utf-8', newline='').write(out)
     print('%s: %d entries placed' % (path, len(rv)))
