@@ -53,10 +53,23 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
   `word count-1, codes...`. Name pointers at 0x615C-0x6170 (the code indexes 0x6158 + char*4, char from 1;
   0x6158 itself is code), は/たちは pointers at 0x6174/0x6178, amounts via 0x61A4+, suffix at 0x621E (9 codes max).
   Names are relocated to 0x21000+ (inside the 0xFF run 0x20B24-0x25FFF, verified never read in play).
-  Pair tiles hold two letters, so a name with an even letter count plus a space ends in a half-empty tile (a double
-  space before "got"). uistr.py writes such names bare with a flag word 8 after the string (0 for odd names), and
-  patches 0x60F8 (`movea.l $6174(pc,d1.w),a1`) to `jsr $6232`: `add.w (a1),d1 ; lea table ; movea.l (a1,d1.w),a1`,
-  table = は, たちは, " got ", " & co. got " (the stub and table sit in the old Japanese name strings 0x6232-0x626D).
+  Pair tiles hold two letters and every piece starts on a new tile, so `uistr.goldfix` cuts the pieces to keep the
+  letters packed: odd names "Ryo " + "got " / "& co. got " + "300 gold!", even names "Robert" + " got" /
+  " & co. got" + " 300 gold!". Names carry a flag word after the string (0 odd, 8 even). 0x60F8
+  (`movea.l $6174(pc,d1.w),a1`) -> `jsr $6232`: stub 1 adds the flag to d1, keeps it in the high word of d2 (only
+  the low word, the tile attribute, is ever stored) and loads the connector from a 4-entry table. 0x6122
+  (`movea.l $61A0(pc,d1.w),a1`, the amount) -> `jsr $6254`: stub 2 loads from a table in free space at
+  index*16 + flag. The amounts are pair-tile digits with the suffix glued on (20 strings: 100-900, 1000, each
+  with and without a leading space), replacing the wide full-width digits (codes 0x6C-0x75); the old suffix
+  copy at 0x6132 is skipped (`bra.s $6142`). Both stubs and the connector table sit in the old Japanese name
+  strings 0x6232-0x626D. Checked in MAME: "Robert got 300 gold!", "Terry got 200 gold!", "Terry & co. got 200
+  gold!", "Haohmaru & co. got 300 gold!".
+- VS win quotes #1230-#1239: picked at 0x16E10 (scene 36 sub 0x14, the fight scene's result) from a table of 10
+  message ids, entry (-$43B8(A5) - 0x268) / 4: Haohmaru, Ryo, Terry, Mai, Robert, Nakoruru, then Takuma, Krauser,
+  Geese, Amakusa (shown when a boss wins a fight). Page 1 is the taunt, page 2 the super-move hint; page 1 turns
+  by itself. Checked in MAME for all ten (the bosses by writing their value to 0x103C48 during a VS win).
+- Dialogue numbers (`{num}`, the game's ＊): the line builder at 0x12602 swaps each ＊ for one full-width digit tile
+  (0x6C + digit, digits from -$42F0(A5)), so a two-digit number takes two 16 px tiles.
 - Scene 92 is the ending (sub 0, state table 0x12B8, script 0x28DAE run from 0x1A68) followed by the credits (sub 4,
   0x1F1C0). The ending scripts are longs (0x1D6E wait, 0x1D08 message = id*4, ...) at 0x28DAE-0x2A5xx.
 - Scanning for kana-heavy 16-bit runs (strides 2-8, original vs built ROM) finds one more real list: boss names

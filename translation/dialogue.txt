@@ -3712,7 +3712,7 @@ You won't master the way of the quiz like that!{page}Gauge flashing: →↙↓�
 No blood gets spilled in a quiz! Let's keep going!{page}Gauge flashing: →↘↓↙←+A for\nSuper Amube Yatoro! (2P mirr.)
 
 #1236
-Go back and start over! I'll take you on anytime!{page}Gauge lit: ↙→↘↓↙←↘+BC\nfor a super move! (2P mirrored)
+Go back and start over! I'll take you on anytime!{page}Gauge lit up: ↙→↘↓↙←↘+BC\nfor a super move! (2P mirrored)
 
 #1237
 I am the Emperor of Darkness! Keep that head bowed!{page}Gauge flashing: ←↗+AC for\nKaiser Wave! (2P mirrored)

@@ -20,8 +20,8 @@
       start to the credits incl. the endings; map events, shops, items, fight quizzes, command/mash/spot/slot quizzes.
       Found and fixed: double space in "<name> got" for Robert/Haohmaru/Nakoruru; Ryo's Ko-Ou Ken / Ko-Hou and
       Nakoruru's Amube Yatoro spelled two ways.
-- [ ] Still to check in place: VS win quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
-      (Character profiles #0875-#1229 checked in place by the user; the command-input quiz #0997-#1021 checked in the story play-through.)
+- [x] Checked in place (2026-12-21): VS win quotes with move hints #1230-#1239, all ten in MAME (the four boss quotes
+      forced during a VS win); Geese's hint "Gauge lit:" -> "Gauge lit up:" (odd length left a double space). (Character profiles #0875-#1229 checked in place by the user; the command-input quiz #0997-#1021 checked in the story play-through.)
 - [x] Names confirmed by the user (2026-12-21): the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Gran-Mar";
       the Ryo/Robert fence pun (#1267-1268) is localized, not literal
 - [x] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
@@ -36,7 +36,9 @@
       anyway in ui.txt). Still worth a look during the endings play-test, since a table we don't know about loses
       its glyphs silently (its codes become pair tiles).
 - [x] Identify the level-2 kanji tiles 0xD60+: read from the font as needed (sprview.py), all questions done
-- [ ] Gold amounts use full-width digits ("200" looks wide) — maybe swap to pair-tile digits
+- [x] Gold amounts in pair-tile digits with " gold!" glued on, no stray spaces for even/odd names, single and "& co." (2026-12-21)
+- [ ] Numbers in dialogue ({num}: quotas, life, scores, 258 uses) are still one full-width digit tile each ("Life 8 0").
+      The line builder at 0x12602 would need to pair up adjacent digits.
 
 ## Graphics (pre-drawn text)
 - [ ] Old Japanese graphics still in the ROM but with no known use (title logo, story text, VS names, slot reels, attack
