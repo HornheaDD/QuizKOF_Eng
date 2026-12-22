@@ -4,9 +4,10 @@
   `85 2D` at 0x583D8), same style as the names in contgfx.py. Redrawn in place.
 - コンティニュー?: 64x16, tiles 0x8163-0x8166 (record `81 02` at 0x56C38). Fill 1-7 from the top, shadow E.
 - 続きから始める / 最初から始める ("continue" / "start from the beginning"): lists at 0x76024 / 0x7602E, 7 tiles each, page 0xDF
-  (0xFF = no tile). They shared から始める; the nine tiles 0xDF85-0xDF8D now hold CONTINUE (4) and START OVER (5).
+  (0xFF ends a list; 0xDFCB is a blank tile). They shared から始める; the nine tiles 0xDF85-0xDF8D now hold CONTINUE (4) and START OVER (5).
 - ストーリー画面に戻ります ("returning to the story screen"): 11 tiles, list at 0x76038 -> RETURNING TO STORY in 0xDF8E-0xDF98.
-Where the last three appear has not been confirmed in the game.
+The last three appear together after a challenger's VS match during a story game, when one player loses and
+doesn't continue (seen by the user, 2026-12-22).
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -61,8 +62,10 @@ def images():
 def apply(d, c3, c4):
     assert d[0x583D8:0x583F0].hex() == '852dd4d5d6d7852dd8d9dadb852ddcdddedf852de0e1e2e3', 'boss name records moved'
     assert d[0x56C38:0x56C3E].hex() == '810263646566', 'continue record moved'
-    for a, old, new in ((0x76024, '85868788898a8b', '85868788ffffff'), (0x7602E, '8c8d8788898a8b', '898a8b8c8dffff'),
-                        (0x76038, '8e8f909190929394959697' + '98', '8e8f909192939495969798ff')):
+    # each list is drawn as a row of sprite tiles that must all be written: unused slots get the blank tile
+    # 0xDFCB (0xFF there ends the list early and leaves stale tiles on screen)
+    for a, old, new in ((0x76024, '85868788898a8b', '85868788cbcbcb'), (0x7602E, '8c8d8788898a8b', '898a8b8c8dcbcb'),
+                        (0x76038, '8e8f909190929394959697' + '98', '8e8f909192939495969798cb')):
         n = len(old) // 2
         assert d[a:a + n].hex() == old, 'list %X moved' % a
         d[a:a + n] = bytes.fromhex(new)

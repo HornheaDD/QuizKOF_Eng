@@ -46,9 +46,10 @@
 - [x] BOUT 2 / FINAL BOUT checked in MAME (VS match split 1-1 into a final bout) — 2026-12-22
 - [x] Join box said "P2 PRESS START!" on player 1's side when player 2 plays alone: P1 versions of the join and
       please-wait boxes, picked by side (joingfx.apply_p1) — 2026-12-22
-- [ ] Find where the small leftover texts appear (leftovergfx.py) and check them on screen. Sprite CONTINUE? seen
-      (VS loss, story continue). Still unseen: boss names in the fighter-name bar, the CONTINUE / START OVER /
-      RETURNING TO STORY list (probably after a mid-story VS challenge; not reached by script)
+- [x] Leftover texts: RETURNING TO STORY / START OVER / CONTINUE appear after a challenger's VS match in a story
+      game (found by the user); unused list slots now get blank tile 0xDFCB instead of the 0xFF end mark (stale
+      tiles showed there), checked in MAME (AES). Sprite CONTINUE? seen. Boss names in the name bar: never seen,
+      probably unused — 2026-12-22
 - [x] VS tie banner: DRAW (drawgfx.py); full audit of sprites and backgrounds for leftover Japanese — 2026-12-11
 - [x] Tournament table and banners: MATCH 1 / MATCH 2 / SEMIFINAL / FINAL (tourneygfx.py) — 2026-12-10
 
