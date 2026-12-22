@@ -391,6 +391,102 @@ A: Sakigake | Kawazugake | Sakidake | Sakazaki
 Q: What is the short name of the Southeast Asian bloc?
 A: ASEAN | OPEC | OAPEC | GATT
 
+#2912
+; JP: ロッキード事件やリクルート事件の捜査で脚光をあびた部署はどれ？ | 東京地検特捜部 / インターポール / 国家公安委員会 / 大門軍団
+; R
+Q: Who won fame probing the Lockheed and Recruit cases?
+A: Tokyo DA | Interpol | Public Safety | Daimon's squad
+
+#2913
+; JP: 次のうち、公営ギャンブルとして　認められていないのはどれ？ | パチンコ / オートレース / 競艇 / 競馬
+; R
+Q: Which of these is NOT legal public gambling in Japan?
+A: Pachinko | Auto racing | Boat racing | Horse racing
+
+#2914
+; JP: 南アフリカの人種隔離政策を何と　いう？ | アパルトヘイト / アンティファーダ / アパレルヘイト / アパートヘイト
+; K
+Q: What was South Africa's policy of racial segregation called?
+A: Apartheid | Intifada | Apparelheid | Apartmentheid
+
+#2915
+; JP: カーター政権では副大統領で現在は駐日米大使といえば誰？ | モンデール / モンダミン / モンタミール / モンチッチ
+; K
+Q: Who was Carter's vice president and is now ambassador to Japan?
+A: Mondale | Mondamin | Montamir | Monchhichi
+
+#2916
+; JP: ’９４年９月現在の科学技術庁長官は誰？ | 田中真紀子 / 宮前直樹 / 江田五月 / 大槻教授
+; R
+Q: In Sept. 1994, who heads the Science & Tech. Agency?
+A: Makiko Tanaka | Naoki Miyamae | Satsuki Eda | Prof. Otsuki
+
+#2917
+; JP: ’９３年７月に東京で行われた主要先進国首脳会議の事を何という？ | サミット / ファベーラ / コントラ / スタート
+; K
+Q: What is the July 1993 meeting of world leaders in Tokyo called?
+A: Summit | Favela | Contra | START
+
+#2918
+; JP: 米ソ間で行われた戦略兵器削減　　交渉の事を何という？ | ＳＴＡＲＴ / ＳＡＬＴ / ＳＤＩ / ＳＥＬＥＣＴ
+; K
+Q: What are the US-Soviet strategic arms reduction talks called?
+A: START | SALT | SDI | SELECT
+
+#2919
+; JP: 外交交渉の結果、条約文に代表者が記名する事を何という？ | 調印 / 作文 / 固めの杯 / 御記帳
+; K
+Q: What is it called when envoys put their names to a treaty?
+A: Signing | Essay | Sake pledge | Guestbook
+
+#2920
+; JP: １ドル１００円から９０円になった場合は次のどれにあてはまる？ | 円高 / 円安 / 円転 / 円舞
+; R
+Q: If a dollar goes from 100 yen to 90 yen, the yen is...?
+A: Stronger | Weaker | Rotated | Waltzing
+
+#2921
+; JP: ９３年大手建設会社の政界に対するヤミ献金疑惑を[?][?]汚職という？ | ゼネコン / リクルート / ゼネラル / ロリコン
+; R
+Q: The 1993 bribery scandal of big builders is the ____ scandal.
+A: Zenecon | Recruit | General | Lolicon
+
+#2922
+; JP: 選ばれた一般市民が評決を下す、　裁判の方法を何という？ | 陪審 / 倍審 / 売審 / 買審
+; K
+Q: What is a trial where chosen citizens give the verdict?
+A: Jury trial | Double trial | Sold trial | Bought trial
+
+#2923
+; JP: 初代総理大臣で１０００円札の絵柄にもなった人といえば？ | 伊藤博文 / 夏目漱石 / 聖徳太子 / 大和武尊
+; R
+Q: Who was Japan's first prime minister, on the 1000-yen note?
+A: Hirobumi Ito | Soseki Natsume | Prince Shotoku | Yamato Takeru
+
+#2924
+; JP: 欧州共同体の略で正しいのは、次のうちどれ？ | ＥＣ / ＥＯＳ / ＥＣＣ / ＥＥＣ
+; K
+Q: What is the European Community's abbreviation?
+A: EC | EOS | ECC | EEC
+
+#2925
+; JP: 次のうち北方四島に含まれないのはどの島？ | 西表 / 色丹 / 歯舞 / 国後
+; R
+Q: Which island is NOT one of the four Northern Territories?
+A: Iriomote | Shikotan | Habomai | Kunashiri
+
+#2926
+; JP: ＯＰＥＣ６ヶ国が原油価格を引き　上げたために起こったものは？ | オイルショック / ドルショック / エンショック / タイムショック
+; K
+Q: What happened when six OPEC nations raised oil prices?
+A: Oil shock | Dollar shock | Yen shock | Time shock
+
+#2927
+; JP: ソ連崩壊後、’９４年アジア大会に初参加した中央アジアの国は？ | カザフスタン / パキスタン / ブータン / アフガニスタン
+; K
+Q: Which ex-Soviet nation joined the Asian Games in 1994?
+A: Kazakhstan | Pakistan | Bhutan | Afghanistan
+
 ; ---- Politics & economy, tier 2 ----
 #2928
 ; JP: ドイツ統一条約が調印された都市はどこ？ | ボン / ベルリン / フランクフルト / ケルン
@@ -583,6 +679,102 @@ A: Amnesty | Omnesty | Anemonesty | Honesty
 ; K
 Q: What is it called when a firm shuts striking workers out?
 A: Lockout | Lockup | Barricade | Lock-on
+
+#2960
+; JP: ロッキード事件の時、ピーナッツと呼ばれたものは？ | 現金 / 爆弾 / スキャンダル / お中元
+; R
+Q: In the Lockheed scandal, what were "peanuts"?
+A: Cash | Bombs | A scandal | Summer gifts
+
+#2961
+; JP: 次のうち、父母等が政治家で、その選挙地盤を継承した政治家は？ | 世襲議員 / 襲名議員 / 族議員 / 甘口議員
+; K
+Q: What is a politician who inherits a parent's seat called?
+A: Hereditary | Stage-named | Lobby member | Soft member
+
+#2962
+; JP: 衆議院初の女性議長は？ | 土井たか子 / 中山フサ / 広中和歌子 / 森山真弓
+; R
+Q: Who was the first woman Speaker of Japan's lower house?
+A: Takako Doi | Fusa Nakayama | W. Hironaka | Mayumi Moriyama
+
+#2963
+; JP: 政府や自治体と民間の共同出資で、事業を行うことを何という？ | 第３セクター / 第２セクター / 第４セクター / 第１セクター
+; R
+Q: What is a joint public-private business called in Japan?
+A: Third sector | Second sector | Fourth sector | First sector
+
+#2964
+; JP: 国家公務員採用{I}種に合格、中央本省庁に採用の行政職を何という？ | キャリア組 / ノンキャリア組 / 研修生 / 御大臣
+; R
+Q: What is an elite-track ministry official called?
+A: Career | Non-career | Trainee | His Excellency
+
+#2965
+; JP: 利益を売り上げ高で割って１００を掛けた数値を何という？ | 売上利益率 / 販売促進率 / 資本利益率 / 利率
+; K
+Q: Profit divided by sales, times 100, is the what?
+A: Profit margin | Promotion rate | Return on cap. | Interest rate
+
+#2966
+; JP: 出社・退社時刻を勤労者の決定に　任せる勤務体制を何という？ | フレックスタイム / フリータイム / コアタイム / パートタイム
+; K
+Q: What is the system where workers pick their own hours called?
+A: Flextime | Free time | Core time | Part time
+
+#2967
+; JP: 景気総合指数の略称は？ | ＣＩ / ＡＩ / ＧＩ / ＬＳＩ
+; K
+Q: What is the abbreviation of the composite business index?
+A: CI | AI | GI | LSI
+
+#2968
+; JP: 経済白書を毎年８月に発行する省庁は？ | 経済企画庁 / 科学技術庁 / 教育庁 / 警視庁
+; R
+Q: Which agency puts out the yearly Economic White Paper?
+A: Econ. Planning | Science & Tech | Education | Police
+
+#2969
+; JP: バブル崩壊に伴った景気後退を宮崎義一教授の著書の中で何という？ | 複合不況 / 連鎖不況 / 混合不況 / 底無し不況
+; R
+Q: In Prof. Miyazaki's book, what is the post-bubble slump called?
+A: Compound slump | Chain slump | Mixed slump | Bottomless
+
+#2970
+; JP: 次のうちバルト三国に含まれない国は？ | セルビア / リトアニア / ラトビア / エストニア
+; K
+Q: Which of these is NOT a Baltic state?
+A: Serbia | Lithuania | Latvia | Estonia
+
+#2971
+; JP: アメリカの二大政党は民主党と何？ | 共和党 / 共産党 / 自民党 / 社会党
+; K - localized: repeats localized #3050
+Q: America's two big parties are the Democrats and the...?
+A: Republicans | Communists | LDP | Socialists
+
+#2972
+; JP: クリントン大統領が知事をしていた州はどこ？ | アーカンソー州 / アラバマ州 / アラスカ州 / ハワイ州
+; K
+Q: Which state was Bill Clinton governor of?
+A: Arkansas | Alabama | Alaska | Hawaii
+
+#2973
+; JP: カンボジアの暫定国民政府の軍最高司令官は？ | シアヌーク / チャクラポン / ポルポト / ラナリット
+; K - unverified
+Q: Who commands the army of Cambodia's interim government?
+A: Sihanouk | Chakrapong | Pol Pot | Ranariddh
+
+#2974
+; JP: １９８２年初頭から活発になった核兵器凍結キャンペーンを何という？ | フリーズ / アイス / ブリーズ / シャーベット
+; K
+Q: What was the 1982 anti-nuclear campaign called?
+A: Freeze | Ice | Breeze | Sherbet
+
+#2975
+; JP: ’９４年にアメリカが軍事介入した中米の国はどこ？ | ハイチ / キューバ / ドミニカ / コロンビア
+; K
+Q: Which Caribbean country did the US intervene in in 1994?
+A: Haiti | Cuba | Dominica | Colombia
 
 ; ---- Politics & economy, tier 3 ----
 #2976
@@ -777,6 +969,102 @@ A: Sirius | Antares | Prometheus | Betelgeuse
 Q: Who acts to keep government running properly for citizens?
 A: Ombudsman | Spokesman | Cominform | Refoulement
 
+#3008
+; JP: １９８９年の国連総会で１９９４年は[?][?]と宣言された？ | 国際家族 / 国際識字 / 国際平和 / 麻薬撲滅
+; K
+Q: In 1989 the UN named 1994 the International Year of the ____.
+A: Family | Literacy | Peace | Anti-Drugs
+
+#3009
+; JP: ノーベル財団の本部のある北欧の　都市は？ | ストックホルム / オスロ / ブリュッセル / ルクセンブルグ
+; K
+Q: Which Nordic city is home to the Nobel Foundation?
+A: Stockholm | Oslo | Brussels | Luxembourg
+
+#3010
+; JP: 国連を英語圏で略すとＵＮ、では　フランス語圏は？ | ＯＮＵ / ＮＵ / ＵＮ / ＴＵＮ
+; K
+Q: The UN is "UN" in English. What is it in French?
+A: ONU | NU | UN | TUN
+
+#3011
+; JP: 次のうちコロンビアの麻薬組織は？ | メデシンカルテル / ユニセフ / アウトゴルペ / バリアーダ
+; K
+Q: Which of these is a Colombian drug gang?
+A: Medellin Cartel | UNICEF | Autogolpe | Barriada
+
+#3012
+; JP: 国際教育科学文化機関の略称は、　どれ？ | ユネスコ / ユニセフ / イスムン / ユニード
+; K
+Q: What is the UN's education, science and culture body?
+A: UNESCO | UNICEF | ISMUN | UNIDO
+
+#3013
+; JP: 支払い期日に手形、小切手が支払　拒絶されることを何という？ | 不渡り / 未領 / 劣後 / 単名
+; K
+Q: What is it called when a bill or check is refused at payment?
+A: Dishonored | Unclaimed | Subordinated | Single-name
+
+#3014
+; JP: 出所不明金を口座を通す事によって洗浄化する事をマネー[?][?]という？ | ロンダリング / ヲッシング / クリーニング / チェンジング
+; K
+Q: Washing dirty money through accounts is money ____.
+A: Laundering | Washing | Cleaning | Changing
+
+#3015
+; JP: ＥＣ加盟国通貨の単位は何？ | エキュー / ユーロ / ユーロドル / ユーレカ
+; K
+Q: What is the unit of the EC's common currency?
+A: ECU | Euro | Eurodollar | Eureka
+
+#3016
+; JP: 国内総生産の略称は？ | ＧＤＰ / ＧＮＰ / ＧＯＰ / ＧＢＬ
+; K
+Q: What is the abbreviation of gross domestic product?
+A: GDP | GNP | GOP | GBL
+
+#3017
+; JP: 通常消費税は３％ですが特例で４．５％の商品があります。それは何？ | 普通自動車 / ゴルフクラブ / 日本刀 / 猟銃
+; R
+Q: Japan's sales tax is 3%, but 4.5% on which item?
+A: Cars | Golf clubs | Swords | Hunting guns
+
+#3018
+; JP: 第一回サミットが開催された、ランブイエはどこの都市？ | フランス / イタリア / モザンビーグ / カナダ
+; K
+Q: In which country is Rambouillet, host of the first summit?
+A: France | Italy | Mozambique | Canada
+
+#3019
+; JP: 旧ソ連の外相で国連での態度から　「ミスター・ニェット」とは誰？ | グロムイコ / シュワルナゼ / フルシチョフ / ドナーエフ
+; K
+Q: Which Soviet foreign minister was called "Mr. Nyet" at the UN?
+A: Gromyko | Shevardnadze | Khrushchev | Donayev
+
+#3020
+; JP: 歴代総理でソルボンヌ大学卒の　　肩書きをもつのは誰？ | 西園寺公望 / 宮沢喜一 / 近衛文麿 / 吉田茂
+; R
+Q: Which Japanese prime minister studied at the Sorbonne?
+A: Saionji | Miyazawa | Konoe | Yoshida
+
+#3021
+; JP: ’５４年、吉田内閣末期に起き、　指揮権発動が行われた事件の名は？ | 造船疑獄 / 昭電疑獄 / 政界黒い霧 / 炭管汚職
+; R
+Q: Which 1954 scandal led to the justice minister's veto?
+A: Shipbuilding | Showa Denko | Black Mist | Coal control
+
+#3022
+; JP: 外交官の受け入れ拒否通告を[?][?]・ノン・グラーダという？ | ペルソナ / ファミリア / センティア / ルーチェ
+; K
+Q: A diplomat who is refused is ____ non grata.
+A: Persona | Familia | Sentia | Luce
+
+#3023
+; JP: パレスチナ解放機構の現在の議長の名は？ | アラファト / シアヌーク / ワスモシ / マノチャル
+; K
+Q: Who is the current chairman of the PLO?
+A: Arafat | Sihanouk | Wasmosy | Manochar
+
 ; ---- Politics & economy, tier 4 ----
 #3024
 ; JP: 静かなインフレと呼ばれる、物価がゆるやかに上昇するインフレは？ | クリーピング / マロリーニ / グスタフ / スローモー
@@ -969,3 +1257,99 @@ A: Paris | Rome | London | Tokyo
 ; K
 Q: What is the EU treaty signed in February 1992 called?
 A: Maastricht | Amnesty | Geneva | Sutherland
+
+#3056
+; JP: ’９３年カナダで初の女性首相と　なったのは？ | キャンベル / マルルーニ / クレッソン / サザーランド
+; K
+Q: Who became Canada's first woman prime minister in 1993?
+A: Campbell | Mulroney | Cresson | Sutherland
+
+#3057
+; JP: 通称アフリカ・フランと呼ばれる　フランス系アフリカ諸国の通貨は？ | ＣＦＡフラン / ＣＥＡフラン / ＣＡＥフラン / ＣＴＡフラン
+; K
+Q: What is the currency of former French Africa called?
+A: CFA franc | CEA franc | CAE franc | CTA franc
+
+#3058
+; JP: 防衛白書の市販時の名称を、防衛庁が公表した時の名は？ | 日本の防衛 / 防衛報告書 / 防衛親書 / 防衛専書
+; R
+Q: What is the Defense Agency's white paper called?
+A: Japan's Defense | Defense Report | Defense Letter | Defense Book
+
+#3059
+; JP: 次のうち、商品先物取引で本当に　あるのはどれ？ | 関門小豆 / 関東小豆 / 関開小豆 / 関西小豆
+; R
+Q: Which of these is a real Japanese futures commodity?
+A: Kanmon azuki | Kanto azuki | Kankai azuki | Kansai azuki
+
+#3060
+; JP: ’９４年度版の「世界投資報告」で総合５位に入った日本の企業は？ | 日立製作所 / 松下電器 / トヨタ自動車 / ＳＯＮＹ
+; K
+Q: Which firm was 5th in the 1994 World Investment Report?
+A: Hitachi | Matsushita | Toyota | Sony
+
+#3061
+; JP: ’７２年ニクソン大統領の時に　　起こった汚職事件は？ | ウォーターゲート / ナニーゲート / イランゲート / ユダヤゲート
+; K - localized: repeats localized #2869
+Q: Which scandal happened under President Nixon in 1972?
+A: Watergate | Nannygate | Irangate | Jewgate
+
+#3062
+; JP: 台湾の行政最高機関は？ | 国民大会 / 人民大会 / 選民大会 / 国家運営
+; K
+Q: What is Taiwan's highest constitutional body?
+A: Natl. Assembly | People's Cong. | Chosen Congress | State Council
+
+#3063
+; JP: 漢字で越南といえばどこの国の事？ | ベトナム / コロンビア / コスタリカ / エチオピア
+; R
+Q: Which country is written "Etsunan" in kanji?
+A: Vietnam | Colombia | Costa Rica | Ethiopia
+
+#3064
+; JP: 外国・国内企業間の共同出資によって設立された会社を何という？ | 合弁会社 / 複合会社 / 合同会社 / 共同会社
+; K
+Q: What is a firm set up by foreign and local firms?
+A: Joint venture | Composite | Partnership | Cooperative
+
+#3065
+; JP: ’９１年に解散した社会主義諸国の経済協力機構の事を？ | コメコン / ココム / コボル / ココヨク
+; K
+Q: Which Socialist economic group was dissolved in 1991?
+A: Comecon | CoCom | COBOL | Cocoyoc
+
+#3066
+; JP: 証券取引所で年末は大納会。では、年始に行われるのは何？ | 大発会 / 大総会 / 大初会 / 初心会
+; R
+Q: The bourse ends the year with Dainokai. What opens it?
+A: Daihakkai | Daisokai | Daishokai | Shoshinkai
+
+#3067
+; JP: 異業種の企業を買収、合弁し大きくなる企業を何という？ | コングロマリット / コンツェルン / トラスト / エコノミックス
+; K
+Q: What is a firm that grows by buying unrelated businesses?
+A: Conglomerate | Konzern | Trust | Economics
+
+#3068
+; JP: ユニセフ駐日代表事務所があるのはどこ？ | 港区 / 新宿区 / 千代田区 / 渋谷区
+; R
+Q: In which Tokyo ward is UNICEF's Japan office?
+A: Minato | Shinjuku | Chiyoda | Shibuya
+
+#3069
+; JP: パレスチナ民族評議会の略称は？ | ＰＮＣ / ＰＬＯ / ＰＥＬＰ / ＤＦＬＰ
+; K
+Q: What is the abbreviation of the Palestine National Council?
+A: PNC | PLO | PELP | DFLP
+
+#3070
+; JP: クリントン政権の経済政策を何と　いう？ | クリントノミクス / クリノミクス / クリノミックス / クリントニクス
+; K
+Q: What is Clinton's economic policy called?
+A: Clintonomics | Clinomics | Clinomix | Clintonics
+
+#3071
+; JP: コロンビアの麻薬王と呼ばれる、　メデシン・カルテルの首領は？ | エスコバル / ペペス / カルテル / カストロ
+; K
+Q: Who is the drug lord who led Colombia's Medellin Cartel?
+A: Escobar | Pepes | Cartel | Castro

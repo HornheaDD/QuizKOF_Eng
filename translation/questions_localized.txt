@@ -10537,6 +10537,55 @@ A: Ross Perot | Bill Gates | Donald Trump | Ted Turner
 Src: https://en.wikipedia.org/wiki/Ross_Perot
 Status: ok
 
+#2912
+; WAS: Who won fame probing the Lockheed and Recruit cases? | Tokyo DA
+Q: Which US agency did J. Edgar Hoover head for 48 years?
+A: FBI | CIA | NSA | IRS
+Src: https://en.wikipedia.org/wiki/J._Edgar_Hoover
+Status: ok
+
+#2913
+; WAS: Which of these is NOT legal public gambling in Japan? | Pachinko
+Q: What did Britain launch in November 1994 to raise money?
+A: Lottery | Poll tax | Bingo | Toll roads
+Src: https://en.wikipedia.org/wiki/National_Lottery_(United_Kingdom)
+Status: ok
+
+#2916
+; WAS: In Sept. 1994, who heads the Science & Tech. Agency? | Makiko Tanaka
+Q: Who became the first woman US Attorney General in 1993?
+A: Janet Reno | H. Clinton | M. Albright | Donna Shalala
+Src: https://en.wikipedia.org/wiki/Janet_Reno
+Status: ok
+
+#2920
+; WAS: If a dollar goes from 100 yen to 90 yen, the yen is...? | Stronger
+Q: What is falling economic output for two quarters called?
+A: Recession | Inflation | Boom | Stagflation
+Src: https://en.wikipedia.org/wiki/Recession
+Status: ok
+
+#2921
+; WAS: The 1993 bribery scandal of big builders is the ____ scandal. | Zenecon
+Q: Which Reagan-era scandal sold arms to Iran?
+A: Iran-Contra | Watergate | Teapot Dome | Abscam
+Src: https://en.wikipedia.org/wiki/Iran–Contra_affair
+Status: ok
+
+#2923
+; WAS: Who was Japan's first prime minister, on the 1000-yen note? | Hirobumi Ito
+Q: Whose face is on the US $100 bill?
+A: B. Franklin | G. Washington | A. Lincoln | T. Jefferson
+Src: https://en.wikipedia.org/wiki/Benjamin_Franklin
+Status: ok
+
+#2925
+; WAS: Which island is NOT one of the four Northern Territories? | Iriomote
+Q: Which islands did Britain and Argentina fight over in 1982?
+A: Falklands | Shetlands | Orkneys | Hebrides
+Src: https://en.wikipedia.org/wiki/Falklands_War
+Status: ok
+
 #2935
 ; WAS: What is the medical and pension plan of civil servants called? | Kyosai
 Q: Which US health program covers people aged 65 and over?
@@ -10549,6 +10598,55 @@ Status: ok
 Q: Which British prime minister was called "the Iron Lady"?
 A: M. Thatcher | Golda Meir | Indira Gandhi | Benazir Bhutto
 Src: https://en.wikipedia.org/wiki/Margaret_Thatcher
+Status: ok
+
+#2960
+; WAS: In the Lockheed scandal, what were "peanuts"? | Cash
+Q: Who followed Thatcher as UK prime minister in 1990?
+A: John Major | Neil Kinnock | M. Heseltine | Tony Blair
+Src: https://en.wikipedia.org/wiki/John_Major
+Status: ok
+
+#2962
+; WAS: Who was the first woman Speaker of Japan's lower house? | Takako Doi
+Q: Who became the first woman Speaker of the Commons in 1992?
+A: Betty Boothroyd | S. Williams | M. Beckett | Edwina Currie
+Src: https://en.wikipedia.org/wiki/Betty_Boothroyd
+Status: ok
+
+#2963
+; WAS: What is a joint public-private business called in Japan? | Third sector
+Q: Who became Speaker of the US House in January 1995?
+A: Newt Gingrich | Tom Foley | Bob Dole | Dick Armey
+Src: https://en.wikipedia.org/wiki/Newt_Gingrich
+Status: ok
+
+#2964
+; WAS: What is an elite-track ministry official called? | Career
+Q: What is the upper house of the UK Parliament?
+A: House of Lords | Senate | House of Peers | Upper Commons
+Src: https://en.wikipedia.org/wiki/House_of_Lords
+Status: ok
+
+#2968
+; WAS: Which agency puts out the yearly Economic White Paper? | Econ. Planning
+Q: Which UK minister presents the yearly Budget?
+A: Chancellor | Home Secretary | Foreign Sec. | Lord Chancellor
+Src: https://en.wikipedia.org/wiki/Chancellor_of_the_Exchequer
+Status: ok
+
+#2969
+; WAS: In Prof. Miyazaki's book, what is the post-bubble slump called? | Compound slump
+Q: Which crash of October 1987 is called "Black ____"?
+A: Monday | Friday | Tuesday | Thursday
+Src: https://en.wikipedia.org/wiki/Black_Monday_(1987)
+Status: ok
+
+#2971
+; WAS: America's two big parties are the Democrats and the...? | Republicans
+Q: What animal stands for the US Democratic Party?
+A: Donkey | Elephant | Eagle | Bull
+Src: https://en.wikipedia.org/wiki/Donkey
 Status: ok
 
 #2980
@@ -10619,6 +10717,27 @@ Status: ok
 Q: What was Reagan's Strategic Defense Initiative nicknamed?
 A: Star Wars | Star Trek | Moonshot | Sky Shield
 Src: https://en.wikipedia.org/wiki/Strategic_Defense_Initiative
+Status: ok
+
+#3017
+; WAS: Japan's sales tax is 3%, but 4.5% on which item? | Cars
+Q: Which tax caused riots in London in 1990?
+A: Poll tax | VAT | Income tax | Window tax
+Src: https://en.wikipedia.org/wiki/Poll_tax_riots
+Status: ok
+
+#3020
+; WAS: Which Japanese prime minister studied at the Sorbonne? | Saionji
+Q: Which US president was elected four times?
+A: F. Roosevelt | T. Roosevelt | W. Wilson | H. Truman
+Src: https://en.wikipedia.org/wiki/Franklin_D._Roosevelt
+Status: ok
+
+#3021
+; WAS: Which 1954 scandal led to the justice minister's veto? | Shipbuilding
+Q: Which 1920s US bribery scandal involved oil reserves?
+A: Teapot Dome | Watergate | Abscam | Iran-Contra
+Src: https://en.wikipedia.org/wiki/Teapot_Dome_scandal
 Status: ok
 
 #3026
@@ -10710,6 +10829,48 @@ Status: ok
 Q: Where did Bill Clinton study as a Rhodes Scholar?
 A: Oxford | Cambridge | Harvard | Yale
 Src: https://en.wikipedia.org/wiki/Bill_Clinton
+Status: ok
+
+#3058
+; WAS: What is the Defense Agency's white paper called? | Japan's Defense
+Q: Which Western military alliance was formed in 1949?
+A: NATO | SEATO | Warsaw Pact | CENTO
+Src: https://en.wikipedia.org/wiki/NATO
+Status: ok
+
+#3059
+; WAS: Which of these is a real Japanese futures commodity? | Kanmon azuki
+Q: On which New York street is the Stock Exchange?
+A: Wall Street | Broadway | Fifth Avenue | Park Avenue
+Src: https://en.wikipedia.org/wiki/New_York_Stock_Exchange
+Status: ok
+
+#3061
+; WAS: Which scandal happened under President Nixon in 1972? | Watergate
+Q: Who was Bill Clinton's first Secretary of State?
+A: W. Christopher | M. Albright | James Baker | Colin Powell
+Src: https://en.wikipedia.org/wiki/Warren_Christopher
+Status: ok
+
+#3063
+; WAS: Which country is written "Etsunan" in kanji? | Vietnam
+Q: Which city was renamed Ho Chi Minh City in 1976?
+A: Saigon | Hanoi | Hue | Da Nang
+Src: https://en.wikipedia.org/wiki/Ho_Chi_Minh_City
+Status: ok
+
+#3066
+; WAS: The bourse ends the year with Dainokai. What opens it? | Daihakkai
+Q: Which famous US stock index tracks 30 big companies?
+A: Dow Jones | S&P 500 | Nasdaq | Nikkei
+Src: https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average
+Status: ok
+
+#3068
+; WAS: In which Tokyo ward is UNICEF's Japan office? | Minato
+Q: In which French city does the European Parliament sit?
+A: Strasbourg | Paris | Lyon | Marseille
+Src: https://en.wikipedia.org/wiki/European_Parliament
 Status: ok
 
 ; ---- Literature & history ----
