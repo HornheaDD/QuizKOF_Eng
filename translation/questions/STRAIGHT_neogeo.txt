@@ -297,6 +297,102 @@ A: Power Wave | Tiger Kick | Zanretsuken | Kogetsuzan
 Q: In the Fatal Fury anime, who voiced Terry?
 A: Nikki | Pepper | Mint | Menthol
 
+#3392
+; JP: ＳＮＫサウンドチームの名前は？ | 新世界楽曲雑技団 / ＺＵＮＴＡＴＡ / ゲーマデリック / ネオジオ楽団
+; K
+Q: What is the name of SNK's sound team?
+A: Shinsekai | Zuntata | Gamadelic | Neo-Geo Band
+
+#3393
+; JP: ＳＮＫ開発ビルはどこにある？ | 大阪 / 名古屋 / 東京 / 熱海
+; K
+Q: Where is SNK's development building?
+A: Osaka | Nagoya | Tokyo | Atami
+
+#3394
+; JP: 「餓狼ＳＰ」のダック・キングの　ペットといえば？ | ひよこ / にわとり / へび / ねこ
+; K
+Q: In Fatal Fury Special, what is Duck King's pet?
+A: A chick | A chicken | A snake | A cat
+
+#3395
+; JP: 次の技のうち、溜め系のコマンドを使うものは？ | 超裂破弾 / ホイールキック / 虎煌拳 / パワーウェーブ
+; K
+Q: Which of these moves uses a charge command?
+A: Cho Reppa Dan | Wheel Kick | Ko-Oh Ken | Power Wave
+
+#3396
+; JP: 「龍虎の拳」の特徴的なゲームシステムの一つは、次のうちどれ？ | 気力ゲージ / 怒りゲージ / 弾き返し / 自爆
+; K
+Q: Which is a signature system of Art of Fighting?
+A: Spirit gauge | Rage gauge | Reflect | Self-destruct
+
+#3397
+; JP: 「サムライスピリッツ」の最終ボスの名前は？ | 天草四郎時貞 / 由比正雪 / 細川ガラシャ / 明智光秀
+; K
+Q: Who is the final boss of Samurai Shodown?
+A: Amakusa | Yui Shosetsu | Hosokawa Gracia | Akechi M.
+
+#3398
+; JP: 「餓狼伝説」の特徴的なゲームシステムの一つは、次のうちどれ？ | 協力プレイ / 怒りゲージ / 超必殺技 / ズーム
+; K
+Q: Which is one of Fatal Fury's signature game systems?
+A: Co-op play | Rage gauge | Super moves | Zoom
+
+#3399
+; JP: 次のうち、最も必殺技の多いキャラクターは？ | 服部半蔵 / 覇王丸 / シャルロット / 王虎
+; K
+Q: Which of these fighters has the most special moves?
+A: Hanzo | Haohmaru | Charlotte | Wan-Fu
+
+#3400
+; JP: 次のうち、「餓狼ＳＰ」で不知火舞がしゃべる台詞は？ | 日本一！ / よゆうッチ！ / おしおきよ！ / 闇に滅せよ！
+; K
+Q: In Fatal Fury Special, which line does Mai Shiranui say?
+A: Nippon ichi! | Yoyuutchi! | Oshioki yo! | Vanish in dark!
+
+#3401
+; JP: 「ワーヒーＪＥＴ」で、ジャンヌが持っている必殺技は次のうちどれ？ | ファイアーバード / 烈光斬 / タイガーパンチ / ブリザードブレス
+; K
+Q: In World Heroes Jet, which special move does Jeanne have?
+A: Fire Bird | Rekkozan | Tiger Punch | Blizzard Breath
+
+#3402
+; JP: 「ワーヒーＪＥＴ」でフウマに新しく加わった必殺技は次のうちどれ？ | 爆裂究極拳 / 忍法光輪渦斬 / 百裂蹴 / イヅナ斬り
+; K
+Q: In World Heroes Jet, which special move is new for Fuuma?
+A: Bakuretsu Kyuku | Korin Kazan | Hyakuretsu Kick | Izuna Slash
+
+#3403
+; JP: 「ワーヒーＪＥＴ」で登場するフットボーラー姿の巨体の持ち主は？ | Ｊ・マックス / マッスルパワー / エリック / ラスプーチン
+; K
+Q: In World Heroes Jet, who is the giant in football gear?
+A: J. Max | Muscle Power | Eric | Rasputin
+
+#3404
+; JP: ゲーメスト連載の漫画「龍虎の拳２」の作画を担当するのは？ | 天獅子悦也 / 石井ぜんじ / いずなよしつね / るりあ０４６
+; R
+Q: Who draws Gamest's "Art of Fighting 2" manga?
+A: Etsuya Amajishi | Zenji Ishii | Y. Izuna | Ruria 046
+
+#3405
+; JP: 月刊「コミックボンボン」に掲載　された「龍虎の拳」の作者は？ | ゴッセージ / 天獅子悦也 / 彩花みん / 小林象念
+; R
+Q: Who drew Comic BomBom's "Art of Fighting" manga?
+A: Gossage | Etsuya Amajishi | Min Ayahana | S. Kobayashi
+
+#3406
+; JP: 月刊「コミックボンボン」に掲載　された「餓狼伝説２」の作者は？ | 細井雄二 / 太井雄二 / 堀井雄二 / 高井雄二
+; R
+Q: Who drew Comic BomBom's "Fatal Fury 2" manga?
+A: Yuji Hosoi | Yuji Futoi | Yuji Horii | Yuji Takai
+
+#3407
+; JP: 「デラックスボンボン」連載中の　「サムライスピリッツ」の作者は？ | 島本和彦 / ゆうきまさみ / あだち充 / 高橋留美子
+; R
+Q: Who draws Deluxe BomBom's "Samurai Spirits" manga?
+A: K. Shimamoto | Masami Yuki | Mitsuru Adachi | R. Takahashi
+
 #3408
 ; JP: 「龍虎の拳２」リョウのステージで馬は何頭いる？ | １ / ２ / ３ / なし
 ; K
@@ -489,6 +585,102 @@ A: Granddaughter | Daughter | Niece | Cousin
 Q: In Art of Fighting 2, which gang did Jack once lead?
 A: Black Cats | Black Tigers | Blackbirds | Black Dolls
 
+#3440
+; JP: 「龍虎の拳２」でジョンの軍人時代の命の恩人といわるのは？ | ジェームス / ジョーンズ / ジョージ / ショーン
+; K
+Q: In Art of Fighting 2, who saved John's life in the army?
+A: James | Jones | George | Sean
+
+#3441
+; JP: 「龍虎の拳２」のキングの弟の名前は？ | ジャン / アルフレッド / マイケル / カルキン
+; K
+Q: In Art of Fighting 2, what is King's younger brother called?
+A: Jan | Alfred | Michael | Culkin
+
+#3442
+; JP: 「サムライスピリッツ」で、千両　狂四郎の父親の名前は？ | 千両狂四郎 / 千両玉三郎 / 千両妻三郎 / 千両役者
+; K
+Q: In Samurai Shodown, what is Kyoshiro Senryo's father called?
+A: Kyoshiro | Tamasaburo | Tsumasaburo | Senryo Yakusha
+
+#3443
+; JP: 「サムライスピリッツ」で橘右京が蝕まれる病いの名前は？ | 肺病 / 痛風 / 黒死病 / 赤痢
+; K
+Q: In Samurai Shodown, which illness eats away at Ukyo?
+A: Tuberculosis | Gout | Black Death | Dysentery
+
+#3444
+; JP: 「ワーヒー２」の登場プレイヤー数は？ | １４人 / １５人 / ２０人 / ３人
+; K
+Q: How many fighters are in World Heroes 2?
+A: 14 | 15 | 20 | 3
+
+#3445
+; JP: ネオジオ第１０弾、パズルゲームのタイトルは[?][?]キッド？ | ジョイジョイ / ジェイジェイ / ジャイジャイ / シャイシャイ
+; K
+Q: Neo-Geo game no. 10 is the puzzler ____ Kid.
+A: Joy Joy | Jay Jay | Jai Jai | Shai Shai
+
+#3446
+; JP: 「龍虎の拳」のＣＭにでていたアイドルといえば？ | 晴山ミキ / 千葉麗子 / 牧瀬里穂 / 瀬戸朝香
+; R
+Q: Which idol appeared in the Art of Fighting TV ad?
+A: Miki Hareyama | Reiko Chiba | Riho Makise | Asaka Seto
+
+#3447
+; JP: テリー・ボガードの技でキャンセルできないのは次のうちどれ？ | ストレート / スライドキック / ボディーブロー / しゃがみジャブ
+; K
+Q: Which of Terry Bogard's moves can't be canceled?
+A: Straight | Slide kick | Body blow | Crouch jab
+
+#3448
+; JP: ジョー・東の技で、キャンセルする技は次のうちどれ？ | ミドルキック / 後ろ回し蹴り / ストレート / 飛び膝蹴り
+; K
+Q: Which of Joe Higashi's moves can be canceled?
+A: Middle kick | Spin kick | Straight | Flying knee
+
+#3449
+; JP: キム・カッファンが持っている技で正しいのは、次のうちどれ？ | 半月斬 / 弧月斬 / 飛翔拳 / 飛燕疾風脚
+; K
+Q: Which of these moves does Kim Kaphwan really have?
+A: Hangetsuzan | Kogetsuzan | Hishoken | Hien Shippu
+
+#3450
+; JP: 「餓狼ＳＰ」の超必殺技の得点は？ | ２５００ / １５００ / ３５００ / ４５００
+; K
+Q: In Fatal Fury Special, how many points is a super move worth?
+A: 2500 | 1500 | 3500 | 4500
+
+#3451
+; JP: 「餓狼ＳＰ」タン・フー・ルーの　基本技で、次のうち正しいのは？ | 釘脚 / 落掌打 / 発勁 / 金的蹴
+; K
+Q: Which is a real basic move of FFS's Tung Fu Rue?
+A: Teikyaku | Rakushoda | Hakkei | Kinteki-geri
+
+#3452
+; JP: 「サムライスピリッツ」ガルフォードが連れている犬の名前は？ | パピー / ヤマト / ポチ / ママハハ
+; K
+Q: In Samurai Shodown, what is Galford's dog called?
+A: Poppy | Yamato | Pochi | Mamahaha
+
+#3453
+; JP: 「ワーヒー２」の特徴的なゲーム　システムの一つは次のうちどれ？ | 投げ返し / 怒りゲージ / 気力ゲージ / ライン移動
+; K
+Q: Which is one of World Heroes 2's signature game systems?
+A: Throw reversal | Rage gauge | Spirit gauge | Line moving
+
+#3454
+; JP: 「サムライスピリッツ」で投げられないキャラクターはどれ？ | アースクェイク / 覇王丸 / ナコルル / 天草四郎時貞
+; K
+Q: In Samurai Shodown, which fighter can't be thrown?
+A: Earthquake | Haohmaru | Nakoruru | Amakusa
+
+#3455
+; JP: 「サムライスピリッツ」の海外版の題名は「ＳＡＭＵＲＡＩ[?][?]」？ | ＳＨＯＤＯＷＮ / ＳＰＩＲＩＴＳ / ＤＡＭＡＳＨＩＩ / ＨＡＲＴ
+; K
+Q: Samurai Spirits' overseas title is "Samurai ____".
+A: Shodown | Spirits | Damashii | Hart
+
 #3456
 ; JP: ネオジオ、アメフトゲームのソフト名は「フットボール[?][?]」？ | フレンジー / フレンズ / エキサイト / ダイナマイト
 ; K
@@ -585,6 +777,102 @@ A: Gamest | Famitsu | Famimaga | Haoh
 Q: In Fatal Fury Special, who is the tallest fighter?
 A: Big Bear | Krauser | Geese | Lawrence
 
+#3472
+; JP: 「サムライスピリッツ」で設定上、最も長身を誇る剣士は？ | タムタム / アースクェイク / 王虎 / 覇王丸
+; K
+Q: In Samurai Shodown, who is officially tallest?
+A: Tam Tam | Earthquake | Wan-Fu | Haohmaru
+
+#3473
+; JP: 「龍虎の拳２」の登場人物の中で　設定上、最も長身を誇るのは？ | ミッキー / Ｍｒ．ＢＩＧ / ギース / クラウザー
+; K
+Q: In Art of Fighting 2, who is officially tallest?
+A: Micky | Mr. Big | Geese | Krauser
+
+#3474
+; JP: 「龍虎の拳２」の登場人物の中で　設定上、最も年齢が若いのは？ | ユリ / キング / リョウ / 不知火　舞
+; K
+Q: In Art of Fighting 2, who is officially youngest?
+A: Yuri | King | Ryo | Mai Shiranui
+
+#3475
+; JP: 「餓狼ＳＰ」の登場人物の中で設定上、最も年齢が若いのは？ | 不知火　舞 / アンディー / キム・カッファン / ジョー・東
+; K
+Q: In Fatal Fury Special, who is officially youngest?
+A: Mai Shiranui | Andy | Kim Kaphwan | Joe Higashi
+
+#3476
+; JP: ネオジオの次のキャラクターの中で設定上、最も年齢が高いのは？ | 山田十平衛 / タン・フー・ルー / リー・パイロン / タクマ
+; K
+Q: Which of these Neo-Geo fighters is officially the oldest?
+A: Jubei Yamada | Tung Fu Rue | Lee Pai Long | Takuma
+
+#3477
+; JP: ネオジオのキャラの中で設定上、　最も体重が重いのは？ | アースクェイク / タムタム / ビッグベア / ジャック
+; K
+Q: Which Neo-Geo fighter is officially the heaviest?
+A: Earthquake | Tam Tam | Big Bear | Jack
+
+#3478
+; JP: 不知火　舞のバストのサイズをあてましょう！ | ８５ / ８２ / ８０ / ９２
+; K
+Q: Guess Mai Shiranui's bust size! (cm)
+A: 85 | 82 | 80 | 92
+
+#3479
+; JP: ナコルルのバストのサイズはいくつかな？ | ７３ / ７５ / ７８ / ８２
+; K
+Q: What is Nakoruru's bust size? (cm)
+A: 73 | 75 | 78 | 82
+
+#3480
+; JP: 「龍虎の拳２」の挑発で”かかってこぬか！”というのは誰？ | タクマ / リー・パイロン / キング / テムジン
+; K
+Q: In Art of Fighting 2, who taunts "Come and get it!"?
+A: Takuma | Lee Pai Long | King | Temjin
+
+#3481
+; JP: 「龍虎の拳２」の挑発で、“こっちこっち！”というのは？ | ユリ / キング / テムジン / ジャック
+; K
+Q: In Art of Fighting 2, who taunts "Over here, over here!"?
+A: Yuri | King | Temjin | Jack
+
+#3482
+; JP: 「龍虎の拳２」の挑発で、“ひょっひょっひょっ・・！”と笑うのは？ | リーパイロン / テムジン / キング / ギース
+; K
+Q: In Art of Fighting 2, who laughs "Hyo-hyo-hyo!" as a taunt?
+A: Lee Pai Long | Temjin | King | Geese
+
+#3483
+; JP: 「龍虎の拳２」で，ユリの挑発の　アクションは次のうちどれ？ | お尻をたたく / 投げキス / 抱きつき / 怒りだす
+; K
+Q: In Art of Fighting 2, what does Yuri do for her taunt?
+A: Slaps her rear | Blows a kiss | Hugs | Gets angry
+
+#3484
+; JP: キングのバストのサイズをあてて　みて！ | ８６ / ８８ / ８０ / ７８
+; K
+Q: Take a guess at King's bust size! (cm)
+A: 86 | 88 | 80 | 78
+
+#3485
+; JP: リーパイロンが着ている服に書かれている文字は？ | 申 / 由 / 甲 / 伸
+; R
+Q: Which kanji is written on Lee Pai Long's clothes?
+A: {jp:申} | {jp:由} | {jp:甲} | {jp:伸}
+
+#3486
+; JP: 「餓狼ＳＰ」ギース面のＢＧＭ名は「ギースに[?][?]」？ | しょうゆ / はさみ / 日の丸 / はかま
+; R
+Q: In Fatal Fury Special, Geese's stage music is "Geese ni ____".
+A: Shoyu | Hasami | Hinomaru | Hakama
+
+#3487
+; JP: クラウザーの当て身投げ、弱と強の差は？ | 攻撃力 / 硬直時間 / 得点 / なし
+; K
+Q: How do Krauser's weak and strong counter throws differ?
+A: Power | Recovery time | Points | None
+
 #3488
 ; JP: 「龍虎の拳２」ギースのデッドリーレイブで最後に放つ技は？ | 気を込めた掌底 / 気を込めた裏拳 / 烈風拳 / 飛<d60>日輪斬
 ; K
@@ -680,4 +968,100 @@ A: 2 | 3 | 1 | None
 ; K
 Q: In Art of Fighting 2, how many people stand in Mickey's ring?
 A: 2 | 3 | 1 | None
+
+#3504
+; JP: 「龍虎の拳２」ジャックのステージに登場しているバーの名前は？ | マック / ロック / ジャックナイフ / 黒猫
+; K
+Q: In Art of Fighting 2, what is the bar in Jack's stage called?
+A: Mac | Rock | Jackknife | Black Cat
+
+#3505
+; JP: 「サムスピ」シャルロットが住んでいた屋敷はパリ郊外[?][?]の森近く？ | ブローニュ / ラ・ロシェル / ムーラン / アヴィニョン
+; K
+Q: Charlotte's mansion is by which forest near Paris?
+A: Boulogne | La Rochelle | Moulins | Avignon
+
+#3506
+; JP: 「ジョイジョイキッド」「龍虎の拳２」の総メガ数を足すといくつ？ | ２００ / ２５５ / ２０３ / １０２
+; K
+Q: What is the total megs of Joy Joy Kid plus Art of Fighting 2?
+A: 200 | 255 | 203 | 102
+
+#3507
+; JP: 次のソフトのうち、一番早く発売　されたのは？ | マジシャンロード / ワーヒー２ / 餓狼伝説 / 龍虎の拳
+; K
+Q: Which of these games came out first?
+A: Magician Lord | World Heroes 2 | Fatal Fury | Art of Fighting
+
+#3508
+; JP: 次のうち、「龍虎の拳」のＣＭで　使われたロケ地は？ | 羽田 / バリ島 / 香港 / 軽井沢
+; R
+Q: Where was the Art of Fighting TV ad filmed?
+A: Haneda | Bali | Hong Kong | Karuizawa
+
+#3509
+; JP: 次の「サムスピ」のキャラの中で、一番前進速度が速いのは？ | ナコルル / 天草四郎時貞 / 服部半蔵 / タムタム
+; K
+Q: In Samurai Shodown, who walks forward the fastest?
+A: Nakoruru | Amakusa | Hanzo | Tam Tam
+
+#3510
+; JP: 次の「サムスピ」のキャラの中で、一番後退速度が速いのは？ | 天草四郎時貞 / ナコルル / 覇王丸 / ガルフォード
+; K
+Q: In Samurai Shodown, who walks backward the fastest?
+A: Amakusa | Nakoruru | Haohmaru | Galford
+
+#3511
+; JP: 「サムスピ」の幻庵の武器有・垂直ジャンプ＋ＡＢボタンで出る技は？ | ぐる掻きぐる掻き / ケケケ闇飛びつき / ケケケすくい / 跳ねケ闇掻き
+; K
+Q: In SamSho, what is armed Gen-an's straight jump + AB?
+A: Guru Kaki Kaki | Keke Yami Tobi | Keke Sukui | Hane Kaki
+
+#3512
+; JP: 「サムスピ」で覇王丸の弧月斬と同じコマンドで出るのは次のどの技？ | 肉転突き / レムラムツベ / モズ落とし / 回天曲舞
+; K
+Q: In SamSho, which move uses the Kogetsuzan command?
+A: Nikuten Tsuki | Remuramutsube | Mozu Otoshi | Kaiten Kyokubu
+
+#3513
+; JP: 次の中で「サムスピ」の千両狂死郎が武器無しでも出せる必殺技は？ | 火炎曲舞 / 回天曲舞 / 血煙曲輪 / 羽尾獅子
+; K
+Q: In SamSho, which Kyoshiro move works unarmed?
+A: Kaen Kyokubu | Kaiten Kyokubu | Chikemuri | Hao Jishi
+
+#3514
+; JP: 「サムスピ」の次のキャラの中で、一番対空時間が長いのは？ | 千両狂死郎 / ガルフォード / タムタム / 橘右京
+; K
+Q: In SamSho, who stays in the air longest?
+A: Kyoshiro | Galford | Tam Tam | Ukyo
+
+#3515
+; JP: 「サムスピ」の次のキャラのうちで最も怒りっぽいのは？ | 天草四郎時貞 / 王虎 / 覇王丸 / アースクェイク
+; K
+Q: In SamSho, who gets angry the fastest?
+A: Amakusa | Wan-Fu | Haohmaru | Earthquake
+
+#3516
+; JP: 「サムスピ」の問題。次のうち一番攻撃力が高く設定されている技は？ | 八相発破（弱） / モズ落とし（強） / 奥義・弧月斬 / 弧月斬
+; K
+Q: In SamSho, which of these moves does the most damage?
+A: Hasso Happa (L) | Mozu Otoshi (H) | Ougi Kogetsuzan | Kogetsuzan
+
+#3517
+; JP: 「サムスピ」の問題。王虎の武器無し中斬り操作で行う投げ技は？ | 壁打投 / 尾骨撃砕 / 尻潰し / 頭蓋落砕
+; K
+Q: In SamSho, what is unarmed Wan-Fu's medium throw?
+A: Hekidato | Biko Gekisai | Shiri Tsubushi | Zugai Rakusai
+
+#3518
+; JP: 「餓狼ＳＰ」アクセル・ホークの弱スマッシュボンバーの溜め時間は？ | ０．７５秒 / ０．８５秒 / １．０５秒 / ０．９５秒
+; K
+Q: In FFS, how long is Axel's weak Smash Bomber charge?
+A: 0.75 s | 0.85 s | 1.05 s | 0.95 s
+
+#3519
+; JP: 「餓狼ＳＰ」ローレンス・ブラッドの超必殺技のコマンド数は？ | ８ / ７ / ６ / ９
+; K
+Q: In FFS, how many inputs is Laurence's super move?
+A: 8 | 7 | 6 | 9
 

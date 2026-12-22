@@ -1116,11 +1116,46 @@ A: Terry Bogard | Andy Bogard | Joe Higashi | Geese Howard
 Src: https://en.wikipedia.org/wiki/Terry_Bogard
 Status: ok
 
+#3404
+; WAS: Who draws Gamest's "Art of Fighting 2" manga? | Etsuya Amajishi
+Q: Which bubble-popping Taito puzzler hit the Neo-Geo in 1994?
+A: Puzzle Bobble | Puzzle De Pon | Columns | Tetris
+Src: https://en.wikipedia.org/wiki/Puzzle_Bobble
+Status: ok
+
+#3405
+; WAS: Who drew Comic BomBom's "Art of Fighting" manga? | Gossage
+Q: In "Magician Lord", what is the young wizard hero called?
+A: Elta | Gal | Merlin | Kain
+Src: https://en.wikipedia.org/wiki/Magician_Lord
+Status: ok
+
+#3406
+; WAS: Who drew Comic BomBom's "Fatal Fury 2" manga? | Yuji Hosoi
+Q: In Data East's "Windjammers", what do players throw?
+A: Flying disc | Dodgeball | Ring | Shuriken
+Src: https://en.wikipedia.org/wiki/Windjammers_(video_game)
+Status: ok
+
+#3407
+; WAS: Who draws Deluxe BomBom's "Samurai Spirits" manga? | K. Shimamoto
+Q: In SNK's "King of the Monsters", who fights?
+A: Kaiju | Wrestlers | Robots | Ninjas
+Src: https://en.wikipedia.org/wiki/King_of_the_Monsters_(video_game)
+Status: ok
+
 #3420
 ; WAS: In Samurai Shodown, Kyoshiro's style is ____-Style Kabuki. | Dance-Fight
 Q: The Neo-Geo intro says "MAX 330 MEGA, ____ SPEC."
 A: PRO-GEAR | HYPER-GEAR | ULTRA-GEAR | MEGA-GEAR
 Src: https://en.wikipedia.org/wiki/Neo_Geo_(system)
+Status: ok
+
+#3446
+; WAS: Which idol appeared in the Art of Fighting TV ad? | Miki Hareyama
+Q: Which sport is SNK's "Super Sidekicks" about?
+A: Soccer | Baseball | Hockey | Basketball
+Src: https://en.wikipedia.org/wiki/Super_Sidekicks
 Status: ok
 
 #3458
@@ -1158,6 +1193,20 @@ A: Rugal | Geese | Krauser | Mr. Big
 Src: https://en.wikipedia.org/wiki/Rugal_Bernstein
 Status: ok
 
+#3485
+; WAS: Which kanji is written on Lee Pai Long's clothes? | {jp:申}
+Q: In "Blue's Journey", what is the hero called?
+A: Blue | Raguy | Pink | Daruma
+Src: https://en.wikipedia.org/wiki/Blue's_Journey
+Status: ok
+
+#3486
+; WAS: In Fatal Fury Special, Geese's stage music is "Geese ni ____". | Shoyu
+Q: In which city do the Bogard brothers fight in Fatal Fury?
+A: South Town | Metro City | Hope Town | Mad City
+Src: https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters
+Status: ok
+
 #3489
 ; WAS: Who of the Sotoba Komachi troupe voiced Geese in FF Special? | K. Namase
 Q: In Fatal Fury, which crime boss rules South Town?
@@ -1170,6 +1219,13 @@ Status: ok
 Q: Which KOF was the first to let you pick your own teammates?
 A: KOF '95 | KOF '94 | KOF '96 | KOF '97
 Src: https://en.wikipedia.org/wiki/The_King_of_Fighters_%2795 (Team Edit)
+Status: ok
+
+#3508
+; WAS: Where was the Art of Fighting TV ad filmed? | Haneda
+Q: In SNK's "Top Hunter", who are the two heroes?
+A: Roddy & Cathy | Joe & Mac | Billy & Jimmy | Ken & Ryu
+Src: https://en.wikipedia.org/wiki/Top_Hunter
 Status: ok
 
 ; ---- Movies tier 1 (#2160-#2287): Japanese films, actors and directors, Japan-only details
