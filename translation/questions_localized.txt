@@ -1908,6 +1908,27 @@ A: Ford | GM | Chrysler | AMC
 Src: https://en.wikipedia.org/wiki/Ford_Motor_Company
 Status: ok
 
+#2645
+; WAS: Which French driver was called "the Professor"? | Alain Prost
+Q: Which British driver won the 1976 F1 title by one point?
+A: James Hunt | Jackie Stewart | N. Mansell | John Watson
+Src: https://en.wikipedia.org/wiki/James_Hunt
+Status: ok
+
+#2649
+; WAS: Which driver did TV's Furutachi call a "moving chicane"? | G. Amati
+Q: Which BBC commentator is famed for his excited F1 calls?
+A: Murray Walker | James Hunt | Jackie Stewart | Martin Brundle
+Src: https://en.wikipedia.org/wiki/Murray_Walker
+Status: ok
+
+#2653
+; WAS: Who called Senna's fatal 1994 race on Japanese TV? | Miyake
+Q: Who was Ayrton Senna's Williams teammate in 1994?
+A: Damon Hill | David Coulthard | N. Mansell | Alain Prost
+Src: https://en.wikipedia.org/wiki/Damon_Hill
+Status: ok
+
 #2659
 ; WAS: Which expressway opened between Tokyo and Nagoya in 1969? | Tomei
 Q: NASCAR is a series for ____ car racing.
@@ -1999,6 +2020,55 @@ Status: ok
 Q: Chevrolet's 1957 two-door station wagon was the ____.
 A: Nomad | Bel Air | Swift | Jeep
 Src: https://en.wikipedia.org/wiki/Chevrolet_Nomad
+Status: ok
+
+#2721
+; WAS: When was the first Suzuka 8 Hours motorbike race? | 1978
+Q: Which race is called "The Great American Race"?
+A: Daytona 500 | Indy 500 | Brickyard 400 | Southern 500
+Src: https://en.wikipedia.org/wiki/Daytona_500
+Status: ok
+
+#2722
+; WAS: Which letters stand for Japan's motorcycle sports federation? | MFJ
+Q: What kind of racing does the NHRA run?
+A: Drag racing | Stock cars | IndyCar | Motocross
+Src: https://en.wikipedia.org/wiki/National_Hot_Rod_Association
+Status: ok
+
+#2723
+; WAS: How wide must a motocross course be at least? | 5 m
+Q: What does "TT" stand for in the Isle of Man TT?
+A: Tourist Trophy | Top Time | Twin Track | Team Trial
+Src: https://en.wikipedia.org/wiki/Isle_of_Man_TT
+Status: ok
+
+#2724
+; WAS: What is touring in a big group called in Japan? | Mass touring
+Q: Which South Dakota town hosts a huge yearly bike rally?
+A: Sturgis | Daytona | Laconia | Deadwood
+Src: https://en.wikipedia.org/wiki/Sturgis_Motorcycle_Rally
+Status: ok
+
+#2730
+; WAS: Suzuka, Kumamoto and Wako all have plants of which carmaker? | Honda
+Q: Which car company is based in Wolfsburg, Germany?
+A: Volkswagen | BMW | Porsche | Opel
+Src: https://en.wikipedia.org/wiki/Wolfsburg
+Status: ok
+
+#2731
+; WAS: Which legendary racer wrote "Gamushara 1500 km"? | Tojiro Ukiya
+Q: Which Scottish F1 champion was "the Flying Scot"?
+A: Jackie Stewart | Jim Clark | David Coulthard | Innes Ireland
+Src: https://en.wikipedia.org/wiki/Jackie_Stewart
+Status: ok
+
+#2732
+; WAS: Which racer is nicknamed "Dorikin" (Drift King)? | K. Tsuchiya
+Q: Which young driver won the 1995 NASCAR title?
+A: Jeff Gordon | Dale Jarrett | Rusty Wallace | Mark Martin
+Src: https://en.wikipedia.org/wiki/Jeff_Gordon
 Status: ok
 
 ; ---- Cars/Bikes tier 3 (#2736-#2783): Japanese firsts, roads, JDM models, CMs and TV -> Western motoring
@@ -2100,6 +2170,55 @@ A: Lexus LS400 | Cherokee Ltd | F1 car | Dakar Pajero
 Src: https://en.wikipedia.org/wiki/Toyota_UZ_engine
 Status: ok
 
+#2786
+; WAS: What was Honda's first three-wheeled commuter? | Stream
+Q: Which British maker built the three-wheeled Robin?
+A: Reliant | Austin | Morris | Triumph
+Src: https://en.wikipedia.org/wiki/Reliant_Robin
+Status: ok
+
+#2787
+; WAS: By 1993, which maker had won the Suzuka 8 Hours most? | Honda
+Q: Which Italian firm makes the Monster motorbike?
+A: Ducati | Aprilia | Moto Guzzi | Cagiva
+Src: https://en.wikipedia.org/wiki/Ducati_Monster
+Status: ok
+
+#2789
+; WAS: Which letters stand for Japan's drag racing association? | RRC
+Q: What is the fastest class in drag racing?
+A: Top Fuel | Funny Car | Pro Stock | Super Gas
+Src: https://en.wikipedia.org/wiki/Top_Fuel
+Status: ok
+
+#2791
+; WAS: Which Honda minibike began as a ride at the Tama Tech park? | Monkey
+Q: Which Honda bike is the best-selling motor vehicle ever?
+A: Super Cub | Gold Wing | CB750 | Monkey
+Src: https://en.wikipedia.org/wiki/Honda_Super_Cub
+Status: ok
+
+#2796
+; WAS: Which of these drivers never started an F1 race? | M. Kuwashima
+Q: Which American won the F1 world title in 1978?
+A: Mario Andretti | Phil Hill | Dan Gurney | Eddie Cheever
+Src: https://en.wikipedia.org/wiki/Mario_Andretti
+Status: ok
+
+#2798
+; WAS: Which idol shares an agency with racer Hideki Noda? | Reiko Chiba
+Q: Which driver inspired Cole Trickle in "Days of Thunder"?
+A: Tim Richmond | Dale Earnhardt | Darrell Waltrip | Bill Elliott
+Src: https://en.wikipedia.org/wiki/Days_of_Thunder
+Status: ok
+
+#2799
+; WAS: Which group sponsors Hideki Noda in F3000? | Alfee
+Q: What is the car that leads the field under caution called?
+A: Pace car | Lead car | Chase car | Flag car
+Src: https://en.wikipedia.org/wiki/Safety_car
+Status: ok
+
 ; ---- Cars/Bikes tier 4 (#2800-#2831): Japanese critics, F2/F3000, Suzuka 8 Hours, motor show, CMs and
 ; ---- Toyota ambulances -> Western motoring and racing
 #2802
@@ -2184,6 +2303,20 @@ Status: ok
 Q: In which year did Nigel Mansell win the F1 world title?
 A: 1992 | 1988 | 1989 | 1990
 Src: https://en.wikipedia.org/wiki/Nigel_Mansell
+Status: ok
+
+#2846
+; WAS: Who is the youngest ever All-Japan Trials champion? | T. Fujinami
+Q: Who won the AMA Supercross title from 1993 to 1995?
+A: Jeremy McGrath | Jeff Stanton | Damon Bradshaw | Mike LaRocco
+Src: https://en.wikipedia.org/wiki/Jeremy_McGrath
+Status: ok
+
+#2847
+; WAS: Who did NOT make a one-off entry in the 1976 Japanese GP? | K. Takahashi
+Q: Who won the first Indianapolis 500 in 1911?
+A: Ray Harroun | Barney Oldfield | Louis Chevrolet | Joe Dawson
+Src: https://en.wikipedia.org/wiki/Ray_Harroun
 Status: ok
 
 ; ---- Sports tier 1 (#0000-#0039): NPB, J.League, Japanese horse racing, sumo, judo and golf -> Western

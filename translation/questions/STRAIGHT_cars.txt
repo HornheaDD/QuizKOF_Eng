@@ -969,6 +969,102 @@ A: 3rd | 2nd | 4th | 101st
 Q: Which is the only Japanese maker supplying engines to Indy?
 A: Honda | Toyota | Nissan | Yanmar
 
+#2640
+; JP: ヨーロッパのツーリングカーレースで現在活躍中のイタリアの名車は？ | アルファ・ロメオ / フェラーリ / ランチア / アルファ・ベータ
+; K
+Q: Which Italian make now stars in European touring cars?
+A: Alfa Romeo | Ferrari | Lancia | Alfa Beta
+
+#2641
+; JP: インディでヒロ松下の祖父が創設者のメインスポンサーは？ | パナソニック / ソニー / アップル / ニキゴルフ
+; K
+Q: Hiro Matsushita's grandfather founded which Indy sponsor?
+A: Panasonic | Sony | Apple | Niki Golf
+
+#2642
+; JP: ラリー、耐久、Ｆ１で活躍する、　プジョーのシンボルマークは何？ | ブルーライオン / レッドタイガー / シルバーゴースト / イエローキャブ
+; K
+Q: What is the symbol of Peugeot?
+A: Blue lion | Red tiger | Silver ghost | Yellow cab
+
+#2643
+; JP: レース後、勝者がコースを一周する事を何という？ | ウイニング・ラン / ファースト・ラン / ウイング・ラン / イトー・ラン
+; K
+Q: What is the winner's lap around the track after a race called?
+A: Victory lap | First lap | Wing lap | Ito lap
+
+#2644
+; JP: レース後、表彰台で祝杯として、　開ける飲み物は？ | シャンペン / ビール / コーラ / ハイボール
+; K
+Q: What do winners open to celebrate on the podium?
+A: Champagne | Beer | Cola | Highball
+
+#2645
+; JP: プロフェッサーと呼ばれたフランス人ドライバーは？ | Ａ・プロスト / Ｊ・ビルヌーブ / Ｅ・コマス / Ｊ・アレジ
+; K - localized: repeats localized #2610
+Q: Which French driver was called "the Professor"?
+A: Alain Prost | J. Villeneuve | Erik Comas | Jean Alesi
+
+#2646
+; JP: Ｆ１史上初の６輪車を走らせた名門チームは？ | ティレル / ロータス / マクラーレン / ホンダ
+; K
+Q: Which great team ran F1's first six-wheeled car?
+A: Tyrrell | Lotus | McLaren | Honda
+
+#2647
+; JP: 鈴木亜久里が初めてＦ１フル参戦　した時にいたチームは？ | ザク・スピード / グフ・スピード / ドム・スピード / ジム・スピード
+; K
+Q: With which team did Aguri Suzuki do his first full F1 season?
+A: Zakspeed | Gouf Speed | Dom Speed | GM Speed
+
+#2648
+; JP: ’９４パシフィックＧＰの行われた岡山県のサーキットは？ | 英田 / 会田 / 合田 / 相田
+; C - distractors: the originals are other kanji spellings of "Aida"
+Q: At which Okayama circuit was the 1994 Pacific GP held?
+A: TI Aida | Mine | Tsukuba | Sugo
+
+#2649
+; JP: 次のうち、“動くシケイン”と古舘伊知郎に酷評されたのは誰？ | Ｊ・アマティ / Ｊ・Ｊ・レート / Ｙ・ダルマス / Ｇ・モルビデッリ
+; R
+Q: Which driver did TV's Furutachi call a "moving chicane"?
+A: G. Amati | J. J. Lehto | Yannick Dalmas | G. Morbidelli
+
+#2650
+; JP: 実際、ＷＲＣであるラリーは、次のうちどれ？ | １０００湖 / １００００湖 / １００湖 / スペリオル湖
+; K
+Q: Which of these is a real WRC rally?
+A: 1000 Lakes | 10000 Lakes | 100 Lakes | Lake Superior
+
+#2651
+; JP: ’９４Ｆ１ＧＰ第１戦が行われた国はどこ？ | ブラジル / 南アフリカ / 日本 / アメリカ
+; K
+Q: In which country was the first race of the 1994 F1 season?
+A: Brazil | South Africa | Japan | USA
+
+#2652
+; JP: Ｆ１マクラーレンホンダの監督を経て現在フェラーリにいる日本人は？ | 後藤 / 桜井 / 森脇 / 津川
+; K
+Q: Which Japanese ex-McLaren Honda chief is now at Ferrari?
+A: Osamu Goto | Sakurai | Moriwaki | Tsugawa
+
+#2653
+; JP: セナの死んだサンマリノＧＰで実況をやっていた人は？ | 三宅アナ / 古舘伊知郎 / 馬場アナ / 川端アナ
+; R
+Q: Who called Senna's fatal 1994 race on Japanese TV?
+A: Miyake | I. Furutachi | Baba | Kawabata
+
+#2654
+; JP: ’９４年現在、最も出走回数が多いドライバーは？ | Ｒ・パトレーゼ / 中嶋　悟 / Ａ・セナ / Ａ・アスカーリ
+; K
+Q: As of 1994, which driver has started the most F1 races?
+A: R. Patrese | S. Nakajima | Ayrton Senna | A. Ascari
+
+#2655
+; JP: ケン・ティレルの息子でティレルの現チーム監督といえば？ | ボブ / ケンジ / ケンゾー / ケニー
+; K
+Q: Who is Ken Tyrrell's son, now running the Tyrrell team?
+A: Bob | Kenji | Kenzo | Kenny
+
 ; ---- Cars/Bikes, tier 2 (2656-2719) ----
 #2656
 ; JP: ’９４Ｆ１ＧＰにフル参戦している唯一の日本人は？ | 片山右京 / 中島悟 / 鈴木亜久里 / 土屋圭市
@@ -1354,6 +1450,102 @@ A: A wanderer | A continent | A folk dance | A plain
 Q: As of 1994, what is the biggest engine in a Japanese car?
 A: 4500 cc | 4000 cc | 5000 cc | 4800 cc
 
+#2720
+; JP: トライアルでミスコースをすると、何点の減点？ | ５点 / １０点 / ３点 / ６点
+; K - unverified
+Q: In trials, how many points do you lose for going off course?
+A: 5 | 10 | 3 | 6
+
+#2721
+; JP: 鈴鹿８耐ロードレースが、初めて　行われたのはいつ？ | １９７８ / １９７６ / １９７９ / １１９２
+; R
+Q: When was the first Suzuka 8 Hours motorbike race?
+A: 1978 | 1976 | 1979 | 1192
+
+#2722
+; JP: 次のうち、日本モーターサイクル　スポーツ協会を表すものはどれ？ | ＭＦＪ / ＦＪＭ / ＭＪＦ / ＪＦＭ
+; R
+Q: Which letters stand for Japan's motorcycle sports federation?
+A: MFJ | FJM | MJF | JFM
+
+#2723
+; JP: モトクロスのコースに必要な道幅は最低何メートル？ | ５メートル / ８メートル / ３メートル / １１メートル
+; R - unverified
+Q: How wide must a motocross course be at least?
+A: 5 m | 8 m | 3 m | 11 m
+
+#2724
+; JP: 大勢でツーリングすることを何というでしょう？ | マス・ツーリング / ロス・ツーリング / ミス・ツーリング / デス・ツーリング
+; R
+Q: What is touring in a big group called in Japan?
+A: Mass touring | Loss touring | Miss touring | Death touring
+
+#2725
+; JP: Ｆ１パイロットのＪ・Ｊ・レートのＪ・Ｊのフィンランド読みは？ | ヤルキ・ヤルビ / ヤッテ・ヤルゼ / ヤルノ・ヤダヨ / ヤップ・ヤッペ
+; K
+Q: In Finnish, what does F1 driver J. J. Lehto's "J. J." stand for?
+A: Jyrki Jarvi | Jatte Jarse | Jarno Yadayo | Jappe Jappe
+
+#2726
+; JP: フェラーリチームのドライバーに、なったことがないのは次のうち誰？ | Ａ・セナ / Ｎ・マンセル / Ａ・プロスト / Ｉ・カペリ
+; K
+Q: Who never drove for Ferrari?
+A: Ayrton Senna | N. Mansell | Alain Prost | Ivan Capelli
+
+#2727
+; JP: ９０年、本ＧＰで同僚ピケと共に　１、２フィニッシュしたのは？ | Ｒ・モレノ / Ａ・ナニーニ / Ｒ・バリチェロ / Ａ・セナ
+; K
+Q: At the 1990 Japanese GP, who finished 1-2 with Piquet?
+A: R. Moreno | A. Nannini | R. Barrichello | Ayrton Senna
+
+#2728
+; JP: ９４年、ジョーダンチームが搭載　しているエンジンは？ | ハートＶ１０ / ムゲンＶ１０ / ジャッドＶ１０ / イルモアＶ１０
+; K
+Q: Which engine does the Jordan team use in 1994?
+A: Hart V10 | Mugen V10 | Judd V10 | Ilmor V10
+
+#2729
+; JP: トヨタセルシオのアメリカでの名前は何という？ | レクサス / ウィンダム / クラウン / アクセス
+; K
+Q: What is the Toyota Celsior called in America?
+A: Lexus | Windom | Crown | Access
+
+#2730
+; JP: 鈴鹿市、熊本市、和光市といえば、どの自動車メーカーの工場がある？ | ホンダ / トヨタ / マツダ / ニッサン
+; R
+Q: Suzuka, Kumamoto and Wako all have plants of which carmaker?
+A: Honda | Toyota | Mazda | Nissan
+
+#2731
+; JP: 「がむしゃら１５００ｋｍ」の著者として知られる伝説のレーサーは？ | 浮谷東次郎 / 生沢徹 / 星野一義 / 中嶋悟
+; R
+Q: Which legendary racer wrote "Gamushara 1500 km"?
+A: Tojiro Ukiya | Tetsu Ikuzawa | K. Hoshino | S. Nakajima
+
+#2732
+; JP: ドリキンの愛称で親しまれる、　　レーサーは誰？ | 土屋圭市 / 土屋桂一 / 土屋啓一 / 土屋圭以一
+; R - distractors: the originals are other kanji spellings of the same name
+Q: Which racer is nicknamed "Dorikin" (Drift King)?
+A: K. Tsuchiya | K. Hoshino | S. Nakajima | Aguri Suzuki
+
+#2733
+; JP: ブラジルのホセ・カルロス・パーチェサーキットの現在の呼び名は？ | アイルトン・セナ / ネルソン・ピケ / フィッテパルディ / Ｒ・バリチェロ
+; K - FIXED: the original says it was renamed "Ayrton Senna"; it is still Jose Carlos Pace, known as Interlagos
+Q: Brazil's Jose Carlos Pace circuit is better known as?
+A: Interlagos | Jacarepagua | Goiania | Estoril
+
+#2734
+; JP: 次のうち、フェラーリからエンジンを供給されたことのあるチームは？ | ミナルディー / ウィリアムズ / マクラーレン / アンデレアモーダ
+; K
+Q: Which team has used Ferrari engines?
+A: Minardi | Williams | McLaren | Andrea Moda
+
+#2735
+; JP: バリチェロ、グージェルミンの母国といえば？ | ブラジル / ベルギー / オランダ / モナコ
+; K
+Q: What is the home country of Barrichello and Gugelmin?
+A: Brazil | Belgium | Netherlands | Monaco
+
 
 ; ---- Cars/Bikes, tier 3 (2736-2783) ----
 #2736
@@ -1644,6 +1836,102 @@ A: Celsior | Cherokee Ltd | F1 car | Dakar Pajero
 Q: How many cylinders does the Honda NS400R have?
 A: 3 | 4 | 2 | 6
 
+#2784
+; JP: ネルソン・ピケが３度目のシリーズチャンピオンを獲得したのが何年？ | １９８７ / １９８８ / １９８９ / １９８６
+; K
+Q: In which year did Nelson Piquet win his third world title?
+A: 1987 | 1988 | 1989 | 1986
+
+#2785
+; JP: フェラーリ車のステアリングを作り続けるイタリアのメーカーは何？ | モモ / イタルボランテ / ナルディ / ヴィクトリア
+; K
+Q: Which Italian company has long made Ferrari steering wheels?
+A: Momo | Italvolanti | Nardi | Victoria
+
+#2786
+; JP: ホンダの３輪コミューター第一号は何でしょう？ | ストーム / モンスーン / ハリケーン / サイクロン
+; R - FIXED: the original says "Storm"; Honda's first three-wheeler was the Stream (1981)
+Q: What was Honda's first three-wheeled commuter?
+A: Stream | Monsoon | Hurricane | Cyclone
+
+#2787
+; JP: ９３年までの鈴鹿８耐で最多優勝　しているマシンのメーカーは？ | ホンダ / ヤマハ / スズキ / カワサキ
+; R
+Q: By 1993, which maker had won the Suzuka 8 Hours most?
+A: Honda | Yamaha | Suzuki | Kawasaki
+
+#2788
+; JP: トライアル競技でランナーアップと呼んでいた順位は何位？ | ２位 / ３位 / １位 / 最下位
+; K
+Q: In trials, which place was called "runner-up"?
+A: 2nd | 3rd | 1st | Last
+
+#2789
+; JP: 日本ドラッグレース協会を表すのは次のうちどれ？ | ＲＲＣ / ＲＲＡ / ＲＲＢ / ＲＲＺ
+; R
+Q: Which letters stand for Japan's drag racing association?
+A: RRC | RRA | RRB | RRZ
+
+#2790
+; JP: 鈴鹿サーキットのデグナコーナー　のデグナーは何からとった名前？ | ドライバーの名前 / 設計者の名前 / 数学用語 / 仏教用語
+; K
+Q: Who is Suzuka's Degner Curve named after?
+A: A rider | The designer | A math term | A Buddhist term
+
+#2791
+; JP: 初めはタマテックの遊技用バイクとして誕生した本田のミニバイクは？ | モンキー / ＣＢ５０Ｓ / カブ / ＮＳＲ
+; R
+Q: Which Honda minibike began as a ride at the Tama Tech park?
+A: Monkey | CB50S | Cub | NSR
+
+#2792
+; JP: ’９０年Ｆ１日本ＧＰでプロストとセナが接触した場所は？ | １コーナー / シケイン / １３０Ｒ / 逆バンク
+; K
+Q: Where did Prost and Senna collide at the 1990 Japanese GP?
+A: Turn 1 | Chicane | 130R | Reverse bank
+
+#2793
+; JP: イギリス人でタクシー運転手に催涙ガスをかけたＦ１ドライバーは？ | Ｂ・ガショー / Ｉ・カペリ / Ｎ・ラリーニ / Ｆ・バルバッツア
+; K
+Q: Which F1 driver sprayed CS gas at a London taxi driver?
+A: B. Gachot | Ivan Capelli | Nicola Larini | F. Barbazza
+
+#2794
+; JP: １９９０年日本ＧＰで、１、２　　フィニッシュしたチームは？ | ベネトン / マクラーレン / ウィリアムズ / フェラーリ
+; K
+Q: Which team finished 1-2 at the 1990 Japanese GP?
+A: Benetton | McLaren | Williams | Ferrari
+
+#2795
+; JP: 次のうち、ＷＲＣで大活躍した　　プジョーの４ＷＤの名車は？ | ２０５ターボ１６ / ２０５ターボ / ３０５ターボ / ３０５ターボ１６
+; K
+Q: Which Peugeot 4WD was a WRC star?
+A: 205 Turbo 16 | 205 Turbo | 305 Turbo | 305 Turbo 16
+
+#2796
+; JP: 次のうち、Ｆ１に一度も参戦した　ことのないドライバーは？ | 片山左京 / 桑島正美 / 高原敬武 / 星野一義
+; R - FIXED: the original's answer is Ukyo Katayama, an F1 regular; Kuwashima only practiced in 1976
+Q: Which of these drivers never started an F1 race?
+A: M. Kuwashima | Ukyo Katayama | N. Takahara | K. Hoshino
+
+#2797
+; JP: Ｆ１で’９４年シーズンにベネトンが使用したエンジンはどれ？ | Ｚｅｔｅｃ−Ｒ / Ｇｅｔｅｃ−Ｒ / Ｈｉｔｅｃ−Ｒ / Ｓｏｕｄｅ−Ｒ
+; K
+Q: Which engine did Benetton use in the 1994 F1 season?
+A: Zetec-R | Getec-R | Hitec-R | Soude-R
+
+#2798
+; JP: 次のうち、レーサー野田英樹と同じ芸能プロに所属するアイドルは？ | 千葉麗子 / 西野妙子 / 山口リエ / 西田ひかる
+; R
+Q: Which idol shares an agency with racer Hideki Noda?
+A: Reiko Chiba | Taeko Nishino | Rie Yamaguchi | Hikaru Nishida
+
+#2799
+; JP: 国際Ｆ３０００で活躍中の野田英樹をスポンサードするグループは？ | アルフィー / ＳＡＳ / ハウンド・ドッグ / Ｔ−ＢＯＬＡＮ
+; R
+Q: Which group sponsors Hideki Noda in F3000?
+A: Alfee | SAS | Hound Dog | T-BOLAN
+
 
 ; ---- Cars/Bikes, tier 4 (2800-2831) ----
 #2800
@@ -1837,4 +2125,100 @@ A: Peugeot | Lancia | Ford | Toyota
 ; K - Cooper T43/T51
 Q: Which team built the first mid-engined F1 car?
 A: Cooper | Lotus | Ferrari | BRM
+
+#2832
+; JP: Ｆ１史上最強のエンジン、コスワースＤＦＶは通算何勝を挙げた？ | １５５勝 / １０５勝 / ５５勝 / １７５勝
+; K
+Q: How many F1 wins did the great Cosworth DFV engine score?
+A: 155 | 105 | 55 | 175
+
+#2833
+; JP: １９７３年にスタートしたＷＲＣの初戦を制したチームは？ | アルピーヌ / ランチア / フォード / ポルシェ
+; K
+Q: Which team won the first WRC rally in 1973?
+A: Alpine | Lancia | Ford | Porsche
+
+#2834
+; JP: ＷＲＣ’８５年アルゼンチンで瀕死の重傷をおったラリーストは？ | Ａ・バタネン / Ｊ・カンクネン / Ｍ・アレン / Ｃ・サインツ
+; K
+Q: Which rally driver was badly hurt in Argentina in 1985?
+A: Ari Vatanen | J. Kankkunen | Markku Alen | Carlos Sainz
+
+#2835
+; JP: ル・マン２４時間レースで最高速度が記録されるストレートは？ | ユノディエール / サルテ / ミストラル / ポールリカール
+; K
+Q: On which Le Mans straight are the top speeds reached?
+A: Hunaudieres | Sarthe | Mistral | Paul Ricard
+
+#2836
+; JP: ’９２年のＦ１王者Ｎ・マンセルの初勝利はデビューから何戦目？ | ７２ / ９５ / １２ / ３０
+; K
+Q: In which race did 1992 champion Mansell get his first win?
+A: 72nd | 95th | 12th | 30th
+
+#2837
+; JP: 故アイルトン・セナの弟の名前は？ | レオナルド / ミルトン / スティーブ / マウロ
+; K
+Q: What is the late Ayrton Senna's brother called?
+A: Leonardo | Milton | Steve | Mauro
+
+#2838
+; JP: インディカーシリーズが始まったのは何年？ | １９０９ / １９２６ / １９４１ / １９５０
+; K - unverified
+Q: In which year did Indy car racing begin?
+A: 1909 | 1926 | 1941 | 1950
+
+#2839
+; JP: インディカーシリーズで最多勝利　記録をもつのは？ | Ａ・Ｊ・フォイト / アル・アンサー / リック・メアーズ / ボビー・レイハル
+; K
+Q: Who has won the most Indy car races?
+A: A. J. Foyt | Al Unser | Rick Mears | Bobby Rahal
+
+#2840
+; JP: １９６６年に開催された日本インディー、その時の勝者は？ | Ｊ・スチュワート / Ａ・Ｊ・フォイト / ボビー・アンサー / グレアム・ヒル
+; K
+Q: Who won the 1966 Japan Indy race?
+A: J. Stewart | A. J. Foyt | Bobby Unser | Graham Hill
+
+#2841
+; JP: Ｆ１ドライバー中嶋悟がデビュー　したのはどこのＧＰ？ | ブラジル / アメリカ / 南アフリカ / 日本
+; K
+Q: At which GP did Satoru Nakajima make his F1 debut?
+A: Brazil | USA | South Africa | Japan
+
+#2842
+; JP: Ｆ１ドライバー中嶋悟が生涯獲得した総ポイントは何点？ | １５点 / １７点 / １２点 / １０点
+; K - FIXED: the original says 15; his career total is 16 (7+1+3+3+2)
+Q: How many points did Satoru Nakajima score in F1?
+A: 16 | 17 | 12 | 10
+
+#2843
+; JP: 次のうち、５バルブエンジンを搭載していないのはどれ？ | ＮＲ７５０ / ＹＺＦ７５０ / ミニカダンガン / ＡＥ１０１レビン
+; K
+Q: Which of these does NOT have a 5-valve engine?
+A: NR750 | YZF750 | Minica Dangan | AE101 Levin
+
+#2844
+; JP: バイクチューンの神様、吉村秀雄のあだ名は？ | ポップ吉村 / ゴッド吉村 / マジック吉村 / テック吉村
+; K
+Q: What was bike tuning legend Hideo Yoshimura's nickname?
+A: Pops | God | Magic | Tech
+
+#2845
+; JP: Ａ・セナが初めてテストした、　　Ｆ１マシンはどれ？ | ウィリアムズ / トールマン / ロータス / ブラバム
+; K
+Q: Which F1 car did Ayrton Senna test first?
+A: Williams | Toleman | Lotus | Brabham
+
+#2846
+; JP: 全日本トライアル選手権で史上最年少Ｖを達成したライダーは？ | 藤波貴久 / 成田匠 / 三谷英明 / 平忠彦
+; R
+Q: Who is the youngest ever All-Japan Trials champion?
+A: T. Fujinami | Takumi Narita | Hideaki Mitani | Tadahiko Taira
+
+#2847
+; JP: ’７６年のＦ１日本ＧＰでスポット参戦していないのは誰？ | 高橋国光 / 長谷見昌弘 / 高原敬武 / 桑島正美
+; R
+Q: Who did NOT make a one-off entry in the 1976 Japanese GP?
+A: K. Takahashi | M. Hasemi | N. Takahara | M. Kuwashima
 
