@@ -4633,6 +4633,76 @@ A: Scrapper | Optimus Prime | Cliffjumper | Gears
 Src: https://en.wikipedia.org/wiki/Constructicons
 Status: ok
 
+#0721
+; WAS: The "Slam Dunk" theme is "I want to ____ that I love you". | Shout
+Q: In the "DuckTales" theme, life is like a ____.
+A: Hurricane | Tornado | Rollercoaster | Movie
+Src: https://en.wikipedia.org/wiki/DuckTales_(1987_TV_series)
+Status: ok
+
+#0722
+; WAS: In "Yu Yu Hakusho", Yusuke becomes a Spirit ____. | Detective
+Q: In "Darkwing Duck", who is the hero's sidekick and pilot?
+A: Launchpad | Gizmoduck | Gosalyn | Honker
+Src: https://en.wikipedia.org/wiki/Darkwing_Duck
+Status: ok
+
+#0723
+; WAS: In "Slam Dunk", who is NOT a Shohoku player? | Sendoh
+Q: Which of these is NOT one of the Animaniacs' Warner siblings?
+A: Pinky | Yakko | Wakko | Dot
+Src: https://en.wikipedia.org/wiki/Animaniacs
+Status: ok
+
+#0724
+; WAS: What is the theme song of "Armored Trooper Votoms"? | Honoo no Sadame
+Q: Which cartoon's theme begins "Here he comes, here comes..."?
+A: Speed Racer | Astro Boy | Kimba | Gigantor
+Src: https://en.wikipedia.org/wiki/Speed_Racer
+Status: ok
+
+#0726
+; WAS: Which of these is NOT by Yuzo Takada? | Under Arrest
+Q: Which of these is NOT a Nickelodeon cartoon?
+A: Animaniacs | Rugrats | Doug | Rocko's Life
+Src: https://en.wikipedia.org/wiki/Animaniacs
+Status: ok
+
+#0727
+; WAS: In "Might Gaine", which part-timer girl adores Maito? | Sally Yoshinaga
+Q: Who leads the Freedom Fighters in the 1993 "Sonic" cartoon?
+A: Princess Sally | Bunnie | Tails | Antoine
+Src: https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1993_TV_series)
+Status: ok
+
+#0728
+; WAS: In "Aoki Densetsu Shoot!", who is Kakegawa High's goalkeeper? | Kenji Shiraishi
+Q: In "Peanuts", who catches for Charlie Brown's baseball team?
+A: Schroeder | Linus | Lucy | Snoopy
+Src: https://en.wikipedia.org/wiki/Schroeder_(Peanuts)
+Status: ok
+
+#0729
+; WAS: In "Yu Yu Hakusho", who uses the "Spirit Gun"? | Yusuke
+Q: Which X-Men member can control the weather?
+A: Storm | Rogue | Jubilee | Psylocke
+Src: https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)
+Status: ok
+
+#0733
+; WAS: In "Dokaben", which is the only school ever to beat Meikun? | Benkei High
+Q: In "Peanuts", who always pulls the football away?
+A: Lucy | Linus | Pig-Pen | Sally
+Src: https://en.wikipedia.org/wiki/Lucy_van_Pelt
+Status: ok
+
+#0735
+; WAS: "Holy Up!" in "Akazukin Chacha" is love, courage and? | Hope
+Q: In X-Men, Storm's real name is ____.
+A: Ororo Monroe | Betsy Braddock | Kitty Pryde | Jubilation Lee
+Src: https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)
+Status: ok
+
 #0736
 ; WAS: Who played the hero of "Shonan Bakusozoku"? | Yosuke Eguchi
 Q: Who played Dick Tracy in the 1990 film?
@@ -5025,6 +5095,76 @@ A: Casey Kasem | Wolfman Jack | Dick Clark | Rick Dees
 Src: https://en.wikipedia.org/wiki/Casey_Kasem
 Status: ok
 
+#0816
+; WAS: In which of these does Megumi Hayashibara voice the heroine? | Minky Momo
+Q: Who is the voice of Bart Simpson?
+A: N. Cartwright | Julie Kavner | Yeardley Smith | Pamela Hayden
+Src: https://en.wikipedia.org/wiki/Nancy_Cartwright
+Status: ok
+
+#0817
+; WAS: Who voices Shin-chan in "Crayon Shin-chan"? | Akiko Yajima
+Q: Who voices Optimus Prime in "The Transformers"?
+A: Peter Cullen | Frank Welker | Casey Kasem | Mel Blanc
+Src: https://en.wikipedia.org/wiki/Peter_Cullen
+Status: ok
+
+#0818
+; WAS: Which of these roles is voiced by Nozomu Sasaki? | Yusuke
+Q: Who voiced the Beast in Disney's "Beauty and the Beast"?
+A: Robby Benson | Jerry Orbach | David O. Stiers | Richard White
+Src: https://en.wikipedia.org/wiki/Robby_Benson
+Status: ok
+
+#0819
+; WAS: Which voice actor plays Kenshiro, Mendo and Kinnikuman? | Akira Kamiya
+Q: Who was the original voice of Scooby-Doo?
+A: Don Messick | Casey Kasem | Mel Blanc | Daws Butler
+Src: https://en.wikipedia.org/wiki/Don_Messick
+Status: ok
+
+#0820
+; WAS: In "The Five Star Stories", who becomes Soppo's Fatima? | Lachesis
+Q: What is the name of Thor's hammer?
+A: Mjolnir | Excalibur | Gungnir | Stormbreaker
+Src: https://en.wikipedia.org/wiki/Mjolnir_(comics)
+Status: ok
+
+#0824
+; WAS: In "Bari Bari Densetsu", what bike did Gun Koma ride first? | CB750
+Q: In "Akira", what color is Kaneda's motorbike?
+A: Red | Black | Blue | White
+Src: https://en.wikipedia.org/wiki/Akira_(1988_film)
+Status: ok
+
+#0825
+; WAS: In the manga "Ii Hito", where does Yuji Kitano work? | Ritex
+Q: Which newspaper does Clark Kent work for?
+A: Daily Planet | Daily Bugle | Gotham Gazette | Metro Times
+Src: https://en.wikipedia.org/wiki/Daily_Planet
+Status: ok
+
+#0827
+; WAS: In "Akazukin Chacha", who teaches the Banana class? | Rascal
+Q: Which newspaper does Peter Parker work for?
+A: Daily Bugle | NY Times | LA Times | NY Daily News
+Src: https://en.wikipedia.org/wiki/Daily_Bugle
+Status: ok
+
+#0828
+; WAS: In "J-Decker", who is the "soccer detective"? | Drill Boy
+Q: Which Transformer turns into a tape player?
+A: Soundwave | Starscream | Megatron | Jazz
+Src: https://en.wikipedia.org/wiki/Soundwave_(Transformers)
+Status: ok
+
+#0829
+; WAS: In "Blue SWAT", what turns Sho into Hyper Sho? | Anger
+Q: What turns Bruce Banner into the Hulk?
+A: Anger | Sadness | Pain | Nothing
+Src: https://en.wikipedia.org/wiki/Hulk
+Status: ok
+
 #0833
 ; WAS: Who sang the theme of the anime "I Caught Santa Claus"? | Eri Hiramatsu
 Q: Who narrates TV's "Rudolph the Red-Nosed Reindeer"?
@@ -5333,6 +5473,76 @@ A: Destro | Zartan | Serpentor | Firefly
 Src: https://en.wikipedia.org/wiki/Destro
 Status: ok
 
+#0896
+; WAS: In "Tekkaman Blade", what does the D in D-Boy stand for? | Dangerous
+Q: In the cartoon "M.A.S.K.", what does the first M stand for?
+A: Mobile | Mighty | Masked | Mega
+Src: https://en.wikipedia.org/wiki/M.A.S.K.
+Status: ok
+
+#0897
+; WAS: Who designed the characters of "Armored Trooper Votoms"? | Norio Shioyama
+Q: Who created "The Ren & Stimpy Show"?
+A: J. Kricfalusi | Matt Groening | Joe Murray | Craig McCracken
+Src: https://en.wikipedia.org/wiki/The_Ren_&_Stimpy_Show
+Status: ok
+
+#0898
+; WAS: In "The Five Star Stories", who is the Apache's headliner? | Bruford
+Q: In "Voltron", which lion forms the head?
+A: Black Lion | Red Lion | Blue Lion | Green Lion
+Src: https://en.wikipedia.org/wiki/Voltron
+Status: ok
+
+#0899
+; WAS: In "J-Decker", what is in the robot detectives' heads? | Super AI
+Q: What fuel do the Transformers fight over?
+A: Energon | Plutonium | Spice | Kryptonite
+Src: https://en.wikipedia.org/wiki/Energon
+Status: ok
+
+#0900
+; WAS: In "Ryu Knight", which Ryu does the ninja Sarutobi ride? | Bakuretsumaru
+Q: Which Ninja Turtle wears a red mask?
+A: Raph | Leo | Donny | Mikey
+Src: https://en.wikipedia.org/wiki/Raphael_(Teenage_Mutant_Ninja_Turtles)
+Status: ok
+
+#0902
+; WAS: Which voice actor plays Daimaou, Yomi, Nezumi Otoko and Yuzan? | Chikao Otsuka
+Q: Who voices the Joker in "Batman: The Animated Series"?
+A: Mark Hamill | Kevin Conroy | Tim Curry | Jack Nicholson
+Src: https://en.wikipedia.org/wiki/Mark_Hamill
+Status: ok
+
+#0903
+; WAS: Who voices Sakuragi, Trunks, Parn and Ramune? | Takeshi Kusao
+Q: Who is the voice of Homer Simpson?
+A: D. Castellaneta | Hank Azaria | Harry Shearer | Phil Hartman
+Src: https://en.wikipedia.org/wiki/Dan_Castellaneta
+Status: ok
+
+#0904
+; WAS: In "Pineapple Army", which agency does the hero belong to? | CMA
+Q: Who leads the Fantastic Four?
+A: Mr. Fantastic | The Thing | Human Torch | Invisible Woman
+Src: https://en.wikipedia.org/wiki/Mister_Fantastic
+Status: ok
+
+#0910
+; WAS: Who drew the manga "Makaryudo"? | Kebake Gen
+Q: Who created the comic "Spawn"?
+A: Todd McFarlane | Jim Lee | Rob Liefeld | Frank Miller
+Src: https://en.wikipedia.org/wiki/Spawn_(character)
+Status: ok
+
+#0911
+; WAS: In "Superman R", who was the last girl to join the club? | Chisato Kunieda
+Q: In "The Real Ghostbusters", who was the last to join?
+A: Winston | Egon | Ray | Peter
+Src: https://en.wikipedia.org/wiki/The_Real_Ghostbusters
+Status: ok
+
 #0913
 ; WAS: In "Tsurikichi Sanpei", where did Sanpei catch a blue marlin? | Hawaii
 Q: In "TaleSpin", what is Baloo's seaplane called?
@@ -5604,6 +5814,83 @@ Status: ok
 Q: Which 1940 cartoon is seen as Bugs Bunny's official debut?
 A: A Wild Hare | Hare Tonic | Rabbit Fire | Hare Trigger
 Src: https://en.wikipedia.org/wiki/A_Wild_Hare
+Status: ok
+
+#0960
+; WAS: What average rating did "Crayon Shin-chan" get when it began? | 4%
+Q: Which channel launched "Space Ghost Coast to Coast" in 1994?
+A: Cartoon Network | Nickelodeon | Fox Kids | MTV
+Src: https://en.wikipedia.org/wiki/Space_Ghost_Coast_to_Coast
+Status: ok
+
+#0962
+; WAS: In "Rose of Versailles", what is Andre's granny called? | Marron Glace
+Q: In "DuckTales", who is the nephews' nanny?
+A: Mrs. Beakley | Mrs. Featherby | Ma Beagle | Magica
+Src: https://en.wikipedia.org/wiki/DuckTales_(1987_TV_series)
+Status: ok
+
+#0964
+; WAS: In "Aura Battler Dunbine", where is Sho Zama's home? | Kichijoji
+Q: In which town do the Flintstones live?
+A: Bedrock | Rockville | Stonetown | Granite City
+Src: https://en.wikipedia.org/wiki/The_Flintstones
+Status: ok
+
+#0968
+; WAS: In "Kakugo no Susume", what does Kakugo say when donning Zero? | Kakugo kanryo
+Q: He-Man draws his power from which castle?
+A: Grayskull | Snake Mountain | Eternia | Viper Tower
+Src: https://en.wikipedia.org/wiki/He-Man
+Status: ok
+
+#0969
+; WAS: In "Baki", which sergeant travels with Baki's dad? | Strydum
+Q: Which real wrestler joined "G.I. Joe" as a sergeant?
+A: Sgt. Slaughter | Hulk Hogan | Roddy Piper | Randy Savage
+Src: https://en.wikipedia.org/wiki/Sgt._Slaughter
+Status: ok
+
+#0970
+; WAS: In "Gekka no Kishi", whom does Himuro play in the semis? | Shozo Karita
+Q: What is Calvin's space hero alter ego?
+A: Spaceman Spiff | Captain Comet | Star Rider | Rocket Ranger
+Src: https://en.wikipedia.org/wiki/Calvin_and_Hobbes
+Status: ok
+
+#0971
+; WAS: In "Shura no Mon", whom does Kumo first beat at Jinmukan? | Kiba
+Q: Which villain did Spider-Man face in his own first issue?
+A: Chameleon | Vulture | Doc Ock | Sandman
+Src: https://en.wikipedia.org/wiki/Chameleon_(character)
+Status: ok
+
+#0972
+; WAS: In "Dokaben", which is NOT one of Tonoma's moves? | Okinawa song
+Q: Which of these is NOT a Ninja Turtles villain?
+A: Skeletor | Shredder | Krang | Bebop
+Src: https://en.wikipedia.org/wiki/Skeletor
+Status: ok
+
+#0973
+; WAS: In "J-Decker", how many are in the Tomonaga family? | 6
+Q: How many sisters does Bart Simpson have?
+A: 2 | 1 | 3 | 0
+Src: https://en.wikipedia.org/wiki/Simpson_family
+Status: ok
+
+#0974
+; WAS: In "Chacha", what did Riiya scrawl on Nyanko House? | Dorori
+Q: Which day of the week does Garfield hate?
+A: Monday | Friday | Sunday | Wednesday
+Src: https://en.wikipedia.org/wiki/Garfield
+Status: ok
+
+#0975
+; WAS: Which Kodansha Manga Award did "Shura no Mon" win? | 14th
+Q: Which comic won a special Pulitzer Prize in 1992?
+A: Maus | Watchmen | Dark Knight | Bone
+Src: https://en.wikipedia.org/wiki/Maus
 Status: ok
 
 ; ---- Showbiz & music

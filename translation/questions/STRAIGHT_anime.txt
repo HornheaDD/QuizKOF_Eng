@@ -1062,6 +1062,102 @@ A: Shohoku | Shoyo | Miuradai | Tsukubu
 Q: In "J-Decker", which of these is NOT in the Build Team?
 A: Duke | McCrane | Dumpson | Power Joe
 
+#0720
+; JP: アニメ「機動武闘伝Ｇガンダム」でガンダムファイトの舞台はどこ？ | 地球 / コロニー / 月 / 火星
+; K
+Q: In "G Gundam", where are the Gundam Fights held?
+A: Earth | The colonies | The Moon | Mars
+
+#0721
+; JP: 「ＳＬＡＭ　ＤＵＮＫ」の主題歌の題名「君が好きだと[?][?]」？ | 叫びたい / ささやいた / 信じたい / 思ったら
+; R
+Q: The "Slam Dunk" theme is "I want to ____ that I love you".
+A: Shout | Whisper | Believe | Think
+
+#0722
+; JP: 「幽☆遊☆白書」で、浦飯幽助は　霊界から何として選ばれた？ | 霊界探偵 / 霊界戦士 / 霊界刑事 / 霊界闘士
+; R
+Q: In "Yu Yu Hakusho", Yusuke becomes a Spirit ____.
+A: Detective | Warrior | Cop | Fighter
+
+#0723
+; JP: 次の「ＳＬＡＭ　ＤＵＮＫ」の登場人物で湘北の選手でないのは？ | 仙道 / 安田 / 潮崎 / 木暮
+; R
+Q: In "Slam Dunk", who is NOT a Shohoku player?
+A: Sendoh | Yasuda | Shiozaki | Kogure
+
+#0724
+; JP: アニメ「装甲騎兵ボトムズ」の　　主題歌の題名は、次のうちどれ？ | 炎のさだめ / 戦場のおきて / 己との戦い / 俺たちの旅
+; R
+Q: What is the theme song of "Armored Trooper Votoms"?
+A: Honoo no Sadame | Senjo no Okite | Onore Tatakai | Oretachi Tabi
+
+#0725
+; JP: 次のうち、横山光輝の作品でない　ものはどれ？ | マジンガーＺ / バビル２世 / マーズ / 鉄人２８号
+; K
+Q: Which of these is NOT by Mitsuteru Yokoyama?
+A: Mazinger Z | Babel II | Mars | Tetsujin 28
+
+#0726
+; JP: 次のうち、高田裕三の作品でない　ものはどれ？ | 逮捕しちゃうぞ / ３×３ＥＹＥＳ / 毎日が日曜日 / 万能文化猫娘
+; R
+Q: Which of these is NOT by Yuzo Takada?
+A: Under Arrest | 3x3 Eyes | Daily Sundays | Nuku Nuku
+
+#0727
+; JP: アニメ「勇者特急マイトガイン」で舞人に憧れるバイト少女といえば？ | 吉永サリー / 夢野サリー / 石川サリー / 国生サリー
+; R
+Q: In "Might Gaine", which part-timer girl adores Maito?
+A: Sally Yoshinaga | Sally Yumeno | Sally Ishikawa | Sally Kokusho
+
+#0728
+; JP: 「蒼き伝説シュート！」で掛川高校のゴールキーパーといえば誰？ | 白石健二 / 田中俊彦 / 平松和宏 / 久保嘉晴
+; R
+Q: In "Aoki Densetsu Shoot!", who is Kakegawa High's goalkeeper?
+A: Kenji Shiraishi | T. Tanaka | K. Hiramatsu | Yoshiharu Kubo
+
+#0729
+; JP: 漫画「幽☆遊☆白書」で、“霊丸”という技を使うのは？ | 幽助 / 桑原 / 蔵馬 / 飛影
+; R
+Q: In "Yu Yu Hakusho", who uses the "Spirit Gun"?
+A: Yusuke | Kuwabara | Kurama | Hiei
+
+#0730
+; JP: 次のうち、ガンダムシリーズの題名でないものはどれ？ | Ｄガンダム / Ｇガンダム / Ｖガンダム / Ｚガンダム
+; K
+Q: Which of these is NOT the title of a Gundam series?
+A: D Gundam | G Gundam | V Gundam | Z Gundam
+
+#0731
+; JP: 「ブラックジャック」で、ブラックジャックの助手の女の子の名は？ | ピノコ / ピノキオ / キノコ / キノピオ
+; K
+Q: In "Black Jack", what is his little assistant called?
+A: Pinoko | Pinocchio | Kinoko | Kinopio
+
+#0732
+; JP: 漫画「ブラックジャック」で、　　ブラックジャックの髪の毛の色は？ | 白と黒 / 赤と白 / 黒一色 / 白一色
+; K
+Q: In "Black Jack", what color is Black Jack's hair?
+A: White and black | Red and white | All black | All white
+
+#0733
+; JP: 漫画「ドカベン」で、明訓は唯一　どこの高校に負けた？ | 弁慶高校 / 白新高校 / 実は負けてない / うらら学園
+; R
+Q: In "Dokaben", which is the only school ever to beat Meikun?
+A: Benkei High | Hakushin High | They never lost | Urara Academy
+
+#0734
+; JP: アニメ「北斗の拳」で“オレの名をいってみろ〜”と言っていたのは？ | ジャギ / アミバ / ジャッカル / スペード
+; K
+Q: In "Fist of the North Star", who says "Say my name!"?
+A: Jagi | Amiba | Jackal | Spade
+
+#0735
+; JP: 「赤ずきんチャチャ」で、ホーリーアップのかけ声は、愛と勇気と？ | 希望 / 絶望 / 嫉妬 / しいねちゃん
+; R
+Q: "Holy Up!" in "Akazukin Chacha" is love, courage and?
+A: Hope | Despair | Jealousy | Shiine-chan
+
 ; ---- Anime & manga, tier 2 ----
 #0736
 ; JP: 漫画「湘南爆走族」の主人公は？ | 江口洋介 / 織田裕二 / 唐沢寿明 / 今田耕司
@@ -1543,6 +1639,102 @@ A: Yoko Nagayama | Yoko Oginome | Yoko Obata | Caroline Yoko
 Q: Who voices Minami, Akane, Jean and Shiine?
 A: Noriko Hidaka | K. Mitsuishi | Mariko Kouda | Kikuko Inoue
 
+#0816
+; JP: 次のうち、林原めぐみが主役の声をやっているものはどれ？ | ミンキーモモ / マジカルエミ / クリィミーマミ / 魔法使いサリー
+; R
+Q: In which of these does Megumi Hayashibara voice the heroine?
+A: Minky Momo | Magical Emi | Creamy Mami | Sally the Witch
+
+#0817
+; JP: 「クレヨンしんちゃん」で、　　　しんちゃんの声の声優さんは誰？ | 矢島晶子 / 富沢美智恵 / 鶴ひろみ / 冬馬由美
+; R
+Q: Who voices Shin-chan in "Crayon Shin-chan"?
+A: Akiko Yajima | Michie Tomizawa | Hiromi Tsuru | Yumi Touma
+
+#0818
+; JP: 次のうちで、佐々木望が声をやっているものはどれ？ | 幽助 / ベジータ / パーン / らんま
+; R
+Q: Which of these roles is voiced by Nozomu Sasaki?
+A: Yusuke | Vegeta | Parn | Ranma
+
+#0819
+; JP: ケンシロウ、面堂、キン肉マン等を演じている声優は？ | 神谷明 / 古川登志夫 / 古谷徹 / 塩沢兼人
+; R
+Q: Which voice actor plays Kenshiro, Mendo and Kinnikuman?
+A: Akira Kamiya | Toshio Furukawa | Toru Furuya | Kaneto Shiozawa
+
+#0820
+; JP: 「ファイブスター物語」でソープのファティマになるのは誰？ | ラキシス / クローソー / アトロポス / メガエラ
+; R
+Q: In "The Five Star Stories", who becomes Soppo's Fatima?
+A: Lachesis | Clotho | Atropos | Megaera
+
+#0821
+; JP: アニメ「機動武闘伝Ｇガンダム」のＧは何ガンダムの略？ | ゴッド / グレート / ギガ / ゴールド
+; K
+Q: In "G Gundam", what does the G stand for?
+A: God | Great | Giga | Gold
+
+#0822
+; JP: 次のうち、高畑勲の監督作品でないものはどれ？ | 魔女の宅急便 / パンダコパンダ / 火垂るの墓 / 赤毛のアン
+; K
+Q: Which of these was NOT directed by Isao Takahata?
+A: Kiki's Delivery | Panda Go Panda | Fireflies Grave | Anne of Gables
+
+#0823
+; JP: 「風の谷のナウシカ」で登場する、アスベルの妹の名前は？ | ラステル / アステル / ラスベル / ラスカル
+; K
+Q: In "Nausicaa", what is Asbel's sister called?
+A: Lastelle | Astelle | Lasbel | Rascal
+
+#0824
+; JP: 漫画「バリバリ伝説」で、巨摩　郡が最初に乗っていたバイクは？ | ＣＢ７５０ / ＧＰＺ４００ / ＮＳ４００ / ＧＳＸ−Ｒ
+; R
+Q: In "Bari Bari Densetsu", what bike did Gun Koma ride first?
+A: CB750 | GPZ400 | NS400 | GSX-R
+
+#0825
+; JP: マンガ「いいひと」で、北野優二が勤めているのはどこ？ | ライテックス / 丸一デパート / 久我山建設 / 東西新聞社
+; R
+Q: In the manga "Ii Hito", where does Yuji Kitano work?
+A: Ritex | Maruichi Dept. | Kugayama Const. | Tozai Shinbun
+
+#0826
+; JP: 漫画「ジョジョの奇妙な冒険」で、初代ジョジョの妻の名は？ | エリナ / リサリサ / ユリア / スージーＱ
+; K
+Q: In "JoJo", what is the first JoJo's wife called?
+A: Erina | Lisa Lisa | Julia | Suzi Q
+
+#0827
+; JP: アニメ「赤ずきんチャチャ」。　　バナナ組の担任は？ | ラスカル / バラバラマン / エリザベス / ハイデヤンス
+; R
+Q: In "Akazukin Chacha", who teaches the Banana class?
+A: Rascal | Barabaraman | Elizabeth | Heidi Yance
+
+#0828
+; JP: アニメ「勇者警察ジェイデッカー」サッカー刑事といえば？ | ドリルボーイ / パワージョー / ガンマックス / 冴島さん
+; R
+Q: In "J-Decker", who is the "soccer detective"?
+A: Drill Boy | Power Joe | Gunmax | Saejima
+
+#0829
+; JP: 「ブルースワット」ショウは、何をきっかけにハイパーショウになる？ | 怒り / 哀しみ / 苦しみ / 何となく
+; R
+Q: In "Blue SWAT", what turns Sho into Hyper Sho?
+A: Anger | Sorrow | Pain | No reason
+
+#0830
+; JP: 次のうち「機動武闘伝Ｇガンダム」ネオチャイナのＭＦは？ | ドラゴンガンダム / クーロンガンダム / パンダガンダム / ウーロンガンダム
+; K
+Q: In "G Gundam", which is Neo China's Gundam?
+A: Dragon Gundam | Kowloon Gundam | Panda Gundam | Oolong Gundam
+
+#0831
+; JP: アニメ「機動武闘伝Ｇガンダム」で東方不敗とドモンの関係は？ | 師と弟子 / 戦友 / 肉体関係 / ペンフレンド
+; K
+Q: In "G Gundam", what is Master Asia to Domon?
+A: His teacher | War buddy | His lover | Pen pal
+
 ; ---- Anime & manga, tier 3 ----
 #0832
 ; JP: 「銀河英雄伝説」の銀河帝国軍の　若き天才軍人の名は？ | ラインハルト / ヤン / アンネローゼ / キルヒアイス
@@ -1928,6 +2120,102 @@ A: Schutel | Shineballam | Baurus | Magidora
 Q: In "Giant Robo", who belongs to the Big Fire group?
 A: Genya | Ginrei | Taiso | Tetsugyu
 
+#0896
+; JP: 「宇宙の騎士テッカマンブレード」のＤボゥイのＤの意味は？ | デンジャラス / デビット / デリンジャー / ダグラス
+; R
+Q: In "Tekkaman Blade", what does the D in D-Boy stand for?
+A: Dangerous | David | Derringer | Douglas
+
+#0897
+; JP: アニメ「装甲騎兵ボトムズ」の　　キャラクターデザインをしたのは？ | 塩山紀生 / 谷口守泰 / 安彦良和 / 大河原邦男
+; R
+Q: Who designed the characters of "Armored Trooper Votoms"?
+A: Norio Shioyama | M. Taniguchi | Y. Yasuhiko | K. Okawara
+
+#0898
+; JP: アニメ「ファイブスター物語」で、アパッチのヘッドライナーは誰？ | ブラフォード / カイエン / ソープ / コーラス
+; R
+Q: In "The Five Star Stories", who is the Apache's headliner?
+A: Bruford | Kaien | Soppo | Chorus
+
+#0899
+; JP: 「ジェイデッカー」ロボット刑事達の頭に内臓されているのは？ | 超ＡＩ / スーパーＡＩ / ＡＩグレート / キングＡＩ
+; R
+Q: In "J-Decker", what is in the robot detectives' heads?
+A: Super AI | Hyper AI | AI Great | King AI
+
+#0900
+; JP: アニメ「覇王大系リューナイト」の忍者サルトビの乗るリューは？ | バクレツマル / シャドーマル / ハヤテマル / ニッポンマル
+; R
+Q: In "Ryu Knight", which Ryu does the ninja Sarutobi ride?
+A: Bakuretsumaru | Shadowmaru | Hayatemaru | Nipponmaru
+
+#0901
+; JP: アニメ「Ｇガンダム」のドモン・　カッシュの乗るガンダムは？ | ゴッドガンダム / マスターガンダム / ゼウスガンダム / 逆ヨガガンダム
+; K
+Q: In "G Gundam", which Gundam does Domon Kasshu pilot?
+A: God Gundam | Master Gundam | Zeus Gundam | Yoga Gundam
+
+#0902
+; JP: ブラック大魔王、ヨミ、ねずみ男、海原雄山などを演じている声優は？ | 大塚周夫 / 富田耕生 / 永井一郎 / 納谷悟朗
+; R
+Q: Which voice actor plays Daimaou, Yomi, Nezumi Otoko and Yuzan?
+A: Chikao Otsuka | Kosei Tomita | Ichiro Nagai | Goro Naya
+
+#0903
+; JP: 桜木花道、トランクス、パーン、　ラムネス等を演じている声優は？ | 草尾毅 / 佐々木望 / 堀川亮 / 緑川光
+; R
+Q: Who voices Sakuragi, Trunks, Parn and Ramune?
+A: Takeshi Kusao | Nozomu Sasaki | Ryo Horikawa | H. Midorikawa
+
+#0904
+; JP: 漫画「パイナップルＡＲＭＹ」で　主人公が所属している機関は？ | ＣＭＡ / ＳＷＡＴ / ＳＡＳ / ＩＲＡ
+; R
+Q: In "Pineapple Army", which agency does the hero belong to?
+A: CMA | SWAT | SAS | IRA
+
+#0905
+; JP: マンガ「寄生獣」で、泉新一の通う高校の名は？ | 西高 / 東高 / 南高 / 北高
+; K
+Q: In "Parasyte", what school does Shinichi Izumi go to?
+A: West High | East High | South High | North High
+
+#0906
+; JP: マンガ「パトレイバー」で主人公達が最初に捕まえたレイバーは？ | クラブマン / ヘラクレス２１ / ブロッケン / サイレン
+; K
+Q: In the "Patlabor" manga, which Labor do the heroes catch first?
+A: Crabman | Hercules 21 | Brocken | Siren
+
+#0907
+; JP: 漫画「ブラックジャック」の　　　ブラックジャックの本名は？ | 間黒男 / 黒川学 / 黒島アキラ / 黒沢年男
+; K
+Q: In "Black Jack", what is Black Jack's real name?
+A: Kuroo Hazama | Manabu Kurokawa | Akira Kuroshima | Toshio Kurosawa
+
+#0908
+; JP: 「ジョジョの奇妙な冒険」で承太郎がジャスティスを倒した方法は？ | 口で吸った / オラオラパンチ / タールにつけた / 根性焼きにした
+; K
+Q: In "JoJo", how does Jotaro beat the stand Justice?
+A: Breathes it in | Ora ora punches | Dips it in tar | Burns it
+
+#0909
+; JP: アニメ「機動武闘伝Ｇガンダム」。主人公ドモンの父が受けた刑罰は？ | 永久冷凍刑 / 終身雷縛刑 / 断首刑 / コンクリ詰めの刑
+; K
+Q: In "G Gundam", what sentence was Domon's father given?
+A: Cold sleep | Lightning bonds | Beheading | Cement shoes
+
+#0910
+; JP: マンガ「魔狩人」の作者は？ | 毛羽毛　現 / るりあφ４６ / 沢田　<d60> / 大山　玲
+; R
+Q: Who drew the manga "Makaryudo"?
+A: Kebake Gen | Ruria 46 | Sawada <d60> | Rei Oyama
+
+#0911
+; JP: マンガ「究極超人あ〜る」で光画部に入部した、最後の女の子は？ | 国枝千里 / 兵藤信 / 天野小夜子 / 西園寺えりか
+; R
+Q: In "Superman R", who was the last girl to join the club?
+A: Chisato Kunieda | Shin Hyodo | Sayoko Amano | Erika Saionji
+
 ; ---- Anime & manga, tier 4 ----
 #0912
 ; JP: 次のうち、漫画「ゴルゴ１３」が、連載開始された年は？ | １９６９年 / １９６７年 / １９６４年 / １９７１年
@@ -2216,3 +2504,99 @@ A: Gaja | Shenzi | Banzai | Ed
 ; R - not verified
 Q: What is episode 23 of "Hime-chan's Ribbon" called?
 A: Bye, First Love | Mom in Danger | Ribbon Promise | Pool Surprise
+
+#0960
+; JP: アニメ「クレヨンしんちゃん」の　放送開始当時の平均視聴率は？ | ４％ / ２％ / ８％ / ５％
+; R
+Q: What average rating did "Crayon Shin-chan" get when it began?
+A: 4% | 2% | 8% | 5%
+
+#0961
+; JP: 次のうち、「ムーミン」にでてくるスナフキンの趣味はどれ？ | 釣り / 作詞 / お菓子作り / 居眠り
+; K
+Q: In "Moomin", what is Snufkin's hobby?
+A: Fishing | Writing lyrics | Baking | Napping
+
+#0962
+; JP: アニメ「ベルサイユのばら」で、　アンドレの祖母の名前は？ | マロングラッセ / チェリーパイ / マドレーヌ / メロンソーダ
+; R
+Q: In "Rose of Versailles", what is Andre's granny called?
+A: Marron Glace | Cherry Pie | Madeleine | Melon Soda
+
+#0963
+; JP: アニメ「マクロス７」でファイヤーボンバーのミレーヌは誰の子供？ | マックス / 輝 / 柿崎 / フォッカー
+; K
+Q: In "Macross 7", whose daughter is Mylene of Fire Bomber?
+A: Max | Hikaru | Kakizaki | Fokker
+
+#0964
+; JP: アニメ「聖戦士ダンバイン」で、　ショウ・ザマの家があるのはどこ？ | 吉祥寺 / 中野 / 国分寺 / 阿佐ヶ谷
+; R
+Q: In "Aura Battler Dunbine", where is Sho Zama's home?
+A: Kichijoji | Nakano | Kokubunji | Asagaya
+
+#0965
+; JP: キン肉マンが本当に使用した技は？ | キン肉ソルト / キン肉オイル / キン肉シュガー / キン肉ボンバー
+; K
+Q: Which of these is a real Kinnikuman move?
+A: Kinniku Salt | Kinniku Oil | Kinniku Sugar | Kinniku Bomber
+
+#0966
+; JP: 漫画「ブラックジャック」で登場　する、ナダレはどうなった？ | 射殺された / マモルと結婚 / 病死した / 鳥になった
+; K
+Q: In "Black Jack", what happened to Nadare?
+A: He was shot | Married Mamoru | Died of illness | Became a bird
+
+#0967
+; JP: 漫画「ブラックジャック」で登場　する、山手線の哲といえば？ | スリ / 運転手 / 痴漢 / 女学生
+; K
+Q: In "Black Jack", who is Tetsu of the Yamanote Line?
+A: A pickpocket | A train driver | A groper | A schoolgirl
+
+#0968
+; JP: 漫画「覚悟のススメ」で葉隠覚悟が「零」装着時のセリフは？ | 覚悟完了 / 神風特攻 / 零式装弾 / 破壊そして死
+; R
+Q: In "Kakugo no Susume", what does Kakugo say when donning Zero?
+A: Kakugo kanryo | Kamikaze tokko | Reishiki sodan | Hakai to shi
+
+#0969
+; JP: 漫画「グラップラー刃牙」で、　　刃牙の父親と行動する軍曹の名は？ | ストライダム / オロチドッポ / マウントトバ / ヤシャザル
+; R
+Q: In "Baki", which sergeant travels with Baki's dad?
+A: Strydum | Orochi Doppo | Mount Toba | Yashazaru
+
+#0970
+; JP: 漫画「月下の棋士」で氷室将士と　王竜戦準決勝で対戦した棋士は？ | 刈田升三 / 大原巌 / 武者小路和清 / 御神三吉
+; R
+Q: In "Gekka no Kishi", whom does Himuro play in the semis?
+A: Shozo Karita | Iwao Ohara | K. Mushanokoji | Sankichi Mikami
+
+#0971
+; JP: 漫画「修羅の門」で、神武館に来た九十九が初めに倒した相手は誰？ | 欺波 / 増畑 / 木村 / 泉
+; R
+Q: In "Shura no Mon", whom does Kumo first beat at Jinmukan?
+A: Kiba | Masuhata | Kimura | Izumi
+
+#0972
+; JP: 漫画「ドカベン」で、殿馬の技　　でないのは？ | 沖縄民謡 / 白鳥の湖 / 運命 / 黒田節
+; R
+Q: In "Dokaben", which is NOT one of Tonoma's moves?
+A: Okinawa song | Swan Lake | Fate | Kurodabushi
+
+#0973
+; JP: アニメ「勇者警察ジェイデッカー」友長家は何人家族？ | ６人 / ５人 / ３人 / ２人
+; R
+Q: In "J-Decker", how many are in the Tomonaga family?
+A: 6 | 5 | 3 | 2
+
+#0974
+; JP: 「赤ずきんチャチャ」でリーヤが、書いたにゃんこハウスの落書きは？ | どろり / どろしー / どりす / どやっ
+; R
+Q: In "Chacha", what did Riiya scrawl on Nyanko House?
+A: Dorori | Doroshi | Dorisu | Doya
+
+#0975
+; JP: 漫画「修羅の門」が受賞した、　　講談社漫画賞は第何回だった？ | 第１４回 / 第１５回 / 第１６回 / 第１７回
+; R
+Q: Which Kodansha Manga Award did "Shura no Mon" win?
+A: 14th | 15th | 16th | 17th
