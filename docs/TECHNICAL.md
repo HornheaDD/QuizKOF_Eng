@@ -68,8 +68,12 @@ A third kind of text: short strings stored as plain 16-bit tile codes in the cod
   message ids, entry (-$43B8(A5) - 0x268) / 4: Haohmaru, Ryo, Terry, Mai, Robert, Nakoruru, then Takuma, Krauser,
   Geese, Amakusa (shown when a boss wins a fight). Page 1 is the taunt, page 2 the super-move hint; page 1 turns
   by itself. Checked in MAME for all ten (the bosses by writing their value to 0x103C48 during a VS win).
-- Dialogue numbers (`{num}`, the game's ＊): the line builder at 0x12602 swaps each ＊ for one full-width digit tile
-  (0x6C + digit, digits from -$42F0(A5)), so a two-digit number takes two 16 px tiles.
+- Dialogue numbers (`{num}`, the game's ＊): the line builder (0x125E2, ＊ test at 0x12664 / 0x126B0) swapped each ＊
+  for one full-width digit tile (0x6C + next word of the digit list at 0x103D10; 0xFF94 = blank). Now (`numfix.py`)
+  the encoder pairs each {num} like a letter; a pair holding a digit becomes one of four marker codes (digit digit,
+  space digit, digit space, digit '.'; the first four free font codes), and both ＊ tests call a stub at 0x25800 that
+  reads the digits and looks the pair tile up in a 132-entry table (11x11 digit/blank pairs + 11 digit-'.' pairs).
+  A one-digit number in a two-digit field still shows its blank ("deals  8 damage!"), as in the original layout.
 - Scene 92 is the ending (sub 0, state table 0x12B8, script 0x28DAE run from 0x1A68) followed by the credits (sub 4,
   0x1F1C0). The ending scripts are longs (0x1D6E wait, 0x1D08 message = id*4, ...) at 0x28DAE-0x2A5xx.
 - Scanning for kana-heavy 16-bit runs (strides 2-8, original vs built ROM) finds one more real list: boss names

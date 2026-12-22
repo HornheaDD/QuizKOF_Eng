@@ -37,8 +37,8 @@
       its glyphs silently (its codes become pair tiles).
 - [x] Identify the level-2 kanji tiles 0xD60+: read from the font as needed (sprview.py), all questions done
 - [x] Gold amounts in pair-tile digits with " gold!" glued on, no stray spaces for even/odd names, single and "& co." (2026-12-21)
-- [ ] Numbers in dialogue ({num}: quotas, life, scores, 258 uses) are still one full-width digit tile each ("Life 8 0").
-      The line builder at 0x12602 would need to pair up adjacent digits.
+- [x] Numbers in dialogue ({num}: quotas, life, damage) in narrow pair-tile digits (numfix.py); checked in MAME
+      (damage, quota, boss life) and simulated for every {num} line — 2026-12-22
 
 ## Graphics (pre-drawn text)
 - [ ] Old Japanese graphics still in the ROM but with no known use (title logo, story text, VS names, slot reels, attack

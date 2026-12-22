@@ -12,7 +12,7 @@ Output: build/<edition>/mame/quizkof/ (run MAME with -rompath build/<edition>/ma
 """
 import os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
-import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, creditlogo, jinglevol
+import textbank as tb, entext, pairfont, uistr, codepatch, menugfx, titlegfx, crawlgfx, chaptergfx, howtogfx, titletext, hudgfx, attractgfx, softdip, contgfx, shopgfx, choicegfx, wingfx, mashgfx, joingfx, attackgfx, vsgfx, p2modegfx, slotgfx, profilegfx, tourneygfx, leftovergfx, drawgfx, soundpatch, creditgfx, creditlogo, jinglevol, numfix
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'orig')
@@ -109,6 +109,7 @@ def main():
             reserved |= {entext.CHAR[m] for m in re.findall(r'\{jp:(.)\}', open(fp, encoding='utf-8').read())}
     free = [c for c in range(0x153, FONT_END) if c not in keep and c not in reserved]
     alloc = entext.PairAlloc(free)
+    numfix.reserve(alloc)                  # four marker codes for runtime digits ({num})
     errors = []
 
     for i, lines in sorted(tq.items()):
@@ -140,6 +141,7 @@ def main():
             ds[i] = entext.join_lines(entext.encode_lines(txt, alloc))
         except ValueError as e:
             errors.append('dialogue #%04d: %s' % (i, e))
+    numfix.apply(d, alloc)                  # dialogue digits as pair tiles
 
     tu = {}
     for k, lines in parse_entries(os.path.join(ROOT, 'translation', 'ui.txt'), keyed=True).items():
