@@ -16482,6 +16482,83 @@ A: Ears | Eyes | Doors | Termites
 Src: https://en.wiktionary.org/wiki/the_walls_have_ears
 Status: ok
 
+#4864
+; WAS: Guns are counted with "cho". What about cannons? | Mon
+Q: What is a group of crows called?
+A: Murder | Pride | Gaggle | Pod
+Src: https://en.wikipedia.org/wiki/Crow
+Status: ok
+
+#4865
+; WAS: How is "gateball" written in kanji? | Mon-kyu
+Q: In which sport is a "maiden over" bowled?
+A: Cricket | Bowls | Baseball | Croquet
+Src: https://en.wikipedia.org/wiki/Over_(cricket)
+Status: ok
+
+#4867
+; WAS: January is Mutsuki, February Kisaragi. What is March? | Yayoi
+Q: Which month is named after the Roman god of war?
+A: March | April | May | June
+Src: https://en.wikipedia.org/wiki/March
+Status: ok
+
+#4868
+; WAS: What are soba toppings like wasabi and leek called? | Yakumi
+Q: Which spice comes from the bark of a tree?
+A: Cinnamon | Nutmeg | Pepper | Cloves
+Src: https://en.wikipedia.org/wiki/Cinnamon
+Status: ok
+
+#4870
+; WAS: Taian is good for weddings. Which day is bad for funerals? | Tomobiki
+Q: Which weekday is unlucky when it falls on the 13th?
+A: Friday | Monday | Tuesday | Sunday
+Src: https://en.wikipedia.org/wiki/Friday_the_13th
+Status: ok
+
+#4872
+; WAS: Once a door bar, now a skilled guard. What is it? | Yojinbo
+Q: Which US agency guards the President?
+A: Secret Service | FBI | CIA | Marshals
+Src: https://en.wikipedia.org/wiki/United_States_Secret_Service
+Status: ok
+
+#4875
+; WAS: What is the lid placed right on food while simmering called? | Otoshibuta
+Q: Which pot cooks food fast with trapped steam?
+A: Pressure cooker | Wok | Crock-Pot | Double boiler
+Src: https://en.wikipedia.org/wiki/Pressure_cooking
+Status: ok
+
+#4876
+; WAS: "Bajitofu" (in one ear) comes from which Chinese poet? | Li Bai
+Q: In Aesop's fable, who races the tortoise?
+A: The hare | The fox | The dog | The crow
+Src: https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare
+Status: ok
+
+#4877
+; WAS: To "touch the gekirin" is to anger. Whose scale is it? | A dragon's
+Q: Which mythical bird rises again from its own ashes?
+A: Phoenix | Griffin | Roc | Thunderbird
+Src: https://en.wikipedia.org/wiki/Phoenix_(mythology)
+Status: ok
+
+#4878
+; WAS: Udon with mochi is chikara udon. With fried tofu it's...? | Kitsune
+Q: Which sausage is named after a German city on the Main?
+A: Frankfurter | Bratwurst | Bologna | Wiener
+Src: https://en.wikipedia.org/wiki/Frankfurter_Würstchen
+Status: ok
+
+#4879
+; WAS: Which chopstick taboo is letting soup drip from the tips? | Namida-bashi
+Q: In a Western place setting, which side is the fork on?
+A: Left | Right | On the plate | Above
+Src: https://en.wikipedia.org/wiki/Table_setting
+Status: ok
+
 #4880
 ; WAS: Whose voice gives the time on Japan's 117 phone line? | Keiko Nakamura
 Q: What is the phone service that tells you the time called?
@@ -18400,6 +18477,97 @@ A: Pawn | Barber | Baker | Tailor
 Src: https://en.wikipedia.org/wiki/Pawnbroker
 Status: ok
 
+#5424
+; WAS: Which emperor is said to be Ikkyu's father? | Go-Komatsu
+Q: Which saint's day falls on February 14?
+A: St. Valentine | St. Patrick | St. Nicholas | St. George
+Src: https://en.wikipedia.org/wiki/Valentine's_Day
+Status: ok
+
+#5425
+; WAS: What is the sacred wood for carving Buddhist statues called? | Misogi
+Q: Which wood are cricket bats made from?
+A: Willow | Oak | Ash | Pine
+Src: https://en.wikipedia.org/wiki/Cricket_bat
+Status: ok
+
+#5426
+; WAS: What law governs succession and the Imperial House Council? | Imperial House
+Q: Which document begins "We the People"?
+A: Constitution | Declaration | Bill of Rights | Magna Carta
+Src: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+Status: ok
+
+#5427
+; WAS: Which prefecture is famous for "sawachi" platter cuisine? | Kochi
+Q: Which dish is cheese sauce on toast, named after Wales?
+A: Welsh rarebit | Welsh cake | Cawl | Bara brith
+Src: https://en.wikipedia.org/wiki/Welsh_rarebit
+Status: ok
+
+#5429
+; WAS: "Desu/masu" is polite style. What is the "de aru" style? | Plain style
+Q: What is a word made by reordering another's letters?
+A: Anagram | Palindrome | Acronym | Homonym
+Src: https://en.wikipedia.org/wiki/Anagram
+Status: ok
+
+#5430
+; WAS: Which Buddhist sect founded Komazawa University? | Soto Zen
+Q: What does the "T" in MIT stand for?
+A: Technology | Teaching | Trade | Theory
+Src: https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology
+Status: ok
+
+#5431
+; WAS: What is an eclipse seen as the Sun or Moon is on the horizon? | Obishoku
+Q: What is it called when the Moon blocks the Sun?
+A: Solar eclipse | Lunar eclipse | Equinox | Solstice
+Src: https://en.wikipedia.org/wiki/Solar_eclipse
+Status: ok
+
+#5432
+; WAS: What are the numerals like 壱, 弐 and 参 on receipts called? | Daiji
+Q: What number is L in Roman numerals?
+A: 50 | 100 | 500 | 1000
+Src: https://en.wikipedia.org/wiki/Roman_numerals
+Status: ok
+
+#5434
+; WAS: In "otsu na aji" (refined taste), what did "otsu" mean? | Low note
+Q: In music, what does "allegro" mean?
+A: Fast | Slow | Loud | Soft
+Src: https://en.wikipedia.org/wiki/Tempo
+Status: ok
+
+#5436
+; WAS: What is an American "business card" in Japan? | Meishi
+Q: What do the British call an elevator?
+A: Lift | Hoist | Riser | Escalator
+Src: https://en.wikipedia.org/wiki/Elevator
+Status: ok
+
+#5437
+; WAS: In which cave is Musashi said to have died? | Reigando
+Q: Which Arizona crater was made by a meteorite?
+A: Meteor Crater | Crater Lake | Sunset Crater | Big Hole
+Src: https://en.wikipedia.org/wiki/Meteor_Crater
+Status: ok
+
+#5438
+; WAS: "Shikishima no michi" is waka. What is "Tsukuba no michi"? | Renga
+Q: Which short poem has lines of 5, 7 and 5 syllables?
+A: Haiku | Limerick | Sonnet | Ballad
+Src: https://en.wikipedia.org/wiki/Haiku
+Status: ok
+
+#5439
+; WAS: Which two prefectures have no villages: Hyogo and...? | Kagawa
+Q: Which US state has parishes instead of counties?
+A: Louisiana | Texas | Alaska | Maine
+Src: https://en.wikipedia.org/wiki/Louisiana
+Status: ok
+
 #5440
 ; WAS: What is on board JR East's "Hokutosei" sleeper train? | Rental videos
 Q: Which famous train runs from London to Edinburgh?
@@ -19189,6 +19357,20 @@ Status: ok
 Q: By old saying, cracking your knuckles gives you what?
 A: Arthritis | Warts | Gout | Freckles
 Src: https://en.wikipedia.org/wiki/Knuckle_cracking
+Status: ok
+
+#5749
+; WAS: "Zazamushi", eaten in Nagano, are larvae of what? | Stoneflies
+Q: What does a caterpillar turn into?
+A: Butterfly | Beetle | Dragonfly | Bee
+Src: https://en.wikipedia.org/wiki/Caterpillar
+Status: ok
+
+#5759
+; WAS: A statue must be about how tall to be called a "Daibutsu"? | 4.8 m
+Q: What was the world's tallest building in 1995?
+A: Sears Tower | Empire State | World Trade Ctr | CN Tower
+Src: https://en.wikipedia.org/wiki/Willis_Tower
 Status: ok
 
 #5761
@@ -20064,4 +20246,53 @@ Status: ok
 Q: Which London street was the center of '60s fashion?
 A: Carnaby Street | Downing Street | Baker Street | Fleet Street
 Src: https://en.wikipedia.org/wiki/Carnaby_Street
+Status: ok
+
+#6032
+; WAS: Which self-taught architect built the Sumiyoshi house? | Tadao Ando
+Q: Who designed the glass pyramid at the Louvre?
+A: I. M. Pei | Frank Gehry | Le Corbusier | Philip Johnson
+Src: https://en.wikipedia.org/wiki/Louvre_Pyramid
+Status: ok
+
+#6039
+; WAS: What world's biggest thing did Tokyo Gas develop in 1992? | Battery
+Q: What does a Geiger counter detect?
+A: Radiation | Earthquakes | Heat | Gas leaks
+Src: https://en.wikipedia.org/wiki/Geiger_counter
+Status: ok
+
+#6040
+; WAS: After Tokyo and Kyoto, which was the 3rd Imperial University? | Tohoku
+Q: In which city is the Sorbonne university?
+A: Paris | Lyon | Brussels | Geneva
+Src: https://en.wikipedia.org/wiki/University_of_Paris
+Status: ok
+
+#6043
+; WAS: What is carved behind Nikko Toshogu's "Sleeping Cat"? | Sparrows
+Q: Which three animals "see, hear and speak no evil"?
+A: Monkeys | Owls | Cats | Rabbits
+Src: https://en.wikipedia.org/wiki/Three_wise_monkeys
+Status: ok
+
+#6044
+; WAS: Which fresh vegetable does Japan import the most? | Pumpkin
+Q: Which vegetable is carved into a jack-o'-lantern?
+A: Pumpkin | Turnip | Squash | Melon
+Src: https://en.wikipedia.org/wiki/Jack-o'-lantern
+Status: ok
+
+#6045
+; WAS: Which company first farmed lobsters in Japan? | TEPCO
+Q: Which US state is the "Sunshine State"?
+A: Florida | California | Arizona | Hawaii
+Src: https://en.wikipedia.org/wiki/Florida
+Status: ok
+
+#6046
+; WAS: What is the most common ward name in Japan? | Nishi (West)
+Q: Which London street is famous for its tailors?
+A: Savile Row | Baker Street | Oxford Street | Fleet Street
+Src: https://en.wikipedia.org/wiki/Savile_Row
 Status: ok

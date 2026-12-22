@@ -8070,6 +8070,102 @@ A: Nakamuraya | Nabisco | Calbee | Morinaga
 Q: "The wall has ears, the paper screen has ____."
 A: Eyes | A butt | Sideburns | Fists
 
+#4864
+; JP: 拳銃は１丁、２丁と数えるが、　　大砲は何と数える？ | 門 / 筒 / 爆 / 膳
+; R
+Q: Guns are counted with "cho". What about cannons?
+A: Mon | Tsutsu | Baku | Zen
+
+#4865
+; JP: ゲートボールを漢字で表記すると？ | 門球 / 老球 / 朝球 / 着球
+; R
+Q: How is "gateball" written in kanji?
+A: Mon-kyu | Ro-kyu | Cho-kyu | Chaku-kyu
+
+#4866
+; JP: 輸入が禁止されている象牙だが、　象牙とは象の何歯が発達したもの？ | 門歯 / 犬歯 / 臼歯 / 糸切歯
+; K
+Q: Ivory, now banned from import, is which elephant teeth?
+A: Incisors | Canines | Molars | Thread-cutters
+
+#4867
+; JP: １月を睦月、２月は如月、　　　　では、３月は？ | 弥生 / 神無月 / 水無月 / 師走
+; R
+Q: January is Mutsuki, February Kisaragi. What is March?
+A: Yayoi | Kannazuki | Minazuki | Shiwasu
+
+#4868
+; JP: 蕎麦などに添えて風味を増す、七味ワサビ、ねぎなどの香辛料を？ | 薬味 / 美味 / 珍味 / 爆味
+; R
+Q: What are soba toppings like wasabi and leek called?
+A: Yakumi | Bimi | Chinmi | Bakumi
+
+#4869
+; JP: 健康な人間から採取した血液を患者の血管に注入する処置を何という？ | 輸血 / 血液検査 / 暗黒の血族 / 血の惨劇
+; K
+Q: What is giving a patient blood from a healthy person called?
+A: Transfusion | Blood test | Dark Kin | Blood Tragedy
+
+#4870
+; JP: 結婚式をするのに良いのは大安、　では葬式に適さないとされる日は？ | 友引 / 仏滅 / 大安 / 先負
+; R
+Q: Taian is good for weddings. Which day is bad for funerals?
+A: Tomobiki | Butsumetsu | Taian | Senbu
+
+#4871
+; JP: アメリカで手紙を書く時に書き込むＺＩＰコードは日本の何？ | 郵便番号 / 電話番号 / Ｇコード / 暗唱番号
+; K
+Q: A US ZIP code is the same as Japan's what?
+A: Postal code | Phone number | G-Code | PIN
+
+#4872
+; JP: もとは戸締りのつっかい棒のことで今では護衛の腕利きの者を？ | 用心棒 / でくの棒 / ぶっきら棒 / あめん棒
+; R
+Q: Once a door bar, now a skilled guard. What is it?
+A: Yojinbo | Dekunobo | Bukkirabo | Amenbo
+
+#4873
+; JP: ニュージーランドで人口より、　　多くいる動物は？ | 羊 / ジャコウ鹿 / フクロ狼 / バッファロー
+; K
+Q: In New Zealand, which animal outnumbers the people?
+A: Sheep | Musk deer | Thylacine | Buffalo
+
+#4874
+; JP: シャーロック・ホームズは引退後、田舎で何を始めた？ | 養蜂 / 興信所 / 宿屋 / 養豚
+; K
+Q: What did Sherlock Holmes take up when he retired?
+A: Beekeeping | Detective firm | An inn | Pig farming
+
+#4875
+; JP: 煮物などをするとき、料理の上に　直接置いて使う蓋のことを？ | 落し蓋 / 閉じ蓋 / 煮蓋 / 割れ蓋
+; R
+Q: What is the lid placed right on food while simmering called?
+A: Otoshibuta | Tojibuta | Nibuta | Warebuta
+
+#4876
+; JP: 「馬耳東風」という言葉は中国の詩から来ているが、その詩の作者は？ | 李白 / 耳念 / 我知 / 間違
+; R
+Q: "Bajitofu" (in one ear) comes from which Chinese poet?
+A: Li Bai | Jinen | Gachi | Machigai
+
+#4877
+; JP: 怒らせることを「逆鱗にふれる」というが、この逆鱗とは何のウロコ？ | 竜 / 鯛 / 亀 / 蛇
+; R
+Q: To "touch the gekirin" is to anger. Whose scale is it?
+A: A dragon's | A sea bream's | A turtle's | A snake's
+
+#4878
+; JP: 餅の入ったウドンは力ウドン、　　では、油揚げの入ったウドンは？ | キツネ / タヌキ / ウサギ / 月見
+; R
+Q: Udon with mochi is chikara udon. With fried tofu it's...?
+A: Kitsune | Tanuki | Usagi | Tsukimi
+
+#4879
+; JP: 箸使いのタブーで、箸の先からポタポタと汁をしたたらせる事を？ | 涙箸 / よだれ箸 / ポタポタ箸 / 垂れ箸
+; R
+Q: Which chopstick taboo is letting soup drip from the tips?
+A: Namida-bashi | Yodare-bashi | Potapota-bashi | Tare-bashi
+
 ; ---- General knowledge, tier 2 ----
 #4880
 ; JP: 「１１７」の時報の声を担当している女性は？ | 中村啓子 / 雨宮塔子 / 小宮悦子 / 桜井よしこ
@@ -11335,6 +11431,102 @@ A: Aichi | Fukuoka | Okinawa | Aomori
 Q: In the Edo era, what did a "13 shop" sell?
 A: Combs | Stairs | Loincloths | Kimono cloth
 
+#5424
+; JP: 一休さんの父親といわれている　　天皇は誰？ | 後小松天皇 / 後白河天皇 / 持統天皇 / 神武天皇
+; R
+Q: Which emperor is said to be Ikkyu's father?
+A: Go-Komatsu | Go-Shirakawa | Jito | Jimmu
+
+#5425
+; JP: 神仏の像をつくるのに用いる木材を神聖視して何という？ | 御衣木 / 御木 / 聖木 / 清天木
+; R
+Q: What is the sacred wood for carving Buddhist statues called?
+A: Misogi | Miki | Seiboku | Seitenboku
+
+#5426
+; JP: 皇位継承や皇室会議など皇室に関する事項を規定した法律を何という？ | 皇室典範 / 十八条の憲法 / 天皇法 / 皇室規則
+; R
+Q: What law governs succession and the Imperial House Council?
+A: Imperial House | 17 Articles | Emperor Law | Imperial Rules
+
+#5427
+; JP: 大きな皿に刺身などを豪勢に盛り　込んだ「皿鉢料理」は何県の名物？ | 高知県 / 東京都 / 大阪府 / 長野県
+; R
+Q: Which prefecture is famous for "sawachi" platter cuisine?
+A: Kochi | Tokyo | Osaka | Nagano
+
+#5428
+; JP: 株を買う時の注文方法で値段を指定して買うのを何注文という？ | 指し値 / 先物 / 狙い目 / 定価
+; K
+Q: What is an order to buy stock at a set price called?
+A: Limit order | Futures | Target | List price
+
+#5429
+; JP: 「です・ます」という言い方を敬体というのに対し、「である」調を？ | 常体 / 威体 / である体 / 敬語体
+; R
+Q: "Desu/masu" is polite style. What is the "de aru" style?
+A: Plain style | Stern style | De aru style | Honorific
+
+#5430
+; JP: 駒沢大学は仏教の何宗が、　　　　作った大学？ | 曹洞宗 / 一向宗 / 浄土真宗 / キリスト宗
+; R
+Q: Which Buddhist sect founded Komazawa University?
+A: Soto Zen | Ikko | Jodo Shinshu | Christ sect
+
+#5431
+; JP: 太陽や月が地平線に出没するとき、横に長く食が起こる現象は？ | 帯食 / 日食 / 月食 / 朝食
+; R
+Q: What is an eclipse seen as the Sun or Moon is on the horizon?
+A: Obishoku | Solar eclipse | Lunar eclipse | Breakfast
+
+#5432
+; JP: 領収書などに書く、壱、弐、参などの文字を何という？ | 大字 / 小字 / 中字 / アラビア数字
+; R
+Q: What are the numerals like {jp:壱}, {jp:弐} and {jp:参} on receipts called?
+A: Daiji | Koji | Chuji | Arabic numerals
+
+#5433
+; JP: 太陽系の惑星の中で最も密度の　　高い星は？ | 地球 / 冥王星 / 木星 / 土星
+; K
+Q: Which planet in the Solar System is the densest?
+A: Earth | Pluto | Jupiter | Saturn
+
+#5434
+; JP: 「乙な味」と言うときの「乙」とはもともと何を指す言葉？ | 低い音 / 美しい色 / 光る頭 / くさい臭い
+; R
+Q: In "otsu na aji" (refined taste), what did "otsu" mean?
+A: Low note | Pretty color | Shiny head | Bad smell
+
+#5435
+; JP: はげ頭の人が頭部に装着する偽りの毛髪のことを、俗に何という？ | づら / ニセ毛 / アタッチメント毛 / スーパーもみあげ
+; C - slang "zura" -> toupee
+Q: What is the fake hair a bald man wears called?
+A: Toupee | Fake hair | Attachment | Mega sideburns
+
+#5436
+; JP: アメリカでビジネスカードといわれるものは、日本では何のこと？ | 名刺 / キャッシュカード / 領収書 / 小切手
+; R
+Q: What is an American "business card" in Japan?
+A: Meishi | Cash card | Receipt | Check
+
+#5437
+; JP: 宮本武蔵が死んだところといわれる熊本にある洞は？ | 霊厳洞 / 武蔵洞 / 厳流洞 / 達人洞
+; R
+Q: In which cave is Musashi said to have died?
+A: Reigando | Musashi Cave | Ganryu Cave | Master Cave
+
+#5438
+; JP: 「敷島の道」といえば和歌のこと　ですが、「筑波の道」といえば？ | 連歌 / 俳句 / 川柳 / 絶句
+; R
+Q: "Shikishima no michi" is waka. What is "Tsukuba no michi"?
+A: Renga | Haiku | Senryu | Zekku
+
+#5439
+; JP: 日本の都道府県の中で村が一つも　ないのは、兵庫県とどこ？ | 香川県 / 東京都 / 北海道 / 鳥取県
+; R
+Q: Which two prefectures have no villages: Hyogo and...?
+A: Kagawa | Tokyo | Hokkaido | Tottori
+
 ; ---- General knowledge, tier 3 ----
 #5440
 ; JP: ＪＲ東日本のブルートレイン、　　「北斗星」の中にあるのは？ | レンタルビデオ / クリーニング屋 / カラオケボックス / ショットバー
@@ -13160,6 +13352,102 @@ A: Glycogen | Calcium | Enzymes | Protein
 Q: By old saying, a mother's fright gives her baby what?
 A: Birthmark | Lump | Whiskers | Horns
 
+#5744
+; JP: 秋に葉が赤くなるのは、何がいら　なくなるから？ | 葉緑素 / セルロース / 樹液 / デンプン質
+; K
+Q: Leaves turn red in autumn when they no longer need what?
+A: Chlorophyll | Cellulose | Sap | Starch
+
+#5745
+; JP: 泥炭は湿地帯に繁茂する植物が堆積分解した物だが、その植物は何？ | ミズゴケ / アシ / ヤシ / シダ
+; K
+Q: Peat is made from which decayed marsh plant?
+A: Sphagnum moss | Reeds | Palms | Ferns
+
+#5746
+; JP: マダガスカル沖で発見された、　　シーラカンスは何の祖先？ | 両生類 / は虫類 / ほ乳類 / 魚類
+; K
+Q: The coelacanth is said to be the ancestor of what?
+A: Amphibians | Reptiles | Mammals | Fish
+
+#5747
+; JP: カッコウがモズ等の巣に勝手に卵を産んでいく行動を何という？ | 托卵 / 委卵 / 排卵 / 預卵
+; K
+Q: What is a cuckoo laying eggs in other nests called?
+A: Brood parasite | Egg leaving | Ovulation | Egg deposit
+
+#5748
+; JP: ヒンズー教徒からは不浄とされ、回教徒からは軽蔑されている動物は？ | 犬 / 牛 / 豚 / ワニ
+; K
+Q: Which animal do Hindus see as unclean and Muslims despise?
+A: Dog | Cow | Pig | Crocodile
+
+#5749
+; JP: 長野県等で食用にもされている、　ザザムシは何の幼虫？ | カワゲラ / イナゴ / ハチ / かぶと虫
+; R
+Q: "Zazamushi", eaten in Nagano, are larvae of what?
+A: Stoneflies | Locusts | Bees | Beetles
+
+#5750
+; JP: ４７本もの歯をもつ虫は？ | 蚊 / ゴキブリ / イナゴ / ハエ
+; K
+Q: Which insect has as many as 47 teeth?
+A: Mosquito | Cockroach | Locust | Fly
+
+#5751
+; JP: 北米大陸で最小のほ乳類で、唾液に強烈な毒を持つネズミといえば？ | とがりネズミ / とびネズミ / すなネズミ / うしネズミ
+; K
+Q: Which tiny North American mammal has venomous saliva?
+A: Shrew | Jerboa | Gerbil | Cow mouse
+
+#5752
+; JP: 犬の中で最も足が速いと言われる　種類はどれ？ | グレイハウンド / ドーベルマン / ボクサー / ブルドック
+; K
+Q: Which dog breed is said to be the fastest?
+A: Greyhound | Doberman | Boxer | Bulldog
+
+#5753
+; JP: トキの学名は何・ニッポンという？ | ニッポニア / ジャポニカ / サドランディア / トキトニア
+; K
+Q: The crested ibis's scientific name is ____ nippon.
+A: Nipponia | Japonica | Sadolandia | Tokitonia
+
+#5754
+; JP: ヨーロッパで長い間、ラクダと豹の混血と思われていた動物は？ | キリン / オカピ / チータ / インパラ
+; K - unverified
+Q: Europe long thought which beast was camel + leopard?
+A: Giraffe | Okapi | Cheetah | Impala
+
+#5755
+; JP: 生まれたてのカンガルーの赤ちゃんの体長は約何ｃｍ？ | ３ｃｍ / １０ｃｍ / １５ｃｍ / ５ｃｍ
+; K - unverified
+Q: About how long is a newborn kangaroo?
+A: 3 cm | 10 cm | 15 cm | 5 cm
+
+#5756
+; JP: ラクダの仲間で南米に生息しているのは何？ | アルパカ / パラディカ / ジュゴン / オルティカ
+; K
+Q: Which member of the camel family lives in South America?
+A: Alpaca | Paradica | Dugong | Ortica
+
+#5757
+; JP: 電気の単位に名前を残すアンペールはフランスの人、ではオームは？ | ドイツ / エジプト / イラン / チリ
+; K
+Q: Ampere, of the unit of current, was French. What was Ohm?
+A: German | Egyptian | Iranian | Chilean
+
+#5758
+; JP: 無添加・無着色のトマトケチャップを初めて作った会社は？ | ハインツ / キッコーマン / ＮＴＴ / サントリー
+; K - unverified
+Q: Which company first made additive-free tomato ketchup?
+A: Heinz | Kikkoman | NTT | Suntory
+
+#5759
+; JP: 大仏と呼ばれるのは像高約何ｍ以上のもの？ | ４．８ｍ / ３．８ｍ / ５．８ｍ / ６．８ｍ
+; R
+Q: A statue must be about how tall to be called a "Daibutsu"?
+A: 4.8 m | 3.8 m | 5.8 m | 6.8 m
+
 ; ---- General knowledge, tier 4 ----
 #5760
 ; JP: サツマイモはヒルガオ科の植物、　ではジャガイモは[?][?]科？ | ナス / サトイモ / アブラナ / トマト
@@ -14792,3 +15080,99 @@ A: Asahikawa | Nagano | Ome | Kumamoto
 ; K
 Q: What did Dr. Miles patent as a medicine in the 1830s?
 A: Ketchup | Bourbon | Cola | Tequila
+
+#6032
+; JP: 独学で建築学を学び「住吉の長屋」で一躍有名になった建築家は？ | 安藤忠雄 / 黒川紀章 / 安田善三 / 成川美諒
+; R
+Q: Which self-taught architect built the Sumiyoshi house?
+A: Tadao Ando | Kisho Kurokawa | Zenzo Yasuda | Miryo Narikawa
+
+#6033
+; JP: マーガリンの語源で、ギリシャ語で真珠のようなという意味の言葉は？ | マーガライト / マーガレット / マルガリータ / マルコアピチェラ
+; K
+Q: Margarine is from the Greek for "pearl-like". What word?
+A: Margarites | Margaret | Margarita | Marco Apicella
+
+#6034
+; JP: プラトンの「饗宴」の中で、ゼウスが作った人間の原形を何という？ | アンドロギュノス / ヘロドトス / ヘカトンケイル / アダマンタイト
+; K
+Q: In Plato's "Symposium", what was Zeus's first human form?
+A: Androgynos | Herodotus | Hecatoncheir | Adamantite
+
+#6035
+; JP: 対流圏内では１００ｍ上昇毎に、　温度は何℃づつ下がっていく？ | ０．６℃ / ０．１℃ / １．０℃ / ２．４℃
+; K
+Q: In the troposphere, how much does it cool for each 100 m up?
+A: 0.6 C | 0.1 C | 1.0 C | 2.4 C
+
+#6036
+; JP: 分子が長く鎖状になっているのは　ポリマー。ではその単位は何？ | モノマー / トリマー / トリビット / ポリビット
+; K
+Q: A long chain molecule is a polymer. What is its unit?
+A: Monomer | Trimer | Tribit | Polybit
+
+#6037
+; JP: 唾液を分泌する唾線は頭部に三つあります。舌の下、下顎の下とどこ？ | 耳の前 / 内頬の両脇 / 上アゴの下 / 舌の上
+; K
+Q: Salivary glands: under the tongue, under the jaw and...?
+A: Before the ear | Inner cheeks | Upper jaw | On the tongue
+
+#6038
+; JP: 接ぎ木で、接がれるのは台木。では接ぐ方は何と呼んでいる？ | 接ぎ穂 / 宿り木 / 寄生樹 / さし枝
+; K
+Q: In grafting, the base is the rootstock. What is the top part?
+A: Scion | Mistletoe | Parasite | Cutting
+
+#6039
+; JP: 東京ガスが１９９２年に開発した、世界最大のものとは？ | 電池 / エンジン / ガスマスク / ガスコンロ
+; R
+Q: What world's biggest thing did Tokyo Gas develop in 1992?
+A: Battery | Engine | Gas mask | Gas stove
+
+#6040
+; JP: 東京帝大、京都帝大に続いて３番目にできた帝国大学は？ | 東北帝大 / 北海道帝大 / 九州帝大 / 大阪帝大
+; R
+Q: After Tokyo and Kyoto, which was the 3rd Imperial University?
+A: Tohoku | Hokkaido | Kyushu | Osaka
+
+#6041
+; JP: 東洋のモナコとも呼ばれるマカオはどこの国に属している？ | ポルトガル / イギリス / タイ / 南アフリカ
+; K
+Q: To which country does Macau, "Monaco of the East", belong?
+A: Portugal | Britain | Thailand | South Africa
+
+#6042
+; JP: 毒ガスの名前に使われているのは？ | ＢＺ / ＢＲ / ＢＸ / ＢＷ
+; K
+Q: Which of these is the name of a poison gas?
+A: BZ | BR | BX | BW
+
+#6043
+; JP: 日光東照宮の「眠猫」の裏に彫られているのは？ | スズメ / ネズミ / イヌ / サル
+; R
+Q: What is carved behind Nikko Toshogu's "Sleeping Cat"?
+A: Sparrows | Mice | Dogs | Monkeys
+
+#6044
+; JP: 日本が最も多く輸入している生鮮　野菜は？ | カボチャ / キャベツ / タマネギ / ジャガイモ
+; R
+Q: Which fresh vegetable does Japan import the most?
+A: Pumpkin | Cabbage | Onion | Potato
+
+#6045
+; JP: 日本で初めてロブスターの養殖に　成功した企業は？ | 東京電力 / 三菱商事 / ＪＲ西日本 / 三和銀行
+; R
+Q: Which company first farmed lobsters in Japan?
+A: TEPCO | Mitsubishi Corp | JR West | Sanwa Bank
+
+#6046
+; JP: 日本に最も多く存在する区の　　　名前は？ | 西区 / 南区 / 北区 / 港区
+; R
+Q: What is the most common ward name in Japan?
+A: Nishi (West) | Minami (South) | Kita (North) | Minato (Port)
+
+#6047
+; JP: 日本の国際儀礼で、各国の君主、　大統領に敬意を示す礼砲は？ | ２１発 / ７発 / １１発 / ３６発
+; K
+Q: In protocol, how many guns salute a monarch or president?
+A: 21 | 7 | 11 | 36
