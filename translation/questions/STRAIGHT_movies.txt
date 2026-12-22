@@ -777,6 +777,102 @@ A: Wall Street | Mall Street | Dumb Street | Sesame Street
 Q: Which David Lynch work was a big hit in Japan too?
 A: Twin Peaks | Twin Tails | Twin Parks | Twin Turbo
 
+#2288
+; JP: 映画「バットマン」に登場した口の裂けた悪党は？ | ジョーカー / クイーン / キング / エース
+; K
+Q: In the film "Batman", which villain has a slit grin?
+A: The Joker | The Queen | The King | The Ace
+
+#2289
+; JP: 殉職した警官がロボットとして復活し、悪と戦う映画は？ | ロボコップ / ロボコン / ロボダッチ / ボロコップ
+; K
+Q: Which film has a cop killed on duty come back as a robot?
+A: RoboCop | Robocon | Robodachi | BoroCop
+
+#2290
+; JP: 売春婦という意味もあるＪ・ロバーツ主演の映画は「[?][?]ウーマン」？ | プリティ / ダーティー / スィープ / アグリー
+; K
+Q: Julia Roberts starred in "____ Woman", about a hooker.
+A: Pretty | Dirty | Sweet | Ugly
+
+#2291
+; JP: ミッキーマウスの産みの親は？ | Ｗ・ディズニー / Ｃ・チャップリン / Ｍ・キートン / Ｍ・ミッキー
+; K - localized: repeats localized #0608
+Q: Who created Mickey Mouse?
+A: Walt Disney | C. Chaplin | Buster Keaton | M. Mickey
+
+#2292
+; JP: 物体転送機の中に蝿がいた為に融合してしまった博士を描いた作品は？ | ザ・フライ / ザ・モスキート / ザ・ビートル / ザ・バタフライ
+; K
+Q: Which film has a scientist fused with a fly in his teleporter?
+A: The Fly | The Mosquito | The Beetle | The Butterfly
+
+#2293
+; JP: 映画のフィルムの材質は何？ | セルロイド / 紙 / 鉄 / アルミ
+; K
+Q: What is movie film made of?
+A: Celluloid | Paper | Iron | Aluminum
+
+#2294
+; JP: 上映中、映写機を突然止めると、　どうなる？ | 燃える / 何もおきない / 逆に回る / 呪われる
+; K
+Q: If you suddenly stop a projector mid-film, what happens?
+A: It burns | Nothing | It runs back | You're cursed
+
+#2295
+; JP: 用心棒として雇われた３人組のドタバタ西部劇は「[?][?]ブラザース」？ | サボテン / イカテン / タコス / トコロテン
+; K
+Q: Which comedy western has three actors hired as gunmen?
+A: Three Amigos | Three Tacos | Three Cactus | Three Gringos
+
+#2296
+; JP: 映画「ゴジラ」が放射能を吐く直前に光る場所はどこ？ | せびれ / むなびれ / 頭 / 足のうら
+; K
+Q: In "Godzilla", what glows just before he breathes his ray?
+A: Dorsal fins | Chest fins | Head | Soles of feet
+
+#2297
+; JP: 映画「アラジン」でアラジンが偽りの王子の時に名乗った名前は？ | アリ・アバブワ / アリ・アワブバ / アリババ・ブワ / アリガタヤ
+; K
+Q: In "Aladdin", Aladdin poses as Prince Ali ____.
+A: Ababwa | Awabuba | Babuwa | Arigataya
+
+#2298
+; JP: 映画「ＲＡＭＰＯ」の売りである　特殊な効果とは何？ | サブリミナル / クリープ / サブマリン / カブキミタイ
+; R
+Q: What special effect was "Rampo" known for?
+A: Subliminal | Creep | Submarine | Kabuki
+
+#2299
+; JP: 映画「羊たちの沈黙」の医者の名前は何？ | レクター / レスター / デスラー / ドリトル
+; K
+Q: In "The Silence of the Lambs", what is the doctor's name?
+A: Lecter | Lester | Desslar | Dolittle
+
+#2300
+; JP: 映画「ねらわれた学園」で主人公のＢ・Ｆが入っていた部は何部？ | 剣道部 / 柔道部 / 空手部 / ちくわぶ
+; R
+Q: In "Nerawareta Gakuen", which club is her boyfriend in?
+A: Kendo club | Judo club | Karate club | Chikuwabu club
+
+#2301
+; JP: 映画「ゴールデン・チャイルド」で主人公は[?][?]の宝剣を手に入れる？ | アジャンティ / アジャンタ / マスアリンティ / アジャコング
+; K
+Q: In "The Golden Child", the hero gets the sacred dagger of ____.
+A: Ajanti | Ajanta | Masarinti | Aja Kong
+
+#2302
+; JP: 映画「ロビン・フッド」で国王リチャード役でゲスト出演した俳優は？ | Ｓ・コネリー / Ｊ・ニコルソン / Ｙ・ブリンナー / Ｐ・ハーマン
+; K
+Q: Who played King Richard in "Prince of Thieves"?
+A: S. Connery | J. Nicholson | Y. Brynner | P. Herman
+
+#2303
+; JP: 映画「フットルース」の主題歌を　歌っていた歌手の名は？ | Ｋ・ロギンス / Ｋ・エマーソン / Ｋ・ロジャース / Ｋ・ブッシュ
+; K
+Q: Who sang the theme song of "Footloose"?
+A: K. Loggins | K. Emerson | K. Rogers | K. Bush
+
 
 ; ---- Movies, tier 2 (2304-2351) and tier 3 (2368-2415) ----
 #2304
@@ -1067,6 +1163,102 @@ A: Nicholson | Daniels | Nicklaus | the Ripper
 Q: When is Demolition Man set?
 A: Near future | The past | The present | Ancient Rome
 
+#2352
+; JP: 人気お笑いコンビのウッチャン　　ナンチャンが主演した映画は？ | 七人のおたく / 七人の侍 / 七人のごたく / 七人の刺客
+; R
+Q: Which film starred the comedy duo Uchan Nanchan?
+A: 7 Otaku | Seven Samurai | 7 Gotaku | 7 Assassins
+
+#2353
+; JP: 映画「クール・ランニング」で選手達はどこの国からやってきた？ | ジャマイカ / インド / 日本 / 中国
+; K
+Q: In "Cool Runnings", which country is the team from?
+A: Jamaica | India | Japan | China
+
+#2354
+; JP: 映画「２００１年宇宙の旅」の最後のシーンに登場するのはどれ？ | 胎児 / 彗星 / ＵＦＯ / ロボット
+; K
+Q: What appears in the last scene of "2001: A Space Odyssey"?
+A: A fetus | A comet | A UFO | A robot
+
+#2355
+; JP: Ｒ・デ・ニーロが、偏執的な義父を演じたのは「ボーイズ・[?][?]」？ | ライフ / ガールズ / ワイフ / サイト
+; K
+Q: De Niro played a paranoid stepfather in "This Boy's ____".
+A: Life | Girls | Wife | Sight
+
+#2356
+; JP: 映画「ティナ」の主人公の職業は？ | 歌手 / ダンサー / 寿司職人 / 殺し屋
+; K
+Q: In "What's Love Got to Do with It", what is Tina's job?
+A: Singer | Dancer | Sushi chef | Hitwoman
+
+#2357
+; JP: 次のうち、映画「教祖誕生」に出演しているのは誰？ | ビートたけし / みのもんた / ミッキー安川 / 笠智衆
+; R
+Q: Who appears in the film "Kyoso Tanjo"?
+A: Beat Takeshi | Monta Mino | Mickey Yasukawa | Chishu Ryu
+
+#2358
+; JP: ヴィム・ヴェンダース監督の「夢の果てまでも」に出演した俳優は誰？ | 笠智衆 / ビートたけし / みのもんた / ミッキー安川
+; K
+Q: Which actor was in Wim Wenders' "Until the End of the World"?
+A: Chishu Ryu | Beat Takeshi | Monta Mino | Mickey Yasukawa
+
+#2359
+; JP: 映画「Ｍｒ．ＢＯＯ」で主人公は　ヌンチャクの替わりに何を使った？ | ソーセージ / のれん / ハンガー / 近所の子供
+; R
+Q: In "Mr. Boo", what does the hero use instead of nunchaku?
+A: Sausages | Noren curtain | Hanger | Neighbor's kid
+
+#2360
+; JP: 映画「ターナー＆フーチ」の主人公が飼っている犬の名は？ | フーチ / ターナー / ジョン / スキッパー
+; K
+Q: In "Turner & Hooch", what is the hero's dog called?
+A: Hooch | Turner | John | Skipper
+
+#2361
+; JP: 映画「マーヴェリック」で主人公の職業は？ | ギャンブラー / 床屋 / 殺し屋 / 地方公務員
+; K
+Q: In "Maverick", what is the hero's job?
+A: Gambler | Barber | Hitman | Civil servant
+
+#2362
+; JP: マコーレ・カルキン主演の「危険な遊び」の原題は？ | ザ・グッドサン / ザ・バッドサン / リトルプレイ / バッドプレイ
+; K
+Q: What is Culkin's "Kiken na Asobi" called in English?
+A: The Good Son | The Bad Son | Little Play | Bad Play
+
+#2363
+; JP: 映画「パトリオット・ゲーム」で、Ｈ・フォードの演じた役名はどれ？ | Ｊ・ライアン / Ｔ・クランシー / Ｈ・ソロ / Ｍ・クライトン
+; K
+Q: Who does Harrison Ford play in "Patriot Games"?
+A: Jack Ryan | Tom Clancy | Han Solo | M. Crichton
+
+#2364
+; JP: 映画「エイセス」に出演した日本人俳優は誰？ | 千葉真一 / 三船敏郎 / ショー・コスギ / 松田優作
+; K
+Q: Which Japanese actor appeared in "Aces: Iron Eagle III"?
+A: Sonny Chiba | T. Mifune | Sho Kosugi | Yusaku Matsuda
+
+#2365
+; JP: 映画「地獄のヒーロー」シリーズの主人公の大佐の名前は？ | ブラドック / ビルドック / バルドック / ブルドック
+; K
+Q: In "Missing in Action", what is the colonel called?
+A: Braddock | Bildock | Baldock | Bulldock
+
+#2366
+; JP: 映画「哀愁」でマイラ役を演じる　女優は？ | Ｖ・リー / Ｅ・テーラー / Ｂ・バルドー / ミミ萩原
+; K
+Q: Who played Myra in "Waterloo Bridge"?
+A: Vivien Leigh | E. Taylor | B. Bardot | Mimi Hagiwara
+
+#2367
+; JP: 映画「タイタンの戦い」の主人公の名前は、次のうちどれ？ | ペルセウス / ヘラクレス / アポロン / サブちゃん
+; K
+Q: What is the hero's name in "Clash of the Titans"?
+A: Perseus | Hercules | Apollo | Sabu-chan
+
 #2368
 ; JP: 映画「エイリアン」の造形をしたスイス出身の芸術家はＨ．Ｒ．[?][?]？ | ギーガー / シュミット / オメガ / ブランクス
 ; K
@@ -1355,6 +1547,102 @@ A: Tarantino | Tamarantino | Tarintino | Tarentino
 Q: In The Inugamis, the heirlooms are an axe, a mum and a ____.
 A: koto | sword | dog | candle
 
+#2416
+; JP: 映画「ブレードランナー」でデッカードが屋台で食べた物は？ | ウドン / ハンバーガー / ヤキトリ / クレープ
+; K
+Q: In "Blade Runner", what does Deckard eat at a street stall?
+A: Noodles | Hamburger | Yakitori | Crepe
+
+#2417
+; JP: 映画「ゴッドファーザー」で、　　コルレオーネ家の表向きの仕事は？ | 貿易会社 / ワイン造り / 賃貸アパート / 果物屋
+; K
+Q: In "The Godfather", what is the Corleones' cover business?
+A: Import firm | Winery | Apartments | Fruit stand
+
+#2418
+; JP: 映画「ビートルジュース」を作った監督はティム・[?][?]という？ | バートン / ブートン / ビートン / イカトン
+; K
+Q: "Beetlejuice" was made by director Tim ____.
+A: Burton | Booton | Beaton | Ikaton
+
+#2419
+; JP: 映画「三銃士」でダルタニアン役を演じた俳優は次の内の誰？ | Ｃ・オドネル / Ｃ・シーン / Ｔ・カリー / Ｏ・プラット
+; K
+Q: Who played d'Artagnan in "The Three Musketeers" (1993)?
+A: C. O'Donnell | C. Sheen | T. Curry | O. Platt
+
+#2420
+; JP: 映画「ひかりごけ」で船長が食べたのは何の肉？ | 人間 / イルカ / トド / サル
+; R
+Q: In "Hikarigoke", what meat did the captain eat?
+A: Human | Dolphin | Sea lion | Monkey
+
+#2421
+; JP: 映画「コブラ」でコブレッティ刑事が愛用する拳銃は次の内どれ？ | ガバメント / ４４マグナム / モーゼル / ベレッタ
+; K
+Q: In "Cobra", which pistol does Cobretti favor?
+A: Colt Government | .44 Magnum | Mauser | Beretta
+
+#2422
+; JP: 映画「愛人（ラマン）」の主人公の少女の年齢はいくつ？ | １５才 / １４才 / １３才 / １６才
+; K
+Q: In "The Lover" (L'Amant), how old is the girl?
+A: 15 | 14 | 13 | 16
+
+#2423
+; JP: 映画「ロビン・フッド」でノッティンガムの悪代官を演じたのは誰？ | Ａ・リックマン / Ｍ・フリーマン / Ｇ・ハックマン / クレイダーマン
+; K
+Q: Who played the Sheriff in "Prince of Thieves"?
+A: A. Rickman | M. Freeman | G. Hackman | Clayderman
+
+#2424
+; JP: 「心の旅」「フランティック」　「逃亡者」に共通する俳優は？ | Ｈ・フォード / Ｍ・ダグラス / Ｃ・ブロンソン / Ｂ・ウィリス
+; K
+Q: Who starred in "Frantic" and "The Fugitive"?
+A: Harrison Ford | M. Douglas | C. Bronson | Bruce Willis
+
+#2425
+; JP: 映画「レディホーク」でナバールとイサボーに呪いをかけたのは誰？ | 司教 / 王子 / 隊長 / 女王
+; K
+Q: In "Ladyhawke", who cursed Navarre and Isabeau?
+A: The Bishop | The Prince | The Captain | The Queen
+
+#2426
+; JP: 映画「ウィロー」でウィロー一家が川で見つけた赤ん坊は何姫？ | エローラ / ソーシャ / パヴモルダ / ケール
+; K
+Q: In "Willow", which baby princess is found in the river?
+A: Elora | Sorsha | Bavmorda | Kael
+
+#2427
+; JP: 映画「ナバロンの要塞」でマロリー大尉達が爆破するのは次の内どれ？ | 砲台 / 爆撃機 / 補給燃料 / ダム
+; K
+Q: In "The Guns of Navarone", what do Mallory's men blow up?
+A: Guns | A bomber | Fuel dump | A dam
+
+#2428
+; JP: 映画「Ｄ．Ｏ．Ａ」でデニス・クエイドとメグ・ライアンの関係は？ | 大学教授と生徒 / 夫婦 / 親子 / 兄妹
+; K
+Q: In "D.O.A.", how are Dennis Quaid and Meg Ryan related?
+A: Prof. & student | Married | Parent & child | Siblings
+
+#2429
+; JP: 映画「未来の思い出」の監督で大の競馬ファンといえば？ | 森田芳光 / 市川昆 / 大島渚 / 鈴木清順
+; R
+Q: Which "Mirai no Omoide" director loves horse racing?
+A: Y. Morita | Kon Ichikawa | Nagisa Oshima | Seijun Suzuki
+
+#2430
+; JP: 映画「トラック野郎」シリーズで、菅原文太の役名は？ | 星　桃次郎 / 夢　桃次郎 / 光　桃次郎 / 剣　桃次郎
+; R
+Q: In the "Torakku Yaro" films, what is Bunta Sugawara's role?
+A: Momojiro Hoshi | Momojiro Yume | M. Hikari | M. Tsurugi
+
+#2431
+; JP: 映画監督に贈られるサザーランド賞の第一回受賞者の日本人監督は？ | 小津安二郎 / 大島渚 / 黒沢明 / 鈴木清順
+; K - unverified
+Q: Which Japanese director first won the Sutherland Trophy?
+A: Yasujiro Ozu | Nagisa Oshima | Akira Kurosawa | Seijun Suzuki
+
 
 ; ---- Movies, tier 4 (2432-2463) ----
 #2432
@@ -1549,3 +1837,98 @@ A: Look | Le Monde | Post | Time
 Q: What was Marilyn Monroe's mother's name?
 A: Gladys | Norma | Demi | Mary
 
+#2464
+; JP: 偉大な巨匠フェデリコ・フェリーニ監督の奥さんの名は？ | ジュリエッタ / ダイナ / マーシャ / アンナ
+; K
+Q: What was the name of Federico Fellini's wife?
+A: Giulietta | Dina | Marsha | Anna
+
+#2465
+; JP: ハリウッドに、初めて本格的な　　スタジオを造ったのは？ | ネスター / デミル / キートン / ザナック
+; K
+Q: Who built the first real studio in Hollywood?
+A: Nestor | DeMille | Keaton | Zanuck
+
+#2466
+; JP: 映画の歴史をタイムカプセルにして埋めてあるのは[?][?]通り？ | ヴァイン / メルロース / ブルーバード / メイプル
+; K - unverified
+Q: A time capsule of film history is buried on ____ Street.
+A: Vine | Melrose | Boulevard | Maple
+
+#2467
+; JP: 映画「七人の侍」で菊千代が見せてみんなに笑われた物は？ | 家系図 / 尻の穴 / 恋人 / 財布の中身
+; K
+Q: In "Seven Samurai", what does Kikuchiyo get mocked for?
+A: Family tree | His backside | His lover | His wallet
+
+#2468
+; JP: 有名な喜劇役者のコンビ。アボットといえばその相棒は誰？ | コステロ / カステロ / ゴステロ / ガステロ
+; K - localized: repeats localized #1060
+Q: In the famous comedy duo, who is Abbott's partner?
+A: Costello | Castello | Gostello | Gastello
+
+#2469
+; JP: 映画の都ハリウッド。さて元々何についていた名前を使ったのか？ | 別荘 / 映画館 / 子供の遊び / 犬
+; K - unverified
+Q: Hollywood took its name from what?
+A: A villa | A cinema | A kids' game | A dog
+
+#2470
+; JP: 次のうちユニバーサル映画の創立者は誰？ | Ｃ・レムリ / Ｂ・エデルマン / Ｓ・スミス / Ｓ・ミッシュ
+; K
+Q: Who founded Universal Pictures?
+A: Carl Laemmle | B. Edelman | S. Smith | S. Mish
+
+#2471
+; JP: 映画「８　１／２」を題材にした、ミュージカルは？ | ナイン / タッチ / ステップ / ラフ
+; K
+Q: Which musical is based on Fellini's "8 1/2"?
+A: Nine | Touch | Step | Laugh
+
+#2472
+; JP: Ｗ・ホールデンが悪役に徹したＳ・ペキンパーの傑作は？ | ワイルドバンチ / ワイルドスワン / 激闘 / ワイルド７
+; K
+Q: Which Peckinpah classic has William Holden as an outlaw?
+A: The Wild Bunch | Wild Swans | Gekito | Wild 7
+
+#2473
+; JP: 映画「マイ・フェア・レディ」の基になった戯曲は？ | ピグマリオン / フェアレディ / 教授と少女 / スローラナー
+; K
+Q: Which play is "My Fair Lady" based on?
+A: Pygmalion | Fair Lady | Prof. and Girl | Slow Runner
+
+#2474
+; JP: 映画「大魔神」の基になった映画　「巨人ゴーレム」の監督は？ | Ｊ・デュビビエ / Ｃ・ジディ / Ｖ・ジンママン / Ｋ・ゼーマン
+; K
+Q: Who directed "The Golem", the model for "Daimajin"?
+A: J. Duvivier | C. Zidi | V. Zinnemann | K. Zeman
+
+#2475
+; JP: 映画「刑事コロンボ」で、スピル　バーグが演出した作品名は？ | 構想の死角 / 断たれた音 / 白鳥の歌 / 自縛の紐
+; K
+Q: Which "Columbo" episode did Spielberg direct?
+A: Murder by Book | Short Fuse | Swan Song | Lady in Waiting
+
+#2476
+; JP: 映画「ピーターパン」の原作者は？ | Ｊ・Ｍ・バリー / Ｂ・ラッセル / Ｗ・ディズニー / Ａ・モラビア
+; K
+Q: Who wrote "Peter Pan"?
+A: J. M. Barrie | B. Russell | Walt Disney | A. Moravia
+
+#2477
+; JP: 映画「超能力学園Ｚ」で主人公を演じた俳優の名は？ | Ｓ・ベイオ / Ｓ・バイオ / Ｓ・イベオ / サニー千葉
+; K
+Q: Who played the hero of "Zapped!"?
+A: Scott Baio | Scott Bayo | Scott Ibeo | Sonny Chiba
+
+#2478
+; JP: 映画「大脱走」で脱出用に堀った穴につけた名前ではないものは？ | ジミー / トム / ディック / ハリー
+; K
+Q: Which is NOT a name of a tunnel in "The Great Escape"?
+A: Jimmy | Tom | Dick | Harry
+
+#2479
+; JP: 映画「レディホーク」でナバールが乗っている馬の名前は？ | ゴライアス / アクイラ / アブラハム / シルバ
+; K
+Q: In "Ladyhawke", what is Navarre's horse called?
+A: Goliath | Aquila | Abraham | Silva

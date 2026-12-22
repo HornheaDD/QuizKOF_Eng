@@ -1363,6 +1363,27 @@ A: A. Hitchcock | O. Welles | B. Wilder | J. Ford
 Src: https://en.wikipedia.org/wiki/Psycho_(1960_film)
 Status: ok
 
+#2291
+; WAS: Who created Mickey Mouse? | Walt Disney
+Q: Mickey's first sound cartoon was "Steamboat ____".
+A: Willie | Billy | Bill | Johnny
+Src: https://en.wikipedia.org/wiki/Steamboat_Willie
+Status: ok
+
+#2298
+; WAS: What special effect was "Rampo" known for? | Subliminal
+Q: Which 1982 Disney film was a pioneer of computer graphics?
+A: Tron | The Black Hole | WarGames | Starfighter
+Src: https://en.wikipedia.org/wiki/Tron
+Status: ok
+
+#2300
+; WAS: In "Nerawareta Gakuen", which club is her boyfriend in? | Kendo club
+Q: Who plays the wrestler in "The Breakfast Club"?
+A: Emilio Estevez | Judd Nelson | Anthony M. Hall | Rob Lowe
+Src: https://en.wikipedia.org/wiki/The_Breakfast_Club
+Status: ok
+
 ; ---- Movies tiers 2-3 (#2304-#2351, #2368-#2415): Japanese films, actors and directors -> Western films;
 ; ---- Star Trek (user, 2026-12-05) spread by difficulty: Khan/Picard/Vulcan in tier 2, Tiberius/Qo'noS/Spot/whales in tier 3
 #2304
@@ -1463,6 +1484,27 @@ A: M. Pfeiffer | K. Basinger | S. Stone | G. Davis
 Src: https://en.wikipedia.org/wiki/Batman_Returns
 Status: ok
 
+#2352
+; WAS: Which film starred the comedy duo Uchan Nanchan? | 7 Otaku
+Q: Who plays Wayne in "Wayne's World"?
+A: Mike Myers | Dana Carvey | Rob Lowe | Chris Farley
+Src: https://en.wikipedia.org/wiki/Wayne's_World_(film)
+Status: ok
+
+#2357
+; WAS: Who appears in the film "Kyoso Tanjo"? | Beat Takeshi
+Q: Who plays a fake faith healer in "Leap of Faith" (1992)?
+A: Steve Martin | Bill Murray | Chevy Chase | Dan Aykroyd
+Src: https://en.wikipedia.org/wiki/Leap_of_Faith_(film)
+Status: ok
+
+#2359
+; WAS: In "Mr. Boo", what does the hero use instead of nunchaku? | Sausages
+Q: Which Hong Kong star did his own stunts in "Police Story"?
+A: Jackie Chan | Bruce Lee | Jet Li | Sammo Hung
+Src: https://en.wikipedia.org/wiki/Police_Story_(1985_film)
+Status: ok
+
 #2382
 ; WAS: In Seven Samurai, which hiragana is on the villagers' flag? | {jp:た}
 Q: In Star Trek, what is Captain Kirk's middle name?
@@ -1519,6 +1561,27 @@ A: Boris Karloff | Bela Lugosi | Lon Chaney | Vincent Price
 Src: https://en.wikipedia.org/wiki/Frankenstein_(1931_film)
 Status: ok
 
+#2420
+; WAS: In "Hikarigoke", what meat did the captain eat? | Human
+Q: Which 1993 film is about a rugby team stranded in the Andes?
+A: Alive | Cliffhanger | K2 | Vertical Limit
+Src: https://en.wikipedia.org/wiki/Alive_(1993_film)
+Status: ok
+
+#2429
+; WAS: Which "Mirai no Omoide" director loves horse racing? | Y. Morita
+Q: Who directed "Do the Right Thing" and "Malcolm X"?
+A: Spike Lee | John Singleton | Robert Townsend | Bill Duke
+Src: https://en.wikipedia.org/wiki/Spike_Lee
+Status: ok
+
+#2430
+; WAS: In the "Torakku Yaro" films, what is Bunta Sugawara's role? | Momojiro Hoshi
+Q: In "Smokey and the Bandit", what does the Bandit drive?
+A: Trans Am | Camaro | Corvette | Mustang
+Src: https://en.wikipedia.org/wiki/Smokey_and_the_Bandit
+Status: ok
+
 ; ---- Movies tier 4 (#2432-#2463): Japanese films/people, and #2450 (original answer wrong) -> classic films, Star Trek
 ; ---- Cars/Bikes tier 1 (#2480-#2559): Japanese traffic law, plates, slang and models -> Western cars, bikes and racing
 #2445
@@ -1547,6 +1610,13 @@ Status: ok
 Q: Who plays Don Vito Corleone in The Godfather (1972)?
 A: Marlon Brando | Al Pacino | James Caan | Robert Duvall
 Src: https://en.wikipedia.org/wiki/Vito_Corleone
+Status: ok
+
+#2468
+; WAS: In the famous comedy duo, who is Abbott's partner? | Costello
+Q: Which silent comedian was "the Great Stone Face"?
+A: Buster Keaton | Harold Lloyd | C. Chaplin | Fatty Arbuckle
+Src: https://en.wikipedia.org/wiki/Buster_Keaton
 Status: ok
 
 #2480

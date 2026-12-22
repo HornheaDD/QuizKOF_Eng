@@ -14,12 +14,13 @@ HEAD = '; ==== TO REVIEW: new entries, moved into number order once approved ===
 
 
 def split(t):
-    """-> (main lines, review lines): the file split at the TO REVIEW header."""
-    lines = t.rstrip('\n').split('\n')
-    if HEAD in lines:
-        i = lines.index(HEAD)
-        return lines[:i], lines[i + 1:]
-    return lines, []
+    """-> (main lines, review lines, blank lines at the end of the main part)"""
+    k = t.find('\n' + HEAD + '\n')
+    m, r = (t[:k], t[k + len(HEAD) + 2:]) if k >= 0 else (t, '')
+    if not m.endswith('\n'): m += '\n'
+    lines = m[:-1].split('\n')
+    trail = len(lines) - len(bare(lines))
+    return bare(lines), r.strip('\n').split('\n') if r.strip() else [], trail
 
 
 def entries(lines):
@@ -43,8 +44,8 @@ def bare(b):
     return b
 
 
-def join(main, review):
-    t = '\n'.join(main).rstrip('\n') + '\n'
+def join(main, review, trail):
+    t = '\n'.join(bare(main)) + '\n' + '\n' * trail
     if review:
         t += '\n' + HEAD + '\n\n' + '\n\n'.join('\n'.join(b) for b in review) + '\n'
     return t
@@ -52,32 +53,52 @@ def join(main, review):
 
 def park(path, want):
     t = open(path, encoding='utf-8', newline='').read()
-    main, rev = split(t)
+    main, rev, trail = split(t)
     es = entries(main); rv = [bare(b) for n, b in entries(rev) if n is not None]
     found = {n for n, b in es if n in want}
     if found != set(want):
         raise SystemExit('not found in %s: %s' % (path, sorted(set(want) - found)))
     rv += [bare(b) for n, b in es if n in want]
     rv.sort(key=lambda b: int(b[0][1:]))
-    main = [l for n, b in es if n not in want for l in b]
-    open(path, 'w', encoding='utf-8', newline='').write(join(main, rv))
+    main = []                            # a removed entry's extra blank lines stay behind
+    for n, b in es:
+        if n in want:
+            extra = len(b) - len(bare(b)) - 1
+            if extra > 0: main += [''] * extra
+        else:
+            main += b
+    open(path, 'w', encoding='utf-8', newline='').write(join(main, rv, trail))
     print('%s: %d entries in TO REVIEW' % (path, len(rv)))
+
+
+def tier_starts():
+    """first question number of every genre/tier block (an entry there goes after its section header)"""
+    import os
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build
+    d = bytearray(build.swap16(open(os.path.join(build.ORIG, '080-p1.bin'), 'rb').read()))
+    return {idx[0] for idx in build.genre_tiers(d).values() if idx}
 
 
 def place(path):
     t = open(path, encoding='utf-8', newline='').read()
-    main, rev = split(t)
+    main, rev, trail = split(t)
+    starts = tier_starts()
     rv = sorted([(n, bare(b)) for n, b in entries(rev) if n is not None])
     es = entries(main)
-    if es and es[-1][1][-1] != '': es[-1][1].append('')
+    if es: es[-1][1].append('')
     for n, b in rv:
         idx = [i for i, (k, _) in enumerate(es) if k is not None and k < n]
         if not idx: raise SystemExit('no entry before #%d in %s' % (n, path))
         best = max(idx, key=lambda i: es[i][0])
-        pred = es[best][1]; trail = len(pred) - len(bare(pred))
+        nxt = next((i for i in range(best + 1, len(es)) if es[i][0] is not None), len(es))
+        if any(es[i][0] is None for i in range(best + 1, nxt)) and any(es[best][0] < s <= n for s in starts):
+            es.insert(nxt, [n, b + ['']])         # first entries of a tier go after its section header
+            continue
+        pred = es[best][1]; gap = len(pred) - len(bare(pred))
         es[best][1] = bare(pred) + ['']          # the predecessor's extra blank lines move after the new entry
-        es.insert(best + 1, [n, b + [''] * max(trail, 1)])
-    out = '\n'.join(l for n, b in es for l in b).rstrip('\n') + '\n'
+        es.insert(best + 1, [n, b + [''] * max(gap, 1)])
+    out = join([l for n, b in es for l in b], [], trail)
     open(path, 'w', encoding='utf-8', newline='').write(out)
     print('%s: %d entries placed' % (path, len(rv)))
 
