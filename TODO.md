@@ -20,9 +20,8 @@
       start to the credits incl. the endings; map events, shops, items, fight quizzes, command/mash/spot/slot quizzes.
       Found and fixed: double space in "<name> got" for Robert/Haohmaru/Nakoruru; Ryo's Ko-Ou Ken / Ko-Hou and
       Nakoruru's Amube Yatoro spelled two ways.
-- [ ] Still to check in place: the
-      character profile database (#0875-#1229: MODE SELECT > PROFILES, console mode only — tools/consolemode.lua), the command-input quiz (#0997-#1021), VS win
-      quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
+- [ ] Still to check in place: VS win quotes with move hints (#1230-#1239). Rendering checked by swapping them into the first message box only.
+      (Character profiles #0875-#1229 checked in place by the user; the command-input quiz #0997-#1021 checked in the story play-through.)
 - [x] Names confirmed by the user (2026-12-21): the villain scientist キューリッチ = "Kyurich", his machine グランマー = "Gran-Mar";
       the Ryo/Robert fence pun (#1267-1268) is localized, not literal
 - [x] Text pool space — measured 2026-12-04: NOT a blocker. English with pair tiles is the same size as the
