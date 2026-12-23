@@ -2,7 +2,7 @@
 
 Fan translation of Quiz King of Fighters (Saurus/SNK, 1995, Neo-Geo). HornheaDD, with Claude.
 
-**Status: complete, in testing (no release yet).**
+**Status: version 1.0 released.** Download the patches from the [Releases page](https://github.com/HornheaDD/QuizKOF_Eng/releases/latest).
 
 Everything is in English: all dialogue (story through the ending, help texts, shop and item messages, character
 profiles), all 6,048 quiz questions, and the pre-drawn graphics (title logo, menus, quiz screen labels, fight banners,
@@ -46,7 +46,8 @@ No game data is included here, only patches. You need your own copy of the game.
 
 ## Patching
 
-The download has one folder per edition (`localized/` and `straight/`). Each holds seven `.xdelta` files, one for
+Download the zip for the edition you want from the [Releases page](https://github.com/HornheaDD/QuizKOF_Eng/releases/latest)
+(`QuizKOF_English_Localized_1.0.zip` or `QuizKOF_English_Straight_1.0.zip`). Each holds seven `.xdelta` files, one for
 each ROM file the translation changes, and `checksums.txt` with the CRC32 and SHA1 of every patched file. The three
 sound files (`080-v1.v1`, `080-v2.v2`, `080-v3.v3`) are not changed and have no patch.
 
