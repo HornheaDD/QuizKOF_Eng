@@ -79,7 +79,7 @@ Only the patches are distributed, so convert the patched set yourself the way yo
 conversion steps for the multi-cart, TerraOnion's NeoBuilder for a `.neo` file (MiSTer NeoGeo core, NeoSD).
 Start from the ten patched files, zipped as `quizkof.zip` if your tool wants a MAME zip.
 
-Tested: Darksoft on real hardware, and the `.neo` in the MiSTer NeoGeo core. NeoSD hasn't been tested yet.
+Tested: Darksoft on real hardware, and the `.neo` in the MiSTer NeoGeo core (BackBit: see below). NeoSD hasn't been tested yet.
 
 If you have Python 3, two scripts in this repository do the conversion from a folder of the ten patched files:
 
@@ -89,15 +89,13 @@ If you have Python 3, two scripts in this repository do the conversion from a fo
 ### BackBit Platinum (MVS cartridge)
 
 The BackBit reads unzipped MAME sets straight from its microSD card, and Quiz King of Fighters isn't encrypted, so
-no conversion is needed:
+no conversion is needed. It also doesn't care what the folder is called, which makes it easy to keep the English and
+Japanese versions side by side:
 
-1. Put the ten patched files (unzipped) in a folder named `quizkof`.
-2. Copy that folder into the Neo-Geo games folder on the BackBit's microSD card (FAT32 or exFAT), next to your other
-   Neo-Geo games.
-3. Don't keep the original Japanese `quizkof` folder on the card under the same name: rename or remove it, or the
-   patched one will overwrite it when you copy.
+1. Put the ten patched files (unzipped) in a folder with any name you like, for example `Quiz KOF English`.
+2. Copy that folder to the BackBit's microSD card (FAT32 or exFAT) with your other Neo-Geo games.
 
-Not tested yet on a BackBit.
+Tested on a BackBit by the translator.
 
 ### FinalBurn Neo and other emulators
 
