@@ -86,6 +86,19 @@ If you have Python 3, two scripts in this repository do the conversion from a fo
     python3 tools/darksoft.py --src <folder with the patched files> --out <output folder>   # Darksoft folder "quizkof"
     python3 tools/mkneo.py --src <folder with the patched files> -o quizkof_en.neo          # .neo for MiSTer / NeoSD
 
+### BackBit Platinum (MVS cartridge)
+
+The BackBit reads unzipped MAME sets straight from its microSD card, and Quiz King of Fighters isn't encrypted, so
+no conversion is needed:
+
+1. Put the ten patched files (unzipped) in a folder named `quizkof`.
+2. Copy that folder into the Neo-Geo games folder on the BackBit's microSD card (FAT32 or exFAT), next to your other
+   Neo-Geo games.
+3. Don't keep the original Japanese `quizkof` folder on the card under the same name: rename or remove it, or the
+   patched one will overwrite it when you copy.
+
+Not tested yet on a BackBit.
+
 ### FinalBurn Neo and other emulators
 
 FinalBurn Neo: tested, works. Use the patched `quizkof.zip` as for MAME (and keep the original out of its ROM
