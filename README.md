@@ -73,13 +73,14 @@ may quietly load the Japanese set instead.
 MAME warns that some files have wrong checksums when the game starts. That's expected for any patched game: press a
 key to continue (or start MAME with `-skip_gameinfo`).
 
-### Darksoft Neo-Geo multi-cart, MiSTer, NeoSD
+### Darksoft Neo-Geo multi-cart, MiSTer, NeoSD / NeoSD Pro
 
 Only the patches are distributed, so convert the patched set yourself the way you do for any other game: Darksoft's
-conversion steps for the multi-cart, TerraOnion's NeoBuilder for a `.neo` file (MiSTer NeoGeo core, NeoSD).
+conversion steps for the multi-cart, TerraOnion's NeoBuilder for a `.neo` file (MiSTer NeoGeo core, NeoSD and NeoSD Pro).
 Start from the ten patched files, zipped as `quizkof.zip` if your tool wants a MAME zip.
 
-Tested: Darksoft on real hardware, and the `.neo` in the MiSTer NeoGeo core (BackBit: see below). NeoSD hasn't been tested yet.
+Tested: Darksoft on real hardware, and the `.neo` in the MiSTer NeoGeo core and on NeoSD / NeoSD Pro (BackBit: see
+below).
 
 If you have Python 3, two scripts in this repository do the conversion from a folder of the ten patched files:
 
